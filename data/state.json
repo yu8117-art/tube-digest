@@ -15906,6 +15906,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "WRi6fffUMCE": {
+   "errors": 0,
+   "first_seen": "2026-11-28T14:49:35+00:00",
+   "published": "2026-11-28T14:45:57+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-11-28T14:45:57+00:00",
+    "title": "포체티노 첫 승 도전!! 맨유 vs 브렌트포드 : 19위 탈출 가능할까?",
+    "video_id": "WRi6fffUMCE"
+   },
+   "wait_checks": 0
+  },
   "WX1q0m0-S04": {
    "errors": 0,
    "first_seen": "2026-11-03T11:17:47+00:00",
@@ -22097,7 +22112,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-28T14:34:39+00:00",
+   "last_attempt": "2026-11-28T14:49:43+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22109,7 +22124,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 7
+   "wait_checks": 8
   },
   "iU4K3mN817I": {
    "errors": 0,
