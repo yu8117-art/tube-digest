@@ -16421,20 +16421,15 @@
    "wait_checks": 0
   },
   "Xja2g-_wfkA": {
+   "done_at": "2026-11-28T23:07:45+00:00",
    "errors": 0,
    "first_seen": "2026-11-27T23:04:38+00:00",
-   "last_attempt": "2026-11-28T22:49:44+00:00",
+   "last_attempt": "2026-11-28T23:06:43+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
+   "notified": "2026-11-28T23:10:43+00:00",
    "published": "2026-11-27T23:02:23+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
-    "channel_name": "스마트튜브(스튜TV)",
-    "description": "",
-    "published": "2026-11-27T23:02:23+00:00",
-    "title": "스마트튜브(스튜TV)님의 라이브 방송",
-    "video_id": "Xja2g-_wfkA"
-   },
+   "source": "metadata",
+   "status": "done",
    "wait_checks": 3
   },
   "Xk9d__EhrqU": {
@@ -19158,7 +19153,7 @@
   "cE3ET_iXBaM": {
    "errors": 0,
    "first_seen": "2026-11-28T04:34:41+00:00",
-   "last_attempt": "2026-11-28T22:49:42+00:00",
+   "last_attempt": "2026-11-28T23:06:08+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-11-28T04:20:44+00:00",
    "status": "pending",
@@ -19170,7 +19165,7 @@
     "title": "스마트튜브(스튜TV)님의 라이브 방송",
     "video_id": "cE3ET_iXBaM"
    },
-   "wait_checks": 3
+   "wait_checks": 4
   },
   "cFbvVSxAEBY": {
    "errors": 0,
@@ -22137,7 +22132,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-28T22:50:43+00:00",
+   "last_attempt": "2026-11-28T23:07:45+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22149,7 +22144,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 41
+   "wait_checks": 42
   },
   "iU4K3mN817I": {
    "errors": 0,
@@ -28535,6 +28530,17 @@
    "last_attempt": "2026-11-26T06:20:41+00:00",
    "published": "2026-11-24T12:25:20+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "viuZGmgc0ZQ": {
+   "done_at": "2026-11-28T23:06:08+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-28T23:04:33+00:00",
+   "last_attempt": "2026-11-28T23:04:42+00:00",
+   "notified": "2026-11-28T23:10:44+00:00",
+   "published": "2026-11-28T23:00:21+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "vjDOT44-Fpw": {
