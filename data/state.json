@@ -11067,15 +11067,7 @@
    "errors": 0,
    "first_seen": "2026-11-26T21:49:34+00:00",
    "published": "2026-11-26T21:37:13+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
-    "channel_name": "스마트튜브(스튜TV)",
-    "description": "#빠숑 #스마트튜브 #올라잇 #김학렬 #부동산투자절대원칙\n\n* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자 결과에 대한 보장은 하지 않습니다.\n\n(오프라인) 스마트튜브 오프라인 세미나 7월 21일! 아임해피, 미네르바 올빼미, 그리고 트루카피!\nhttps://www.smarttube.kr/web/81?wmod=detail&idx=413\n\n(오프라인) 중수 이상 분들의 대출은 달라야 합니다! 플팩님이 그렇게 해 드리겠습니다! (오프라인 전용)\nhttps://www.smarttube.kr/web/81?wmod=detail&idx=417\n\n(오프라인) 스마트튜브 최초! 빌딩주 아카데미 1기 모집!\nhttps://www.smarttube.kr/web/81?wmod=detail&idx=419\n\n(오프라인) 아기곰님의 부동산 기본반 정규강의! 이 강의가 결국은 모두 해결했다!!\nhttps://www.smarttube.kr/web/81?wmod=detail&idx=415\n\n(오프라인) 스마트튜브 오프라인 대전/세종 세미나! - 박다영, 김은진, 허미숙, 그리고 김학렬!\nhttps://www.smarttube.kr/web/81?wmod=detail&idx=416\n\n올라잇 6호) 부동산 무크지의 극강의 콘텐츠! 판세가 바뀌었다!\nhttps://smartstore.naver.com/realalright/products/10530989426\n\n\n부동산/재테크를 시작으로 \n금융/주식, 창업/투자, 그리고 디지털 노마드까지\n다양한 컨텐츠 강의를 준비 했습니다~! \n스마트튜브 경제아카데미와 함께 \n당신의 투자 인생을 업그레이드하세요!\n\n★Wake Up your investment★\n\n스마트튜브 경제아카데미 홈페이지\n▶http://www.smarttube.kr\n\n네이버 프리미엄 콘텐츠 돈되는 지역 분석 (세상의 모든 데이터)\n▶ https://contents.premium.naver.com/smarttube/ppassong\n\n빠숑의 세상답사기 팟빵에서 듣기\n▶https://bit.ly/2IgK4p5\n\n빠숑이 운영하는 스마트튜브 네이버 카페 방문하기\n▶https://bit.ly/2IigqkG\n\n빠숑의 세상답사기 블로그\n▶https://bit.ly/2XhYEmx\n\n0:00 빠숑의 뉴스브리핑 시작합니다!\n0:05 부산도 미분양 쌓인다…두 달 연속 5000가구 넘어\n9:45 올 상반기 전세사기 규모 2조7000억원 육박\n12:39 추경호 \"영끌 필요 없도록 충분한 주택 공급 확신 줘야\"\n18:36 서울 분양가 4천만원 돌파 … 미분양도 완판\n26:23 \"허리 휘겠네\"…아파트 분양가, 갈수록 高高해진다\n27:14 하락세 전국 집값, 7개월만 상승 전환…서울 상승 31개월만 최대\n28:07 가계빚 어쩌나…주담대 변동금리도 하락\n32:23 금리 인하 기대감에 수도권서 “집 사자” 심리 급속 확산\n34:06 \"추세적 상승\" vs \"일시적 반등\"...부동산 시장 전망 엇갈리는 이유\n38:29 3기 신도시도 헛구호… 물가 폭등에 공급대책 무용지물\n40:00 분양가상한제 '진퇴양난'…국토부, 분양가 구성항목 적정성 검토\n41:27 \"또 수만 명 몰리겠네\"…판교신도시에 '로또 3억원 줍줍' 뜬다\n42:28 \"수년째 계약금만\"…또다른 파주 운정 사전청약, 좌초되나\n42:55 반포 15억·흑석 8억… 한강조망권에 흔들리는 집값\n49:01 성수4지구 77층으로 … 세계 최대 설계사 참여\n50:36 '한남 4구역' 수주전 본격화…현대·삼성 1군 건설사 '눈독'\n51:12 고도제한 완화에…신당·해방촌 재개발 '탄력'\n51:41 \"실거주 가능하다더니 이제와서\"…집주인들 '초비상'\n52:13 3년 새 반토막 난 세종 집값… “부동산 침체·과도한 입주 물량 영향”",
-    "published": "2026-11-26T21:37:13+00:00",
-    "title": "서울 분양가 평당 4천만원 시대 개막! 미분양도 완판!! 시세의 기준이 달라졌다!!!",
-    "video_id": "MCL7ShuzQ4Q"
-   },
+   "status": "skipped_old",
    "wait_checks": 0
   },
   "MEldkFznPfs": {
@@ -11745,6 +11737,17 @@
    "last_attempt": "2026-11-06T11:36:17+00:00",
    "notified": "2026-11-06T11:37:11+00:00",
    "published": "2026-11-06T11:00:14+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "NjUhtXExXoo": {
+   "done_at": "2026-11-28T21:50:05+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-28T21:49:42+00:00",
+   "last_attempt": "2026-11-28T21:49:43+00:00",
+   "notified": "2026-11-28T21:52:45+00:00",
+   "published": "2026-11-28T21:42:20+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
@@ -22115,7 +22118,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-28T21:34:43+00:00",
+   "last_attempt": "2026-11-28T21:50:06+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22127,7 +22130,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 36
+   "wait_checks": 37
   },
   "iU4K3mN817I": {
    "errors": 0,
