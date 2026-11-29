@@ -14054,15 +14054,7 @@
    "errors": 0,
    "first_seen": "2026-11-29T11:34:30+00:00",
    "published": "2026-11-29T11:21:56+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-    "channel_name": "슈카월드",
-    "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
-    "published": "2026-11-29T11:21:56+00:00",
-    "title": "[슈카월드]  아... 현대차 / 존슨 황 컴백! / 리만가설도 푼 AI가 못하는 것 / 곡소리 나는 주식시장 / 새로운 007은 럭셔리를 살릴 수 있을 것인가",
-    "video_id": "SAHJCva2Ywc"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "SB5GreIbiik": {
