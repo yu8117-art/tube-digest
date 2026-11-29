@@ -1,0 +1,37 @@
+{
+ "video": {
+  "video_id": "cE3ET_iXBaM",
+  "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+  "channel_name": "스마트튜브(스튜TV)",
+  "title": "스마트튜브(스튜TV)님의 라이브 방송",
+  "published": "2026-11-28T04:20:44+00:00",
+  "description": "",
+  "url": "https://www.youtube.com/watch?v=cE3ET_iXBaM"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/cE3ET_iXBaM/hqdefault.jpg",
+ "source": "metadata",
+ "duration": null,
+ "summary": {
+  "headline": "스마트튜브 라이브 방송 요약",
+  "thumbnail_text": "스마트튜브 라이브",
+  "thumbnail_answer": "영상 내용을 직접 확인할 수 없어 구체적인 답변을 제공하기 어렵다.",
+  "conclusion": "영상 자체를 분석하지 못해 제목과 메타데이터만을 바탕으로 요약했다. 정확한 내용은 본문을 직접 시청해야 알 수 있다.",
+  "key_points": [
+   "스마트튜브 채널의 라이브 방송 영상이다.",
+   "상세한 스크립트와 영상 내용이 제공되지 않았다.",
+   "제목과 기본 정보 외의 추가적인 맥락은 파악할 수 없다."
+  ],
+  "timeline": [],
+  "tags": [
+   "스마트튜브",
+   "부동산",
+   "라이브"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 615,
+   "output_tokens": 192
+  }
+ },
+ "created_at": "2026-11-29T04:22:42+00:00"
+}
