@@ -22382,7 +22382,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T09:19:57+00:00",
+   "last_attempt": "2026-11-29T09:34:39+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22394,7 +22394,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 83
+   "wait_checks": 84
   },
   "iU4K3mN817I": {
    "errors": 0,
@@ -23487,6 +23487,21 @@
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-09-30T11:34:25+00:00",
    "status": "baseline"
+  },
+  "kinUvB5h9sE": {
+   "errors": 0,
+   "first_seen": "2026-11-29T09:34:33+00:00",
+   "published": "2026-11-29T09:30:03+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC7F6UDq3gykPZHWRhrj_BDw",
+    "channel_name": "사물궁이 잡학지식",
+    "description": "탄소중립을 이야기할 때 자주 등장하는 숫자가 바로 ‘2050’입니다. 지구 온난화를 늦추려면 온실가스를 얼마나 빨리 줄이느냐가 중요한데, 왜 하필 2050년까지 탄소중립을 이루겠다는 목표를 세웠을까요? \n\n* 본 영상은 국가기후위기대응위원회의 제작 지원을 받아 제작되었습니다",
+    "published": "2026-11-29T09:30:03+00:00",
+    "title": "탄소중립 목표는 왜 2050년일까?",
+    "video_id": "kinUvB5h9sE"
+   },
+   "wait_checks": 0
   },
   "kkZzEce1PzA": {
    "done_at": "2026-10-17T23:07:41+00:00",
