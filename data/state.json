@@ -4382,6 +4382,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "7kSMu5ExhKU": {
+   "done_at": "2026-11-29T01:10:24+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-29T01:04:40+00:00",
+   "last_attempt": "2026-11-29T01:06:19+00:00",
+   "notified": "2026-11-29T01:13:25+00:00",
+   "published": "2026-11-29T01:00:18+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "7lieYVrZM04": {
    "errors": 0,
    "first_seen": "2026-11-18T17:34:51+00:00",
@@ -19160,7 +19171,7 @@
   "cE3ET_iXBaM": {
    "errors": 0,
    "first_seen": "2026-11-28T04:34:41+00:00",
-   "last_attempt": "2026-11-29T00:49:42+00:00",
+   "last_attempt": "2026-11-29T01:10:24+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-11-28T04:20:44+00:00",
    "status": "pending",
@@ -19172,7 +19183,7 @@
     "title": "스마트튜브(스튜TV)님의 라이브 방송",
     "video_id": "cE3ET_iXBaM"
    },
-   "wait_checks": 12
+   "wait_checks": 13
   },
   "cFbvVSxAEBY": {
    "errors": 0,
@@ -22139,7 +22150,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T00:49:43+00:00",
+   "last_attempt": "2026-11-29T01:10:24+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22151,7 +22162,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 49
+   "wait_checks": 50
   },
   "iU4K3mN817I": {
    "errors": 0,
@@ -25947,6 +25958,17 @@
    "first_seen": "2026-11-18T08:43:39+00:00",
    "published": "2026-11-18T03:11:02+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "qIdnGwppbJ8": {
+   "done_at": "2026-11-29T01:06:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-29T01:04:41+00:00",
+   "last_attempt": "2026-11-29T01:04:43+00:00",
+   "notified": "2026-11-29T01:13:26+00:00",
+   "published": "2026-11-29T01:00:33+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "qJ4QyS5GTbs": {
