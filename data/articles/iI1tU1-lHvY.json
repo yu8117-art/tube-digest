@@ -1,0 +1,41 @@
+{
+ "video": {
+  "video_id": "iI1tU1-lHvY",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"무적의 정효볼\" 수원 16경기 무패달성!! 우승, 승격 + 축구철학까지, 이정효가 최고인 이유",
+  "published": "2026-11-29T09:05:21+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#수원 #축구 #k리그",
+  "url": "https://www.youtube.com/watch?v=iI1tU1-lHvY"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/iI1tU1-lHvY/maxresdefault.jpg",
+ "source": "video",
+ "duration": 728,
+ "summary": {
+  "headline": "수원 16경기 무패와 이정효 감독의 축구철학",
+  "thumbnail_text": "수원 16경기 무패달성 이정효가 최고인 이유",
+  "thumbnail_answer": "이정효 감독은 좌우 풀백을 활용한 철저한 전술적 움직임과 일관된 축구 철학으로 팀을 성공적으로 이끌고 있다.",
+  "conclusion": "수원은 이정효 감독 부임 후 뚜렷한 전술적 일관성과 조직력을 바탕으로 16경기 무패를 기록했다. 1부리그 승격 이후에도 이 체계적인 축구 철학이 경쟁력을 가질 수 있을지 기대를 모은다.",
+  "key_points": [
+   "수원은 7월 19일 이후 16경기 동안 11승 5무로 패배가 없다.",
+   "이정효 감독은 좌우 풀백인 이기제와 이상민을 전술의 핵심으로 활용한다.",
+   "풀백과 공격수들이 유기적으로 움직이며 상대 수비를 무너뜨리는 공간 창출 능력이 탁월하다.",
+   "선수단 구성과 전술적 준비가 매우 명확하고 일관성 있게 이루어진다.",
+   "1부리그 승격을 이뤄낸 스쿼드의 완성도와 조직력이 수원 축구의 가장 큰 강점이다."
+  ],
+  "timeline": [],
+  "tags": [
+   "수원",
+   "이정효",
+   "K리그",
+   "축구전술",
+   "무패행진"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 67941,
+   "output_tokens": 373
+  }
+ },
+ "created_at": "2026-11-29T09:19:57+00:00"
+}
