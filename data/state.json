@@ -16529,6 +16529,21 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "XzKefVgPXfw": {
+   "errors": 0,
+   "first_seen": "2026-11-29T03:34:41+00:00",
+   "published": "2026-11-29T03:30:12+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n7억 전세가 12억 되면 세입자들 결국 '이렇게' 됩니다\n\n☞촬영일: 26년 11월 25일",
+    "published": "2026-11-29T03:30:12+00:00",
+    "title": "7억 전세가 12억 되면 세입자들 결국 '이렇게' 됩니다 [쏘쿨]",
+    "video_id": "XzKefVgPXfw"
+   },
+   "wait_checks": 0
+  },
   "Y-ap9GllzIE": {
    "errors": 0,
    "first_seen": "2026-11-11T16:24:45+00:00",
@@ -19223,7 +19238,7 @@
   "cE3ET_iXBaM": {
    "errors": 0,
    "first_seen": "2026-11-28T04:34:41+00:00",
-   "last_attempt": "2026-11-29T03:21:38+00:00",
+   "last_attempt": "2026-11-29T03:36:44+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-11-28T04:20:44+00:00",
    "status": "pending",
@@ -19235,7 +19250,7 @@
     "title": "스마트튜브(스튜TV)님의 라이브 방송",
     "video_id": "cE3ET_iXBaM"
    },
-   "wait_checks": 22
+   "wait_checks": 23
   },
   "cFbvVSxAEBY": {
    "errors": 0,
@@ -22213,7 +22228,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T03:19:37+00:00",
+   "last_attempt": "2026-11-29T03:34:43+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22225,7 +22240,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 59
+   "wait_checks": 60
   },
   "iU4K3mN817I": {
    "errors": 0,
