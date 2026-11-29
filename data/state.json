@@ -7613,6 +7613,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "F1i8OeWf1FU": {
+   "done_at": "2026-11-29T08:06:57+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-29T08:04:35+00:00",
+   "last_attempt": "2026-11-29T08:04:39+00:00",
+   "notified": "2026-11-29T08:10:33+00:00",
+   "published": "2026-11-29T08:00:20+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "F1yT-H70-bQ": {
    "errors": 0,
    "first_seen": "2026-11-11T16:24:37+00:00",
@@ -19850,6 +19861,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "d8h4Sd-9dk0": {
+   "done_at": "2026-11-29T08:07:49+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-29T08:04:37+00:00",
+   "last_attempt": "2026-11-29T08:06:57+00:00",
+   "notified": "2026-11-29T08:10:33+00:00",
+   "published": "2026-11-29T08:00:14+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "dBY4dYC-yzI": {
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-09-15T09:10:27+00:00",
@@ -22297,7 +22319,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T07:49:40+00:00",
+   "last_attempt": "2026-11-29T08:07:49+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22309,7 +22331,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 77
+   "wait_checks": 78
   },
   "iU4K3mN817I": {
    "errors": 0,
@@ -26273,6 +26295,21 @@
    "first_seen": "2026-11-04T23:09:06+00:00",
    "published": "2026-11-04T23:02:53+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "qdbx8uySGsw": {
+   "errors": 0,
+   "first_seen": "2026-11-29T08:04:31+00:00",
+   "published": "2026-11-29T08:00:16+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "대한민국 최초의 토카막은 어떻게 만들어졌을까요? 1979년, 대학원생들은 2천만 원의 연구비로 청계천에서 부품을 구하고 직접 조립하며 코일까지 감아 핵융합 연구 장치를 만들었습니다. 당시 장치의 성능은 뛰어나지 않았지만, 그 과정에서 경험과 기술을 쌓은 연구자들은 이후 한국의 인공태양이라 불리는 KSTAR 개발에 주도적인 역할을 했는데요. 작은 실험 장치에서 시작된 대한민국 핵융합 연구의 역사를 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n제작 지원: 방송미디어통신위원회 방송통신발전기금\n\n#극한의과학자들 #한국핵융합에너지연구원 #안될과학 #과학다큐멘터리 #핵융합 #인공태양 #KSTAR #토카막 #플라즈마",
+    "published": "2026-11-29T08:00:16+00:00",
+    "title": "청계천에서 부품을 구해 핵융합 장치를 만들었다고?!",
+    "video_id": "qdbx8uySGsw"
+   },
    "wait_checks": 0
   },
   "qeUesLzq9gw": {
