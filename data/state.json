@@ -7341,6 +7341,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "EIq0OpXY6nA": {
+   "done_at": "2026-11-29T12:10:53+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-29T12:04:40+00:00",
+   "last_attempt": "2026-11-29T12:04:41+00:00",
+   "notified": "2026-11-29T12:12:59+00:00",
+   "published": "2026-11-29T11:55:18+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "EJHGaiEaGew": {
    "done_at": "2026-10-22T21:26:23+00:00",
    "errors": 0,
@@ -22471,7 +22482,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T11:49:41+00:00",
+   "last_attempt": "2026-11-29T12:10:54+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22483,7 +22494,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 93
+   "wait_checks": 94
   },
   "iU4K3mN817I": {
    "errors": 0,
