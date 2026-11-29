@@ -2558,6 +2558,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "4FuzS0w22FQ": {
+   "done_at": "2026-11-29T09:04:59+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-29T09:04:35+00:00",
+   "last_attempt": "2026-11-29T09:04:40+00:00",
+   "notified": "2026-11-29T09:09:09+00:00",
+   "published": "2026-11-29T09:00:38+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "4G-Mazu4Tc4": {
    "done_at": "2026-10-22T11:47:31+00:00",
    "errors": 0,
@@ -19011,6 +19022,17 @@
    },
    "wait_checks": 0
   },
+  "bpRzLkeQmwE": {
+   "done_at": "2026-11-29T09:06:18+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-29T09:04:37+00:00",
+   "last_attempt": "2026-11-29T09:04:59+00:00",
+   "notified": "2026-11-29T09:09:10+00:00",
+   "published": "2026-11-29T09:00:24+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "bsw0VUIf9Mk": {
    "errors": 0,
    "first_seen": "2026-11-08T06:42:49+00:00",
@@ -22011,6 +22033,21 @@
    "published": "2026-09-25T09:44:04+00:00",
    "status": "baseline"
   },
+  "huYs2GbAZmQ": {
+   "errors": 0,
+   "first_seen": "2026-11-29T09:04:39+00:00",
+   "published": "2026-11-29T09:02:22+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지 등",
+    "published": "2026-11-29T09:02:22+00:00",
+    "title": "IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지 등",
+    "video_id": "huYs2GbAZmQ"
+   },
+   "wait_checks": 0
+  },
   "hur7zO9Mpq0": {
    "errors": 0,
    "first_seen": "2026-11-21T07:30:39+00:00",
@@ -22334,7 +22371,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T08:49:45+00:00",
+   "last_attempt": "2026-11-29T09:06:18+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22346,7 +22383,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 81
+   "wait_checks": 82
   },
   "iU4K3mN817I": {
    "errors": 0,
