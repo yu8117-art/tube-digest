@@ -11011,6 +11011,21 @@
    },
    "wait_checks": 0
   },
+  "LqU5EbJPGDI": {
+   "errors": 0,
+   "first_seen": "2026-11-29T03:04:39+00:00",
+   "published": "2026-11-29T03:00:21+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #서울 #마포그랑자이 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-11-29T03:00:21+00:00",
+    "title": "2호선 초역세권에 신촌 생활권까지 갖춘 대단지",
+    "video_id": "LqU5EbJPGDI"
+   },
+   "wait_checks": 0
+  },
   "LqUDDc55wAE": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-08-17T11:48:09+00:00",
@@ -19208,7 +19223,7 @@
   "cE3ET_iXBaM": {
    "errors": 0,
    "first_seen": "2026-11-28T04:34:41+00:00",
-   "last_attempt": "2026-11-29T02:51:45+00:00",
+   "last_attempt": "2026-11-29T03:06:45+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-11-28T04:20:44+00:00",
    "status": "pending",
@@ -19220,7 +19235,7 @@
     "title": "스마트튜브(스튜TV)님의 라이브 방송",
     "video_id": "cE3ET_iXBaM"
    },
-   "wait_checks": 20
+   "wait_checks": 21
   },
   "cFbvVSxAEBY": {
    "errors": 0,
@@ -22198,7 +22213,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T02:49:42+00:00",
+   "last_attempt": "2026-11-29T03:04:44+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22210,7 +22225,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 57
+   "wait_checks": 58
   },
   "iU4K3mN817I": {
    "errors": 0,
