@@ -21080,15 +21080,7 @@
    "errors": 0,
    "first_seen": "2026-11-29T14:04:34+00:00",
    "published": "2026-11-29T13:51:43+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-11-29T13:51:43+00:00",
-    "title": "선덜랜드 vs 토트넘!! 승리하면 7위까지 상승!! 데제르비볼 승리 가능할까",
-    "video_id": "fNs5Mtlxvk4"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "fNvT8irUWVc": {
