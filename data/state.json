@@ -12005,6 +12005,21 @@
    "published": "2026-09-30T22:39:50+00:00",
    "status": "baseline"
   },
+  "OBrodnUoT1Q": {
+   "errors": 0,
+   "first_seen": "2026-11-29T11:04:37+00:00",
+   "published": "2026-11-29T11:00:05+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "재재가 유배지에서 살아돌아왔고, 오현민이 탈락했다는 사실을 전했지만 장동민은 끝까지 믿지 않습니다. 오현민이 도형으로 탈락했다는 게 믿기지 않아서인데요. 오현민의 탈락은 정말 AI로 만든 가짜일까요?\n자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#데블스플랜 #데블스플랜3 #넷플릭스 #안될과학 #궤도 #장동민 #서출구 #김동재 #오현민 #서바이벌 #생존전략 #데블스플랜리뷰",
+    "published": "2026-11-29T11:00:05+00:00",
+    "title": "장동민이 끝까지 안 믿은 재재의 유배지썰",
+    "video_id": "OBrodnUoT1Q"
+   },
+   "wait_checks": 0
+  },
   "ODInP78dJ7w": {
    "errors": 0,
    "first_seen": "2026-11-19T13:44:20+00:00",
@@ -15618,6 +15633,17 @@
     "title": "튀르키예 근처에는 왜 색깔 바다가 많을까",
     "video_id": "VKR20A2K3oM"
    },
+   "wait_checks": 0
+  },
+  "VOlvt9cYpZA": {
+   "done_at": "2026-11-29T11:07:48+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-29T11:04:42+00:00",
+   "last_attempt": "2026-11-29T11:04:44+00:00",
+   "notified": "2026-11-29T11:10:50+00:00",
+   "published": "2026-11-29T11:00:29+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "VQKL5ojuTmg": {
@@ -19400,6 +19426,21 @@
    },
    "wait_checks": 0
   },
+  "cLfB3iTX58U": {
+   "errors": 0,
+   "first_seen": "2026-11-29T11:04:42+00:00",
+   "published": "2026-11-29T11:00:11+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-11-29T11:00:11+00:00",
+    "title": "내년 전월세는 진짜 큰일났다",
+    "video_id": "cLfB3iTX58U"
+   },
+   "wait_checks": 0
+  },
   "cNiqvNwYD4U": {
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-09-21T10:43:39+00:00",
@@ -22052,15 +22093,7 @@
    "errors": 0,
    "first_seen": "2026-11-29T09:04:39+00:00",
    "published": "2026-11-29T09:02:22+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
-    "channel_name": "조코딩 JoCoding",
-    "description": "IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지 등",
-    "published": "2026-11-29T09:02:22+00:00",
-    "title": "IT뉴스 - 암호 체계 무너진다, 오픈AI 천재 투자자의 예측, Opus 5.6 루머, 앤트로픽 타사 연구 방해, MAGI-2, 수능 폐지 등",
-    "video_id": "huYs2GbAZmQ"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "hur7zO9Mpq0": {
@@ -22397,7 +22430,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T10:49:39+00:00",
+   "last_attempt": "2026-11-29T11:08:29+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22409,7 +22442,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 89
+   "wait_checks": 90
   },
   "iU4K3mN817I": {
    "errors": 0,
@@ -30030,6 +30063,17 @@
    "last_attempt": "2026-11-06T11:34:43+00:00",
    "notified": "2026-11-06T11:37:09+00:00",
    "published": "2026-11-06T10:07:44+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "xz6vkrd1bcQ": {
+   "done_at": "2026-11-29T11:08:29+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-29T11:04:35+00:00",
+   "last_attempt": "2026-11-29T11:07:48+00:00",
+   "notified": "2026-11-29T11:10:49+00:00",
+   "published": "2026-11-29T11:00:12+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
