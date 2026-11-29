@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "ggRnbO2ZSms",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"드디어 득점 터졌다\" 이강인 리그 3호골!! 시메오네의 이강인 위치변화, 완벽하게 통했다",
+  "published": "2026-11-29T02:30:24+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#AT마드리드 #이강인 #라리가 #축구",
+  "url": "https://www.youtube.com/watch?v=ggRnbO2ZSms"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/ggRnbO2ZSms/maxresdefault.jpg",
+ "source": "video",
+ "duration": 732,
+ "summary": {
+  "headline": "이강인 위치 변경이 만든 AT마드리드 리그 3호골",
+  "thumbnail_text": "시메오네의 이강인 위치변화 드디어 득점 터졌다",
+  "thumbnail_answer": "기존의 측면 대신 중앙에 가깝게 위치를 조정하면서 공격 포인트 생산력이 높아졌고 결국 득점으로 이어졌다.",
+  "conclusion": "이강인은 엘체전에서 왼쪽 공격수로 출전해 중앙 지향적인 움직임으로 득점을 기록했다. 시메오네 감독의 위치 변화 전술이 적중하며 공격 가담력이 크게 향상됐다. 다음 바르셀로나전에서도 이 같은 전술적 기용이 이어질지 주목된다.",
+  "key_points": [
+   "이강인은 엘체전에서 70분간 활약하며 리그 3호골을 기록했다.",
+   "기존 측면 위주의 움직임에서 벗어나 중앙에 배치되었다.",
+   "중앙에서 알바레스, 바에나와의 연계 플레이와 압박이 원활해졌다.",
+   "골키퍼 압박과 패스 차단 등 적극적인 수비 가담도 돋보였다.",
+   "AT마드리드는 엘체를 3대 2로 꺾고 승점 3점을 추가했다.",
+   "다음 경기인 바르셀로나전을 앞두고 유리한 분위기를 만들었다."
+  ],
+  "timeline": [],
+  "tags": [
+   "이강인",
+   "AT마드리드",
+   "라리가",
+   "시메오네",
+   "축구"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 68376,
+   "output_tokens": 373
+  }
+ },
+ "created_at": "2026-11-29T02:34:55+00:00"
+}

@@ -18839,6 +18839,21 @@
    "published": "2026-10-15T02:30:12+00:00",
    "status": "baseline"
   },
+  "bhBfRaY2Twc": {
+   "errors": 0,
+   "first_seen": "2026-11-29T02:34:33+00:00",
+   "published": "2026-11-29T02:30:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "대한민국의 다섯 번째 우주 도전을 향한 누리호의 롤아웃(Roll-out) 현장! 발사를 하루 앞두고 한국형 발사체 누리호가 조립동을 나와 발사대로 이동합니다. 수많은 연구진의 노력과 기술이 집약된 누리호가 우주로 향하기 위한 준비를 마쳐가는 순간, 그 생생한 현장을 만나보세요!\n\n제작 지원: 방송미디어통신위원회 방송통신발전기금\n\n#안될과학 #누리호 #누리호5차발사 #한국형발사체 #한국항공우주연구원 #우주항공청 #나로우주센터 #롤아웃 #우주개발",
+    "published": "2026-11-29T02:30:01+00:00",
+    "title": "누리호 5차 발사, 발사대로 향하는 순간!",
+    "video_id": "bhBfRaY2Twc"
+   },
+   "wait_checks": 0
+  },
   "bhHFfJA6aMQ": {
    "done_at": "2026-10-23T10:38:32+00:00",
    "errors": 0,
@@ -19193,7 +19208,7 @@
   "cE3ET_iXBaM": {
    "errors": 0,
    "first_seen": "2026-11-28T04:34:41+00:00",
-   "last_attempt": "2026-11-29T02:21:48+00:00",
+   "last_attempt": "2026-11-29T02:37:41+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-11-28T04:20:44+00:00",
    "status": "pending",
@@ -19205,7 +19220,7 @@
     "title": "스마트튜브(스튜TV)님의 라이브 방송",
     "video_id": "cE3ET_iXBaM"
    },
-   "wait_checks": 18
+   "wait_checks": 19
   },
   "cFbvVSxAEBY": {
    "errors": 0,
@@ -21288,6 +21303,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "ggRnbO2ZSms": {
+   "done_at": "2026-11-29T02:34:55+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-29T02:34:34+00:00",
+   "last_attempt": "2026-11-29T02:34:41+00:00",
+   "notified": "2026-11-29T02:38:41+00:00",
+   "published": "2026-11-29T02:30:24+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "giCOr_f_buY": {
    "done_at": "2026-10-18T01:53:54+00:00",
    "errors": 0,
@@ -22172,7 +22198,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T02:19:48+00:00",
+   "last_attempt": "2026-11-29T02:34:55+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22184,7 +22210,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 55
+   "wait_checks": 56
   },
   "iU4K3mN817I": {
    "errors": 0,
