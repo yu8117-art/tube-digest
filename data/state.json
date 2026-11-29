@@ -22305,7 +22305,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T07:04:39+00:00",
+   "last_attempt": "2026-11-29T07:08:44+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22317,7 +22317,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 73
+   "wait_checks": 74
   },
   "iU4K3mN817I": {
    "errors": 0,
