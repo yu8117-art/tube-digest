@@ -1,0 +1,66 @@
+{
+ "video": {
+  "video_id": "JeLneCTkQUQ",
+  "channel_id": "UCdUcjkyZtf-1WJyPPiETF1g",
+  "channel_name": "ITSub잇섭",
+  "title": "미국에서 싹 품절된 애플 홈뷰 언빡싱",
+  "published": "2026-11-29T11:15:40+00:00",
+  "description": "",
+  "url": "https://www.youtube.com/watch?v=JeLneCTkQUQ"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/JeLneCTkQUQ/maxresdefault.jpg",
+ "source": "video",
+ "duration": 51,
+ "summary": {
+  "headline": "미국 품절 대란 애플 홈뷰 언박싱",
+  "thumbnail_text": "미국에서도 품절대란? 애플 홈뷰 언박싱",
+  "thumbnail_answer": "미국 애플스토어에서 출시 첫날 이후 전량 품절될 정도로 인기가 높다.",
+  "conclusion": "한국 미출시 신제품인 애플 홈뷰를 직접 구매해 언박싱했다. 아이맥을 닮은 귀여운 디자인과 핑크 컬러 조합이 특징이다. 아이폰을 가까이 대는 것만으로 간편하게 연동된다.",
+  "key_points": [
+   "한국 미출시 제품인 애플 홈뷰를 미국에서 직접 구매했다.",
+   "출시 첫날에는 재고가 있었으나 다음 날 바로 전량 품절되었다.",
+   "구입한 색상은 핑크이며 미니 아이맥을 닮은 디자인이다.",
+   "구성품으로 30W 미국 충전기와 본체 색상과 맞춘 케이블이 포함된다.",
+   "아이폰을 기기 가까이 가져다 대면 간편하게 연동된다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "애플 홈뷰 구입 및 품절 상황",
+    "points": [
+     "미국 여행 중 한국 미출시 신제품 애플 홈뷰를 구매했다.",
+     "출시 첫날엔 재고가 있었으나 다음 날 전량 품절되었다."
+    ]
+   },
+   {
+    "seconds": 15,
+    "title": "언박싱 및 구성품 확인",
+    "points": [
+     "핑크 컬러의 본체와 미니 아이맥을 닮은 디자인을 공개했다.",
+     "30W 미국 충전기와 컬러를 맞춘 케이블이 동봉되어 있다."
+    ]
+   },
+   {
+    "seconds": 38,
+    "title": "전원 연결 및 아이폰 연동",
+    "points": [
+     "C타입 전원을 연결하자 웅장한 사운드와 함께 화면이 켜진다.",
+     "아이폰을 기기에 가까이 대어 손쉽게 연동을 완료한다."
+    ]
+   }
+  ],
+  "tags": [
+   "애플",
+   "홈뷰",
+   "언박싱",
+   "잇섭",
+   "IT"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 6248,
+   "output_tokens": 550
+  }
+ },
+ "created_at": "2026-11-29T11:19:49+00:00"
+}
