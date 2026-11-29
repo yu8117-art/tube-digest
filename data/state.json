@@ -18606,6 +18606,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "akdTVGNS7FU": {
+   "errors": 0,
+   "first_seen": "2026-11-29T22:19:42+00:00",
+   "published": "2026-11-29T22:09:45+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 11. 27\n     출연자 : 박종훈, 이춘광 대표(레그넘 투자자문)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n \n#바이킹스 #박종훈 #주식 #미장 #S&P #나스닥 #다우존스 #트럼프 #이춘광 #레그넘 투자자문",
+    "published": "2026-11-29T22:09:45+00:00",
+    "title": "[바이킹스] 미국 주식 분위기 반전 시작? | 월요일에 가장 필요한 춘멘의 가르침",
+    "video_id": "akdTVGNS7FU"
+   },
+   "wait_checks": 0
+  },
   "ansQgkcinhs": {
    "done_at": "2026-10-16T09:35:05+00:00",
    "errors": 0,
