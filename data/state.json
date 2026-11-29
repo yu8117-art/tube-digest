@@ -11916,6 +11916,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "NqZe9mMFtJ8": {
+   "errors": 0,
+   "first_seen": "2026-11-29T10:34:36+00:00",
+   "published": "2026-11-29T10:20:12+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+    "channel_name": "소수몽키",
+    "description": "🐒12월 미 증시, 산타랠리 올까?\nhttps://yezimong.com/\n\n🌟[NEW]올해 마지막 마무리 함께해요! 소수의견 4분기 구독자 모집 시작!\nhttps://bit.ly/4y7RZNr\n\n🏆소몽 입문반 강의★\n🌟미국 주식 시작할 때 반드시 알아야 할 핵심 정보부터, \n실전 매매에 필요한 알짜 노하우까지 아낌없이 담았습니다!\n📌[소몽의 미국주식 베이직클래스] 신청하러가기\nhttps://us-campus.co.kr/products/academy237",
+    "published": "2026-11-29T10:20:12+00:00",
+    "title": "사나이테스트 끝? 12월 산타랠리 시작될까/월가 천재 레오폴드의 깜짝 경고, 적중할까",
+    "video_id": "NqZe9mMFtJ8"
+   },
+   "wait_checks": 0
+  },
   "NrwmfTYar_8": {
    "first_seen": "2026-10-09T08:14:38+00:00",
    "published": "2026-10-08T00:11:19+00:00",
@@ -22382,7 +22397,7 @@
   "iSXvOaSD7JU": {
    "errors": 0,
    "first_seen": "2026-11-28T13:04:46+00:00",
-   "last_attempt": "2026-11-29T10:19:43+00:00",
+   "last_attempt": "2026-11-29T10:34:44+00:00",
    "last_error": "BadRequestError: Error code: 400 - {'error': {'message': 'Unable to process input: the file or media data is empty, corrupted, or malformed.', 'code': 'invalid_request'}}",
    "published": "2026-11-28T13:00:17+00:00",
    "status": "pending",
@@ -22394,7 +22409,7 @@
     "title": "겨울 땔감 불멍",
     "video_id": "iSXvOaSD7JU"
    },
-   "wait_checks": 87
+   "wait_checks": 88
   },
   "iU4K3mN817I": {
    "errors": 0,
