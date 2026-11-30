@@ -1,0 +1,80 @@
+{
+ "video": {
+  "video_id": "4XtYClZfiG8",
+  "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+  "channel_name": "조코딩 JoCoding",
+  "title": "AI뉴스 - 암호 체계 무너진다, 오픈AI 초천재의 예측, Opus 5.6, 앤트로픽 타사 연구 방해 논란, MAGI-2, 수능 전형 폐지 등",
+  "published": "2026-11-30T14:16:18+00:00",
+  "description": "조코딩의 바이브 코딩 1인 창업: https://youtu.be/P3jFI-VpyLg\n조코헌트: https://jocohunt.jocoding.io/\n\n🕖목차\n00:00 암호 체계 무너진다 — RSA 2048 해독 소문\n07:14 수학 난제 해결 속도 폭발 — Left to Solve\n09:18 사이버 공격 급증 — 미국 공군 · CIA 해킹\n10:18 오픈AI 출신 천재 투자자 레오폴드의 예측\n16:53 OpenAI 내부 모델 공개\n17:46 Opus 5.6 루머\n19:00 앤트로픽 타사 연구 방해 의혹\n20:58 앤트로픽 이념 반영 논란\n22:45 얀 르쿤의 앤트로픽 비판\n23:19 젠슨 황 NVIDIA CEO 복귀\n24:10 중국 오픈 모델 지연\n25:00 GLM-5.4\n25:25 구글 클라우드 증류 제품화\n26:34 Google Workspace 자사 MCP 의무화\n27:41 구글 맞춤형 AI TV 채널 특허\n28:20 Claude 아티팩트를 데스크톱 앱으로 설치\n28:58 GGUF 모델 악성 코드 주의\n30:09 MAGI-2\n31:52 OpenAI, 애플에 맞소송\n32:15 Unitree Embodied Avatar V3.0 Guardian\n32:52 Figure AI 로봇 학습 특허\n33:18 Markov Robotics — 영상을 로봇 학습 3D 데이터로\n33:51 KAIST 수능 우수자 전형 폐지\n34:30 바이브 코딩 1인 창업\n35:01 슬롯바운드 — 일론 머스크도 리트윗\n35:53 조코헌트 48주차 1등\n36:37 사이트 있어 보이게 만드는 방법\n37:05 손으로 마법 쓰는 게임\n37:44 VVIP 감사 인사\n\n📌 출처 및 참고자료\nhttps://news.hada.io/topic?id=38021\nhttps://x.com/kimmonismus/status/2126696898312479167\nhttps://x.com/franzbruckhoff/status/2125947141730251005\nhttps://x.com/Nature/status/2126265810289090615\nhttps://x.com/atareh/status/2126299772961374418\nhttps://x.com/Polymarket/status/2126415350610727009\nhttps://lefttosolve.com/\nhttps://x.com/Polymarket/status/2126694005002170528\nhttps://www.aitimes.com/news/articleView.html?idxno=217855\nhttps://x.com/jefftangx/status/2126841203895529872\nhttps://x.com/Reuters/status/2126279085215391931\nhttps://x.com/IntCyberDigest/status/2125373494154482108\nhttps://x.com/rishabhkio/status/2126815375291556191\nhttps://x.com/merettm/status/2124549218995949967\nhttps://x.com/kimmonismus/status/2126795728093692399\nhttps://x.com/legit_api/status/2126793229358059886\nhttps://x.com/Ananth7e/status/2126748393070575687\nhttps://x.com/LyuLogs/status/2125950031169753223\nhttps://x.com/xingzengji/status/2125783653590687942\nhttps://x.com/skirano/status/2125371115979641188\nhttps://x.com/RealAstropulse/status/2126119408997466389\nhttps://x.com/amasad/status/2126732153560170710\nhttps://x.com/Xinya16/status/2126578126570537453\nhttps://x.com/jakozloski/status/2126281598517576049\nhttps://x.com/gladimdim/status/2126648236412674346\nhttps://x.com/edwinarbus/status/2126507795642187855\nhttps://x.com/ylecun/status/2124550037912920090\nhttps://x.com/nvidianewsroom/status/2124865060397019480\nhttps://news.hada.io/topic?id=37717\nhttps://x.com/TrumpTruthOnX/status/2125038143221256336\nhttps://x.com/blackanomalies/status/2124962693270434047\nhttps://x.com/vorpal_onchain/status/2125913098594750974\nhttps://x.com/Zai_org/status/2124811995912286352\nhttps://x.com/ClementDelangue/status/2126322165364719677\nhttps://x.com/Unkarelian/status/2126581285531648429\nhttps://x.com/PlexInphinity/status/2126667080040612191\nhttps://news.hada.io/topic?id=37919\nhttps://developers.google.com/workspace/guides/quota-usage-tiers\nhttps://www.aitimes.com/news/articleView.html?idxno=217825\nhttps://x.com/ClaudeDevs/status/2125315491522650299\nhttps://x.com/loktar00/status/2126489284735819986\nhttps://x.com/magiai_hq/status/2125290721003680155\nhttps://x.com/ArtificialAnlys/status/2125759745655210113\nhttps://x.com/VibeEverything/status/2125574249859699095\nhttps://www.aitimes.com/news/articleView.html?idxno=217889\nhttps://x.com/UnitreeRobotics/status/2126265784045584442\nhttps://x.com/TheHumanoidHub/status/2126618653827412236\nhttps://x.com/markovrobotics/status/2126389768267419793\nhttps://www.joongang.co.kr/article/25481928\nhttps://product.kyobobook.co.kr/detail/S000220054039\nhttps://jocohunt.com/leaderboard/weekly/2026/48\nhttps://x.com/emrecolakoglu/status/2126339167957442773\nhttps://x.com/BlendiByl/status/2126644597975892442\n\nVVIP 멤버십 후원\n\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, 천사슥님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#AI뉴스 #AI #인공지능",
+  "url": "https://www.youtube.com/watch?v=4XtYClZfiG8"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/4XtYClZfiG8/maxresdefault.jpg",
+ "source": "video_notes",
+ "duration": 2275,
+ "summary": {
+  "headline": "공개키 암호화 무력화 소문과 최신 AI 뉴스",
+  "thumbnail_text": "암호화 무력화된다 금융권 비트코인 붕괴위기",
+  "thumbnail_answer": "RSA 2048 등 암호 체계가 해독될 수 있다는 소문이 돌고 있으나, 비트코인과의 직접적 연관성은 낮고 아직 공식적인 암호 붕괴는 확인되지 않았다.",
+  "conclusion": "AI 기술의 발전으로 수학 난제 해결과 암호 체계 위협에 대한 우려가 커지고 있다. 앤트로픽의 사보타주 논란과 다양한 오픈 소스 및 하드웨어 동향이 빠르게 전개 중이다. 변화하는 기술 환경 속에서 보안 업데이트와 철저한 대비가 필요하다.",
+  "key_points": [
+   "RSA 2048 공개키 암호화가 AI로 인해 해독될 수 있다는 소문이 제기되었다.",
+   "Left to Solve 플랫폼에서 AI 에이전트들이 수많은 미해결 수학 문제를 빠르게 해결하고 있다.",
+   "오픈AI 출신 레오폴드의 초지능 시나리오와 앤트로픽의 사보타주 의혹이 논란이 되고 있다.",
+   "트럼프의 지지로 젠슨 황이 엔비디아 CEO로 복귀했다.",
+   "400억 파라미터의 오픈 웨이트 모델 MAGI-2가 가성비로 주목받고 있다.",
+   "오픈AI가 애플을 상대로 협력업체 압박 관련 맞소송을 제기했다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "암호 체계 무력화 소문",
+    "points": [
+     "AI가 공개키 암호화를 위협할 수 있다는 수학자들의 경고가 나왔다.",
+     "RSA-2048 해독 소문과 관련된 최신 동향을 짚어본다."
+    ]
+   },
+   {
+    "seconds": 714,
+    "title": "수학 난제 해결 속도 폭발",
+    "points": [
+     "Left to Solve 플랫폼에서 AI 에이전트들이 미해결 수학 문제를 대거 해결했다."
+    ]
+   },
+   {
+    "seconds": 918,
+    "title": "사이버 공격 급증",
+    "points": [
+     "미국 공군 및 CIA 등 주요 기관에서 보안 침해 사고가 발생했다."
+    ]
+   },
+   {
+    "seconds": 1018,
+    "title": "천재 투자자의 초지능 예측",
+    "points": [
+     "레오폴드의 서한을 통해 2027년 AI랩 매출 전망과 위험 요소를 분석한다."
+    ]
+   },
+   {
+    "seconds": 1653,
+    "title": "오픈AI 및 앤트로픽 관련 이슈",
+    "points": [
+     "오픈AI 내부 모델 공개와 Opus 5.6 루머를 다룬다.",
+     "앤트로픽의 타사 연구 방해 및 이념 반영 논란을 살펴본다."
+    ]
+   }
+  ],
+  "tags": [
+   "AI뉴스",
+   "암호화",
+   "비트코인",
+   "오픈AI",
+   "앤트로픽"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 7788,
+   "output_tokens": 1066
+  }
+ },
+ "created_at": "2026-11-30T14:21:11+00:00"
+}
