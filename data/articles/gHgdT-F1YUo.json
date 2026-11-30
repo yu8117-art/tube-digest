@@ -1,0 +1,71 @@
+{
+ "video": {
+  "video_id": "gHgdT-F1YUo",
+  "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+  "channel_name": "스마트튜브(스튜TV)",
+  "title": "집값 떨어지면 정부가 사겠다고 합니다!",
+  "published": "2026-11-30T11:00:09+00:00",
+  "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+  "url": "https://www.youtube.com/watch?v=gHgdT-F1YUo"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/gHgdT-F1YUo/maxresdefault.jpg",
+ "source": "video",
+ "duration": 116,
+ "summary": {
+  "headline": "집값 하락 시 정부 매입 발언의 두 가지 의미",
+  "thumbnail_text": "집값 떨어지면 정부가 사겠답니다",
+  "thumbnail_answer": "정부가 집값 하락을 공식적으로 인정하고, 공공주택 매입을 통해 바닥을 받치겠다는 신호다.",
+  "conclusion": "대통령의 집값 매입 발언은 시장 하락의 인정과 방어선을 구축하겠다는 의지를 동시에 보여준다. 단, 아직 구체적인 예산이나 집행 계획은 검토 단계에 머물러 있다. 정부의 기조가 집값 하락 방어로 돌아서고 있음을 주목해야 한다.",
+  "key_points": [
+   "대통령 기자간담회에서 핵심 지역 집값 하락을 언급했다.",
+   "정부는 집값이 정상보다 너무 떨어지면 공공주택으로 매입하겠다고 밝혔다.",
+   "현재 8% 수준인 공공주택 비율을 20%까지 늘리겠다는 구상이다.",
+   "정부의 발언은 하락 인정과 바닥 지지라는 두 가지 의미로 읽힌다.",
+   "구체적인 예산과 실행 방안은 아직 확정되지 않은 검토 단계이다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "대통령의 집값 매입 발언",
+    "points": [
+     "대통령이 기자간담회에서 집값 하락 시 정부가 매입하겠다고 밝혔다."
+    ]
+   },
+   {
+    "seconds": 16,
+    "title": "핵심 지역 집값 하락 실태",
+    "points": [
+     "강남 4구를 중심으로 매물이 증가하고 거래량이 급감하고 있다."
+    ]
+   },
+   {
+    "seconds": 38,
+    "title": "공공주택 매입 기회",
+    "points": [
+     "집값이 너무 떨어지면 공공주택을 매입해 임대로 활용할 계획이다.",
+     "현재 8%인 공공주택 비율을 20%까지 확대할 필요성이 제기된다."
+    ]
+   },
+   {
+    "seconds": 103,
+    "title": "발언의 두 가지 의미",
+    "points": [
+     "정부가 부동산 하락을 먼저 인정하고 바닥을 받치겠다는 신호다."
+    ]
+   }
+  ],
+  "tags": [
+   "부동산",
+   "집값하락",
+   "공공주택",
+   "김학렬",
+   "빠숑"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 12396,
+   "output_tokens": 672
+  }
+ },
+ "created_at": "2026-11-30T11:04:52+00:00"
+}

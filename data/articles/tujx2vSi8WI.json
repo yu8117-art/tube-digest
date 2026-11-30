@@ -1,0 +1,77 @@
+{
+ "video": {
+  "video_id": "tujx2vSi8WI",
+  "channel_id": "UCdUcjkyZtf-1WJyPPiETF1g",
+  "channel_name": "ITSub잇섭",
+  "title": "한국에서 아직 출시 안된 해리포터 액션캠 ㄷㄷ",
+  "published": "2026-11-30T11:00:04+00:00",
+  "description": "",
+  "url": "https://www.youtube.com/watch?v=tujx2vSi8WI"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/tujx2vSi8WI/maxresdefault.jpg",
+ "source": "video",
+ "duration": 80,
+ "summary": {
+  "headline": "인스타360 X3 해리포터 에디션 언박싱",
+  "thumbnail_text": "해리포터 콜라보 액션캠",
+  "thumbnail_answer": "인스타360 X3의 해리포터 에디션 구성품을 상세히 보여준다.",
+  "conclusion": "인스타360 X3 해리포터 에디션은 호그와트 감성을 담은 독특한 패키지와 악세사리를 제공한다. 마법사의 모자 케이스와 지팡이 모양 삼각대 등 디테일이 돋보인다. 덕후들의 소장 욕구를 자극하는 완성도 높은 구성이다.",
+  "key_points": [
+   "호그와트 입학 허가서와 9와 3/4 승강장 티켓이 포함된다.",
+   "기기 본체에 번개 모양 포인트가 있는 해리포터 에디션이다.",
+   "마법사의 모자 모양 렌즈 캡 케이스가 제공된다.",
+   "지팡이 디자인의 셀카봉 겸 삼각대가 동봉된다.",
+   "파우치, 케이블, 렌즈 크리너까지 해리포터 테마로 구성된다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "패키지 소개",
+    "points": [
+     "인스타360 X3 해리포터 에디션 박스 개봉"
+    ]
+   },
+   {
+    "seconds": 11,
+    "title": "호그와트 편지 및 굿즈",
+    "points": [
+     "호그와트 입학 편지와 승강장 티켓 확인"
+    ]
+   },
+   {
+    "seconds": 19,
+    "title": "파우치 및 본체",
+    "points": [
+     "해리포터 테마 파우치와 X3 본체 공개"
+    ]
+   },
+   {
+    "seconds": 30,
+    "title": "모자 케이스와 지팡이 삼각대",
+    "points": [
+     "마법사의 모자 렌즈 케이스와 지팡이 삼각대 조립"
+    ]
+   },
+   {
+    "seconds": 56,
+    "title": "실제 주행 테스트",
+    "points": [
+     "서킷 드라이빙에서 액션캠 촬영 테스트"
+    ]
+   }
+  ],
+  "tags": [
+   "인스타360",
+   "해리포터",
+   "액션캠",
+   "언박싱",
+   "ITSub"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 8893,
+   "output_tokens": 631
+  }
+ },
+ "created_at": "2026-11-30T11:06:50+00:00"
+}
