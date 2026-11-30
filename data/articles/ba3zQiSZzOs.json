@@ -1,0 +1,60 @@
+{
+ "video": {
+  "video_id": "ba3zQiSZzOs",
+  "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+  "channel_name": "안될공학 - IT 테크 신기술",
+  "title": "반도체 증착 기술, 중국은 어디까지 따라왔을까?",
+  "published": "2026-11-30T09:30:05+00:00",
+  "description": "",
+  "url": "https://www.youtube.com/watch?v=ba3zQiSZzOs"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/ba3zQiSZzOs/maxresdefault.jpg",
+ "source": "video",
+ "duration": 118,
+ "summary": {
+  "headline": "중국 반도체 시장에서 한국 소부장과 나우라의 경쟁",
+  "thumbnail_text": "중국 반도체 시장 한국 소부장은?",
+  "thumbnail_answer": "나우라는 PVD, ALD, CVD 등의 증착 장비에서 수천 대 누적 공급 실적을 쌓으며 한국 소부장과 경쟁하고 있다.",
+  "conclusion": "중국 반도체 장비사 나우라는 다양한 증착 장비에서 수천 대의 공급 경험을 쌓았다. 한국 소부장 기업과의 경쟁은 단순히 막의 두께뿐만 아니라 전기적 특성, 균일성, 생산 속도를 얼마나 안정적으로 구현하느냐에 달려 있다.",
+  "key_points": [
+   "나우라는 PVD, ALD, CVD 등 다양한 반도체 증착 장비를 공급한다.",
+   "PVD는 재료를 물리적으로 떼어내어 웨이퍼 위에 쌓는 방식이다.",
+   "ALD는 원자층 단위로 얇은 막을 쌓아 복잡한 구조의 표면에 유리하다.",
+   "깊고 좁은 구조에 균일하게 막을 입히려면 정밀한 시간 제어와 반응 제어가 필요하다.",
+   "나우라는 2022년 상반기 보고서 기준으로 식각, PVD, 열처리 장비에서 수천 대의 누적 공급 경험을 보유하고 있다.",
+   "한국 증착 장비사들은 나우라와의 경쟁에서 복합적인 성능 구현으로 승부해야 한다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "나우라의 PVD 장비",
+    "points": [
+     "나우라가 공급하는 PVD 장비는 물리적으로 재료를 떼어 웨이퍼에 쌓는 방식이다.",
+     "전력 반도체 전극이나 첨단 패키지 금속막 양산에 사용된다."
+    ]
+   },
+   {
+    "seconds": 28,
+    "title": "ALD 원자층 증착 기술",
+    "points": [
+     "깊고 좁은 구조의 안쪽 벽까지 고르게 덮기 위해 ALD 기술을 쓴다.",
+     "물질 공급과 반응, 잔여물 제거를 반복하여 얇은 막을 쌓는다."
+    ]
+   }
+  ],
+  "tags": [
+   "반도체증착",
+   "소부장",
+   "나우라",
+   "PVD",
+   "ALD",
+   "중국반도체"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 12443,
+   "output_tokens": 780
+  }
+ },
+ "created_at": "2026-11-30T09:35:59+00:00"
+}

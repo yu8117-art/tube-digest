@@ -19316,6 +19316,17 @@
    "published": "2026-09-28T11:00:20+00:00",
    "status": "baseline"
   },
+  "ba3zQiSZzOs": {
+   "done_at": "2026-11-30T09:35:59+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-30T09:34:41+00:00",
+   "last_attempt": "2026-11-30T09:35:34+00:00",
+   "notified": "2026-11-30T09:36:00+00:00",
+   "published": "2026-11-30T09:30:05+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "baNJi2ISUUU": {
    "first_seen": "2026-11-18T08:43:58+00:00",
    "published": "2026-11-18T00:39:34+00:00",
@@ -22274,6 +22285,17 @@
    "last_attempt": "2026-11-09T07:55:09+00:00",
    "notified": "2026-11-09T07:56:46+00:00",
    "published": "2026-11-09T07:00:13+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "hWi5bd7pMnU": {
+   "done_at": "2026-11-30T09:35:34+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-30T09:34:46+00:00",
+   "last_attempt": "2026-11-30T09:34:52+00:00",
+   "notified": "2026-11-30T09:36:01+00:00",
+   "published": "2026-11-30T09:30:31+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
