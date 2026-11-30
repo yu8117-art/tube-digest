@@ -6517,6 +6517,21 @@
    "published": "2026-10-08T09:00:15+00:00",
    "status": "baseline"
   },
+  "CK8xoNo4za0": {
+   "errors": 0,
+   "first_seen": "2026-11-30T06:34:30+00:00",
+   "published": "2026-11-30T06:30:15+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+    "channel_name": "안될공학 - IT 테크 신기술",
+    "description": "",
+    "published": "2026-11-30T06:30:15+00:00",
+    "title": "Genie 4 실시간으로 영상과 소리를 수정?",
+    "video_id": "CK8xoNo4za0"
+   },
+   "wait_checks": 0
+  },
   "CLkv3AVHESY": {
    "first_seen": "2026-10-09T08:14:32+00:00",
    "published": "2026-06-12T08:00:28+00:00",
