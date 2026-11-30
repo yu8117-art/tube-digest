@@ -1,0 +1,59 @@
+{
+ "video": {
+  "video_id": "6HUeNUVi5L8",
+  "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+  "channel_name": "부읽남TV_내집마련부터건물주까지",
+  "title": "100억 집주인들이, 20억 싸게 집 파는 진짜 이유 [이장원 세무사]",
+  "published": "2026-11-30T08:30:26+00:00",
+  "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n100억 집주인들이, 20억 싸게 집 파는 진짜 이유\n\n☞촬영일: 26년 11월 26일",
+  "url": "https://www.youtube.com/watch?v=6HUeNUVi5L8"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/6HUeNUVi5L8/maxresdefault.jpg",
+ "source": "video",
+ "duration": 31,
+ "summary": {
+  "headline": "100억 집주인들이 20억 낮춰서 집을 파는 이유",
+  "thumbnail_text": "100억 집주인들이 20억 싸게 집 파는 진짜 이유",
+  "thumbnail_answer": "고가 주택 집주인들은 양도소득세 부담, 시장 분위기 변화, 보유세 압박 때문에 가격을 대폭 낮춰 급매로 내놓는다.",
+  "conclusion": "100억 원대 고가 주택 소유자들은 세금 부담과 분위기 변화를 감지하고 매물을 급하게 처분한다. 시장의 하방 압력과 세제 부담이 고가 주택 시장에 먼저 반영되고 있다.",
+  "key_points": [
+   "고가 주택 시장에서 실제 20억 원가량 낮춘 급매물이 등장한다.",
+   "100억 원대 주택을 80억 원에 내놓는 사례가 존재한다.",
+   "양도소득세 부담이 집값 인하의 주요 원인이다.",
+   "단지 내 분위기가 바뀌면서 고점 인식이 확산된다.",
+   "보유세에 대한 심리적 압박이 매각을 부추긴다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "고가 주택 급매 현황",
+    "points": [
+     "100억 원대 고가 주택에서 대규모 할인 급매물이 나오고 있다.",
+     "100억 원짜리 주택을 80억 원에 팔겠다는 사례가 있다."
+    ]
+   },
+   {
+    "seconds": 12,
+    "title": "가격 인하의 진짜 이유",
+    "points": [
+     "양도소득세와 보유세 등 세금 부담이 크게 작용한다.",
+     "지금이 가격 고점이라는 인식이 퍼져 있다.",
+     "주변 단지 분위기의 변화가 매도 심리를 자극한다."
+    ]
+   }
+  ],
+  "tags": [
+   "부동산",
+   "고가주택",
+   "급매물",
+   "양도소득세",
+   "보유세"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 4587,
+   "output_tokens": 520
+  }
+ },
+ "created_at": "2026-11-30T08:35:45+00:00"
+}
