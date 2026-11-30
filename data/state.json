@@ -9424,6 +9424,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "IHmWhGmaWjo": {
+   "errors": 0,
+   "first_seen": "2026-11-30T02:04:36+00:00",
+   "published": "2026-11-30T02:00:38+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "1억 도의 초고온 플라즈마를 48초간 유지하고도 아쉬워했던 과학자들?! 한국의 인공태양 KSTAR가 거둔 이 성과는 우연이 아닌 다년간의 준비와 연구 끝에 얻어진 결과였습니다. 연구진은 이미 이 정도의 성과를 달성할 수 있을 것으로 예상하고 있었는데요. 오히려 당초 목표였던 50초에 도달하지 못했다는 아쉬움이 더 컸다고 합니다. 성과에 안주하지 않고 더 높은 목표를 향해 나아가는 핵융합 연구자들의 이야기를 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n제작 지원: 방송미디어통신위원회 방송통신발전기금\n\n#극한의과학자들 #한국핵융합에너지연구원 #안될과학 #과학다큐멘터리 #핵융합 #인공태양 #KSTAR #플라즈마 #1억도",
+    "published": "2026-11-30T02:00:38+00:00",
+    "title": "1억 도 플라즈마 48초 유지에도 아쉬웠던 과학자들?!",
+    "video_id": "IHmWhGmaWjo"
+   },
+   "wait_checks": 0
+  },
   "IKIJNUg6jAU": {
    "first_seen": "2026-10-09T08:14:40+00:00",
    "published": "2026-05-20T08:20:12+00:00",
@@ -26497,6 +26512,21 @@
    "first_seen": "2026-10-19T00:15:33+00:00",
    "published": "2026-09-30T10:51:15+00:00",
    "status": "baseline"
+  },
+  "qWWSbnnWeko": {
+   "errors": 0,
+   "first_seen": "2026-11-30T02:04:46+00:00",
+   "published": "2026-11-30T02:00:18+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 11. 30\n     출연자 : 박종훈, 이춘광 대표(레그넘 투자자문)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-11-30T02:00:18+00:00",
+    "title": "일론 머스크를 거스르는 자, 죗값을 달게 받으라",
+    "video_id": "qWWSbnnWeko"
+   },
+   "wait_checks": 0
   },
   "qYkAL07pNys": {
    "done_at": "2026-11-28T11:06:39+00:00",
