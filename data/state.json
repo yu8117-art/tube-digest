@@ -19033,6 +19033,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "bUlmvP1ojFI": {
+   "errors": 0,
+   "first_seen": "2026-11-30T03:04:37+00:00",
+   "published": "2026-11-30T03:00:39+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+    "channel_name": "안될공학 - IT 테크 신기술",
+    "description": "",
+    "published": "2026-11-30T03:00:39+00:00",
+    "title": "엔비디아 작은 로봇들, 어떤 학습이 필요할까?",
+    "video_id": "bUlmvP1ojFI"
+   },
+   "wait_checks": 0
+  },
   "bWfM54JHGFk": {
    "done_at": "2026-10-15T06:47:03+00:00",
    "errors": 0,
