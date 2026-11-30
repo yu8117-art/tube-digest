@@ -7091,6 +7091,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "DMXrzJ5WGK8": {
+   "done_at": "2026-11-30T07:50:50+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-30T07:49:40+00:00",
+   "last_attempt": "2026-11-30T07:49:40+00:00",
+   "notified": "2026-11-30T07:50:51+00:00",
+   "published": "2026-11-30T07:47:07+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "DMqW1lc1_7U": {
    "done_at": "2026-11-16T08:11:28+00:00",
    "errors": 0,
