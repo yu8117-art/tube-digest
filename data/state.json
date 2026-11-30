@@ -1627,6 +1627,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "28VtYHRgSfw": {
+   "errors": 0,
+   "first_seen": "2026-11-30T08:49:38+00:00",
+   "published": "2026-11-30T08:37:04+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-11-30T08:37:04+00:00",
+    "title": "이강인 \"시메오네가 바꿔놓고 있다\", 김민재 \"압도적, 그냥 최고다\" / 스페인-독일 현지의 극찬 릴레이!!",
+    "video_id": "28VtYHRgSfw"
+   },
+   "wait_checks": 0
+  },
   "29mtFcwxBI8": {
    "done_at": "2026-11-03T11:22:36+00:00",
    "errors": 0,
