@@ -5367,6 +5367,21 @@
    "published": "2026-09-06T09:18:40+00:00",
    "status": "baseline"
   },
+  "9erkgRjL6e4": {
+   "errors": 0,
+   "first_seen": "2026-11-30T07:04:32+00:00",
+   "published": "2026-11-30T07:00:25+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "히든 워드에서 '이별'을 고른 정원영은 이별과 지구의 연관성으로 회심의 일격을 가했는데요. 하지만 결과는 처참했습니다. 정원영이 지구가 별이 아니란 걸 알았다면 결과는 어땠을까요? 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#데블스플랜 #데블스플랜3 #넷플릭스 #안될과학 #궤도 #장동민 #서출구 #김동재 #정원영 #서바이벌 #생존전략 #데블스플랜리뷰",
+    "published": "2026-11-30T07:00:25+00:00",
+    "title": "지구는 별이 아닙니다!",
+    "video_id": "9erkgRjL6e4"
+   },
+   "wait_checks": 0
+  },
   "9f28yLAGLUE": {
    "done_at": "2026-11-02T18:33:59+00:00",
    "errors": 0,
