@@ -1,0 +1,70 @@
+{
+ "video": {
+  "video_id": "WTc3-lJx7ow",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"황보관, 선수들에게 연락두절\" 임금체불 회피하는 파주, 연맹에서 라이센스 박탈 검토한다.. 이렇게 운영하면 시민구단 왜 필요하나",
+  "published": "2026-11-30T11:10:37+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#황보관 #파주 #k리그 #축구",
+  "url": "https://www.youtube.com/watch?v=WTc3-lJx7ow"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/WTc3-lJx7ow/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1394,
+ "summary": {
+  "headline": "임금체불 사태 맞은 파주FC, 연맹 라이센스 박탈 위기",
+  "thumbnail_text": "월급 못주는 황보관 선수들은 연락도 못해봤다",
+  "thumbnail_answer": "파주FC는 10월과 11월 두 달간 선수단 월급을 체불했고 황보관 단장과 선수들 간의 소통은 이뤄지지 않고 있다.",
+  "conclusion": "파주FC의 심각한 임금체불과 소통 부재는 구단 운영의 민낯을 드러낸다. 시민구단의 존립 이유에 대한 근본적인 회의감이 커지고 있다.",
+  "key_points": [
+   "파주FC 선수단이 10월과 11월 두 달간 월급을 받지 못했다.",
+   "예산 부족의 원인으로 스폰서 무산과 15억 원의 미확정 지원금이 꼽힌다.",
+   "황보관 단장과 선수단 집행부 간의 소통과 연락이 단절되었다.",
+   "한국프로축구연맹은 클럽자격 심의위원회를 열어 라이센스 박탈을 검토 중이다.",
+   "시민구단의 무분별한 창단과 방만한 운영 방식에 대한 비판이 거세다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "파주 임금 체불 사태",
+    "points": [
+     "파주FC 선수단이 두 달간 월급을 받지 못하는 사태가 발생했다."
+    ]
+   },
+   {
+    "seconds": 218,
+    "title": "예산 구조와 체불 원인",
+    "points": [
+     "시 예산과 스폰서 지원금의 차질로 임금 지불 능력이 상실됐다."
+    ]
+   },
+   {
+    "seconds": 516,
+    "title": "연맹 라이센스 심의",
+    "points": [
+     "프로축구연맹은 클럽자격 심의위원회를 열어 라이센스 박탈 여부를 논의한다."
+    ]
+   },
+   {
+    "seconds": 1105,
+    "title": "황보관 단장과의 연락 두절",
+    "points": [
+     "선수들이 면담을 요청했으나 황보관 단장과 연락이 닿지 않았다."
+    ]
+   }
+  ],
+  "tags": [
+   "파주FC",
+   "황보관",
+   "임금체불",
+   "K리그",
+   "시민구단"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 128549,
+   "output_tokens": 695
+  }
+ },
+ "created_at": "2026-11-30T11:20:07+00:00"
+}
