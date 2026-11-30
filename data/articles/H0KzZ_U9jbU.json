@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "H0KzZ_U9jbU",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"완벽한 괴물수비\" 김민재의 환상적인 퍼포먼스, 수비 + 빌드업 모두 최고였다! 육각형 수비수로 진화하는 김민재",
+  "published": "2026-11-30T13:30:22+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#김민재 #분데스리가 #축구 #바이에른뮌헨",
+  "url": "https://www.youtube.com/watch?v=H0KzZ_U9jbU"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/H0KzZ_U9jbU/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1030,
+ "summary": {
+  "headline": "김민재 함부르크전 괴물 수비와 빌드업 활약상 분석",
+  "thumbnail_text": "괴물수비 완벽했다 극찬 받는 김민재",
+  "thumbnail_answer": "함부르크전에서 압도적인 대인 방어와 후방 빌드업으로 최고 평점을 받으며 극찬을 이끌어냈다.",
+  "conclusion": "김민재는 주전 공격수들의 부상 공백 속에서도 완벽한 수비와 영리한 빌드업으로 팀의 후방을 든든하게 지켰다. 나폴리 시절을 연상시키는 압도적인 피지컬과 수비력은 이번 시즌 한층 더 진화한 모습을 보여준다. 다가오는 일정에서도 이러한 맹활약이 이어질 전망이다.",
+  "key_points": [
+   "함부르크전에서 안정적인 경기력과 공중볼 경합 능력을 보였다.",
+   "키미히의 퇴장과 공격진 부상 공백 속에서도 압도적인 수비를 펼쳤다.",
+   "중앙 수비수임에도 9.5km를 뛰며 넓은 활동 반경을 기록했다.",
+   "상대 공격수와의 몸싸움과 역동작 유도에서 완벽한 우위를 점했다.",
+   "후방 빌드업 과정에서 전진 패스와 드리블로 공격의 시발점 역할을 했다.",
+   "동료 선수들의 부담을 줄여주는 영리한 공간 커버와 압박을 수행했다."
+  ],
+  "timeline": [],
+  "tags": [
+   "김민재",
+   "바이에른뮌헨",
+   "분데스리가",
+   "축구분석",
+   "수비수"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 95516,
+   "output_tokens": 405
+  }
+ },
+ "created_at": "2026-11-30T13:35:02+00:00"
+}
