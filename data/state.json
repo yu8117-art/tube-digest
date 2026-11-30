@@ -1700,6 +1700,21 @@
    },
    "wait_checks": 0
   },
+  "2IxKy8onBtQ": {
+   "errors": 0,
+   "first_seen": "2026-11-30T06:04:42+00:00",
+   "published": "2026-11-30T06:00:17+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 11. 30\n     출연자 : 박종훈, 이춘광 대표(레그넘 투자자문)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-11-30T06:00:17+00:00",
+    "title": "다음 주 있을 FOMC, 금리 동결 가능성이 높아진다?",
+    "video_id": "2IxKy8onBtQ"
+   },
+   "wait_checks": 0
+  },
   "2JCT9JZgvwE": {
    "errors": 0,
    "first_seen": "2026-11-16T18:27:10+00:00",
@@ -9550,6 +9565,21 @@
    "first_seen": "2026-11-18T08:43:58+00:00",
    "published": "2026-11-16T00:07:45+00:00",
    "status": "baseline"
+  },
+  "ITSFLJ23pqA": {
+   "errors": 0,
+   "first_seen": "2026-11-30T06:04:35+00:00",
+   "published": "2026-11-30T06:00:20+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+    "channel_name": "안될공학 - IT 테크 신기술",
+    "description": "",
+    "published": "2026-11-30T06:00:20+00:00",
+    "title": "같은 크기의 웨이퍼에서 더 많은 메모리 생산한다는 의미",
+    "video_id": "ITSFLJ23pqA"
+   },
+   "wait_checks": 0
   },
   "IU1KyEyMNcA": {
    "first_seen": "2026-10-09T08:14:34+00:00",
