@@ -5497,6 +5497,21 @@
    },
    "wait_checks": 0
   },
+  "9m86s-EoBzA": {
+   "errors": 0,
+   "first_seen": "2026-11-30T09:49:40+00:00",
+   "published": "2026-11-30T09:42:11+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "혼란스러운 부동산 시장입니다. \n이런 상황에서 어떻게 대응해야 할까요?\n\n특히 2027년도는 그 중요성이\n더더욱 커질 것으로 보입니다. \n\n신간, 3시간 공부하고 30년 써먹는\n재개발, 재건축 투자법의 저자이신\n구만수 교수님과 함께 합니다!\n\n📌구만수 교수 카톡방 https://vo.la/wo2e6GC\n\n📌(무료)구만수 교수 질문방(비번 1212)\nhttps://bit.ly/3VRzw9E\n\n📌구민수 교수 유튜브 https://vo.la/fX3a1xq\n\n📞구만수 교수 비지니스 문의 010-6802-0089\n\n📖 신간, 구만수 교수의 3시간 공부하고 30년 써먹는\n재개발·재건축 투자 공부법\nhttps://vo.la/o8vL1yR",
+    "published": "2026-11-30T09:42:11+00:00",
+    "title": "이런 경우는 처음 봤습니다. 27년 부동산 시장에 벌어질 일! (구만수 교수, 1부)",
+    "video_id": "9m86s-EoBzA"
+   },
+   "wait_checks": 0
+  },
   "9n_HGRMw5dc": {
    "errors": 0,
    "first_seen": "2026-10-13T06:36:08+00:00",
@@ -23703,6 +23718,22 @@
     "published": "2026-11-13T02:00:05+00:00",
     "title": "서출구의 돌발 행동에 오현민이 화났던 이유?!",
     "video_id": "k2sSb__XGMU"
+   },
+   "wait_checks": 0
+  },
+  "k4qntP95bvw": {
+   "errors": 0,
+   "first_seen": "2026-11-30T09:49:30+00:00",
+   "last_attempt": "2026-11-30T09:49:44+00:00",
+   "published": "2026-11-30T09:48:13+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "0:00 I\"m Back! 컴백황\n13:02 주식이 장난이냐..\n19:02 또 관세, 그만 좀 하자\n22:24 한국은행 3.25%로 기준금리 인상",
+    "published": "2026-11-30T09:48:13+00:00",
+    "title": "AI의 미래가 존슨 황에 달려있는 기막힌 현실",
+    "video_id": "k4qntP95bvw"
    },
    "wait_checks": 0
   },
