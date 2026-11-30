@@ -3424,6 +3424,21 @@
    "transcript_status": "blocked:RequestBlocked",
    "wait_checks": 0
   },
+  "5xDSgn_h_rQ": {
+   "errors": 0,
+   "first_seen": "2026-11-30T09:04:33+00:00",
+   "published": "2026-11-30T09:00:24+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+    "channel_name": "안될공학 - IT 테크 신기술",
+    "description": "",
+    "published": "2026-11-30T09:00:24+00:00",
+    "title": "GPU 가격은 비싸지는데 AI 이용료는 싸지는 이유",
+    "video_id": "5xDSgn_h_rQ"
+   },
+   "wait_checks": 0
+  },
   "5yixevJOV7g": {
    "errors": 0,
    "first_seen": "2026-10-19T06:24:11+00:00",
@@ -18036,6 +18051,17 @@
     "title": "지금 아무것도 팔지 말고 '이때'까지 버티면 됩니다 [박현상 이사]",
     "video_id": "_0nDieZyrEw"
    },
+   "wait_checks": 0
+  },
+  "_2fvspRdnbI": {
+   "done_at": "2026-11-30T09:04:56+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-30T09:04:39+00:00",
+   "last_attempt": "2026-11-30T09:04:43+00:00",
+   "notified": "2026-11-30T09:04:57+00:00",
+   "published": "2026-11-30T09:00:11+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "_4HQCYeCbAc": {
