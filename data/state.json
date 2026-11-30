@@ -5277,6 +5277,17 @@
    },
    "wait_checks": 0
   },
+  "9L_pZIdg0B0": {
+   "done_at": "2026-11-30T12:05:10+00:00",
+   "errors": 0,
+   "first_seen": "2026-11-30T12:04:40+00:00",
+   "last_attempt": "2026-11-30T12:04:46+00:00",
+   "notified": "2026-11-30T12:05:11+00:00",
+   "published": "2026-11-30T12:00:29+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "9MRlxjWP4Zk": {
    "errors": 0,
    "first_seen": "2026-11-26T22:04:36+00:00",
@@ -27781,6 +27792,21 @@
    "first_seen": "2026-11-17T09:55:38+00:00",
    "published": "2026-11-17T08:20:23+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "sJxdAxDUEGk": {
+   "errors": 0,
+   "first_seen": "2026-11-30T12:04:42+00:00",
+   "published": "2026-11-30T12:00:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #경기도 #용인 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-11-30T12:00:01+00:00",
+    "title": "경기도 인구가 늘어나는 구조",
+    "video_id": "sJxdAxDUEGk"
+   },
    "wait_checks": 0
   },
   "sKscW5_NqH8": {
