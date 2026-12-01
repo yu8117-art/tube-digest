@@ -2572,6 +2572,17 @@
    },
    "wait_checks": 0
   },
+  "42-9TrbLQaw": {
+   "done_at": "2026-12-01T10:20:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-01T10:19:37+00:00",
+   "last_attempt": "2026-12-01T10:19:43+00:00",
+   "notified": "2026-12-01T10:20:59+00:00",
+   "published": "2026-12-01T10:15:33+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "438cX3ZrD-Y": {
    "done_at": "2026-10-25T02:19:41+00:00",
    "errors": 0,
@@ -7414,6 +7425,17 @@
     "title": "세계에서 난리난 BYD 해킹 사태",
     "video_id": "DVGIk0gFivI"
    },
+   "wait_checks": 0
+  },
+  "DZZAm9-GiVA": {
+   "done_at": "2026-12-01T10:20:57+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-01T10:19:34+00:00",
+   "last_attempt": "2026-12-01T10:20:19+00:00",
+   "notified": "2026-12-01T10:20:58+00:00",
+   "published": "2026-12-01T10:15:08+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "DalCcKztEdY": {
