@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "gEOYTA_o6Ag",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"중앙에서 득점하게 만들겠다\" 시메오네의 이강인 활용법! 이강인 성장시키는 시메오네, 점점 더 좋아지고 있다",
+  "published": "2026-12-01T12:25:22+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#라리가 #at마드리드 #이강인",
+  "url": "https://www.youtube.com/watch?v=gEOYTA_o6Ag"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/gEOYTA_o6Ag/maxresdefault.jpg",
+ "source": "video",
+ "duration": 960,
+ "summary": {
+  "headline": "시메오네의 이강인 중앙 배치와 전술 변화",
+  "thumbnail_text": "중앙에서 득점하게 만들겠다 시메오네의 이강인 활용법",
+  "thumbnail_answer": "이강인을 측면이 아닌 중앙으로 배치해 득점과 압박 능력을 극대화한다.",
+  "conclusion": "시메오네 감독은 이강인을 중앙에 배치하며 전술적 변화를 주고 있다. 이강인은 활발한 전방 압박과 스프린트를 소화하며 팀에 빠르게 적응하고 있다. 중앙에서의 플레이는 이강인의 공격 포인트를 늘리는 데 기여하고 있다.",
+  "key_points": [
+   "이강인이 최근 경기에서 중앙 지역으로 위치를 옮겼다.",
+   "시메오네 감독은 이강인을 세컨드 스트라이커로 활용할 계획이다.",
+   "측면 대신 중앙에서 투톱의 한 축을 맡아 공간을 창출한다.",
+   "이강인은 높은 빈도의 스프린트와 전방 압박을 성실히 수행한다.",
+   "이러한 전술 변화를 통해 이강인의 공격 포인트 생산력이 높아지고 있다.",
+   "현지 매체와 코칭스태프 모두 이강인의 성과와 팀 적응력을 긍정적으로 평가한다."
+  ],
+  "timeline": [],
+  "tags": [
+   "라리가",
+   "at마드리드",
+   "이강인",
+   "시메오네",
+   "축구전술"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 89046,
+   "output_tokens": 359
+  }
+ },
+ "created_at": "2026-12-01T12:34:55+00:00"
+}
