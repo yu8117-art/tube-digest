@@ -343,6 +343,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "-aeYsD2aK78": {
+   "errors": 0,
+   "first_seen": "2026-12-01T12:04:39+00:00",
+   "published": "2026-12-01T12:00:30+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/",
+    "published": "2026-12-01T12:00:30+00:00",
+    "title": "\"완벽한 괴물수비\" 김민재의 환상적인 퍼포먼스, 수비 + 빌드업 모두 최고였다!",
+    "video_id": "-aeYsD2aK78"
+   },
+   "wait_checks": 0
+  },
   "-cqIVYkxhk0": {
    "errors": 0,
    "first_seen": "2026-11-06T14:34:34+00:00",
@@ -7554,6 +7569,21 @@
    },
    "wait_checks": 0
   },
+  "Dl-qFhTCLyo": {
+   "errors": 0,
+   "first_seen": "2026-12-01T12:04:43+00:00",
+   "published": "2026-12-01T12:00:30+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n(12.12 오프라인 세미나)2027년, 무조건 매수해야 할 부동산\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=662\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #청약 #열정로즈 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-01T12:00:30+00:00",
+    "title": "50억 있어도 청약하는 이유",
+    "video_id": "Dl-qFhTCLyo"
+   },
+   "wait_checks": 0
+  },
   "DmJFl0AHDsU": {
    "done_at": "2026-10-13T09:33:35+00:00",
    "errors": 0,
@@ -13644,6 +13674,17 @@
    "first_seen": "2026-11-22T15:56:13+00:00",
    "published": "2026-11-22T08:30:08+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "QA44lGfgc1s": {
+   "done_at": "2026-12-01T12:05:10+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-01T12:04:40+00:00",
+   "last_attempt": "2026-12-01T12:04:45+00:00",
+   "notified": "2026-12-01T12:05:11+00:00",
+   "published": "2026-12-01T11:58:18+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "QA7apMfUnR4": {
