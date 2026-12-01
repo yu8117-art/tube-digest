@@ -1,0 +1,84 @@
+{
+ "video": {
+  "video_id": "68HQCqW7UOs",
+  "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+  "channel_name": "에스오디 SOD",
+  "title": "\"이런 건 본 적이 없다\" 현업자들이 꼽은 현대차의 결정적 패착, 자율주행 우주급 격차",
+  "published": "2026-12-01T09:00:03+00:00",
+  "description": "테슬라 FSD가 한국에서만 3만 대 넘게 달리는 동안 현대차는 대체 무엇을 하고 있었을까요? 현업 자율주행 연구자들이 밝힌 현대차의 결정적 패착과, 엔비디아와 손잡은 자율주행 승부수를 정리했습니다.\n\n- 하이젠버그에서 더 자세한 정보를 얻어가세요: https://heisenberg.kr\n\n- 인스타그램: https://www.instagram.com/softdragon__/\n\n- Chapter\n0:00 인트로\n1:06 알파마요\n3:39 현대차 기술력 근황\n7:23 현대차의 결정적인 패착\n11:01 현대차의 운명\n\n- 내용 출처\n1. 파이프라인, \"현대차는 왜 자율주행을 엔비디아에 의존하나?\", 하이젠버그, 2026\n2. 파이프라인, \"하루 500년치 데이터, 완성차가 테슬라를 못 따라잡는 이유 – CVPR2026\", 하이젠버그, 2026\n3. Eoin M. Kenny 외, \"Explainable deep learning improves human mental models of self-driving cars\", Nature 657, 114–120, 2026\n4. Zhiyu Huang 외, \"nuReasoning: A Reasoning-Centric Dataset and Benchmark for Long-Tail Autonomous Driving\", NeurIPS 2026 Evaluations & Datasets Track(arXiv v2), 2026\n5. Felix Embacher 외, \"SearchAD: Large-Scale Rare Image Retrieval Dataset for Autonomous Driving\", CVPR 2026 pp. 33088–33098, 2026\n6. Motional, “Put to the Test: Motional Completes Independent and Partner Safety Reviews in Advance of Driverless Commercial Launch”, 2026\n7. Jinsuk Kim, \"Hyundai Motor (005380 KS/Buy): 2026 CEO Investor Day: Key takeaways\", 미래에셋증권, 2026\n8. Stock Analysis, “Investor DAy 2026”, Hyundai, Motor Company, 2026\n9. 하종훈, \"'어정쩡한 자율주행차 안 만든다'…현대차그룹, 2029년 자체 AI 양산·2028년엔 엔비디아로 먼저 달린다\", 서울신문, 2026\n10. 김정희, \"현대차·기아, 포티투닷에 4753억 추가 투입\", 딜사이트, 2026\n11. 장종태, “자율주행(FSD) 기대한 테슬라 구매자 24만명 국토부는 아직 안전기준 마련 못해... 사용불가 입장”, 더불어민주당, 2026\n\n- BGM\n1. Slam - Creative Cut - Alternative by Semo\n2. One Moment - No Backing Vocals  by Peter Matri\n3. GOAT by Ty Simon\n4. Voyage by Sam Lux\n5. Timecode by Johnny Yates\n6. Stellar Drift by Damon Power",
+  "url": "https://www.youtube.com/watch?v=68HQCqW7UOs"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/68HQCqW7UOs/maxresdefault.jpg",
+ "source": "video",
+ "duration": 937,
+ "summary": {
+  "headline": "테슬라와 자율주행 격차, 현대차의 결정적 패착",
+  "thumbnail_text": "테슬라와 우주급 격차 현대차 결정적 패착",
+  "thumbnail_answer": "현대차가 테슬라에 밀리는 결정적 이유는 압도적인 자율주행 데이터 부족과 센서 구성의 비효율성 때문이다.",
+  "conclusion": "현대차는 제조 역량은 최고 수준이지만 소프트웨어와 자율주행 데이터 활용 측면에서 한계를 드러내고 있다. 2028년부터 엔비디아 기술을 도입하고 자체 AI 개발을 추진하고 있으나 비용 증가와 데이터 격차 극복이 과제다. 테슬라를 추격하기 위해서는 연간 700만 대 이상의 판매량 속에서 자율주행 데이터를 효율적으로 확보하고 활용하는 구조적 전환이 필수적이다.",
+  "key_points": [
+   "현대차그룹은 자율주행 AI 개발을 위해 포티투닷 등에 막대한 투자를 했으나 유의미한 성과를 내지 못했다.",
+   "테슬라는 방대한 누적 주행 거리와 하루 500년 치의 데이터를 바탕으로 자율주행 시장을 압도하고 있다.",
+   "현대차는 2028년에 엔비디아 기술을 먼저 도입하고 2029년에 자체 AI를 양산하겠다는 로드맵을 발표했다.",
+   "현대차 모셔널은 자율주행 AI의 행동 목적을 파악하는 블랙박스 문제를 해결하며 네이처지에 논문을 게재했다.",
+   "현대차는 차량 간 센서와 데이터 기록 방식이 제각각이어서 방대한 주행 데이터를 통합 활용하기 어려운 구조적 문제가 있다.",
+   "엔비디아 알파마요 등 외부 기술 도입과 센서 탑재로 인해 향후 차량 가격이 크게 상승할 가능성이 크다.",
+   "중국산 테슬라와 BYD의 공세 속에서 현대차가 내수 시장과 소프트웨어 경쟁력을 방어해야 하는 위기에 처해 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인트로",
+    "points": [
+     "현대차에 대한 민심 악화와 옵션 구독제 논란을 짚는다.",
+     "테슬라와의 자율주행 및 소프트웨어 격차 문제를 제기한다."
+    ]
+   },
+   {
+    "seconds": 66,
+    "title": "알파마요",
+    "points": [
+     "엔비디아의 자율주행 AI 모델인 알파마요를 소개한다.",
+     "벤츠 등 완성차 업체가 엔비디아와 손을 잡는 배경을 설명한다."
+    ]
+   },
+   {
+    "seconds": 219,
+    "title": "현대차 기술력 근황",
+    "points": [
+     "현대차그룹이 2조 원을 투자한 4티투닷의 자율주행 성과를 점검한다.",
+     "소프트웨어와 제조업의 차이 및 글로벌 자동차 시장의 진영 변화를 분석한다."
+    ]
+   },
+   {
+    "seconds": 443,
+    "title": "현대차의 결정적인 패착",
+    "points": [
+     "현대차 모셔널의 네이처지 논문 게재와 블랙박스 문제 해결을 다룬다.",
+     "레거시 완성차 업체들의 자율주행 데이터 수집 및 활용 한계를 지적한다."
+    ]
+   },
+   {
+    "seconds": 661,
+    "title": "현대차의 운명",
+    "points": [
+     "현대차의 자율주행 로드맵과 2028년 엔비디아 기술 도입 계획을 설명한다.",
+     "센서 추가와 라이선스 비용으로 인한 차량 가격 상승 가능성을 경고한다."
+    ]
+   }
+  ],
+  "tags": [
+   "현대차",
+   "테슬라",
+   "자율주행",
+   "엔비디아",
+   "포티투닷"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 87696,
+   "output_tokens": 970
+  }
+ },
+ "created_at": "2026-12-01T09:08:56+00:00"
+}
