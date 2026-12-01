@@ -19349,6 +19349,21 @@
    "published": "2026-08-09T02:00:16+00:00",
    "status": "baseline"
   },
+  "b6GSZDJ0RlE": {
+   "errors": 0,
+   "first_seen": "2026-12-01T07:34:36+00:00",
+   "published": "2026-12-01T07:27:36+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-01T07:27:36+00:00",
+    "title": "축구협회 내일 긴급 회의 열린다! 모레노 재계약 확정적!! / 이강인 바르샤전 선발 예상? 어디에서 뛸까 / 김민재 풀백출전 예상",
+    "video_id": "b6GSZDJ0RlE"
+   },
+   "wait_checks": 0
+  },
   "b7jZsaKyfaw": {
    "errors": 0,
    "first_seen": "2026-11-03T20:57:02+00:00",
