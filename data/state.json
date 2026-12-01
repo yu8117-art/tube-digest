@@ -16441,6 +16441,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "VdJTAcdcipc": {
+   "errors": 0,
+   "first_seen": "2026-12-01T13:04:38+00:00",
+   "published": "2026-12-01T12:51:38+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-01T12:51:38+00:00",
+    "title": "17세 월드컵 한일전 32강!! 3연승의 한국, 일본 이기고 16강 가능할까?",
+    "video_id": "VdJTAcdcipc"
+   },
+   "wait_checks": 0
+  },
   "Vdw0BGxQV4M": {
    "done_at": "2026-11-06T07:43:53+00:00",
    "errors": 0,
