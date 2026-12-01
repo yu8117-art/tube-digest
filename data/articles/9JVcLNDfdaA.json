@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "9JVcLNDfdaA",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"참혹한 실력차이\" 한일전 0:3 패배.. 17세 월드컵, 일본에게 처참하게 무너진 한국",
+  "published": "2026-12-01T16:55:04+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#한국 #일본 #축구",
+  "url": "https://www.youtube.com/watch?v=9JVcLNDfdaA"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/9JVcLNDfdaA/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1035,
+ "summary": {
+  "headline": "U17 한일전 0대3 패배 분석, 일본 전술에 완패한 이유",
+  "thumbnail_text": "한일전 0:3 패배 참혹하게 무너진 한국",
+  "thumbnail_answer": "한국 대표단이 점유율만 높았을 뿐 일본의 수비 블록과 오버랩 전술에 완벽하게 대응하지 못해 참패했다.",
+  "conclusion": "한국은 높은 점유율에도 불구하고 측면과 수비에서의 전술적 대응 부족으로 일본에 0대3으로 패했다. 일본은 수비를 두텁게 하며 미들 블록을 유지했고, 센터백의 과감한 오버래핑으로 공간을 창출했다. 현대 축구 트렌드를 철저히 준비한 일본의 시스템 축구에 한국이 완전히 무너진 경기였다.",
+  "key_points": [
+   "U17 월드컵 한일전에서 한국이 0대3으로 완패했다.",
+   "한국이 점유율 64대36으로 앞섰으나 실속 없는 점유율이었다.",
+   "일본은 수비 라인을 낮추고 미들 블록을 형성해 공간을 지켰다.",
+   "한국 풀백들이 공격 가담 후 수비 전환에 실패하며 공간을 내줬다.",
+   "일본은 센터백까지 공격에 가담하는 오버래핑으로 균열을 만들었다.",
+   "일본의 체계적인 오프더볼 움직임과 전술적 완성도가 승부를 갈랐다."
+  ],
+  "timeline": [],
+  "tags": [
+   "한일전",
+   "U17월드컵",
+   "축구전술",
+   "새벽의축구전문가",
+   "축구분석"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 95951,
+   "output_tokens": 414
+  }
+ },
+ "created_at": "2026-12-01T17:05:05+00:00"
+}
