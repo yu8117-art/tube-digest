@@ -10921,6 +10921,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "KCg8iNjxreY": {
+   "done_at": "2026-12-02T09:35:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-02T09:34:45+00:00",
+   "last_attempt": "2026-12-02T09:34:49+00:00",
+   "notified": "2026-12-02T09:36:23+00:00",
+   "published": "2026-12-02T09:30:06+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "KClikWJksT8": {
    "done_at": "2026-11-27T08:05:26+00:00",
    "errors": 0,
@@ -17936,6 +17947,17 @@
     "title": "올파포 세입자들 큰일났다",
     "video_id": "YTrVDVjO10o"
    },
+   "wait_checks": 0
+  },
+  "YVX4uwz5M2w": {
+   "done_at": "2026-12-02T09:36:22+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-02T09:34:44+00:00",
+   "last_attempt": "2026-12-02T09:35:19+00:00",
+   "notified": "2026-12-02T09:36:23+00:00",
+   "published": "2026-12-02T09:30:04+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "YW0bGKF9EUU": {
