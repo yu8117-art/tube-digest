@@ -28332,6 +28332,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "rCZk7R6Zgtk": {
+   "done_at": "2026-12-02T10:50:26+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-02T10:49:42+00:00",
+   "last_attempt": "2026-12-02T10:49:44+00:00",
+   "notified": "2026-12-02T10:52:59+00:00",
+   "published": "2026-12-02T10:35:32+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "rCsMlebPOdA": {
    "done_at": "2026-11-02T07:52:12+00:00",
    "errors": 0,
@@ -29716,7 +29727,7 @@
   "u-QguKYBaZQ": {
    "errors": 0,
    "first_seen": "2026-12-02T10:34:52+00:00",
-   "last_attempt": "2026-12-02T10:34:52+00:00",
+   "last_attempt": "2026-12-02T10:50:26+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:05:33)",
    "published": "2026-12-02T10:32:51+00:00",
    "status": "pending",
