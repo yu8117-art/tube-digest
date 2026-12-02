@@ -13879,6 +13879,21 @@
    "published": "2026-05-29T09:00:23+00:00",
    "status": "baseline"
   },
+  "Q1CYq6iOcKI": {
+   "errors": 0,
+   "first_seen": "2026-12-02T13:04:31+00:00",
+   "published": "2026-12-02T12:53:34+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
+    "published": "2026-12-02T12:53:34+00:00",
+    "title": "워렌 버핏 옹이 남긴 말",
+    "video_id": "Q1CYq6iOcKI"
+   },
+   "wait_checks": 0
+  },
   "Q4-zBBvicQc": {
    "errors": 0,
    "first_seen": "2026-11-04T07:54:40+00:00",
