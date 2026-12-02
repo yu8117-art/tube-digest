@@ -24182,15 +24182,7 @@
    "errors": 0,
    "first_seen": "2026-12-02T11:19:51+00:00",
    "published": "2026-12-02T11:14:28+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
-    "channel_name": "채널 제네시스박",
-    "description": "12/2(수) 라이브 입니다.",
-    "published": "2026-12-02T11:14:28+00:00",
-    "title": "2028년도에는 팔아라? 앞으로 달라지는 부동산 세금 / 2027 연회원 안내 + 혜택 소개",
-    "video_id": "j0Pe5iSx5Ig"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "j1NbRdKj5WM": {
