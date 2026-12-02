@@ -4072,6 +4072,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "6hw3dTFTDGk": {
+   "done_at": "2026-12-02T11:09:09+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-02T11:04:34+00:00",
+   "last_attempt": "2026-12-02T11:08:26+00:00",
+   "notified": "2026-12-02T11:12:06+00:00",
+   "published": "2026-12-02T11:00:09+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "6k8TQOVLbo8": {
    "done_at": "2026-10-24T09:15:58+00:00",
    "errors": 0,
@@ -15481,6 +15492,17 @@
    },
    "wait_checks": 0
   },
+  "THbS6kQJOys": {
+   "done_at": "2026-12-02T11:07:53+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-02T11:04:44+00:00",
+   "last_attempt": "2026-12-02T11:04:46+00:00",
+   "notified": "2026-12-02T11:12:06+00:00",
+   "published": "2026-12-02T11:00:39+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "TKHg32AqP74": {
    "errors": 0,
    "first_seen": "2026-11-30T22:34:39+00:00",
@@ -17312,6 +17334,21 @@
    "first_seen": "2026-11-09T17:56:36+00:00",
    "published": "2026-11-09T08:17:53+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "WusEFi0-ZiE": {
+   "errors": 0,
+   "first_seen": "2026-12-02T11:04:36+00:00",
+   "published": "2026-12-02T11:00:11+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+    "channel_name": "에스오디 SOD",
+    "description": "#휴머노이드 #로봇 #로봇손 #삼성전자",
+    "published": "2026-12-02T11:00:11+00:00",
+    "title": "현시점 휴머노이드 최대 난제",
+    "video_id": "WusEFi0-ZiE"
+   },
    "wait_checks": 0
   },
   "Wv5yTVrF_Ys": {
@@ -27930,6 +27967,17 @@
    "published": "2026-10-03T21:27:28+00:00",
    "status": "baseline"
   },
+  "qSzD1SSUt1g": {
+   "done_at": "2026-12-02T11:08:26+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-02T11:04:34+00:00",
+   "last_attempt": "2026-12-02T11:07:53+00:00",
+   "notified": "2026-12-02T11:12:05+00:00",
+   "published": "2026-12-02T11:00:12+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "qTZNtjZ82r4": {
    "first_seen": "2026-10-09T08:14:34+00:00",
    "published": "2026-08-30T04:50:47+00:00",
@@ -29685,6 +29733,21 @@
    },
    "wait_checks": 0
   },
+  "tw5xlhqTSqQ": {
+   "errors": 0,
+   "first_seen": "2026-12-02T11:04:43+00:00",
+   "published": "2026-12-02T11:00:15+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #세금 #규제 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-02T11:00:15+00:00",
+    "title": "내년 집값 또 빠진다고 봅니다",
+    "video_id": "tw5xlhqTSqQ"
+   },
+   "wait_checks": 0
+  },
   "tw9uLzRQTo0": {
    "first_seen": "2026-10-09T08:14:33+00:00",
    "published": "2026-08-25T12:17:59+00:00",
@@ -29727,7 +29790,7 @@
   "u-QguKYBaZQ": {
    "errors": 0,
    "first_seen": "2026-12-02T10:34:52+00:00",
-   "last_attempt": "2026-12-02T10:50:26+00:00",
+   "last_attempt": "2026-12-02T11:09:10+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:05:33)",
    "published": "2026-12-02T10:32:51+00:00",
    "status": "pending",
@@ -29739,7 +29802,7 @@
     "title": "미중 전쟁이 터지면 한반도엔 '이런 일'이 벌어집니다ㅣ지식인초대석 (샤를세환 풀버전)",
     "video_id": "u-QguKYBaZQ"
    },
-   "wait_checks": 1
+   "wait_checks": 2
   },
   "u0RtU4u8Pw0": {
    "done_at": "2026-11-08T01:41:13+00:00",
