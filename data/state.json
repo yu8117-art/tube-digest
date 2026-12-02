@@ -6172,6 +6172,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "AmgdYZd3v7U": {
+   "errors": 0,
+   "first_seen": "2026-12-02T07:04:34+00:00",
+   "published": "2026-12-02T07:00:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "동재가 유배지에 간 이후로 유배지 문명의 맥이 끊겼습니다. 동재는 유배지 선조들에게 꾸짖음을 당했는데요. 사실 범인은 유리사였습니다.\n자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#데블스플랜 #데블스플랜3 #넷플릭스 #안될과학 #궤도 #장동민 #서출구 #김동재 #유리사 #서바이벌 #생존전략 #데블스플랜리뷰",
+    "published": "2026-12-02T07:00:32+00:00",
+    "title": "유배지 문명의 맥을 끊어버린 범인은?",
+    "video_id": "AmgdYZd3v7U"
+   },
+   "wait_checks": 0
+  },
   "AmjwdT-pRJI": {
    "done_at": "2026-10-11T07:42:19+00:00",
    "errors": 0,
@@ -11413,15 +11428,7 @@
    "errors": 0,
    "first_seen": "2026-12-01T23:19:39+00:00",
    "published": "2026-12-01T23:11:00+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCPHt56f4p6wVsPIDttxXZ2g",
-    "channel_name": "소유보다 경험 - 아이언 / 공모주",
-    "description": "이 방송은 엔키화이트햇 공모주 청약의 어니언 5사6입 라이브입니다.\n\n다른 분들과 소통을 원하시면 메인 방송을 이용해주세요.\nhttps://youtube.com/live/bJcLpoJ2YKY\n\n-\n실시간으로 경쟁률을 보고 싶어하시는 분들을 위해,\n2020년 빅히트엔터테인먼트(하이브) 청약부터 블로그 게시물과 댓글로 제공되던 정보를 유튜브라이브로 공개합니다.\n\n청약에 도움이 되었으면 좋겠습니다.\n-\n영상이 도움이 되셨거나, 함께 라이브방송으로 스터디를 하고 싶으시면 채널 멤버십에 가입으로 함께해주시면 큰 힘이 됩니다.\nhttps://www.youtube.com/channel/UCPHt56f4p6wVsPIDttxXZ2g/join",
-    "published": "2026-12-01T23:11:00+00:00",
-    "title": "[12/2] 엔키화이트햇 어니언 5사6입 2일차 실시간 공모주 청약경쟁률 LIVE / 신영증권",
-    "video_id": "LNZzbCsSLMQ"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "LNl3ZqDVMkc": {
@@ -21332,15 +21339,7 @@
    "errors": 0,
    "first_seen": "2026-12-01T23:19:39+00:00",
    "published": "2026-12-01T23:19:20+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCPHt56f4p6wVsPIDttxXZ2g",
-    "channel_name": "소유보다 경험 - 아이언 / 공모주",
-    "description": "아이언의 공모주청약 대시보드 실시간청약경쟁률 LIVE 입니다.\n\n다른 분들과 소통을 원하시면 메인 방송을 이용해주세요.\nhttps://youtube.com/live/bJcLpoJ2YKY \n\n어니언 자동계산은 어니언 방송을 이용해주세요. \nhttps://youtube.com/live/LNZzbCsSLMQ \n\n-\n실시간으로 경쟁률을 보고 싶어하시는 분들을 위해,\n2020년 빅히트엔터테인먼트(하이브) 청약부터 블로그 게시물과 댓글로 제공되던 정보를 유튜브라이브로 공개합니다.\n\n청약에 도움이 되었으면 좋겠습니다.\n-\n영상이 도움이 되셨거나, 함께 라이브방송으로 스터디를 하고 싶으시면 채널 멤버십에 가입으로 함께해주시면 큰 힘이 됩니다.\nhttps://www.youtube.com/channel/UCPHt56f4p6wVsPIDttxXZ2g/join",
-    "published": "2026-12-01T23:19:20+00:00",
-    "title": "[12/2] 아이언의 공모주청약 대시보드 실시간청약경쟁률 LIVE / 엔키화이트햇",
-    "video_id": "dZVjYROnk1E"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "dZfb-iqh9nY": {
@@ -24789,6 +24788,17 @@
     "title": "언더상회에서 면도기 싸게 팔고 있습니다",
     "video_id": "kfQ2p77GJi4"
    },
+   "wait_checks": 0
+  },
+  "kgNj-a9r5VU": {
+   "done_at": "2026-12-02T07:07:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-02T07:04:39+00:00",
+   "last_attempt": "2026-12-02T07:04:43+00:00",
+   "notified": "2026-12-02T07:07:20+00:00",
+   "published": "2026-12-02T07:00:14+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "khkI5u9z9LA": {
