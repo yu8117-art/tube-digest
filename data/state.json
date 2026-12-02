@@ -7799,6 +7799,21 @@
    },
    "wait_checks": 0
   },
+  "DoFmlLCWr40": {
+   "errors": 0,
+   "first_seen": "2026-12-02T22:34:43+00:00",
+   "published": "2026-12-02T22:30:11+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n집주인이 돈까지 빌려주는 급매 이런 장은 처음 봅니다\n\n☞촬영일: 26년 11월 25일",
+    "published": "2026-12-02T22:30:11+00:00",
+    "title": "집주인이 돈까지 빌려주는 급매 이런 장은 처음 봅니다 [쏘쿨]",
+    "video_id": "DoFmlLCWr40"
+   },
+   "wait_checks": 0
+  },
   "DrHoEvbu7So": {
    "errors": 0,
    "first_seen": "2026-10-22T05:03:09+00:00",
@@ -10158,6 +10173,21 @@
    "published": "2026-11-26T09:00:06+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "IY42f2tjKKQ": {
+   "errors": 0,
+   "first_seen": "2026-12-02T22:34:41+00:00",
+   "published": "2026-12-02T22:30:26+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "다행입니다",
+    "published": "2026-12-02T22:30:26+00:00",
+    "title": "부동산 시장 다행이 최악은 면했다",
+    "video_id": "IY42f2tjKKQ"
+   },
    "wait_checks": 0
   },
   "IaTxdu8JugE": {
