@@ -15595,15 +15595,7 @@
    "errors": 0,
    "first_seen": "2026-12-01T22:19:45+00:00",
    "published": "2026-12-01T22:04:18+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
-    "channel_name": "위폴 WePoll",
-    "description": "▶︎ 촬영일 : 2026. 12.02\n     출연자 : 박종훈, 강재구 위원(하나증권)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n \n#바이킹스 #박종훈 #주식 #미장 #S&P #나스닥 #다우존스 #트럼프 #강재구 #하나증권",
-    "published": "2026-12-01T22:04:18+00:00",
-    "title": "[바이킹스] 드디어 반등장, 전략 회의 시작!| [버디버디] 테슬라와 스페이스X의 합병 이슈 (하나증권 강재구 위원)",
-    "video_id": "TlTXmc44p4E"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "TmCas9QmyBw": {
