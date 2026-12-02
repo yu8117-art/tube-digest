@@ -16367,6 +16367,21 @@
    "published": "2026-10-05T12:07:39+00:00",
    "status": "baseline"
   },
+  "V42HKlefMVs": {
+   "errors": 0,
+   "first_seen": "2026-12-02T08:22:28+00:00",
+   "published": "2026-12-02T08:04:27+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-02T08:04:27+00:00",
+    "title": "모레노 감독, 정식감독 재계약 확정!! 아시안컵까지, 좋은 선택일까?",
+    "video_id": "V42HKlefMVs"
+   },
+   "wait_checks": 0
+  },
   "V674KKrcF3w": {
    "first_seen": "2026-10-09T08:14:30+00:00",
    "published": "2026-09-26T02:00:49+00:00",
