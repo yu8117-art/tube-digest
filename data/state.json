@@ -16388,6 +16388,17 @@
    "published": "2026-07-27T02:34:52+00:00",
    "status": "baseline"
   },
+  "VGYPKJHcSrs": {
+   "done_at": "2026-12-02T01:05:49+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-02T01:04:39+00:00",
+   "last_attempt": "2026-12-02T01:04:41+00:00",
+   "notified": "2026-12-02T01:05:50+00:00",
+   "published": "2026-12-02T00:53:16+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "VHPtugrpJLE": {
    "errors": 0,
    "first_seen": "2026-11-18T01:26:07+00:00",
