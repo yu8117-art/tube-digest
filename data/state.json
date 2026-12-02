@@ -6586,6 +6586,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "Bguu_ZlEg3E": {
+   "done_at": "2026-12-02T08:51:57+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-02T08:49:32+00:00",
+   "last_attempt": "2026-12-02T08:49:41+00:00",
+   "notified": "2026-12-02T08:51:58+00:00",
+   "published": "2026-12-02T08:45:37+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "BjYLM6xpLa4": {
    "done_at": "2026-10-31T01:46:41+00:00",
    "errors": 0,
