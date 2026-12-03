@@ -15840,15 +15840,7 @@
    "errors": 0,
    "first_seen": "2026-12-03T19:56:06+00:00",
    "published": "2026-12-03T19:53:41+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-03T19:53:41+00:00",
-    "title": "승리하면 7위까지 상승!! 토트넘 vs 풀럼 : 데제르비 3연승 도전",
-    "video_id": "T3flRhZYoCs"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "T7F_icDwE5U": {
@@ -24656,6 +24648,21 @@
    "published": "2026-11-06T09:00:23+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "imEv-3vc4cA": {
+   "errors": 0,
+   "first_seen": "2026-12-03T23:04:40+00:00",
+   "published": "2026-12-03T23:00:02+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCFhF5oooL5ugxHKvTxBD75Q",
+    "channel_name": "땅집고",
+    "description": "🏠8주 먼저 계약하면 8.8% 할인!\n\n이사 공백, 인테리어 공사, 발령·파견까지\n잠시 머물 집이 필요하다면 단단홈즈에서 찾아보세요.\n\n✔ 이벤트 기간 : 2026.11.25 ~ 2027.1.31\n\n👉 방 둘러보러 가기\nhttps://ader.dandanhomes.com/tvt76qo\n\n👉 프로모션 자세히 보기\nhttps://ader.dandanhomes.com/d1aan4l\n\n📌 땅집고TV 구독하고 남들보다 빠른 부동산 안목을 키우세요\n​👉 지금 바로 구독·좋아요·알림설정까지! http://bit.ly/3RmNLky\n오늘 영상에 대한 여러분의 의견도 댓글로 자유롭게 남겨주세요💬",
+    "published": "2026-12-03T23:00:02+00:00",
+    "title": "\"집 한 채 있다고 안심 마세요\" 2027년 보유세 쇼크 옵니다 #shorts",
+    "video_id": "imEv-3vc4cA"
+   },
    "wait_checks": 0
   },
   "inWKqwZay-U": {
