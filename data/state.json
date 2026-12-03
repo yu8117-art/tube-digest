@@ -465,15 +465,7 @@
    "errors": 0,
    "first_seen": "2026-12-03T09:49:43+00:00",
    "published": "2026-12-03T08:39:01+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-    "channel_name": "언더스탠딩 : 세상의 모든 지식",
-    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
-    "published": "2026-12-03T08:39:01+00:00",
-    "title": "12/3(목) 에너지 시장의 반전 내년엔 이게 더 귀해진다 (권효재 대표 / COR에너지인사이트)",
-    "video_id": "-pDtJp5Sgno"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "-pQHUNbz7s4": {
