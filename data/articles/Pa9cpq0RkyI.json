@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "Pa9cpq0RkyI",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"느린 수비수로 공격축구\" 포체티노의 전술, 맨유와 안 맞는다? 강등 이제 정말 위험하다",
+  "published": "2026-12-03T12:00:25+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#맨유 #프리미어리그 #포체티노 #축구",
+  "url": "https://www.youtube.com/watch?v=Pa9cpq0RkyI"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/Pa9cpq0RkyI/maxresdefault.jpg",
+ "source": "video",
+ "duration": 716,
+ "summary": {
+  "headline": "포체티노의 공격축구, 느린 맨유 수비진과 맞지 않는다",
+  "thumbnail_text": "공격축구 하는 포체티노 맨유랑 안 맞는단다",
+  "thumbnail_answer": "포체티노의 전술과 맨유 스쿼드의 성향이 맞지 않아 위기를 겪고 있다.",
+  "conclusion": "맨유는 느린 수비진과 기동력 부족 문제를 안고 있으나 포체티노 감독은 자신의 공격적인 전술 고집을 버리지 않고 있다. 스쿼드와 전술의 불일치로 인해 강등 위기에 처해 있으며 맨유의 운영 방식 전체에 대한 개선이 시급하다.",
+  "key_points": [
+   "맨유는 프리미어리그에서 11경기 무승 행진을 달리며 강등 위기에 처해 있다.",
+   "제이미 캐러거와 게리 네빌은 포체티노 감독의 선수단 파악 부족과 선발 라인업 구성을 비판했다.",
+   "포체티노는 수비라인을 높게 올리고 압박하는 공격적 축구를 고수하고 있다.",
+   "리산드로 마르티네스, 더리흐트 등 느린 수비수들과 조직력 부족으로 인해 뒷공간이 계속 뚫리고 있다.",
+   "토트넘의 투도르 감독 시절처럼 스쿼드 성향과 감독의 전술이 맞지 않는 시행착오가 반복되고 있다.",
+   "맨유는 유럽대항전도 병행하고 있어 현재의 느린 스쿼드와 공격 전술 조합은 큰 약점이다."
+  ],
+  "timeline": [],
+  "tags": [
+   "맨유",
+   "포체티노",
+   "프리미어리그",
+   "축구전술",
+   "강등위기"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 66842,
+   "output_tokens": 431
+  }
+ },
+ "created_at": "2026-12-03T12:05:12+00:00"
+}
