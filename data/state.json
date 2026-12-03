@@ -6133,6 +6133,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "AHFol-6Q6EI": {
+   "done_at": "2026-12-03T13:20:31+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-03T13:19:44+00:00",
+   "last_attempt": "2026-12-03T13:19:46+00:00",
+   "notified": "2026-12-03T13:20:32+00:00",
+   "published": "2026-12-03T13:11:28+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "AHyjJ_Uv0hU": {
    "done_at": "2026-10-20T11:20:47+00:00",
    "errors": 0,
