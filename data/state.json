@@ -4311,6 +4311,17 @@
    "published": "2026-10-02T09:57:06+00:00",
    "status": "baseline"
   },
+  "6yEBM0RHaPc": {
+   "done_at": "2026-12-03T13:05:03+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-03T13:04:32+00:00",
+   "last_attempt": "2026-12-03T13:04:40+00:00",
+   "notified": "2026-12-03T13:05:04+00:00",
+   "published": "2026-12-03T13:00:06+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "7-I7kX05OJ4": {
    "errors": 0,
    "first_seen": "2026-10-21T19:39:14+00:00",
