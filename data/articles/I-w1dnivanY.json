@@ -1,0 +1,85 @@
+{
+ "video": {
+  "video_id": "I-w1dnivanY",
+  "channel_id": "UCdUcjkyZtf-1WJyPPiETF1g",
+  "channel_name": "ITSub잇섭",
+  "title": "저.. 버튜버 데뷔 가능할까요? 성별도 바꿔주는 AI 음성 변조 마이크ㅋㅋㅋ | 요청리뷰",
+  "published": "2026-12-03T11:00:03+00:00",
+  "description": "PD님이 갑자기 이상한(?) 제품을 추천해주셨습니다. 딸깍으로 무한 음성 변조가 가능한 마이크인데 갑자기 이런 걸 왜 궁금해 하시는지 모르겠지만 가격이 생각보다 비싸진 않더라구요 ㅋㅋ 그래서 한번 호기심에 구매해 봤고 간단히 한번 테스트해 봤습니다!\n\n\n🔋 Specs.\n제품명 : 마오노 DM40 Pro (탁상형 화이트)\n마이크 : 16mm 콘덴서 / 단일 지향성(카디오이드)\n녹음 사양 : 48kHz / 24bit\n주파수 응답 : 20Hz–20kHz\n연결 : USB-C 유선 / 2.4GHz 무선(USB-C 수신기)\n배터리 : 2,600mAh / 무선 최대 75시간(RGB 끔) / 최대 40시간(RGB 켬)\n주요 기능 : 터치 음소거 / 노이즈 캔슬링 / 3.5mm 헤드폰 모니터링 / RGB 조명\n전용 소프트웨어 : Maono Link(AI 음성 변조 / EQ)\n영상 속 구매가 : 132,050원\n\n\n🎵 BGM.\nGossip Talk - Arthur Benson\nIt's in the Mist - Spectacles Wallet and Watch\nDuck Oil - baegel\n\n\n⏲️ Timestamps.\n00:00 칼이나\n00:20 오프닝\n01:21 언빡싱\n02:45 디자인\n04:11 연결\n08:52 음성 변조\n11:06 무료 소프트웨어\n\n\n🔖Tags.\n#마오노\n#DM40Pro\n#음성변조\n\n\n💡 Merch.\n블랙카우랩스 굿즈를 사고 싶다면?\n-https://abit.ly/blackcowlabs\n\n\n📨 Business contacts.\n itsub@itud.io",
+  "url": "https://www.youtube.com/watch?v=I-w1dnivanY"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/I-w1dnivanY/maxresdefault.jpg",
+ "source": "video",
+ "duration": 904,
+ "summary": {
+  "headline": "음성 변조 쌉가능 마이크, 마오노 DM40 Pro 리뷰",
+  "thumbnail_text": "안녕? 음성변조 쌉가능 마이크",
+  "thumbnail_answer": "마오노 DM40 Pro 마이크와 전용 소프트웨어를 통해 AI 음성 변조를 사용할 수 있다.",
+  "conclusion": "마오노 DM40 Pro는 13만 원대 가격에 뛰어난 마이크 퀄리티와 RGB 조명을 제공한다. 다만 내장 AI 음성 변조 기능은 변조 종류가 다소 제한적이고 간헐적인 오류가 있다. 더 다양하고 자연스러운 음성 변조를 원한다면 별도의 소프트웨어를 쓰는 편이 낫다.",
+  "key_points": [
+   "마오노 DM40 Pro는 약 13만 원에 구매한 무선 콘덴서 마이크다.",
+   "USB-C 유선 연결과 2.4GHz 무선 동글 연결을 모두 지원한다.",
+   "마이크 상단 터치로 손쉽게 음소거를 할 수 있다.",
+   "전용 소프트웨어 Maono Link로 EQ와 노이즈 캔슬링을 조절할 수 있다.",
+   "기본 제공되는 AI 음성 변조는 종류가 제한적이며 고성능 CPU를 권장한다.",
+   "전문적인 변조 기능을 원한다면 별도의 유료 소프트웨어가 더 유용하다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "오프닝",
+    "points": [
+     "PD의 요청으로 구매한 마오노 DM40 Pro 마이크를 소개한다."
+    ]
+   },
+   {
+    "seconds": 81,
+    "title": "언빡싱",
+    "points": [
+     "마오노 DM40 Pro 구성품과 스펙을 확인한다."
+    ]
+   },
+   {
+    "seconds": 165,
+    "title": "디자인",
+    "points": [
+     "전반적인 화이트 디자인과 마감 상태를 살펴본다."
+    ]
+   },
+   {
+    "seconds": 251,
+    "title": "연결",
+    "points": [
+     "무선 동글과 유선 연결 방식을 테스트하고 지연 시간을 확인한다."
+    ]
+   },
+   {
+    "seconds": 532,
+    "title": "음성 변조",
+    "points": [
+     "Maono Link 소프트웨어를 이용해 AI 음성 변조 기능을 테스트한다."
+    ]
+   },
+   {
+    "seconds": 666,
+    "title": "무료 소프트웨어",
+    "points": [
+     "Voicemod와 비교하며 다양한 음성 변조 효과를 체험한다."
+    ]
+   }
+  ],
+  "tags": [
+   "마오노",
+   "DM40Pro",
+   "음성변조",
+   "마이크",
+   "잇섭"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 78905,
+   "output_tokens": 712
+  }
+ },
+ "created_at": "2026-12-03T11:06:02+00:00"
+}
