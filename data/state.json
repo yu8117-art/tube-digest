@@ -31189,15 +31189,7 @@
    "errors": 0,
    "first_seen": "2026-12-02T20:19:36+00:00",
    "published": "2026-12-02T20:18:24+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-02T20:18:24+00:00",
-    "title": "모레노 감독, 정식감독 재계약 확정!! 아시안컵까지, 좋은 선택일까? / K리그 2 플레이오프!! 대구 VS 화성, 서울이랜드 VS 부산",
-    "video_id": "wK1tnwgN3gg"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "wMP6f3bX96c": {
