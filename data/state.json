@@ -7343,6 +7343,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "Cmp2enFkDzI": {
+   "done_at": "2026-12-03T09:36:21+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-03T09:34:44+00:00",
+   "last_attempt": "2026-12-03T09:35:35+00:00",
+   "notified": "2026-12-03T09:36:22+00:00",
+   "published": "2026-12-03T09:30:01+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "CnQRvYlvy-Q": {
    "errors": 0,
    "first_seen": "2026-12-01T14:19:49+00:00",
@@ -30463,6 +30474,17 @@
    "notified": "2026-11-01T02:09:42+00:00",
    "published": "2026-11-01T01:59:30+00:00",
    "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "uTkDTDeQv14": {
+   "done_at": "2026-12-03T09:35:35+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-03T09:34:48+00:00",
+   "last_attempt": "2026-12-03T09:34:49+00:00",
+   "notified": "2026-12-03T09:36:23+00:00",
+   "published": "2026-12-03T09:33:21+00:00",
+   "source": "video",
    "status": "done",
    "wait_checks": 0
   },
