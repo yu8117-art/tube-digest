@@ -4740,6 +4740,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "7lp1gLGWqq0": {
+   "done_at": "2026-12-03T03:05:11+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-03T03:04:46+00:00",
+   "last_attempt": "2026-12-03T03:04:50+00:00",
+   "notified": "2026-12-03T03:05:12+00:00",
+   "published": "2026-12-03T03:00:16+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "7mCe3KxkORg": {
    "errors": 0,
    "first_seen": "2026-11-21T15:36:19+00:00",
