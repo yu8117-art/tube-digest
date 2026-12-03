@@ -15795,6 +15795,21 @@
    },
    "wait_checks": 0
   },
+  "T3flRhZYoCs": {
+   "errors": 0,
+   "first_seen": "2026-12-03T19:56:06+00:00",
+   "published": "2026-12-03T19:53:41+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-03T19:53:41+00:00",
+    "title": "승리하면 7위까지 상승!! 토트넘 vs 풀럼 : 데제르비 3연승 도전",
+    "video_id": "T3flRhZYoCs"
+   },
+   "wait_checks": 0
+  },
   "T7F_icDwE5U": {
    "errors": 0,
    "first_seen": "2026-11-16T08:08:53+00:00",
