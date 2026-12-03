@@ -1,0 +1,98 @@
+{
+ "video": {
+  "video_id": "_nZU5c5U_EI",
+  "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+  "channel_name": "위폴 WePoll",
+  "title": "6월 고점, 이후 변동성까지 예언한 백찬규 센터장의 2027년 시장 전략(NH투자증권 자산관리컨설팅센터 백찬규 센터장) / 위폴 버디버디",
+  "published": "2026-12-03T06:46:34+00:00",
+  "description": "00:00 인트로\n00:13 시장 하락의 배경과 유가\n02:54 AI 산업과 반등의 조건\n05:09 금리·정책과 주주환원\n07:59 코스닥 시장을 보는 관점\n11:39  실적 성장과 향후 위험\n14:37 아웃트로\n\n▶︎ 촬영일 : 2026. 12. 03 (목)\n출연자 : 박종훈, NH투자증권 백찬규 센터장\n\n🔱🔱바이킹스: 투자의 항로 2027 구매 링크🔱🔱\n1. 교보문고 https://product.kyobobook.co.kr/detail/S000222120645\n2. 알라딘 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408500575\n3. 예스24 https://www.yes24.com/product/goods/203066292\n4. 북콘 응모 https://docs.google.com/forms/d/e/1FAIpQLScHHzpElrom1L6mqmXuuz_U244jpgQUMZ5IoufLPYNiwtPagA/viewform\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+  "url": "https://www.youtube.com/watch?v=_nZU5c5U_EI"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/_nZU5c5U_EI/maxresdefault.jpg",
+ "source": "video",
+ "duration": 910,
+ "summary": {
+  "headline": "올해 시장 리뷰와 2027년 증시 전망",
+  "thumbnail_text": "올해 시장 리뷰와 2027 증시 시나리오",
+  "thumbnail_answer": "올해 시장의 하락 배경과 2027년 증시 반등 시나리오를 제시한다.",
+  "conclusion": "시장은 펀더멘털뿐만 아니라 정책과 수급에 의해 움직인다. 2027년 상반기까지는 금리 하락과 정부의 주주환원 정책이 증시 반등을 이끌 것이다. 다만 지정학적 리스크와 실적 둔화 가능성은 주의해야 한다.",
+  "key_points": [
+   "증시 하락은 실적 모멘텀 둔화와 금리 상승 등 복합적 요인으로 발생했다.",
+   "AI 산업과 젠슨황 중심의 생태계 변화가 시장 반등의 핵심 조건이다.",
+   "2027년 봄 이후 금리 하락과 물가 안정으로 시장 환경이 개선된다.",
+   "개인 주주 권익 향상을 위한 자사주 소각과 주주환원율 제고가 필수적이다.",
+   "코스닥 시장은 바이오 섹터의 특성과 자금 조달 환경에 따라 변동성이 크다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인트로",
+    "points": [
+     "NH투자증권 백찬규 센터장 출연",
+     "현재 시장 분위기와 반등의 진위 여부 진단"
+    ]
+   },
+   {
+    "seconds": 13,
+    "title": "시장 하락의 배경과 유가",
+    "points": [
+     "한국 시장의 2단계 하락 과정 분석",
+     "실적 모멘텀과 고금리 환경이 미친 영향"
+    ]
+   },
+   {
+    "seconds": 174,
+    "title": "AI 산업과 반등의 조건",
+    "points": [
+     "AI 생태계와 젠슨황의 역할 분석",
+     "역피라미드 구조 속 시장 변동성 설명"
+    ]
+   },
+   {
+    "seconds": 309,
+    "title": "금리·정책과 주주환원",
+    "points": [
+     "시중금리 5% 돌파 시기의 충격과 영향",
+     "삼성전자 등 대기업의 자사주 소각과 주주환원의 중요성"
+    ]
+   },
+   {
+    "seconds": 479,
+    "title": "코스닥 시장을 보는 관점",
+    "points": [
+     "코스닥 시장의 독특한 구조와 바이오 비중",
+     "자금 조달 비용과 금리 하락의 상관관계"
+    ]
+   },
+   {
+    "seconds": 699,
+    "title": "실적 성장과 향후 위험",
+    "points": [
+     "2026년과 2027년 실적 성장률의 각도 차이 분석",
+     "전쟁 종결 시점 등 잠재적 위험 요소 점검"
+    ]
+   },
+   {
+    "seconds": 877,
+    "title": "아웃트로",
+    "points": [
+     "경제신문을 활용한 시장 읽기 강조",
+     "마무리 인사"
+    ]
+   }
+  ],
+  "tags": [
+   "증시전망",
+   "금리",
+   "삼성전자",
+   "코스닥",
+   "주주환원"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 84803,
+   "output_tokens": 859
+  }
+ },
+ "created_at": "2026-12-03T06:50:01+00:00"
+}
