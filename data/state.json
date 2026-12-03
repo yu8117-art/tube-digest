@@ -179,15 +179,7 @@
    "errors": 0,
    "first_seen": "2026-12-03T08:34:46+00:00",
    "published": "2026-12-03T08:30:46+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-03T08:30:46+00:00",
-    "title": "\"이강인 영향력 미미했다\" 시메오네, 왜 오른쪽에 계속 쓸까? /\"포체티노 잘못 데려왔다\" 맨유 강등 현실화",
-    "video_id": "-6n1NT2bEPk"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "-CXuR6Ng-sA": {
