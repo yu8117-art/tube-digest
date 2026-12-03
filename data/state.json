@@ -1940,6 +1940,21 @@
    },
    "wait_checks": 0
   },
+  "2SZK1iruk6g": {
+   "errors": 0,
+   "first_seen": "2026-12-03T15:34:35+00:00",
+   "published": "2026-12-03T15:27:39+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "",
+    "published": "2026-12-03T15:27:39+00:00",
+    "title": "비트코인 흔드는 AI 암호 해독설",
+    "video_id": "2SZK1iruk6g"
+   },
+   "wait_checks": 0
+  },
   "2UTIJcbSurs": {
    "errors": 0,
    "first_seen": "2026-12-01T23:49:39+00:00",
