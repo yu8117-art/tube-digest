@@ -1,0 +1,76 @@
+{
+ "video": {
+  "video_id": "2P8ei9u2T_8",
+  "channel_id": "UC2qy9fzBKyYQyZHpW-V2x6g",
+  "channel_name": "청춘부동산",
+  "title": "미국 연준 하루 만에 60조 원 공급, 주식시장 뒤에서 벌어지는 심상치 않은 일",
+  "published": "2026-12-02T01:39:20+00:00",
+  "description": "■유튜브 멤버쉽 가입 https://www.youtube.com/channel/UC2qy9fzBKyYQyZHpW-V2x6g/join\n■재테크 카페가입  https://cafe.naver.com/dgsstory\n■청춘 인스타 https://www.instagram.com/keynes_class/\n■블로그 https://blog.naver.com/akeron00",
+  "url": "https://www.youtube.com/watch?v=2P8ei9u2T_8"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/2P8ei9u2T_8/maxresdefault.jpg",
+ "source": "video",
+ "duration": 527,
+ "summary": {
+  "headline": "미국 금융시장 유동성 경색과 연준 자금 투입의 진실",
+  "thumbnail_text": "연준 하루 60조 투입 도대체 무슨 일이?",
+  "thumbnail_answer": "미국 금융기관들이 단기 자금 조달에 어려움을 겪으면서 연준 창구에서 하루 만에 수십조 원을 빌려간 것이다.",
+  "conclusion": "미국 금융시장의 자금 흐름이 빡빡해지면서 레포금리와 상설레포 사용액 등이 흔들리고 있다. 이는 단순한 월말 해프닝일 수 있으나 반복될 경우 주식시장 하락 압력으로 작용할 수 있다. 따라서 앞으로 주요 지표를 지속적으로 모니터링해야 한다.",
+  "key_points": [
+   "미국 금융기관들이 하루 만에 연준으로부터 416억 달러를 조달했다.",
+   "레포금리는 시장의 돈이 넉넉한지 보여주는 체온계 역할을 한다.",
+   "연준은 단기금리가 3.75퍼센트에서 4퍼센트 사이에서 움직이도록 통제한다.",
+   "월말 금융기관들의 윈도드레싱과 정부의 TGA 계정 잔고 유지로 시장 현금이 줄었다.",
+   "역레포 잔고가 급감하면서 작은 충격에도 금리가 튀어오를 수 있는 구조가 되었다.",
+   "빚으로 투자하는 헤지펀드와 성장주는 유동성 변화에 가장 민감하게 반응한다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "미국 금융시장의 자금 부족 현상",
+    "points": [
+     "미국 금융기관들이 연준으로부터 하루 만에 416억 달러를 빌려갔다.",
+     "주식시장은 반등하지만 자금시장은 마르고 있다."
+    ]
+   },
+   {
+    "seconds": 55,
+    "title": "레포(Repo)와 금리 체온계",
+    "points": [
+     "레포는 국채를 담보로 하루 동안 현금을 빌리는 하루짜리 전당포다.",
+     "레포금리는 금융시장의 자금 여유를 보여주는 체온계다."
+    ]
+   },
+   {
+    "seconds": 148,
+    "title": "연준이 만든 금리 천장과 바닥",
+    "points": [
+     "기준금리 범위는 3.75퍼센트에서 4퍼센트다.",
+     "바닥은 역레포, 천장은 상설레포 금리로 방어한다."
+    ]
+   },
+   {
+    "seconds": 433,
+    "title": "왜 갑자기 돈이 말랐을까?",
+    "points": [
+     "금융기관의 월말 장부 정리인 윈도드레싱이 작용했다.",
+     "미국 정부의 일반계정(TGA)에 막대한 현금이 묶여 있다."
+    ]
+   }
+  ],
+  "tags": [
+   "연준",
+   "레포금리",
+   "유동성경색",
+   "미국경제",
+   "주식시장"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 49673,
+   "output_tokens": 1028
+  }
+ },
+ "created_at": "2026-12-04T23:00:20+00:00",
+ "requested": "2026-12-04T23:00:20+00:00"
+}
