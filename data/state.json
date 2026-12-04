@@ -2119,19 +2119,14 @@
    "wait_checks": 0
   },
   "2l9D82MVUtA": {
+   "done_at": "2026-12-04T11:37:54+00:00",
    "errors": 0,
    "first_seen": "2026-12-04T11:04:33+00:00",
-   "last_attempt": "2026-12-04T11:22:29+00:00",
+   "last_attempt": "2026-12-04T11:35:16+00:00",
+   "notified": "2026-12-04T11:37:55+00:00",
    "published": "2026-12-04T10:59:47+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCoCvTlU0KpNYwnMIgs7MPrA",
-    "channel_name": "보다 BODA",
-    "description": "오늘은 MC 허준님과 군사 전문 이세환 기자님, 해군특수전전단 출신 짱재님을 모시고, 단 두 명의 은행강도가 LA 경찰을 화력으로 압도하며 미국 경찰의 대응 체계까지 바꿔놓은 노스할리우드 총격 사건에 대해 이야기 나눠봤습니다!\n\n00:00 오프닝\n03:26 [D-8년] 범인 두 사람의 잘못된 만남\n10:44 [D-1319] 처음이지만 대담했던 현금수송차 습격 사건\n12:20 [D-1246] 경찰에 적발되고도 풀려난 범인들\n16:24 [D-625~273] 본격적으로 시작된 연쇄 범행\n24:59 [D-DAY] 노스 할리우드 충격 사건\n\n📘〈그날을 보다〉가 한 권의 책으로 다시 태어납니다! 🥳🎉\n\n📗교보문고: https://linkly.link/2xjUm\n📕예스24: https://linkly.link/2xjVA\n📙알라딘: https://linkly.link/2xjVT\n\n궁금하신 부분들을 댓글에 달아주세요!\n저희가 확인하겠습니다! 감사합니다!\n\n출연 및 제휴 문의 : boooda.kr@gmail.com\n\nBODA 인스타 : / boda_channel\n\n#보다 #노스할리우드 #노스할리우드총격사건 #은행강도 #LA경찰 #미국경찰 #총기사건 #세계사",
-    "published": "2026-12-04T10:59:47+00:00",
-    "title": "미국 경찰 역사상 최악의 시가전 (밀덕 2명 vs 경찰 300명..!) | 그날을 보다 EP.55",
-    "video_id": "2l9D82MVUtA"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "2n1sHjpeMS8": {
@@ -20926,19 +20921,14 @@
    "status": "baseline"
   },
   "bNenLCfgq3w": {
+   "done_at": "2026-12-04T11:35:16+00:00",
    "errors": 0,
    "first_seen": "2026-12-04T11:04:44+00:00",
-   "last_attempt": "2026-12-04T11:08:42+00:00",
+   "last_attempt": "2026-12-04T11:34:44+00:00",
+   "notified": "2026-12-04T11:37:55+00:00",
    "published": "2026-12-04T11:00:17+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n43억 하던 은마가 29억 5천에 나왔다, 강남 급매 어디까지 빠질까\n\n☞촬영일: 26년 12월 2일",
-    "published": "2026-12-04T11:00:17+00:00",
-    "title": "43억 하던 은마가 29억 5천에 나왔다, 강남 급매 어디까지 빠질까 [아임해피 1부]",
-    "video_id": "bNenLCfgq3w"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "bPPH17m-P1c": {
@@ -30583,15 +30573,7 @@
    "errors": 0,
    "first_seen": "2026-12-04T09:34:38+00:00",
    "published": "2026-12-04T08:11:17+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-    "channel_name": "언더스탠딩 : 세상의 모든 지식",
-    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
-    "published": "2026-12-04T08:11:17+00:00",
-    "title": "12/4(금) 반도체 빼면 더 폭락 한국 기업의 문제 (파인드어스 이재용 회계사)",
-    "video_id": "tGh90mTseK0"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "tGiGTW5mvIE": {
