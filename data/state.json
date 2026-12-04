@@ -2121,6 +2121,7 @@
   "2l9D82MVUtA": {
    "errors": 0,
    "first_seen": "2026-12-04T11:04:33+00:00",
+   "last_attempt": "2026-12-04T11:22:29+00:00",
    "published": "2026-12-04T10:59:47+00:00",
    "status": "pending",
    "video": {
@@ -6208,6 +6209,17 @@
    "first_seen": "2026-11-17T18:52:15+00:00",
    "published": "2026-11-17T17:55:23+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "AHBvh11v4-o": {
+   "done_at": "2026-12-04T11:21:02+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-04T11:19:37+00:00",
+   "last_attempt": "2026-12-04T11:19:48+00:00",
+   "notified": "2026-12-04T11:25:48+00:00",
+   "published": "2026-12-04T11:16:39+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "AHFol-6Q6EI": {
@@ -19374,18 +19386,14 @@
    "wait_checks": 0
   },
   "ZawCwBJakQo": {
+   "done_at": "2026-12-04T11:22:29+00:00",
    "errors": 0,
    "first_seen": "2026-12-04T11:04:39+00:00",
+   "last_attempt": "2026-12-04T11:21:02+00:00",
+   "notified": "2026-12-04T11:25:48+00:00",
    "published": "2026-12-04T11:00:10+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#벤투 #k리그 #전북 #축구",
-    "published": "2026-12-04T11:00:10+00:00",
-    "title": "\"벤투 전북 거피셜\" 36억 초대형 계약?! 벤투 전북에서 어떤 전술 사용할까",
-    "video_id": "ZawCwBJakQo"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "ZbdVArZ_USc": {
