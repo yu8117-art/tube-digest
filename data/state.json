@@ -23237,6 +23237,21 @@
    "published": "2026-09-29T12:50:21+00:00",
    "status": "baseline"
   },
+  "fnbZtmoH8b0": {
+   "errors": 0,
+   "first_seen": "2026-12-04T03:34:34+00:00",
+   "published": "2026-12-04T03:32:57+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "양자컴퓨터가 발전하면 지금의 인터넷 암호 체계는 어떻게 될까요? 인터넷에서 안전하게 정보를 주고받기 위해 사용되는 대표적인 공개키 암호 방식인 RSA는 큰 수를 소인수분해하기 어렵다는 점을 이용합니다. 하지만 충분히 강력한 양자컴퓨터가 개발되면 쇼어 알고리즘을 통해 이러한 수학 문제를 훨씬 효율적으로 해결할 수 있는데요. RSA뿐 아니라 널리 사용되는 타원곡선 암호도 영향을 받을 수 있습니다. 공개키 암호의 원리부터 양자컴퓨터가 가져올 보안 기술의 변화까지 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#양자컴퓨터 #양자컴퓨팅 #공개키암호 #RSA #NSA #쇼어알고리즘 #소인수분해 #암호기술 #정보보안 #안될과학",
+    "published": "2026-12-04T03:32:57+00:00",
+    "title": "양자컴퓨터가 등장하면 지금의 암호는 무용지물이 될까?!",
+    "video_id": "fnbZtmoH8b0"
+   },
+   "wait_checks": 0
+  },
   "fo4pW_DIcl4": {
    "first_seen": "2026-10-09T08:14:34+00:00",
    "published": "2026-08-15T01:00:18+00:00",
@@ -27029,6 +27044,21 @@
    "first_seen": "2026-11-19T13:44:28+00:00",
    "published": "2026-11-19T07:35:08+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "n8ajFsPNyOg": {
+   "errors": 0,
+   "first_seen": "2026-12-04T03:34:40+00:00",
+   "published": "2026-12-04T03:30:15+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n종부세 400만 내던 1주택자, 28년 3,400만 원 내는 진짜 이유\n\n☞촬영일: 26년 11월 26일",
+    "published": "2026-12-04T03:30:15+00:00",
+    "title": "종부세 400만 내던 1주택자, 28년 3,400만 원 내는 진짜 이유 [이장원 세무사]",
+    "video_id": "n8ajFsPNyOg"
+   },
    "wait_checks": 0
   },
   "n8wrzx66YBY": {
