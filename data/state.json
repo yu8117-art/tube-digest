@@ -14594,6 +14594,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "QT9ED8rawtQ": {
+   "done_at": "2026-12-04T08:35:21+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-04T08:34:34+00:00",
+   "last_attempt": "2026-12-04T08:34:41+00:00",
+   "notified": "2026-12-04T08:35:23+00:00",
+   "published": "2026-12-04T08:31:50+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "QVJwKti1Ets": {
    "errors": 0,
    "first_seen": "2026-10-25T22:32:11+00:00",
@@ -30029,6 +30040,21 @@
     "published": "2026-11-11T09:30:33+00:00",
     "title": "제임스 웹 망원경이 발견해서 학계를 뒤집어 놓은 과거에만 존재한 물체",
     "video_id": "sZlawLb5N_M"
+   },
+   "wait_checks": 0
+  },
+  "s_MLdHHgXVg": {
+   "errors": 0,
+   "first_seen": "2026-12-04T08:34:37+00:00",
+   "published": "2026-12-04T08:30:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n세법 바뀌면 1주택 10년 보유해도 결국 '이렇게' 됩니다\n\n☞촬영일: 26년 11월 30일",
+    "published": "2026-12-04T08:30:32+00:00",
+    "title": "세법 바뀌면 1주택 10년 보유해도 결국 '이렇게' 됩니다 [염지훈 세무사]",
+    "video_id": "s_MLdHHgXVg"
    },
    "wait_checks": 0
   },
