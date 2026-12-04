@@ -22801,15 +22801,7 @@
    "errors": 0,
    "first_seen": "2026-12-04T08:04:36+00:00",
    "published": "2026-12-04T07:51:38+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-04T07:51:38+00:00",
-    "title": "벤투 전북 감독 거피셜?! 연봉 250만 유로, 사단까지 온다!!",
-    "video_id": "eaOV3ONocdw"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "eaxclLsjtzg": {
