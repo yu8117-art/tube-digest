@@ -1,0 +1,88 @@
+{
+ "video": {
+  "video_id": "qr8q_aw3SaY",
+  "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+  "channel_name": "에스오디 SOD",
+  "title": "수억 명이 인지조차 못한다… 엔비디아가 공개한 충격 미래",
+  "published": "2026-12-04T09:00:11+00:00",
+  "description": "엔비디아가 '사진 한 장'으로 세계를 만들 수 있는 AI, 라이리스를 발표했습니다.\nGPU 수요를 미친듯이 올려버릴 엔비디아의 미친 빅픽처를 확인해보세요!\n\n📌 KAIST 박사가 분석한 월드모델과 수혜 기업\nhttps://heisenberg.kr/world-model-feifei-li-yann-lecun/\n\n📌 삼성전자 현업 박사가 분석한 최신 AI 기술 동향\nhttps://heisenberg.kr/icml-2026/\n\n🎁 하이젠버그 앱 다운로드 후 가입하시면 리포트 3편을 무료로 읽으실 수 있습니다.\n아이폰 (App Store)\n👉 https://apps.apple.com/kr/app/id6795601378\n\n안드로이드 (Google Play)\n👉 https://play.google.com/store/apps/details?id=kr.heisenberg.app\n\n- 인스타그램: https://www.instagram.com/softdragon__/\n\n- Chapter\n0:00 인트로\n1:08 엔비디아 라이리스\n3:04 세계를 기억하는 법\n6:56 앞으로의 미래\n10:02 하이젠버그\n\n- 내용 출처\n1. Chen Wang 외, \"Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory\" 프로젝트 페이지, NVIDIA Research·University of Pennsylvania, 2026\n2. Chen Wang 외, \"Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory\", arXiv:2611.31239v2, 2026\n3. Joel Jang 외, \"DreamGen: Unlocking Generalization in Robot Learning through Video World Models\", NVIDIA GEAR, 2025\n4. Google Cloud, \"Veo 3.1\", Gemini Enterprise Agent Platform 문서, 2026\n5. Google Deepmind, “Genie 4”, 2026\n\n- BGM\n1. Slam - Creative Cut - Alternative by Semo\n2. Golden Ascent by Alex MakeMusic\n3. Vanta Bloom by AlexGrohl\n4. Golden Reverb by AlexGrohl\n5. Voyage by Sam Lux",
+  "url": "https://www.youtube.com/watch?v=qr8q_aw3SaY"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/qr8q_aw3SaY/maxresdefault.jpg",
+ "source": "video",
+ "duration": 639,
+ "summary": {
+  "headline": "사진 한 장으로 3D 가상 세계 만드는 엔비디아 AI 라이리스 공개",
+  "thumbnail_text": "사진 한 장으로 생성 / 신의 영역에 들어선 AI 엔비디아가 일냈다",
+  "thumbnail_answer": "엔비디아가 사진 한 장만으로 장기 기억 능력을 갖춘 3차원 가상 세계를 지속 생성하는 AI 라이리스를 공개했다.",
+  "conclusion": "엔비디아가 공개한 라이리스는 사진 한 장으로 3차원 가상 세계를 생성하고 이를 장기적으로 기억한다. 공간 설계와 영상 작화를 분리하여 일관성 있는 3D 모형을 유지하는 기술이 핵심이다. 이 기술은 로봇 학습용 가상 환경 생성 등에 활용되며 엔비디아의 GPU 수요를 크게 확대할 것이다.",
+  "key_points": [
+   "엔비디아와 펜실베이니아대 연구팀이 3D 메모리를 기억하는 AI 라이리스(Lyris)를 발표했다.",
+   "기존 영상 AI는 시점이 달라지면 공간 배치나 물체가 일관되지 않고 바뀌는 한계가 있었다.",
+   "라이리스는 클로드가 공간을 설계하고 영상 AI가 이를 그려내는 역할 분담 구조를 적용했다.",
+   "생성된 공간은 3차원 좌표와 색상 정보인 클라우드 포인트로 저장되어 재방문 시에도 일관된 구조를 유지한다.",
+   "3D 설계도 상에서 물체 위치를 바꾸면 가상 세계 속 배치도 그대로 수정할 수 있다.",
+   "로봇 학습에 필요한 수많은 가상 공간 데이터를 GPU로 자동 생성해 학습 데이터 병목을 해결한다.",
+   "AI가 학습할 세계 자체를 생성함에 따라 엔비디아 GPU의 새로운 수요가 창출될 것이다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "사진 한 장으로 3차원 가상 세계를 만드는 AI",
+    "points": [
+     "사진 한 장으로 가상 공간을 생성하고 기억하는 AI 기술을 소개한다.",
+     "기존 영상 AI의 한계를 넘어서는 3D 일관성 유지 기술을 강조한다."
+    ]
+   },
+   {
+    "seconds": 68,
+    "title": "엔비디아 라이리스(Lyris)의 등장",
+    "points": [
+     "기존 모델은 시점이 바뀔 때마다 공간과 물체 배치가 변하는 문제가 발생한다.",
+     "라이리스는 만들어진 3D 공간을 장기 기억해 일관성을 유지한다."
+    ]
+   },
+   {
+    "seconds": 184,
+    "title": "공간을 기억하는 기술적 원리",
+    "points": [
+     "공간 설계 AI(클로드)와 영상 생성 AI의 역할을 분리한다.",
+     "3차원 좌표 및 RGB 색상 값을 저장하는 클라우드 포인트를 활용한다.",
+     "기존 저장 데이터와 오차가 큰 경우 기억에서 제외하여 정확도를 유지한다.",
+     "3D 설계도를 수정해 가상 세계 내 물체 배치를 직접 조작할 수 있다."
+    ]
+   },
+   {
+    "seconds": 416,
+    "title": "가상 세계 생성 기술이 가져올 미래",
+    "points": [
+     "다양한 환경 학습이 필요한 로봇용 데이터 수집의 병목 현상을 해소한다.",
+     "사람의 직접 스캔 없이 GPU를 통해 학습용 가상 영상을 자동 생성한다.",
+     "월드 모델과 결합하여 엔비디아의 새로운 GPU 수요를 창출한다."
+    ]
+   },
+   {
+    "seconds": 602,
+    "title": "기술 전문 미디어 하이젠버그",
+    "points": [
+     "석박사 연구진이 분석한 기술 동향 및 리포트를 소개한다.",
+     "기술 변화 속에서 산업 영향과 수혜 기업 분석의 중요성을 강조한다."
+    ]
+   }
+  ],
+  "tags": [
+   "엔비디아",
+   "라이리스",
+   "월드모델",
+   "인공지능",
+   "로봇공학",
+   "GPU"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 60340,
+   "output_tokens": 974
+  }
+ },
+ "created_at": "2026-12-04T09:23:09+00:00"
+}
