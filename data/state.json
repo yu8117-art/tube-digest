@@ -2655,6 +2655,17 @@
    },
    "wait_checks": 0
   },
+  "3qgXCDyBT4M": {
+   "done_at": "2026-12-04T09:34:55+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-04T09:34:32+00:00",
+   "last_attempt": "2026-12-04T09:34:39+00:00",
+   "notified": "2026-12-04T09:34:56+00:00",
+   "published": "2026-12-04T09:30:12+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "3saDrEH21eU": {
    "errors": 0,
    "first_seen": "2026-10-28T08:35:15+00:00",
@@ -30437,6 +30448,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "tGh90mTseK0": {
+   "errors": 0,
+   "first_seen": "2026-12-04T09:34:38+00:00",
+   "published": "2026-12-04T08:11:17+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+    "channel_name": "언더스탠딩 : 세상의 모든 지식",
+    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
+    "published": "2026-12-04T08:11:17+00:00",
+    "title": "12/4(금) 반도체 빼면 더 폭락 한국 기업의 문제 (파인드어스 이재용 회계사)",
+    "video_id": "tGh90mTseK0"
+   },
+   "wait_checks": 0
+  },
   "tGiGTW5mvIE": {
    "done_at": "2026-10-11T07:33:45+00:00",
    "errors": 0,
@@ -31440,15 +31466,7 @@
    "errors": 0,
    "first_seen": "2026-12-04T07:34:40+00:00",
    "published": "2026-12-03T04:51:21+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
-    "channel_name": "스마트튜브(스튜TV)",
-    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n*롯데캐슬 문의 1668-3733*\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #부천 #원미구 #상동역 #롯데캐슬시그니처  \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
-    "published": "2026-12-03T04:51:21+00:00",
-    "title": "1군 브랜드가 있고 고소득 수요가 몰리고, 모든 인프라인 있는 ‘이 곳’",
-    "video_id": "v1O6f61gLwc"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "v2cv6IqvPBM": {
