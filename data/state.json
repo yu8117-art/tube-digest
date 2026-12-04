@@ -20325,6 +20325,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "aBhTKGHDtds": {
+   "errors": 0,
+   "first_seen": "2026-12-04T14:04:36+00:00",
+   "published": "2026-12-04T14:00:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCIk1-yPCTnFuzfgu4gyfWqw",
+    "channel_name": "과학드림 [Science Dream]",
+    "description": "보다 자세한 내용은 과학드림 채널의 \"왕달팽이 전쟁\" 영상에서 확인하실 수 있습니다.",
+    "published": "2026-12-04T14:00:01+00:00",
+    "title": "왕달팽이 잡으려고 식인달팽이를 풀었더니... #아프리카왕달팽이 #식인달팽이",
+    "video_id": "aBhTKGHDtds"
+   },
+   "wait_checks": 0
+  },
   "aBss_4y1hHo": {
    "errors": 0,
    "first_seen": "2026-12-02T23:19:42+00:00",
