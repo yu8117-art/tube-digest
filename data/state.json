@@ -5964,6 +5964,21 @@
    },
    "wait_checks": 0
   },
+  "9lndjY5lxHk": {
+   "errors": 0,
+   "first_seen": "2026-12-04T23:34:41+00:00",
+   "published": "2026-12-04T23:30:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "급매 추천드립니다",
+    "published": "2026-12-04T23:30:01+00:00",
+    "title": "신흥1구역도 급매 나옵니다",
+    "video_id": "9lndjY5lxHk"
+   },
+   "wait_checks": 0
+  },
   "9m86s-EoBzA": {
    "done_at": "2026-11-30T10:08:06+00:00",
    "errors": 0,
