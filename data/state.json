@@ -11705,6 +11705,21 @@
    "published": "2026-09-24T04:00:30+00:00",
    "status": "baseline"
   },
+  "L58Okh2vUPE": {
+   "errors": 0,
+   "first_seen": "2026-12-04T07:34:40+00:00",
+   "published": "2026-12-04T07:30:13+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-04T07:30:13+00:00",
+    "title": "서울 아파트 집값 떨어진 게 아니다?",
+    "video_id": "L58Okh2vUPE"
+   },
+   "wait_checks": 0
+  },
   "L5atx5d7CDE": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-10-05T04:18:28+00:00",
@@ -16088,6 +16103,17 @@
     "title": "삼성 TV에 숨겨진 비밀을 찾아낸 개발자??",
     "video_id": "TaGhrIuda8w"
    },
+   "wait_checks": 0
+  },
+  "TaWLAvP7XCo": {
+   "done_at": "2026-12-04T07:36:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-04T07:34:42+00:00",
+   "last_attempt": "2026-12-04T07:35:27+00:00",
+   "notified": "2026-12-04T07:36:08+00:00",
+   "published": "2026-12-04T07:22:51+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "Tbl4Mgjo2AA": {
@@ -27830,6 +27856,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "ohkAUNYVUXM": {
+   "done_at": "2026-12-04T07:35:27+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-04T07:34:33+00:00",
+   "last_attempt": "2026-12-04T07:34:43+00:00",
+   "notified": "2026-12-04T07:36:07+00:00",
+   "published": "2026-12-04T07:30:01+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "onOrYHHD19M": {
    "done_at": "2026-10-14T13:59:42+00:00",
    "errors": 0,
@@ -31226,6 +31263,21 @@
    "first_seen": "2026-11-25T19:49:36+00:00",
    "published": "2026-11-25T19:48:38+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "v1O6f61gLwc": {
+   "errors": 0,
+   "first_seen": "2026-12-04T07:34:40+00:00",
+   "published": "2026-12-03T04:51:21+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n*롯데캐슬 문의 1668-3733*\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #부천 #원미구 #상동역 #롯데캐슬시그니처  \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-03T04:51:21+00:00",
+    "title": "1군 브랜드가 있고 고소득 수요가 몰리고, 모든 인프라인 있는 ‘이 곳’",
+    "video_id": "v1O6f61gLwc"
+   },
    "wait_checks": 0
   },
   "v2cv6IqvPBM": {
