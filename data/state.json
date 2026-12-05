@@ -3520,6 +3520,21 @@
    "published": "2026-10-05T01:00:35+00:00",
    "status": "baseline"
   },
+  "5Jpsg45Yquw": {
+   "errors": 0,
+   "first_seen": "2026-12-05T12:19:34+00:00",
+   "published": "2026-12-05T12:18:04+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
+    "published": "2026-12-05T12:18:04+00:00",
+    "title": "워렌 버핏 최고의 딜",
+    "video_id": "5Jpsg45Yquw"
+   },
+   "wait_checks": 0
+  },
   "5LEMniVcweU": {
    "errors": 0,
    "first_seen": "2026-11-11T08:22:25+00:00",
@@ -18408,6 +18423,7 @@
    "errors": 0,
    "first_seen": "2026-12-05T12:04:39+00:00",
    "last_attempt": "2026-12-05T12:04:40+00:00",
+   "notified": "2026-12-05T12:20:21+00:00",
    "published": "2026-12-05T11:55:33+00:00",
    "source": "video_notes",
    "status": "done",
@@ -20015,6 +20031,17 @@
     "title": "오픈AI 전 CTO가 만든 레전드 로컬 AI 등장",
     "video_id": "_CGK_5e7BqE"
    },
+   "wait_checks": 0
+  },
+  "_CayIkABFxI": {
+   "done_at": "2026-12-05T12:20:20+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-05T12:19:40+00:00",
+   "last_attempt": "2026-12-05T12:19:47+00:00",
+   "notified": "2026-12-05T12:20:21+00:00",
+   "published": "2026-12-05T12:17:09+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "_CfIf9C90b8": {
@@ -34342,6 +34369,21 @@
    "first_seen": "2026-10-09T08:14:38+00:00",
    "published": "2026-10-01T08:00:27+00:00",
    "status": "baseline"
+  },
+  "zFt1RrtuShI": {
+   "errors": 0,
+   "first_seen": "2026-12-05T12:19:36+00:00",
+   "published": "2026-12-05T12:17:50+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
+    "published": "2026-12-05T12:17:50+00:00",
+    "title": "청약통장 해지 안하는 법",
+    "video_id": "zFt1RrtuShI"
+   },
+   "wait_checks": 0
   },
   "zHO42-Jo89I": {
    "first_seen": "2026-10-09T08:14:33+00:00",
