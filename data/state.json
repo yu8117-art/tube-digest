@@ -8321,6 +8321,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "EEenzqU9Z2o": {
+   "errors": 0,
+   "first_seen": "2026-12-05T07:49:36+00:00",
+   "published": "2026-12-05T07:44:15+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-05T07:44:15+00:00",
+    "title": "서울 이랜드 vs 대구!!!! 승격 단판, 누가 올라갈까?",
+    "video_id": "EEenzqU9Z2o"
+   },
+   "wait_checks": 0
+  },
   "EIq0OpXY6nA": {
    "done_at": "2026-11-29T12:10:53+00:00",
    "errors": 0,
