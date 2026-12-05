@@ -6537,6 +6537,17 @@
    },
    "wait_checks": 0
   },
+  "AfvQ5VqUO6U": {
+   "done_at": "2026-12-05T21:35:21+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-05T21:34:45+00:00",
+   "last_attempt": "2026-12-05T21:34:47+00:00",
+   "notified": "2026-12-05T21:35:21+00:00",
+   "published": "2026-12-05T21:23:45+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Ag0cREwVeFw": {
    "errors": 0,
    "first_seen": "2026-12-01T09:49:48+00:00",
