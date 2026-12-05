@@ -7120,6 +7120,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "BzqO9huVytY": {
+   "errors": 0,
+   "first_seen": "2026-12-05T11:04:40+00:00",
+   "published": "2026-12-05T11:00:19+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-05T11:00:19+00:00",
+    "title": "LH가 주택 사서 임대로 주면 안정화될까?",
+    "video_id": "BzqO9huVytY"
+   },
+   "wait_checks": 0
+  },
   "C-uYdQkcWho": {
    "errors": 0,
    "first_seen": "2026-11-23T09:58:15+00:00",
@@ -23744,6 +23759,17 @@
    },
    "wait_checks": 0
   },
+  "f_lz6hJffzw": {
+   "done_at": "2026-12-05T11:05:22+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-05T11:04:40+00:00",
+   "last_attempt": "2026-12-05T11:04:45+00:00",
+   "notified": "2026-12-05T11:06:14+00:00",
+   "published": "2026-12-05T11:00:21+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "fbzkTLuChj0": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-08-24T09:33:48+00:00",
@@ -23850,6 +23876,17 @@
    "first_seen": "2026-11-19T13:44:21+00:00",
    "published": "2026-11-19T09:09:32+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "fuVU8H27f28": {
+   "done_at": "2026-12-05T11:06:13+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-05T11:04:31+00:00",
+   "last_attempt": "2026-12-05T11:05:23+00:00",
+   "notified": "2026-12-05T11:06:13+00:00",
+   "published": "2026-12-05T11:00:00+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "fxlpfCEIGUc": {

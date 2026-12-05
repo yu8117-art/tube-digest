@@ -1,0 +1,100 @@
+{
+ "video": {
+  "video_id": "fuVU8H27f28",
+  "channel_id": "UCdUcjkyZtf-1WJyPPiETF1g",
+  "channel_name": "ITSub잇섭",
+  "title": "4만원에 이걸 살 수 있다고요?? 요즘 유행(?) 한다는 토스 단말기 마개조하기 ㅋㅋ",
+  "published": "2026-12-05T11:00:00+00:00",
+  "description": "4만원에 '이것'을 할 수 있다면 믿으시겠습니까? 요즘 스레드나 개발쪽을 좋아하시는분들 사이에서 난리난 아이템. 바로 토스 프론트라는 결제 단말기기인데요, 처음엔 이게 왜 유행하는거지? 싶었는데, 중고로 나온 물건으로 활용도가 엄청나다길래 바로 구입해서 써봤습니다 ㅋㅋ\n\n🔋 Specs.\n제품명 : 토스 프론트 1.5세대\n디스플레이 : 7인치 터치스크린 / 800 × 1280\n프로세서 : Rockchip RK3399\n메모리 : 2GB RAM\n저장공간 : 16GB\n중고 구매가 : 개당 42,500원\n\n\n🎵 BGM.\nEncontrei a Paz (Instrumental Version) - Clara Mendes\n\n\n⏲️ Timestamps.\n00:00 인트로\n00:11 오프닝\n00:50 갑자기 왜?\n01:39 디자인\n02:23 이걸 왜 개조할까?\n03:28 LineageOS\n06:26 구현한 기능\n11:03 오늘의 결론\n\n\n🔖Tags.\n#토스단말기\n#개조하기?\n#4만원\n\n\n💡 Merch.\n블랙카우랩스 굿즈를 사고 싶다면?\n-https://abit.ly/blackcowlabs\n\n\n📨 Business contacts.\n itsub@itud.io",
+  "url": "https://www.youtube.com/watch?v=fuVU8H27f28"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/fuVU8H27f28/maxresdefault.jpg",
+ "source": "video",
+ "duration": 748,
+ "summary": {
+  "headline": "4만 원대 구형 토스 단말기로 만든 갓성비 사무용 대시보드",
+  "thumbnail_text": "토스 단말기가 갓성비요? 미친ㅋㅋㅋㅋㅋ 이거 돌았네",
+  "thumbnail_answer": "1.5세대 구형 토스 단말기에 커스텀 안드로이드 OS를 올리면 4만 원대에 출퇴근·IoT·택배알림이 가능한 갓성비 미니 태블릿으로 활용할 수 있다.",
+  "conclusion": "1.5세대 지원 종료로 4만 원대에 중고로 풀린 토스 단말기에 LineageOS를 설치해 개조했다. GPT Codex의 도움을 받아 출퇴근 얼굴 인식, 슬랙 택배 알림, 조명 연동, 라벨 프린터 출력 등의 전용 대시보드 기능을 구축했다. 벽돌 위험이 있어 누구나 시도하긴 어렵지만 전자기기 마니아에게 무궁무진한 가성비 장난감이다.",
+  "key_points": [
+   "구형 1.5세대 토스 프론트 지원 종료로 당근마켓 등에 4만 원대 중고 매물이 대량 유출됐다.",
+   "7인치 터치 화면, 카메라, NFC, Rockchip RK3399 프로세서 등을 갖춰 미니 태블릿 개조에 적합하다.",
+   "순정 토스 OS 대신 커스텀 안드로이드 롬인 LineageOS를 올려 순정 태블릿처럼 개조했다.",
+   "GPT Codex AI 코딩으로 스튜디오 맞춤형 커스텀 런처와 전용 앱을 직접 제작했다.",
+   "전면 카메라를 활용한 얼굴 인식 출퇴근 기록 및 스튜디오 IoT 조명 자동 연동을 구현했다.",
+   "택배 사진 촬영 시 슬랙 자동 공유, 기기 대여 등록 시 라벨 프린터 연동 자동 출력 시스템을 완성했다.",
+   "롬 설치 중 벽돌 위험이 있어 초보자에게 강추하진 않지만 개조 마니아에게 유용한 기기다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인트로",
+    "points": [
+     "토스 단말기에서 고전 게임 DOOM이 작동하는 모습 시연."
+    ]
+   },
+   {
+    "seconds": 11,
+    "title": "오프닝",
+    "points": [
+     "전자기기 마니아층에서 주목받는 토스 단말기 개조 유행 소개."
+    ]
+   },
+   {
+    "seconds": 50,
+    "title": "갑자기 왜?",
+    "points": [
+     "1.5세대 단말기 서비스 종료로 구형 기기가 4만 원대에 중고로 풀린 배경 설명."
+    ]
+   },
+   {
+    "seconds": 99,
+    "title": "디자인",
+    "points": [
+     "7인치 터치 화면, 카메라, NFC, C타입 및 LAN 포트 등 단말기 하드웨어 구성 확인."
+    ]
+   },
+   {
+    "seconds": 143,
+    "title": "이걸 왜 개조할까?",
+    "points": [
+     "일체형 거치 디자인과 카메라·NFC 탑재로 사무용 미니 대시보드로 쓰기 좋은 폼팩터 강조."
+    ]
+   },
+   {
+    "seconds": 208,
+    "title": "LineageOS",
+    "points": [
+     "토스 순정 OS를 지우고 커스텀 안드로이드인 LineageOS 설치 과정 및 스펙 벤치마크 측정."
+    ]
+   },
+   {
+    "seconds": 386,
+    "title": "구현한 기능",
+    "points": [
+     "얼굴 인식 출퇴근, 첫/끝퇴근자 연동 조명 제어, 슬랙 택배 알림, 라벨 연동 대여 장부 시연."
+    ]
+   },
+   {
+    "seconds": 663,
+    "title": "오늘의 결론",
+    "points": [
+     "롬질 시 벽돌 위험은 있으나 AI 코딩과 결합해 높은 활용도와 감성을 챙긴 장난감으로 평가."
+    ]
+   }
+  ],
+  "tags": [
+   "토스단말기",
+   "토스프론트",
+   "마개조",
+   "LineageOS",
+   "ITsub잇섭"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 65545,
+   "output_tokens": 1055
+  }
+ },
+ "created_at": "2026-12-05T11:06:13+00:00"
+}
