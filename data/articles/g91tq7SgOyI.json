@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "g91tq7SgOyI",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"선거제도 합의하기로 했다\" FIFA 만난 유승민-박지성, 드디어 협회장 선거 할 수 있게 되나",
+  "published": "2026-12-05T05:45:22+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#국가대표 #축구협회",
+  "url": "https://www.youtube.com/watch?v=g91tq7SgOyI"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/g91tq7SgOyI/maxresdefault.jpg",
+ "source": "video",
+ "duration": 775,
+ "summary": {
+  "headline": "FIFA와 만난 유승민·박지성, 축구협회장 선거제도 합의 추진",
+  "thumbnail_text": "FIFA 만난 유승민, 박지성 \"협회장 선거 합의한다\"",
+  "thumbnail_answer": "FIFA와 AFC 대표단이 한국을 방문해 축구협회와 회동을 가졌으며, 선거제도 개편에 대해 공동 TF를 꾸려 합의점을 찾기로 했다.",
+  "conclusion": "FIFA와 AFC는 외부 개입과 온라인 투표 방식에 우려를 표했으나, 실무 회담을 통해 한국 축구의 특수성을 이해하고 양측의 입장을 조율하기로 했다. 협회장 선거는 규정 정비 기간을 거쳐 내년 3월에는 정상적으로 치러질 전망이다. 축구협회는 이번 합의를 계기로 리더십 공백을 해소하고 새로운 출발을 준비해야 한다.",
+  "key_points": [
+   "FIFA와 AFC가 한국을 방문해 대한체육회 및 축구협회와 회동을 가졌다.",
+   "선거인단 확대와 온라인 투표를 골자로 한 K축구혁신위의 권고에 FIFA가 우려를 표했다.",
+   "양측은 규정과 선거제도 개선을 논의할 공동 TF를 구성하기로 합의했다.",
+   "유승민 회장과 박지성 위원장은 FIFA의 독립성 보장 기조를 존중하며 징계를 피하겠다고 밝혔다.",
+   "당초 12월 예정이던 협회장 선거는 연기되었으나 내년 3월까지는 선거가 치러질 예정이다.",
+   "축구협회는 정치적 영향력에서 벗어나 독립성을 유지하는 방향으로 제도를 정비해야 한다."
+  ],
+  "timeline": [],
+  "tags": [
+   "축구협회",
+   "유승민",
+   "박지성",
+   "FIFA",
+   "선거제도"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 72287,
+   "output_tokens": 469
+  }
+ },
+ "created_at": "2026-12-05T05:50:09+00:00"
+}
