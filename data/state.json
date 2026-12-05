@@ -27998,6 +27998,21 @@
    "published": "2026-07-21T07:31:58+00:00",
    "status": "baseline"
   },
+  "ndmaSk2xCTY": {
+   "errors": 0,
+   "first_seen": "2026-12-05T14:34:39+00:00",
+   "published": "2026-12-05T14:33:26+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-05T14:33:26+00:00",
+    "title": "맨유 팬들, 경기장 가는 선수단 버스 막는 중!! 맨유, 몰수패 가능성은?",
+    "video_id": "ndmaSk2xCTY"
+   },
+   "wait_checks": 0
+  },
   "neT_Qd8LlxE": {
    "errors": 0,
    "first_seen": "2026-11-03T09:29:13+00:00",
