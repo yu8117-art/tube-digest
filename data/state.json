@@ -31702,6 +31702,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "uITRchZHDp4": {
+   "errors": 0,
+   "first_seen": "2026-12-05T23:34:45+00:00",
+   "published": "2026-12-05T23:30:07+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "어디가 빠질까",
+    "published": "2026-12-05T23:30:07+00:00",
+    "title": "분당도 빠지네요",
+    "video_id": "uITRchZHDp4"
+   },
+   "wait_checks": 0
+  },
   "uIeJNtDnZUM": {
    "done_at": "2026-10-19T23:53:20+00:00",
    "errors": 0,
