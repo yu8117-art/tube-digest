@@ -6862,6 +6862,21 @@
    },
    "wait_checks": 0
   },
+  "BM9wPdCRKWk": {
+   "errors": 0,
+   "first_seen": "2026-12-05T06:04:45+00:00",
+   "published": "2026-12-05T06:00:10+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCAVdqlngIAxHtwlCA2hjv3A",
+    "channel_name": "집코노미",
+    "description": "KB시세가 만들어진 이유🤓\n\n#국민은행 #KB시세 #아파트 #집값 #연수원\n\n한국경제신문 구독하기\n📰https://members.hankyung.com/#rep-products\n\n한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기\n✅http://www.hankyung.com/premium9\n✅'한국경제' 앱에서도 이용할 수 있습니다\n✅한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정)\n프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다\n\n❤비즈니스 문의 jipconomytv@gmail.com\n\nⓒ영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다\n영상 내 일부 이미지는 게티이미지뱅크의 정식 라이선스를 받아 사용했습니다\n\n영상의 맥락과 상관없는 비방이나 악의적인 댓글은 예고 없이 삭제됩니다",
+    "published": "2026-12-05T06:00:10+00:00",
+    "title": "아파트 시세 왜 국민은행이 정할까",
+    "video_id": "BM9wPdCRKWk"
+   },
+   "wait_checks": 0
+  },
   "BN5BTbHxI5U": {
    "first_seen": "2026-10-09T08:14:40+00:00",
    "published": "2026-10-06T07:12:06+00:00",
@@ -13758,6 +13773,17 @@
    "first_seen": "2026-10-09T08:14:40+00:00",
    "published": "2026-10-02T07:11:35+00:00",
    "status": "baseline"
+  },
+  "OloFyGHylHg": {
+   "done_at": "2026-12-05T06:06:05+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-05T06:04:50+00:00",
+   "last_attempt": "2026-12-05T06:05:21+00:00",
+   "notified": "2026-12-05T06:06:06+00:00",
+   "published": "2026-12-05T05:55:14+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "OpUhMk__nAk": {
    "errors": 0,
@@ -32850,6 +32876,17 @@
    "last_attempt": "2026-10-18T16:34:57+00:00",
    "notified": "2026-10-18T16:36:25+00:00",
    "published": "2026-10-18T16:30:07+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "wouHo74eNes": {
+   "done_at": "2026-12-05T06:05:21+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-05T06:04:39+00:00",
+   "last_attempt": "2026-12-05T06:04:50+00:00",
+   "notified": "2026-12-05T06:06:05+00:00",
+   "published": "2026-12-05T06:00:37+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
