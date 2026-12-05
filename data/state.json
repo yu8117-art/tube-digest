@@ -7452,6 +7452,17 @@
    },
    "wait_checks": 0
   },
+  "CU86cvNtBnY": {
+   "done_at": "2026-12-05T23:05:56+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-05T23:04:34+00:00",
+   "last_attempt": "2026-12-05T23:04:42+00:00",
+   "notified": "2026-12-05T23:05:56+00:00",
+   "published": "2026-12-05T23:00:27+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "CUv2apnDM5U": {
    "errors": 0,
    "first_seen": "2026-11-15T17:03:33+00:00",
