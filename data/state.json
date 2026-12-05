@@ -5317,6 +5317,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "8TdGf-M_5YU": {
+   "done_at": "2026-12-05T10:50:08+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-05T10:49:37+00:00",
+   "last_attempt": "2026-12-05T10:49:45+00:00",
+   "notified": "2026-12-05T10:52:03+00:00",
+   "published": "2026-12-05T10:45:08+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "8UC2O_BoeSM": {
    "errors": 0,
    "first_seen": "2026-10-12T06:37:00+00:00",
@@ -7416,20 +7427,15 @@
    "wait_checks": 0
   },
   "CVTaooXMMjo": {
+   "done_at": "2026-12-05T10:52:01+00:00",
    "errors": 0,
    "first_seen": "2026-12-05T10:34:30+00:00",
-   "last_attempt": "2026-12-05T10:34:41+00:00",
+   "last_attempt": "2026-12-05T10:50:08+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~34:31)",
+   "notified": "2026-12-05T10:52:02+00:00",
    "published": "2026-12-05T10:33:10+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-    "channel_name": "슈카월드",
-    "description": "0:00 신임 007 배우 공개\n9:44 화보 공개 이후 비상 걸린 시계 업체\n19:58 롤렉스는 가격 올려도 되는데, 오메가는 못올리는 이유\n24:23 가격을 내릴 수도 없고, 최대 고객은 떠났고",
-    "published": "2026-12-05T10:33:10+00:00",
-    "title": "모히또 한잔, 젓지 말고 흔들어서.",
-    "video_id": "CVTaooXMMjo"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 1
   },
   "CVtjfFuH9p0": {
