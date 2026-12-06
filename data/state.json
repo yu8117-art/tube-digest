@@ -18051,15 +18051,7 @@
    "errors": 0,
    "first_seen": "2026-12-06T11:34:30+00:00",
    "published": "2026-12-06T11:22:41+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-    "channel_name": "슈카월드",
-    "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
-    "published": "2026-12-06T11:22:41+00:00",
-    "title": "[슈카월드] 급락하는 비트코인, 코인에 무슨 일이?/ 65세 정년 연장안 발의, 청년 고용은? / 나스닥 23시간 거래 시작/ 위대한 투자자 워런 버핏 별세 / 12월인데 반팔?",
-    "video_id": "VgDxNqSF9do"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "VhYV6fa2PP8": {
