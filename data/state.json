@@ -34129,15 +34129,7 @@
    "errors": 0,
    "first_seen": "2026-12-06T11:34:40+00:00",
    "published": "2026-12-06T11:28:31+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
-    "channel_name": "채널 제네시스박",
-    "description": "12/6(일) 라이브 입니다.\n\n📌 2027 연회원 모집 안내! (현재 얼리버드 할인 중!)\nhttps://www.genesispark.co.kr/classes/324608",
-    "published": "2026-12-06T11:28:31+00:00",
-    "title": "임대사업자 세제혜택 축소 논란 / '세금 공포'에 고가 급매 쏟아져...편안한 일밤 라이브 입니다.",
-    "video_id": "xoZpqA18sdM"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "xpmERd8pUcw": {
