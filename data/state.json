@@ -3706,6 +3706,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "5gE8XsTSj8o": {
+   "done_at": "2026-12-06T09:06:05+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-06T09:04:38+00:00",
+   "last_attempt": "2026-12-06T09:05:09+00:00",
+   "notified": "2026-12-06T09:07:07+00:00",
+   "published": "2026-12-06T09:00:15+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "5h4JGTfdaLM": {
    "done_at": "2026-12-02T22:05:13+00:00",
    "errors": 0,
@@ -6370,6 +6381,17 @@
     "title": "이제 월세 300만 원이 기본!",
     "video_id": "ADQswJEnlDw"
    },
+   "wait_checks": 0
+  },
+  "AE2nE5lKf2E": {
+   "done_at": "2026-12-06T09:07:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-06T09:04:37+00:00",
+   "last_attempt": "2026-12-06T09:06:05+00:00",
+   "notified": "2026-12-06T09:07:07+00:00",
+   "published": "2026-12-06T08:56:43+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "AE8yYZGflqw": {
@@ -30060,6 +30082,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "quVcVuLR42I": {
+   "errors": 0,
+   "first_seen": "2026-12-06T09:04:45+00:00",
+   "published": "2026-12-06T09:02:08+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
+    "published": "2026-12-06T09:02:08+00:00",
+    "title": "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
+    "video_id": "quVcVuLR42I"
+   },
+   "wait_checks": 0
+  },
   "qxgEFk7zimo": {
    "done_at": "2026-10-19T08:46:06+00:00",
    "errors": 0,
@@ -31673,6 +31710,17 @@
    "first_seen": "2026-10-09T08:14:30+00:00",
    "published": "2026-09-27T02:01:14+00:00",
    "status": "baseline"
+  },
+  "tlbC362-hu0": {
+   "done_at": "2026-12-06T09:05:09+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-06T09:04:42+00:00",
+   "last_attempt": "2026-12-06T09:04:45+00:00",
+   "notified": "2026-12-06T09:07:08+00:00",
+   "published": "2026-12-06T09:00:17+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "to0eXMSWmpc": {
    "first_seen": "2026-10-09T08:14:34+00:00",
