@@ -5653,6 +5653,21 @@
    "published": "2026-11-16T06:00:31+00:00",
    "status": "baseline"
   },
+  "8yUdZS4H0gw": {
+   "errors": 0,
+   "first_seen": "2026-12-06T03:04:39+00:00",
+   "published": "2026-12-06T03:00:09+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n(12.12 오프라인 세미나)2027년, 무조건 매수해야 할 부동산\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=662\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #정비사업 #앨리스허 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-06T03:00:09+00:00",
+    "title": "주식 등락에 달린 아파트 거래?",
+    "video_id": "8yUdZS4H0gw"
+   },
+   "wait_checks": 0
+  },
   "8yqKovekUog": {
    "errors": 0,
    "first_seen": "2026-11-24T16:23:35+00:00",
@@ -7871,6 +7886,17 @@
    "notified": "2026-12-03T11:07:05+00:00",
    "published": "2026-12-03T11:00:02+00:00",
    "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "D5yMT4sAqU0": {
+   "done_at": "2026-12-06T03:09:31+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-06T03:04:40+00:00",
+   "last_attempt": "2026-12-06T03:04:45+00:00",
+   "notified": "2026-12-06T03:09:32+00:00",
+   "published": "2026-12-06T03:00:06+00:00",
+   "source": "video_notes",
    "status": "done",
    "wait_checks": 0
   },
@@ -30914,6 +30940,21 @@
    "first_seen": "2026-10-09T08:14:39+00:00",
    "published": "2026-10-08T17:42:11+00:00",
    "status": "baseline"
+  },
+  "sox8YqqrAgc": {
+   "errors": 0,
+   "first_seen": "2026-12-06T03:04:36+00:00",
+   "published": "2026-12-06T03:00:27+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCFhF5oooL5ugxHKvTxBD75Q",
+    "channel_name": "땅집고",
+    "description": "🏠8주 먼저 계약하면 8.8% 할인!\n\n이사 공백, 인테리어 공사, 발령·파견까지\n잠시 머물 집이 필요하다면 단단홈즈에서 찾아보세요.\n\n✔ 이벤트 기간 : 2026.11.25 ~ 2027.1.31\n\n👉 방 둘러보러 가기\nhttps://ader.dandanhomes.com/tvt76qo\n\n👉 프로모션 자세히 보기\nhttps://ader.dandanhomes.com/d1aan4l\n\n📌 땅집고TV 구독하고 남들보다 빠른 부동산 안목을 키우세요\n​👉 지금 바로 구독·좋아요·알림설정까지! http://bit.ly/3RmNLky\n오늘 영상에 대한 여러분의 의견도 댓글로 자유롭게 남겨주세요💬",
+    "published": "2026-12-06T03:00:27+00:00",
+    "title": "'수도권 0% vs 지방 45%' 5차 철도망 심사표 뜯어보니... #shorts",
+    "video_id": "sox8YqqrAgc"
+   },
+   "wait_checks": 0
   },
   "srk0vrusXrw": {
    "errors": 0,
