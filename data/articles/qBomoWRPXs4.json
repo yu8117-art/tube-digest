@@ -1,0 +1,41 @@
+{
+ "video": {
+  "video_id": "qBomoWRPXs4",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "”몰수패 당할 뻔” 맨유, 충격적인 경기 전 버막 사태.. 버스에 갇혔던 선수들, 맨유 팬들은 “경기 보면 눈물난다”",
+  "published": "2026-12-06T07:30:01+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#맨유 #프리미어리그 #축구 #포체티노",
+  "url": "https://www.youtube.com/watch?v=qBomoWRPXs4"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/qBomoWRPXs4/maxresdefault.jpg",
+ "source": "video",
+ "duration": 895,
+ "summary": {
+  "headline": "맨유 팬들의 캐링턴 훈련장 버스 저지 및 시위 사태",
+  "thumbnail_text": "사상 초유의 버막 사태 맨유 몰수패 당할 뻔",
+  "thumbnail_answer": "규정상 구단에 귀책 사유가 있다면 몰수패나 재경기 처리될 수 있으며, 맨유는 실제로 경기 시작이 지연되었다.",
+  "conclusion": "맨유 팬들은 구단의 성적 부진과 보드진에 대한 불만으로 선수단 버스를 저지하고 경기를 취소시키기 위한 시위를 벌였다. 이로 인해 경기 시작이 2시간 40분이나 지연되는 사상 초유의 일이 발생했다. 선수단은 훈련장을 제때 떠나지 못하고 큰 어려움을 겪었다.",
+  "key_points": [
+   "맨유 팬들은 코벤티리전 취소를 요구하며 캐링턴 훈련장 버스를 가로막았다.",
+   "팬들의 시위로 인해 선수단 버스는 제시간에 출발하지 못하고 큰 지연을 겪었다.",
+   "팬들은 시즌권 자리 변경, 글레이저 가문과 렉클리프 경영에 대한 불만을 표출했다.",
+   "프리미어리그 규정에 따르면 경기 지연 시 구단이 책임을 져야 한다.",
+   "선수단은 경찰의 도움과 양동작전을 통해 간신히 올드 트래퍼드에 도착했다."
+  ],
+  "timeline": [],
+  "tags": [
+   "맨유",
+   "프리미어리그",
+   "축구",
+   "포체티노",
+   "시위"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 83147,
+   "output_tokens": 391
+  }
+ },
+ "created_at": "2026-12-06T07:35:13+00:00"
+}
