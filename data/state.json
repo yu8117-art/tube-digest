@@ -14730,6 +14730,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "PegIIIZ2UYc": {
+   "errors": 0,
+   "first_seen": "2026-12-06T14:04:40+00:00",
+   "published": "2026-12-06T14:00:33+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCIk1-yPCTnFuzfgu4gyfWqw",
+    "channel_name": "과학드림 [Science Dream]",
+    "description": "",
+    "published": "2026-12-06T14:00:33+00:00",
+    "title": "장수거북은 왜 등딱지가 없을까? #장수거북 #바다거북 #등딱지",
+    "video_id": "PegIIIZ2UYc"
+   },
+   "wait_checks": 0
+  },
   "Ph9F391fJrU": {
    "errors": 0,
    "first_seen": "2026-10-31T06:19:52+00:00",
