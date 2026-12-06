@@ -25404,6 +25404,21 @@
    },
    "wait_checks": 0
   },
+  "i4aplo4NKTE": {
+   "errors": 0,
+   "first_seen": "2026-12-06T20:04:39+00:00",
+   "published": "2026-12-06T19:55:56+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-06T19:55:56+00:00",
+    "title": "이강인 선발!! 조너선 데이비드와 투톱, 어떤 모습 나올까?",
+    "video_id": "i4aplo4NKTE"
+   },
+   "wait_checks": 0
+  },
   "i4mb5xpNJjg": {
    "errors": 0,
    "first_seen": "2026-10-28T02:54:41+00:00",
