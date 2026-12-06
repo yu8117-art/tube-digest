@@ -17637,15 +17637,7 @@
    "errors": 0,
    "first_seen": "2026-12-06T16:34:39+00:00",
    "published": "2026-12-06T16:32:53+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-06T16:32:53+00:00",
-    "title": "맨유 vs 코번트리!! / 맨유 팬들, 경기장 못가게 선수단 버스 막는 중!! 맨유, 몰수패 가능성은?",
-    "video_id": "Uxqf-3Orw50"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "UyxokpLbnNA": {
