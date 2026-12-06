@@ -22219,15 +22219,7 @@
    "errors": 0,
    "first_seen": "2026-12-06T22:19:44+00:00",
    "published": "2026-12-06T22:04:46+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
-    "channel_name": "위폴 WePoll",
-    "description": "▶︎ 촬영일 : 2026. 12.04\n     출연자 : 박종훈, 함정남 차장(IBK 투자증권)\n\n🔱🔱바이킹스: 투자의 항로 2027 구매 링크🔱🔱\n1. 교보문고 https://product.kyobobook.co.kr/detail/S000222120645\n2. 알라딘 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408500575\n3. 예스24 https://www.yes24.com/product/goods/203066292\n4. 북콘 응모 https://docs.google.com/forms/d/e/1FAIpQLScHHzpElrom1L6mqmXuuz_U244jpgQUMZ5IoufLPYNiwtPagA/viewform\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n \n#바이킹스 #박종훈 #주식 #미장 #S&P #나스닥 #다우존스 #트럼프 #박상준 #CMS증권",
-    "published": "2026-12-06T22:04:46+00:00",
-    "title": "[바이킹스] 우리가 공포를 느끼는 이유 | [버디버디] 갓정남이 가져온 주요 증시 인사이트 (IBK 투자증권 함정남 차장)",
-    "video_id": "c58rJq4Ucwk"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "c5J-YaFH8PE": {
