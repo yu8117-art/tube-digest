@@ -1295,6 +1295,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "17RzQbJxpY0": {
+   "done_at": "2026-12-06T12:07:53+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-06T12:04:37+00:00",
+   "last_attempt": "2026-12-06T12:04:38+00:00",
+   "notified": "2026-12-06T12:07:55+00:00",
+   "published": "2026-12-06T11:55:18+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "18LShLGKVc0": {
    "done_at": "2026-11-19T22:04:14+00:00",
    "errors": 0,
