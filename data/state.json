@@ -18006,6 +18006,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "VgDxNqSF9do": {
+   "errors": 0,
+   "first_seen": "2026-12-06T11:34:30+00:00",
+   "published": "2026-12-06T11:22:41+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
+    "published": "2026-12-06T11:22:41+00:00",
+    "title": "[슈카월드] 급락하는 비트코인, 코인에 무슨 일이?/ 65세 정년 연장안 발의, 청년 고용은? / 나스닥 23시간 거래 시작/ 위대한 투자자 워런 버핏 별세 / 12월인데 반팔?",
+    "video_id": "VgDxNqSF9do"
+   },
+   "wait_checks": 0
+  },
   "VhYV6fa2PP8": {
    "errors": 0,
    "first_seen": "2026-10-19T04:44:51+00:00",
@@ -30157,15 +30172,7 @@
    "errors": 0,
    "first_seen": "2026-12-06T09:04:45+00:00",
    "published": "2026-12-06T09:02:08+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
-    "channel_name": "조코딩 JoCoding",
-    "description": "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
-    "published": "2026-12-06T09:02:08+00:00",
-    "title": "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
-    "video_id": "quVcVuLR42I"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "qxgEFk7zimo": {
@@ -34112,6 +34119,21 @@
     "published": "2026-11-27T09:00:31+00:00",
     "title": "윈도우 잠금을 우회하는 미친 취약점 발견;;;",
     "video_id": "xnZKUsY_fC0"
+   },
+   "wait_checks": 0
+  },
+  "xoZpqA18sdM": {
+   "errors": 0,
+   "first_seen": "2026-12-06T11:34:40+00:00",
+   "published": "2026-12-06T11:28:31+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "12/6(일) 라이브 입니다.\n\n📌 2027 연회원 모집 안내! (현재 얼리버드 할인 중!)\nhttps://www.genesispark.co.kr/classes/324608",
+    "published": "2026-12-06T11:28:31+00:00",
+    "title": "임대사업자 세제혜택 축소 논란 / '세금 공포'에 고가 급매 쏟아져...편안한 일밤 라이브 입니다.",
+    "video_id": "xoZpqA18sdM"
    },
    "wait_checks": 0
   },
