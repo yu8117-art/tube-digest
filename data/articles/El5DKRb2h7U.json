@@ -1,0 +1,87 @@
+{
+ "video": {
+  "video_id": "El5DKRb2h7U",
+  "channel_id": "UCZ3dxObRPEJzoryEyQqmhWg",
+  "channel_name": "판교 뚜벅쵸",
+  "title": "“진짜 IDE 안 써요?” 댓글 보고 판뚜네 개발팀 스크린타임 까봤습니다",
+  "published": "2026-11-15T13:00:01+00:00",
+  "description": "00:00 하이라이트\n00:33 회사 생활 / 뚜기 근황\n01:38 이슈데이 야간 모니터링\n03:13 판뚜의 스크린타임\n05:46 팀원들의 스크린타임\n07:36 영상 급 마무리\n\n#개발자vlog #개발자부부 #판교뚜벅쵸\n#판뚜 #개발자커플 #날것vlog #개발자브이로그 #판교vlog #판교브이로그 #korea #korean #korean_couple #korean_developer #korean_developer_couple \n#뚜기 #초보엄빠 #육아현실 \n\n---\n\n\"Jingle Bells\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n\"Music: Funny Quirky Comedy\" by Redafs.com,\nLicensed under Creative Commons: By Attribution 3.0 License\nhttps://youtu.be/8MgA3SUwFHc\n\n\"Investigations\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\nMusic(음악) : \"Old 8 Bit Game\" composed and recorded by Sole Lozik\n\n\"Sneaky Snitch\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/\n\n\"Merry Go Slower - Distressed\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License\nhttp://creativecommons.org/licenses/by/4.0/",
+  "url": "https://www.youtube.com/watch?v=El5DKRb2h7U"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/El5DKRb2h7U/maxresdefault.jpg",
+ "source": "video",
+ "duration": 482,
+ "summary": {
+  "headline": "AI 시대 백엔드 개발팀 스크린타임 결산과 IDE 사용 실태",
+  "thumbnail_text": "(IDE 쓰는 사람 0명)",
+  "thumbnail_answer": "실제 스크린타임 조사 결과 개발팀원 모두 traditional IDE를 거의 켜지 않고 터미널과 AI 관리 도구를 주로 사용한다.",
+  "conclusion": "백엔드 개발팀의 스크린타임을 분석한 결과 실제로 traditional IDE 사용 비중은 극히 낮다. 대부분의 코딩 및 데이터 작업은 Claude Code 기반 CLI와 herdr, cmux 같은 세션 관리 도구로 처리한다. 기존 IDE는 코드 모니터링이나 유틸리티 스크립트 실행 용도로만 최소한으로 활용된다.",
+  "key_points": [
+   "휴직 후 재취업을 희망하는 개발자의 IDE 사용 여부 질문에서 시작된 스크린타임 분석이다.",
+   "대규모 트래픽이 몰리는 11월 11일 이슈데이에 시스템 모니터링과 성능 개선을 진행한다.",
+   "화자의 맥북 스크린타임 1위 앱은 AI 오케스트레이션 도구인 herdr이다.",
+   "팀원들의 스크린타임에서도 cmux 등 터미널 세션 관리 앱이 최상위권을 차지한다.",
+   "VS Code나 IntelliJ 등의 IDE는 코드를 직접 작성하기보다는 조회용 터미널로 쓰인다.",
+   "유지보수 업무는 계속 존재하지만 백엔드 개발 도구의 중심이 터미널과 AI CLI로 전환되었다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "영상 하이라이트",
+    "points": [
+     "IDE 사용 및 유지보수 여부에 대한 댓글 질문 소개한다."
+    ]
+   },
+   {
+    "seconds": 33,
+    "title": "회사 생활 및 육아 일상",
+    "points": [
+     "크리스마스 트리 설치와 붕어빵 맛집 및 아이 하원 일상을 담는다."
+    ]
+   },
+   {
+    "seconds": 98,
+    "title": "이슈데이 야간 모니터링",
+    "points": [
+     "11월 11일 대규모 트래픽 대비 모니터링 및 성능 개선 포인트를 점검한다."
+    ]
+   },
+   {
+    "seconds": 193,
+    "title": "판뚜의 스크린타임 데이터 분석",
+    "points": [
+     "맥북 스크린타임 DB를 분석하여 herdr 중심의 개발 환경을 확인한다."
+    ]
+   },
+   {
+    "seconds": 346,
+    "title": "개발팀 동료들의 스크린타임 점검",
+    "points": [
+     "팀원들의 노트북 사용 기록을 확인하여 터미널 중심의 작업 방식을 검증한다."
+    ]
+   },
+   {
+    "seconds": 456,
+    "title": "영상 마무리 및 Q&A 답변",
+    "points": [
+     "실제로 IDE를 거의 사용하지 않는 백엔드 개발 현주소를 결론짓는다."
+    ]
+   }
+  ],
+  "tags": [
+   "개발자",
+   "스크린타임",
+   "IDE",
+   "백엔드",
+   "AI개발도구",
+   "판교뚜벅쵸"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 45905,
+   "output_tokens": 804
+  }
+ },
+ "created_at": "2026-12-07T03:30:45+00:00",
+ "requested": "2026-12-07T03:30:45+00:00"
+}
