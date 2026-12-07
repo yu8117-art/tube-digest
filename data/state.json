@@ -1659,6 +1659,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "1mjuhwJuatk": {
+   "errors": 0,
+   "first_seen": "2026-12-07T22:34:44+00:00",
+   "published": "2026-12-07T22:30:35+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n압구정 집 가진 은퇴자들이 결국 집 파는 진짜 이유\n\n☞촬영일: 26년 12월 2일",
+    "published": "2026-12-07T22:30:35+00:00",
+    "title": "압구정 집 가진 은퇴자들이 결국 집 파는 진짜 이유 [아임해피]",
+    "video_id": "1mjuhwJuatk"
+   },
+   "wait_checks": 0
+  },
   "1otSqdH8F8U": {
    "errors": 0,
    "first_seen": "2026-10-13T00:40:21+00:00",
@@ -15580,6 +15595,21 @@
    "published": "2026-11-03T13:07:16+00:00",
    "source": "metadata",
    "status": "done",
+   "wait_checks": 0
+  },
+  "Qbthjq27AIo": {
+   "errors": 0,
+   "first_seen": "2026-12-07T22:34:40+00:00",
+   "published": "2026-12-07T22:30:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "대출 상담 받아보세요",
+    "published": "2026-12-07T22:30:01+00:00",
+    "title": "내년에 재개발 주담대 다시 풀릴 수도 있다?",
+    "video_id": "Qbthjq27AIo"
+   },
    "wait_checks": 0
   },
   "QcUN7K1qCE4": {
