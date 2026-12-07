@@ -27729,19 +27729,14 @@
    "status": "baseline"
   },
   "lqOunOUJwyQ": {
+   "done_at": "2026-12-07T09:23:26+00:00",
    "errors": 0,
    "first_seen": "2026-12-07T09:04:38+00:00",
-   "last_attempt": "2026-12-07T09:07:45+00:00",
+   "last_attempt": "2026-12-07T09:19:49+00:00",
+   "notified": "2026-12-07T09:23:27+00:00",
    "published": "2026-12-07T09:00:18+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
-    "channel_name": "스마트튜브(스튜TV)",
-    "description": "12월 12일! 스마트튜브 2026년 마지막 오프라인 세미나 \n청약/분양권, 정비사업, 그리고 10대 트렌드 발표까지!\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=662\n\n* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #청약\n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
-    "published": "2026-12-07T09:00:18+00:00",
-    "title": "이게 서울 청약입니다! 로또 아파트 당첨되면 큰일납니다!(열정로즈)",
-    "video_id": "lqOunOUJwyQ"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "lq_y_kX4Ck4": {
