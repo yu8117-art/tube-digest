@@ -15387,6 +15387,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "QbEvsKrrE_Y": {
+   "done_at": "2026-12-07T06:51:13+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-07T06:49:31+00:00",
+   "last_attempt": "2026-12-07T06:50:02+00:00",
+   "notified": "2026-12-07T06:51:14+00:00",
+   "published": "2026-12-07T06:39:16+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Qbh9NZNWtMg": {
    "done_at": "2026-11-03T14:19:24+00:00",
    "errors": 0,
@@ -15558,6 +15569,17 @@
     "title": "수능 주식 문제 1타 강사",
     "video_id": "QvMjNxpMmPo"
    },
+   "wait_checks": 0
+  },
+  "QxA9aSMko7Q": {
+   "done_at": "2026-12-07T06:50:02+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-07T06:49:37+00:00",
+   "last_attempt": "2026-12-07T06:49:40+00:00",
+   "notified": "2026-12-07T06:51:14+00:00",
+   "published": "2026-12-07T06:45:16+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "R-Hvbz09_2c": {
