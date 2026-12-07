@@ -744,6 +744,17 @@
    },
    "wait_checks": 0
   },
+  "06Q4nOtKOUU": {
+   "done_at": "2026-12-07T10:06:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-07T10:04:42+00:00",
+   "last_attempt": "2026-12-07T10:04:45+00:00",
+   "notified": "2026-12-07T10:06:21+00:00",
+   "published": "2026-12-07T10:00:18+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "09Jv8j3Qyj4": {
    "errors": 0,
    "first_seen": "2026-11-20T18:49:00+00:00",
@@ -9758,6 +9769,17 @@
    },
    "wait_checks": 0
   },
+  "GDWkhpchHP4": {
+   "done_at": "2026-12-07T10:06:20+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-07T10:04:37+00:00",
+   "last_attempt": "2026-12-07T10:06:06+00:00",
+   "notified": "2026-12-07T10:06:20+00:00",
+   "published": "2026-12-07T09:55:27+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "GEAzHjVblww": {
    "done_at": "2026-11-11T08:25:13+00:00",
    "errors": 0,
@@ -18495,6 +18517,21 @@
    "published": "2026-11-11T09:00:32+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "WEv3VhbvKvg": {
+   "errors": 0,
+   "first_seen": "2026-12-07T10:04:35+00:00",
+   "published": "2026-12-07T09:58:39+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "◆ 모어사이언스 신상 굿즈 구경하러 가기!\nhttps://smartstore.naver.com/morescience\n\n◆신상 누리호 항공점퍼, 누리호 뱃지, 포스터, 누리호 텀블러\nhttps://smartstore.naver.com/morescience/search?q=누리호\n\n◆『우리는 어쩌다 과학을 믿게 되었을까?』\n예스24 https://t.ly/E0es4\n알라딘 https://t.ly/WpoQt\n교보문고 https://t.ly/0g_Yd",
+    "published": "2026-12-07T09:58:39+00:00",
+    "title": "낸시 그레이스 로먼 우주망원경 첫 이미지 공개 생중계  [항성의 우주속으로]",
+    "video_id": "WEv3VhbvKvg"
+   },
    "wait_checks": 0
   },
   "WF7-RIrhOjE": {
