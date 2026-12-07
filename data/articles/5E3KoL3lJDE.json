@@ -1,0 +1,82 @@
+{
+ "video": {
+  "video_id": "5E3KoL3lJDE",
+  "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+  "channel_name": "에스오디 SOD",
+  "title": "\"핵폭탄급 제재\" 삼성·TSMC도 손 뗐다... 붕괴 위기의 중국 반도체 ㄷㄷ",
+  "published": "2026-12-07T09:00:32+00:00",
+  "description": "젠슨 황 스캔들 이후 미국이 중국에 대한 규제를 강화했습니다.\n그럼에도 중국은 수단을 가리지 않을테죠.\n우리나라는 엔진이 HBM 뿐인 이 상황에서 어떻게 나아가야 할까요?\n\n- 하이젠버그에서 더 자세한 정보를 얻어가세요: https://heisenberg.kr\n\n- 인스타그램: https://www.instagram.com/softdragon__/\n\n- Chapter\n0:00 인트로\n1:07 미국의 규제\n2:33 중국 반도체의 선택\n5:10 치명적인 약점\n8:40 넥스트 HBM\n\n- 내용 출처\n1. 붉은실, \"중국 반도체가 TSMC를 이길 수 없는 이유\", 하이젠버그, 2026\n2. Bureau of Industry and Security, \"Addressing Remote Access to Advanced Semiconductors\", Federal Register, 2026\n3. Che Pan·Wen-Yee Lee(Reuters), \"TSMC tightens China AI chip curbs as new US rules close manufacturing loophole, sources say\", Taipei Times, 2026\n4. Tingbo He, \"Huawei's τ Chip Was Supposed to Melt?\", arXiv, 2026\n5. U.S. Department of Commerce·NIST, \"Trump Administration Secures an Additional $100 Billion U.S. Semiconductor Manufacturing Investment for a Total of $265 Billion from TSMC\", NIST, 2026\n6. Venkat Somala·Lynette Bye, \"How far behind Nvidia is Huawei?\", Epoch AI, 2026\n7. Vincenzo, \"삼성·SK하이닉스, 사람없는 반도체 공장 만든다\", 하이젠버그, 2026\n8. NVIDIA Corporation, \"NVIDIA Announces CEO Transition (Form 8-K)\", U.S. Securities and Exchange Commission, 2026\n9. 조용석, \"D램·낸드도 수성 비상…\"K반도체 골든타임 2~3년뿐\"\", 이데일리, 2026\n10. 정상원, \"\"엔진 하나뿐인 배, 먼바다 못가…제2의 HBM 찾아야\"\", 한국경제, 2026\n\n- BGM\n1.Prove It by Just for Kicks\n2. liminal by kevin graham\n3. Iceberg by Romeo\n4. Fortitude by Lance Conrad\n5. The Explorer by Stephen Keech",
+  "url": "https://www.youtube.com/watch?v=5E3KoL3lJDE"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/5E3KoL3lJDE/maxresdefault.jpg",
+ "source": "video",
+ "duration": 727,
+ "summary": {
+  "headline": "미국의 고강도 반도체 규제와 흔들리는 중국의 딜레마",
+  "thumbnail_text": "미국 핵폭탄급 제재 중국 반도체 끝낸다",
+  "thumbnail_answer": "미국의 규제와 기술적 한계로 중국 반도체는 붕괴 위기에 처해 있다.",
+  "conclusion": "미국의 초강력 반도체 규제로 인해 중국은 최신 칩 제조에 심각한 타격을 입었다. 화웨이 등이 로직 폴딩 같은 우회 기술을 개발했지만 발열과 면적 증가 등 치명적인 약계를 극복하지 못하고 있다. 한국 반도체 역시 HBM 외의 새로운 성장 동력과 무인 공장 같은 혁신이 시급한 시점이다.",
+  "key_points": [
+   "미국은 TSMC와 삼성 등 파운드리에 대중국 최신 반도체 제조 허가제를 도입했다.",
+   "중국은 EUV 장비 없이 7나노 공장을 가동하는 등 우회로를 찾고 있다.",
+   "화웨이가 발표한 로직 폴딩 기술은 전력을 줄이지만 실리콘 면적이 2.5배 커지는 약점이 있다.",
+   "데이터센터용 AI 반도체는 발열 관리가 핵심이며 적층 구조는 이를 더 어렵게 만든다.",
+   "한국 반도체는 메모리 의존도가 높으며 중국과의 기술 격차가 빠르게 좁혀지고 있다.",
+   "삼성과 SK하이닉스는 공정 효율화를 위해 무인 스마트 팩토리 도입을 서두르고 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인트로",
+    "points": [
+     "미국의 대중국 반도체 규제 강화 배경을 설명한다."
+    ]
+   },
+   {
+    "seconds": 67,
+    "title": "미국의 규제",
+    "points": [
+     "TSMC와 삼성 파운드리를 통한 중국의 최신 칩 생산을 차단한다.",
+     "미국 기술이 포함된 반도체에 대한 강력한 통제력을 행사한다."
+    ]
+   },
+   {
+    "seconds": 153,
+    "title": "중국 반도체의 선택",
+    "points": [
+     "중국은 우회 경로를 통해 최신 칩을 확보하려 시도한다.",
+     "화웨이는 독자적인 설계 및 적층 기술 연구 결과를 발표한다."
+    ]
+   },
+   {
+    "seconds": 310,
+    "title": "치명적인 약점",
+    "points": [
+     "EUV 장비 부재로 인한 미세 공정의 한계를 지적한다.",
+     "로직 폴딩 기술의 발열 및 면적 효율성 문제를 분석한다."
+    ]
+   },
+   {
+    "seconds": 520,
+    "title": "넥스트 HBM",
+    "points": [
+     "한국 반도체의 골든타임이 2~3년에 불과하다는 전문가 경고를 전한다.",
+     "무인 공장 도입 등 한국 반도체 산업의 생존 전략을 다룬다."
+    ]
+   }
+  ],
+  "tags": [
+   "반도체",
+   "미중갈등",
+   "화웨이",
+   "TSMC",
+   "HBM"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 68337,
+   "output_tokens": 798
+  }
+ },
+ "created_at": "2026-12-07T09:07:28+00:00"
+}

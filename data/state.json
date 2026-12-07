@@ -3558,6 +3558,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "5E3KoL3lJDE": {
+   "done_at": "2026-12-07T09:07:28+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-07T09:04:34+00:00",
+   "last_attempt": "2026-12-07T09:04:41+00:00",
+   "notified": "2026-12-07T09:08:45+00:00",
+   "published": "2026-12-07T09:00:32+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "5F7HnUbVh6Q": {
    "errors": 0,
    "first_seen": "2026-11-03T11:17:58+00:00",
@@ -18386,6 +18397,17 @@
    },
    "wait_checks": 0
   },
+  "W9gTkjMWG90": {
+   "done_at": "2026-12-07T09:07:44+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-07T09:04:38+00:00",
+   "last_attempt": "2026-12-07T09:07:29+00:00",
+   "notified": "2026-12-07T09:08:46+00:00",
+   "published": "2026-12-07T09:00:20+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "WB4DwAU6BIw": {
    "errors": 0,
    "first_seen": "2026-11-04T23:09:05+00:00",
@@ -27705,6 +27727,22 @@
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-08-23T11:01:06+00:00",
    "status": "baseline"
+  },
+  "lqOunOUJwyQ": {
+   "errors": 0,
+   "first_seen": "2026-12-07T09:04:38+00:00",
+   "last_attempt": "2026-12-07T09:07:45+00:00",
+   "published": "2026-12-07T09:00:18+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "12월 12일! 스마트튜브 2026년 마지막 오프라인 세미나 \n청약/분양권, 정비사업, 그리고 10대 트렌드 발표까지!\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=662\n\n* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #청약\n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-07T09:00:18+00:00",
+    "title": "이게 서울 청약입니다! 로또 아파트 당첨되면 큰일납니다!(열정로즈)",
+    "video_id": "lqOunOUJwyQ"
+   },
+   "wait_checks": 0
   },
   "lq_y_kX4Ck4": {
    "done_at": "2026-11-25T11:50:54+00:00",
