@@ -2621,6 +2621,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "3_qmjrx-CbA": {
+   "done_at": "2026-12-07T07:21:14+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-07T07:19:45+00:00",
+   "last_attempt": "2026-12-07T07:20:14+00:00",
+   "notified": "2026-12-07T07:21:16+00:00",
+   "published": "2026-12-07T07:08:43+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "3abDadfUXL0": {
    "errors": 0,
    "first_seen": "2026-11-25T00:56:21+00:00",
@@ -32048,6 +32059,17 @@
     "title": "지금 강남이 문제가 아닙니다! #제네시스박",
     "video_id": "tpLvVaamplo"
    },
+   "wait_checks": 0
+  },
+  "trd76aqk13E": {
+   "done_at": "2026-12-07T07:20:14+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-07T07:19:42+00:00",
+   "last_attempt": "2026-12-07T07:19:45+00:00",
+   "notified": "2026-12-07T07:21:15+00:00",
+   "published": "2026-12-07T07:16:38+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "tujx2vSi8WI": {
