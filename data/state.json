@@ -34723,19 +34723,14 @@
    "wait_checks": 0
   },
   "xwLdWewSymg": {
+   "done_at": "2026-12-07T13:22:00+00:00",
    "errors": 0,
    "first_seen": "2026-12-07T13:04:45+00:00",
-   "last_attempt": "2026-12-07T13:04:45+00:00",
+   "last_attempt": "2026-12-07T13:20:12+00:00",
+   "notified": "2026-12-07T13:22:01+00:00",
    "published": "2026-12-07T13:00:07+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
-    "channel_name": "조코딩 JoCoding",
-    "description": "조코딩의 바이브 코딩 1인 창업: https://youtu.be/P3jFI-VpyLg\n조코헌트: https://jocohunt.jocoding.io/\n\n🕖목차\n00:00 Juice-1 — 최초의 디자인 취향 모델\n00:48 Gestalt\n01:39 Extract Taste\n02:19 ERNIE Unlimited SVG\n02:59 HyperFrames\n03:33 암호학 위기와 코인 급락 — 앤트로픽·오픈AI 공동 성명\n08:14 Got PQC?\n08:35 다리오 아모데이 속도 조절론\n09:43 클로드에 \"본사 폭파\" 메시지, 경찰 출동\n10:19 애플워치용 Claude\n10:34 앤트로픽 Knowledge Wiki\n11:30 오픈AI 매출 목표 미달 우려\n12:02 200달러 AI 구독 중 최고는?\n12:32 오픈라우터 지출, 구글이 앤트로픽 추월\n13:07 Gemini 4 크립톤·코발트·울트라 예고\n13:26 폴리마켓 코딩 모델 예측\n14:04 일론 머스크의 Gemini 4 Neon 캐시 개선 요청\n14:35 구글 딥마인드, AI로 수학 논문 검증\n15:40 Gemini 4 Live · Live Translate\n17:23 Pillowfort\n17:48 MedGemma 2\n18:16 CellGemma\n18:46 AI가 신장암 전부 발견\n19:22 Make Me a Million-Bench\n21:15 Qwen4-35B-A3B\n22:10 Amazon Ergo\n22:32 MiniMax M4\n23:23 Seedance Space\n24:51 Seed TTS 3.0\n25:23 Seed Audio 1.5\n26:09 Fish Audio S3 Pro · Transcribe Stream 2\n26:59 Haru-122B\n27:40 FLUX 3.1 Image\n28:16 가짜 개인정보 6억 건을 일부러 유출\n28:51 Meta Muse Charm\n29:21 테슬라 옵티머스 새 손\n29:36 Groktimus\n30:27 AI 노래가 인기가요 1위\n31:03 조코딩의 바이브 코딩 1인 창업\n31:29 조코헌트 이번 주 1등\n32:10 VVIP 감사 인사\n\n📌 출처 및 참고자료\nhttps://x.com/skirano/status/2128907172826288167\nhttps://x.com/bnj/status/2128237377483350340\nhttps://x.com/k_grajeda/status/2128964582290903113\nhttps://x.com/Ibelick/status/2128766346716500384\nhttps://x.com/Baidu_Inc/status/2127594465800204412\nhttps://unlimited-svg.github.io\nhttps://x.com/HyperFrames_/status/2128183062358028359\nhttps://x.com/AnthropicAI/status/2129264898932899987\nhttps://news.hada.io/topic?id=38430\nhttps://news.hada.io/topic?id=38297\nhttps://news.hada.io/topic?id=38259\nhttps://news.hada.io/topic?id=38311\nhttps://news.hada.io/topic?id=38381\nhttps://news.hada.io/topic?id=38146\nhttps://x.com/Yoda4ever/status/2127427700306620475\nhttps://www.yna.co.kr/view/AKR20261202125700060\nhttps://x.com/claudeai/status/2128507514912407674\nhttps://x.com/aibuilderclub_/status/2126891549716090955\nhttps://github.com/anthropics/claude-quickstarts/tree/main/managed-agents/knowledge-wiki\nhttps://news.hada.io/topic?id=38384\nhttps://x.com/arena/status/2128882879937835156\nhttps://x.com/OpenRouter/status/2127441848339988867\nhttps://x.com/kimmonismus/status/2129230312878326197\nhttps://x.com/_simonsmith/status/2129253593974763864\nhttps://x.com/imjustnewatai/status/2129097870091366879\nhttps://x.com/LuminaBench/status/2129244341763785093\nhttps://x.com/IntuitMachine/status/2129261015594397948\nhttps://x.com/Google/status/2128176089730257358\nhttps://x.com/GoogleLabs/status/2128554301614420249\nhttps://x.com/GoogleLabs/status/2128600927053758801\nhttps://x.com/sundarpichai/status/2128536733155479702\nhttps://news.hada.io/topic?id=38233\nhttps://x.com/kimmonismus/status/2129476639499182108\nhttps://x.com/andonlabs/status/2129017340528660765\nhttps://news.hada.io/topic?id=38350\nhttps://x.com/atomic_chat_hq/status/2128838254036402264\nhttps://x.com/jpschroeder/status/2128949505080832257\nhttps://news.hada.io/topic?id=38205\nhttps://news.hada.io/topic?id=38318\nhttps://x.com/xiaohu/status/2128033764140044586\nhttps://x.com/BytePlusGlobal/status/2127736393896227082\nhttps://x.com/ArtificialAnlys/status/2127986314566115655\nhttps://x.com/BytePlusGlobal/status/2127297773590712359\nhttps://x.com/FishAudio/status/2128174502060409062\nhttps://x.com/HigurashiAI/status/2128648132951208382\nhttps://news.hada.io/topic?id=38391\nhttps://x.com/sogen_handa/status/2126672209993408689\nhttps://x.com/Muse/status/2128550256795340807\nhttps://x.com/franperez_fp/status/2128948384023396410\nhttps://x.com/TeslaSI/status/2127839462671720813\nhttps://x.com/chickensaelo/status/2127738129386017279\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#AI뉴스 #AI #인공지능",
-    "published": "2026-12-07T13:00:07+00:00",
-    "title": "AI뉴스 - 디자이너 뛰어넘은 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
-    "video_id": "xwLdWewSymg"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "xwoqgBb8NZY": {
@@ -35377,6 +35372,17 @@
     "title": "AI가 내 보험료와 통신비까지 깎아준다?!",
     "video_id": "z6hQU1Q_4sc"
    },
+   "wait_checks": 0
+  },
+  "z73UraxLUM0": {
+   "done_at": "2026-12-07T13:20:12+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-07T13:19:35+00:00",
+   "last_attempt": "2026-12-07T13:19:43+00:00",
+   "notified": "2026-12-07T13:22:01+00:00",
+   "published": "2026-12-07T13:15:26+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "z9iGYtlSyeE": {
