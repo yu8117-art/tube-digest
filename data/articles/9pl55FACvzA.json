@@ -1,0 +1,73 @@
+{
+ "video": {
+  "video_id": "9pl55FACvzA",
+  "channel_id": "UCJo6G1u0e_-wS-JQn3T-zEw",
+  "channel_name": "머니코믹스 Money Comics",
+  "title": "코스피로 돌아와줘",
+  "published": "2026-12-02T09:00:35+00:00",
+  "description": "▶︎ 출연자 : 조커PD, 지현PD, NH투자증권 백찬규 위원\n\n[BUSXBUS]\n매일 함께하기 좋은 ‘맨투맨‘과 ‘후드티’를 준비했습니다.\n맨투맨 | 화이트 그레이 · 네이비 | 58,000원\n후드티 | 그레이 · 블랙 | 63,000원\n⭐️ https://syukafriends.kr/\n\n📸 instagram :   / moneycomics4848  \n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 주식은지금 라이브는 매주 월 저녁 7시에 진행됩니다.",
+  "url": "https://www.youtube.com/watch?v=9pl55FACvzA"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/9pl55FACvzA/maxresdefault.jpg",
+ "source": "video",
+ "duration": 875,
+ "summary": {
+  "headline": "외국인이 한국 주식을 팔고 이동한 진짜 종착지",
+  "thumbnail_text": "외국인은 코스피 팔고 어디로 갔을까",
+  "thumbnail_answer": "대만과 인도로 이동했다.",
+  "conclusion": "외국인 자금은 금리와 환율, 그리고 신흥국 내 리밸런싱에 따라 이동한다. 최근 한국 증시에서 빠져나간 돈은 대만과 인도로 향했다. 하지만 내년 봄부터는 금리와 물가 압력이 완화되면서 증시 반등의 기회가 올 것이다.",
+  "key_points": [
+   "글로벌 주식시장의 벤치마크는 MSCI ACWI 지수를 따른다.",
+   "세계 GDP 비중과 글로벌 증시 시총 비중은 차이가 있다.",
+   "신흥국(EM) 내에서 대만과 인도의 비중이 급증했다.",
+   "금리 인하 시기에는 유동성이 신흥국으로 유입된다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "오프닝",
+    "points": [
+     "외국인이 한국 주식을 팔고 어디로 갔는지 알아본다."
+    ]
+   },
+   {
+    "seconds": 100,
+    "title": "GDP와 주식시장 비중",
+    "points": [
+     "국가별 GDP 비중과 글로벌 주식시장 시총 비중을 비교한다.",
+     "미국은 GDP 26%에 증시 비중은 65%에 달한다."
+    ]
+   },
+   {
+    "seconds": 210,
+    "title": "MSCI ACWI 지수",
+    "points": [
+     "전 세계 주식시장의 기준이 되는 MSCI ACWI 지수를 설명한다.",
+     "선진국과 신흥국의 비중은 과거 8대 2에서 최근 9대 1 수준이다."
+    ]
+   },
+   {
+    "seconds": 610,
+    "title": "신흥국 자금의 이동",
+    "points": [
+     "신흥국(EM) 내에서 한국, 대만, 인도, 브라질의 비중 변화를 살펴본다.",
+     "대만이 중국을 제치고 신흥국 내 1위 비중을 차지했다."
+    ]
+   }
+  ],
+  "tags": [
+   "외국인순매도",
+   "코스피",
+   "MSCI",
+   "신흥국투자",
+   "금리"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 81387,
+   "output_tokens": 769
+  }
+ },
+ "created_at": "2026-12-07T03:32:06+00:00",
+ "requested": "2026-12-07T03:32:06+00:00"
+}
