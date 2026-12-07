@@ -9352,15 +9352,7 @@
    "errors": 0,
    "first_seen": "2026-12-07T09:34:41+00:00",
    "published": "2026-12-07T08:15:34+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-    "channel_name": "언더스탠딩 : 세상의 모든 지식",
-    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
-    "published": "2026-12-07T08:15:34+00:00",
-    "title": "12/7(월) 고금리보다 무서운 게 왔다 투자해도, 안 해도 위험하다 (손진석 기자 / '부의 대격변' 저자)",
-    "video_id": "FTZwAHBNxM0"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "F_7b76pWscw": {
@@ -18228,19 +18220,14 @@
    "wait_checks": 0
   },
   "V_3_qDgGt8Q": {
+   "done_at": "2026-12-07T11:50:13+00:00",
    "errors": 0,
    "first_seen": "2026-12-07T11:34:35+00:00",
-   "last_attempt": "2026-12-07T11:34:44+00:00",
+   "last_attempt": "2026-12-07T11:49:43+00:00",
+   "notified": "2026-12-07T11:50:13+00:00",
    "published": "2026-12-07T11:29:57+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
-    "channel_name": "안될과학 Unrealscience",
-    "description": "12월에 낮 최고기온 25.2도를 기록한 제주.\n그런데 불과 하루 만에 자동차 유리창을 깨뜨릴 정도의 커다란 우박이 쏟아졌습니다.\n\n이렇게 따뜻한 날씨에 어떻게 우박이 만들어질 수 있었을까요?\n높은 하늘에서 떨어지는 얼음은 왜 땅에 닿을 때까지 녹지 않았을까요?\n오히려 지구가 따뜻해질수록 더 큰 우박이 만들어질 수도 있을까요?\n\n영하에서도 얼지 않는 과냉각 물방울부터 우박을 성장시키는 상승기류, 엘니뇨와 지구온난화가 우박 발생 환경에 미치는 영향까지!\n\n오늘은 항성과 함께 제주의 이례적인 기상 현상에 숨겨진 과학적 원리를 살펴봅니다.\n\n이번 우박으로 피해를 입은 제주 농가와 주민들의 일상이 하루빨리 회복되기를 바랍니다.\n\n#우박 #제주우박 #이상기후 #엘니뇨 #지구온난화 #기후변화 #과냉각 #기상과학 #제주도 #안될과학 #항성의우주속으로 \n\n◆ Thanks to \nEditor : 이재현\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
-    "published": "2026-12-07T11:29:57+00:00",
-    "title": "12월 25°C가 넘는 이상 고온에서 갑자기 제주에 우박이 떨어진 이유",
-    "video_id": "V_3_qDgGt8Q"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "V_UPzeG15ns": {
@@ -25222,6 +25209,21 @@
    "first_seen": "2026-10-09T08:14:31+00:00",
    "published": "2026-05-15T09:00:57+00:00",
    "status": "baseline"
+  },
+  "h6oZCFyKO7s": {
+   "errors": 0,
+   "first_seen": "2026-12-07T11:49:38+00:00",
+   "published": "2026-12-07T11:35:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC1Do3xw9OuUk7FQuPTmSVOw",
+    "channel_name": "지식보관소",
+    "description": "Instagram ID @archiveyoutube\n#Shorts #시공간 #양자정보 #양자얽힘 #물리학\n\n게임 속 행성 두 개가 수십억 킬로미터 떨어져 있어도 컴퓨터 안에 그만한 빈 공간이 필요한 건 아닙니다. 두 행성의 좌표와 그 사이를 이동할 때 화면이 어떻게 바뀌는지를 계산하면 되죠. 그렇다면 우리가 사는 우주에서 ‘거리’는 어떻게 생겨날까요?\n\n연구 원문\nhttps://doi.org/10.3389/fspas.2026.1839487\n\n원본영상\nhttps://youtu.be/krmeuR6b2sg?si=gQVeq7ySo0n0J35m\n\n------- 본계정(지식보관소) -------\nhttps://www.youtube.com/@지식보관소\n-----------게임 개발 관련-----------\nhttps://asdfg3663-alt.github.io/\n------- 비지니스 문의 -------\nE-Mail : asdfg3663@gmail.com",
+    "published": "2026-12-07T11:35:32+00:00",
+    "title": "공간 자체가 우주의 데이터 연산과정에서 만들어진다는 연구",
+    "video_id": "h6oZCFyKO7s"
+   },
+   "wait_checks": 0
   },
   "h9lFhRCt72Y": {
    "done_at": "2026-10-31T09:26:52+00:00",
