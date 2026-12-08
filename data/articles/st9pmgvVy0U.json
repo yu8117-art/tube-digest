@@ -1,0 +1,67 @@
+{
+ "video": {
+  "video_id": "st9pmgvVy0U",
+  "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+  "channel_name": "스마트튜브(스튜TV)",
+  "title": "청약 미리 준비하세요! 다 필요 없고 ‘이 단지’만 보세요!(열정로즈)",
+  "published": "2026-12-08T07:00:06+00:00",
+  "description": "12월 12일! 스마트튜브 2026년 마지막 오프라인 세미나 \n청약/분양권, 정비사업, 그리고 10대 트렌드 발표까지!\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=662\n\n* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #청약\n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+  "url": "https://www.youtube.com/watch?v=st9pmgvVy0U"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/st9pmgvVy0U/maxresdefault.jpg",
+ "source": "video",
+ "duration": 947,
+ "summary": {
+  "headline": "청약 전략과 디에이치 반포124 분석",
+  "thumbnail_text": "청약 미리 준비하세요 다 필요 없고 이 단지만 보세요",
+  "thumbnail_answer": "디에이치 반포124가 역대급 로또 단지다.",
+  "conclusion": "서울 주요 정비사업 대어들의 분양 일정과 가점 전략을 파악해야 한다. 자신의 조건에 맞는 분양 방식을 선택하고 자금 계획을 철저히 세워야 한다. 디에이치 반포124는 2026년 마지막 로또 분양으로 꼼꼼한 준비가 필요하다.",
+  "key_points": [
+   "정비사업 대어들의 분양 일정을 미리 확인해야 한다.",
+   "디에이치 반포124는 일반분양이 1,801세대로 역대급 규모다.",
+   "음마, 자모 등 주요 정비사업 단지들의 일정도 체크한다.",
+   "가점 84점 만점 구조에서 무주택 기간과 청약통장 가입 기간이 중요하다.",
+   "자신의 상황에 맞는 고가점, 추첨, 특별공급 전략을 세워야 한다.",
+   "청약 당첨 후 자금 조달과 대출 규제를 미리 확인해야 한다."
+  ],
+  "timeline": [
+   {
+    "seconds": 12,
+    "title": "정비사업 대어의 시간표",
+    "points": [
+     "디에이치 반포124, 한남3구역, 음마, 잠실5단지 등 주요 단지의 일정을 소개한다.",
+     "2027년 이후 분양 예정 단지들의 계획을 짚어본다."
+    ]
+   },
+   {
+    "seconds": 431,
+    "title": "2026년 마지막 로또 디에이치 반포124",
+    "points": [
+     "총 5,007세대 중 일반분양 1,801세대로 역대급 물량이다.",
+     "분양가 심의와 기관추천 일정을 안내한다."
+    ]
+   },
+   {
+    "seconds": 822,
+    "title": "내 무기부터 진단하라 가점 84점 구조",
+    "points": [
+     "무주택 기간, 부양가족수, 청약통장 가입 기간으로 가점을 계산한다.",
+     "가점 계산기를 활용해 자신의 정확한 점수를 확인한다."
+    ]
+   }
+  ],
+  "tags": [
+   "청약",
+   "아파트",
+   "분양",
+   "부동산",
+   "디에이치반포"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 88100,
+   "output_tokens": 748
+  }
+ },
+ "created_at": "2026-12-08T07:05:11+00:00"
+}
