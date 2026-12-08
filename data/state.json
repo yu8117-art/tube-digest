@@ -722,6 +722,21 @@
    },
    "wait_checks": 0
   },
+  "06FIUeNz9e4": {
+   "errors": 0,
+   "first_seen": "2026-12-08T09:34:46+00:00",
+   "published": "2026-12-08T07:57:08+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+    "channel_name": "언더스탠딩 : 세상의 모든 지식",
+    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
+    "published": "2026-12-08T07:57:08+00:00",
+    "title": "12/8(화) 그림 한 점에 100억, 대체 뭘 그렸길래? (이세라 대표 / 아츠인유)",
+    "video_id": "06FIUeNz9e4"
+   },
+   "wait_checks": 0
+  },
   "06KFaWcUdfg": {
    "errors": 0,
    "first_seen": "2026-11-23T09:58:18+00:00",
@@ -27669,6 +27684,17 @@
    "published": "2026-11-18T03:19:13+00:00",
    "status": "baseline"
   },
+  "l1Lc9jpnYo0": {
+   "done_at": "2026-12-08T09:35:17+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-08T09:34:39+00:00",
+   "last_attempt": "2026-12-08T09:34:47+00:00",
+   "notified": "2026-12-08T09:36:58+00:00",
+   "published": "2026-12-08T09:30:39+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "l1TAcXu3kAw": {
    "errors": 0,
    "first_seen": "2026-11-09T01:03:19+00:00",
@@ -32426,6 +32452,17 @@
    "first_seen": "2026-10-09T08:14:34+00:00",
    "published": "2026-09-18T00:02:55+00:00",
    "status": "baseline"
+  },
+  "taMENjX1HlY": {
+   "done_at": "2026-12-08T09:36:57+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-08T09:34:41+00:00",
+   "last_attempt": "2026-12-08T09:35:17+00:00",
+   "notified": "2026-12-08T09:36:59+00:00",
+   "published": "2026-12-08T09:30:20+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "tb61jHQ_qZ8": {
    "first_seen": "2026-10-09T08:14:38+00:00",

@@ -1,0 +1,64 @@
+{
+ "video": {
+  "video_id": "l1Lc9jpnYo0",
+  "channel_id": "UC7F6UDq3gykPZHWRhrj_BDw",
+  "channel_name": "사물궁이 잡학지식",
+  "title": "5만 년 후의 지구는 어떤 모습일까?",
+  "published": "2026-12-08T09:30:39+00:00",
+  "description": "5만 년 후의 지구에서도 지금 쓰는 세계 지도로 원하는 곳을 찾아갈 수 있을까요? 매머드가 살던 5만 년 전에도 대륙은 지금과 비슷한 자리에 있었습니다. 그렇다면 앞으로 5만 년 동안 지구에 다시 빙하기가 찾아올 가능성은 얼마나 될까요? 5만 년 후 해안선과 동식물의 서식지는 어떻게 달라질 수 있는지 알아봤습니다.\n\n- 사물궁이 유튜브 채널 구독 : https://youtube.com/@사물궁이\n- 사물궁이 시리즈 정주행 : https://youtube.com/playlist?list=PLs8vi5Jd35y55jcjDHMWIXfWjl206sSSF\n- 궁금증 제보 : https://youtube.com/@사물궁이/community\n- E-Mail : facebookspeedwg@gmail.com\n\n※ 참고자료·논문자료·자문 등 도움\n- Ganopolski, Andrey, et al. “Critical Insolation–CO₂ Relation for Diagnosing Past and Future Glacial Inception.” Nature, vol. 529, no. 7585, 2016, pp. 200–203.\n- NASA. “Milankovitch (Orbital) Cycles and Their Role in Earth’s Climate.”\n- NASA. “Sea Level – Earth Indicator.”\n\n▪ 배경음악\n: After the Soft Rains - South London HiFi\n: Cartoon Bank Heist (Sting) - Doug Maxwell/Media Right Productions\n: Gunpowder Tea - Mini Vandals\n▪ 애니메이션 감독 : Studio S\n▪ 음향효과 : 상업적 목적으로 이용할 수 있는 공정자료 이용 및 자체제작\n▪ 기타 사진·영상 : 상업적 목적으로 이용할 수 있는 사진과 영상 이용\n\n#사물궁이 #궁금증 #호기심 #과학 #지구 #지구과학 #미래 \n\nCopyright. 사물궁이 잡학지식. All rights reserved",
+  "url": "https://www.youtube.com/watch?v=l1Lc9jpnYo0"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/l1Lc9jpnYo0/maxresdefault.jpg",
+ "source": "video",
+ "duration": 97,
+ "summary": {
+  "headline": "5만 년 뒤 지구는 대륙 틀을 유지한 채 기후와 생태계만 크게 달라진다.",
+  "thumbnail_text": "지구는 5만 년 후 어떻게 변했을까?",
+  "thumbnail_answer": "대륙 배치는 현재와 거의 같지만 인류의 온실가스 배출 등으로 간빙기가 연장되어 기후와 해안선, 생태계가 크게 달라진다.",
+  "conclusion": "5만 년 뒤 지구 대륙의 형태는 현재와 비슷하게 유지된다. 지구 궤도 및 자전축 변화로 따뜻한 간빙기가 지속되는 가운데, 누적된 이산화탄소 배출로 다음 빙하기 시작은 수만 년 이상 늦어진다. 기후 및 해수면 변화에 따라 동식물의 서식지 분포가 크게 바뀌며 일부 종은 멸종하거나 이동한다.",
+  "key_points": [
+   "5만 년 동안 지각판 이동은 수 km에 불과해 대륙 배치는 현재와 유사하다.",
+   "지구 궤도 및 자전축 변화를 뜻하는 밀란코비치 주기에 따라 기후가 변한다.",
+   "네이처 연구에 따르면 현재의 따뜻한 간빙기는 최소 5만 년 더 지속된다.",
+   "인간이 배출한 이산화탄소 영향으로 다음 빙하기 진입이 수만~수십만 년 늦춰질 수 있다.",
+   "빙하 녹음과 해수 열팽창으로 해수면이 바뀌지만 변수가 많아 정확한 해안선 예측은 어렵다.",
+   "서식지와 기후 변화로 동식물 분포가 달라지며 일부 종은 이동하거나 멸종한다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "5만 년 후 대륙 배치 예측",
+    "points": [
+     "지각판 이동량이 수 km 수준이라 대륙의 큰 틀은 현재와 크게 다르지 않음"
+    ]
+   },
+   {
+    "seconds": 24,
+    "title": "밀란코비치 주기와 지구 기후",
+    "points": [
+     "지구 궤도와 자전축 변화가 태양 에너지 분포를 바꿔 빙하기와 간빙기가 주기적으로 반복됨"
+    ]
+   },
+   {
+    "seconds": 49,
+    "title": "빙하기 진입 지연 가능성",
+    "points": [
+     "현재 간빙기는 앞으로 약 5만 년 더 이어지며 이산화탄소 누적 배출 시 다음 빙하기가 수만~수십만 년 지연될 수 있음"
+    ]
+   }
+  ],
+  "tags": [
+   "지구미래",
+   "밀란코비치주기",
+   "빙하기",
+   "기후변화",
+   "해수면상승"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 10969,
+   "output_tokens": 820
+  }
+ },
+ "created_at": "2026-12-08T09:35:17+00:00"
+}
