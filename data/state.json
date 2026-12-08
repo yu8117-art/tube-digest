@@ -1247,6 +1247,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "0vdUMi3DN6E": {
+   "done_at": "2026-12-08T07:19:57+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-08T07:19:41+00:00",
+   "last_attempt": "2026-12-08T07:19:42+00:00",
+   "notified": "2026-12-08T07:19:58+00:00",
+   "published": "2026-12-08T07:16:56+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "0xfOZ6_Vqr8": {
    "article_url": "https://yu8117-art.github.io/tube-digest/a/0xfOZ6_Vqr8.html",
    "done_at": "2026-10-10T07:43:05+00:00",
