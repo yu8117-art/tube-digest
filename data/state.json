@@ -13706,6 +13706,21 @@
    },
    "wait_checks": 0
   },
+  "Mt9v12yZDJI": {
+   "errors": 0,
+   "first_seen": "2026-12-08T23:04:43+00:00",
+   "published": "2026-12-08T23:03:26+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCPHt56f4p6wVsPIDttxXZ2g",
+    "channel_name": "소유보다 경험 - 아이언 / 공모주",
+    "description": "인터엑스, 다비오의 실시간 공모주 경쟁의을 라이브로 제공합니다.\n자세한 정보는 유튜브 영상과 블로그를 참고해주세요.\nhttps://blog.naver.com/msql/\n-\n실시간으로 경쟁률을 보고 싶어하시는 분들을 위해,\n2020년 빅히트엔터테인먼트 청약부터 블로그 게시물과 댓글로 제공되던 정보를 유튜브라이브로 공개합니다. \n\n청약에 도움이 되었으면 좋겠습니다.\n-\n영상이 도움이 되셨거나, 함께 라이브방송으로 스터디를 하고 싶으시면 채널 멤버십에 가입으로 함께해주시면 큰 힘이 됩니다.\nhttps://www.youtube.com/channel/UCPHt56f4p6wVsPIDttxXZ2g/join",
+    "published": "2026-12-08T23:03:26+00:00",
+    "title": "[12/9] 다비오, 인터엑스 1일차 실시간 공모주 청약경쟁률 LIVE",
+    "video_id": "Mt9v12yZDJI"
+   },
+   "wait_checks": 0
+  },
   "Mxsf5cdyJF8": {
    "errors": 0,
    "first_seen": "2026-10-12T07:32:18+00:00",
@@ -35501,6 +35516,21 @@
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-09-26T08:04:13+00:00",
    "status": "baseline"
+  },
+  "y5TWmY8zo9Q": {
+   "errors": 0,
+   "first_seen": "2026-12-08T23:04:40+00:00",
+   "published": "2026-12-08T23:00:12+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCFhF5oooL5ugxHKvTxBD75Q",
+    "channel_name": "땅집고",
+    "description": "",
+    "published": "2026-12-08T23:00:12+00:00",
+    "title": "\"가구당 2평씩 씁니다\" 여의도 하이엔드 신축 오피스텔의 위엄 #shorts",
+    "video_id": "y5TWmY8zo9Q"
+   },
+   "wait_checks": 0
   },
   "y6BNpHjg0ms": {
    "errors": 0,
