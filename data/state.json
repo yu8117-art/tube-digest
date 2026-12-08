@@ -14936,15 +14936,7 @@
    "errors": 0,
    "first_seen": "2026-12-08T20:04:35+00:00",
    "published": "2026-12-08T19:54:16+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-08T19:54:16+00:00",
-    "title": "김민재, 이한범 선발!! 맨유 vs 라이프치히 / 뮌헨 vs 프라하 / 나폴리 vs 브뤼헤 / 바르셀로나 vs 맨시티",
-    "video_id": "PEUiF9cFCIM"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "PEi-3xEL1gg": {
