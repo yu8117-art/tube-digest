@@ -27234,6 +27234,21 @@
    "published": "2026-08-30T08:00:17+00:00",
    "status": "baseline"
   },
+  "kXVjmNkYrds": {
+   "errors": 0,
+   "first_seen": "2026-12-08T02:04:36+00:00",
+   "published": "2026-12-08T01:51:30+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "광복 직후 차기 대선주자 1위는 김구도 이승만도 아니었다?! 🤔 신한청년당부터 3·1운동, 임시정부와 건국준비위원회, 좌우합작 7원칙까지 📜 한반도에서 좌파와 우파는 하나가 될 수 없을까요? 🤝 대한민국 광복의 아버지들, 여운형과 김규식으로 읽는 우리의 과거와 현재를 함께 살펴봅니다! 🕊️\n\n👉《역사 이야기꾼들》더 알아보기!\n교보문고 https://bit.ly/4zOoFLP\n예스24 https://bit.ly/4jli5pV\n알라딘 https://bit.ly/4jLRSSL\n\n#한국사 #임시정부 #독립운동 #광복 #역사이야기",
+    "published": "2026-12-08T01:51:30+00:00",
+    "title": "1945년 광복 직후 충격적인 여론조사 결과 #역사 #한국사 #여운형",
+    "video_id": "kXVjmNkYrds"
+   },
+   "wait_checks": 0
+  },
   "kX_mYHVqOBo": {
    "done_at": "2026-12-07T22:05:08+00:00",
    "errors": 0,
@@ -29755,6 +29770,21 @@
    "published": "2026-10-13T08:00:09+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "pCGGrxuvphg": {
+   "errors": 0,
+   "first_seen": "2026-12-08T02:04:34+00:00",
+   "published": "2026-12-08T02:00:28+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "빛으로 원자를 하나씩 집어서 양자컴퓨터를 만든다고 합니다! 정밀한 측정과 제어에 적합한 이터븀 원자는 광시계뿐 아니라 양자컴퓨터 개발에도 활용되는데요. 레이저 빛을 아주 작은 영역에 집중시키는 광집게 기술을 이용하면 원자를 하나씩 포획할 수 있습니다. 이렇게 포획된 원자 하나하나의 양자 상태를 이용해 큐비트를 구현하는 것이죠. 빛으로 원자를 제어하는 기술이 어떻게 양자컴퓨터 개발로 이어지는지 알아보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n제작 지원: 방송미디어통신위원회 방송통신발전기금\n\n#한국표준과학연구원 #KRISS #안될과학 #양자컴퓨터 #이터븀 #광집게 #큐비트 #중성원자 #양자기술",
+    "published": "2026-12-08T02:00:28+00:00",
+    "title": "빛으로 원자를 하나씩 집어서 양자컴퓨터를 만든다고?!",
+    "video_id": "pCGGrxuvphg"
+   },
    "wait_checks": 0
   },
   "pCepuehwo50": {
