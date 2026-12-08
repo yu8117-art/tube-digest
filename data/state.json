@@ -20535,19 +20535,14 @@
    "wait_checks": 0
   },
   "Z_52kp-Qm9Y": {
+   "done_at": "2026-12-08T10:37:02+00:00",
    "errors": 0,
    "first_seen": "2026-12-08T10:04:50+00:00",
-   "last_attempt": "2026-12-08T10:25:52+00:00",
+   "last_attempt": "2026-12-08T10:35:31+00:00",
+   "notified": "2026-12-08T10:37:03+00:00",
    "published": "2026-12-08T10:00:26+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n\"강남 대바겐 세일장 열렸다\" 잠실5단지 40억이 34억 은마아파트 27억 된 진짜 이유\n\"강남 대바겐 세일장 열렸다\" \"은마 20억대는 다시 못 본다\" 지금 들어가는 사람들\n\"강남 대바겐 세일장 열렸다\" 잠실 5단지 40억 → 34억 은마 27억대 매물까지 나왔다\n\n☞촬영일: 26년 12월 4일",
-    "published": "2026-12-08T10:00:26+00:00",
-    "title": "\"강남 대바겐 세일장 열렸다\" 잠실5단지 34억, 은마 27억 급매 나온 이유 [플팩 강연옥 대표 1부]",
-    "video_id": "Z_52kp-Qm9Y"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "Z_B0XlqRPGM": {
@@ -29453,6 +29448,17 @@
     "title": "[미공개영상] 이프로 대학시절 특전단 들어갈 뻔한 썰",
     "video_id": "o6AUubgX5VI"
    },
+   "wait_checks": 0
+  },
+  "o6MEu1LbHB8": {
+   "done_at": "2026-12-08T10:35:31+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-08T10:34:43+00:00",
+   "last_attempt": "2026-12-08T10:34:44+00:00",
+   "notified": "2026-12-08T10:37:04+00:00",
+   "published": "2026-12-08T10:30:26+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "o7SsicsXeQ8": {
