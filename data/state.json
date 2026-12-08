@@ -20537,7 +20537,7 @@
   "Z_52kp-Qm9Y": {
    "errors": 0,
    "first_seen": "2026-12-08T10:04:50+00:00",
-   "last_attempt": "2026-12-08T10:04:56+00:00",
+   "last_attempt": "2026-12-08T10:25:52+00:00",
    "published": "2026-12-08T10:00:26+00:00",
    "status": "pending",
    "video": {
@@ -22383,6 +22383,17 @@
     "title": "집주인 세금 떠넘기면 무주택자 월세 결국 '이렇게' 됩니다 [이장원 세무사]",
     "video_id": "bars7yjekmw"
    },
+   "wait_checks": 0
+  },
+  "bcksryORmow": {
+   "done_at": "2026-12-08T10:25:51+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-08T10:23:17+00:00",
+   "last_attempt": "2026-12-08T10:23:32+00:00",
+   "notified": "2026-12-08T10:27:16+00:00",
+   "published": "2026-12-08T10:16:42+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "bcx9qVQZj78": {
@@ -25955,6 +25966,21 @@
    "first_seen": "2026-11-01T22:57:51+00:00",
    "published": "2026-11-01T22:52:08+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "hslTtY23v3I": {
+   "errors": 0,
+   "first_seen": "2026-12-08T10:23:31+00:00",
+   "published": "2026-12-08T10:15:25+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 8\n     출연자 : 박종훈, 함정남 차장(IBK투자증권)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-08T10:15:25+00:00",
+    "title": "사는 사람이 있어야 주식이 팔리지",
+    "video_id": "hslTtY23v3I"
+   },
    "wait_checks": 0
   },
   "htSk5aAMcGk": {
