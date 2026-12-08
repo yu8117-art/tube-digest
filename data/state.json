@@ -2957,6 +2957,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "475My11Llvs": {
+   "errors": 0,
+   "first_seen": "2026-12-08T12:04:45+00:00",
+   "published": "2026-12-08T12:00:28+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 8\n     출연자 : 박종훈, 함정남 차장(IBK투자증권)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-08T12:00:28+00:00",
+    "title": "로봇주 언급의 근거(적중 성공!)",
+    "video_id": "475My11Llvs"
+   },
+   "wait_checks": 0
+  },
   "47LZybX_NMU": {
    "errors": 0,
    "first_seen": "2026-11-10T08:23:08+00:00",
@@ -3885,6 +3900,21 @@
    "published": "2026-12-02T22:00:06+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "5hA18AWQFCs": {
+   "errors": 0,
+   "first_seen": "2026-12-08T12:04:33+00:00",
+   "published": "2026-12-08T12:00:16+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "드디어 로먼 우주망원경의 첫 관측 이미지가 공개됐습니다! 제임스 웹 우주망원경으로도 관측했던 카리나 성운(용골자리 성운)의 광활한 영역을 단 9시간 만에 고해상도로 담아냈는데요. 대마젤란은하를 관측하며 수집한 데이터의 용량은 무려 2.5TB에 달합니다. 넓은 관측 시야를 바탕으로 우주의 모습뿐 아니라 시간에 따라 변화하는 천체의 모습까지 포착할 로먼 우주망원경! 제임스 웹 우주망원경과는 또 다른 매력을 가진 로먼 우주망원경의 첫 관측 이미지를 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#로먼우주망원경 #제임스웹우주망원경 #NASA #카리나성운 #용골자리성운 #대마젤란은하 #우주망원경 #안될과학",
+    "published": "2026-12-08T12:00:16+00:00",
+    "title": "로먼 우주망원경 첫 이미지 공개! 제임스 웹과의 차이는?!",
+    "video_id": "5hA18AWQFCs"
+   },
    "wait_checks": 0
   },
   "5hjhtJu2Yis": {
@@ -18510,6 +18540,21 @@
    "first_seen": "2026-10-21T11:12:53+00:00",
    "published": "2026-10-21T10:45:02+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "VZefMzC3YyQ": {
+   "errors": 0,
+   "first_seen": "2026-12-08T12:04:36+00:00",
+   "published": "2026-12-08T12:00:02+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/",
+    "published": "2026-12-08T12:00:02+00:00",
+    "title": "\"데제르비볼, 아스날을 압도했다\" 토트넘 북런던더비 경기력 훌륭했다!",
+    "video_id": "VZefMzC3YyQ"
+   },
    "wait_checks": 0
   },
   "V_3_qDgGt8Q": {
@@ -33584,6 +33629,21 @@
    "published": "2026-11-01T09:00:16+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "vA5uvGIp8qU": {
+   "errors": 0,
+   "first_seen": "2026-12-08T12:04:36+00:00",
+   "published": "2026-12-08T11:50:51+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-08T11:50:51+00:00",
+    "title": "맨유 팬 \"홈경기 계속해서 시위할 것\".. 맨유 경기 괜찮나 / 맨시티 판결문, 1조 1500억 위반했다",
+    "video_id": "vA5uvGIp8qU"
+   },
    "wait_checks": 0
   },
   "vAp_-JBKudo": {
