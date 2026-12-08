@@ -22025,6 +22025,21 @@
    "published": "2026-10-05T01:56:45+00:00",
    "status": "baseline"
   },
+  "azSJQkjw3vc": {
+   "errors": 0,
+   "first_seen": "2026-12-08T13:04:37+00:00",
+   "published": "2026-12-08T13:00:22+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCIk1-yPCTnFuzfgu4gyfWqw",
+    "channel_name": "과학드림 [Science Dream]",
+    "description": "장수거북은 가짜 알을 수십 개씩 낳습니다. 다른 바다거북들도 가짜 알을 낳지만 이렇게 많은 가짜 알을 낳는 건 바다거북 가운데 장수거북이 유일하죠. 장수거북은 도대체 왜 가짜 알을 이렇게 많이 낳는 걸까요?\n#장수거북 #거북알 #가짜알 #바다거북",
+    "published": "2026-12-08T13:00:22+00:00",
+    "title": "장수거북 가짜 알 미스터리!",
+    "video_id": "azSJQkjw3vc"
+   },
+   "wait_checks": 0
+  },
   "b-40t93_xVc": {
    "done_at": "2026-10-13T11:08:27+00:00",
    "errors": 0,
