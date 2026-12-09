@@ -2455,6 +2455,21 @@
    },
    "wait_checks": 0
   },
+  "2x7gXVPhMsI": {
+   "errors": 0,
+   "first_seen": "2026-12-09T11:04:45+00:00",
+   "published": "2026-12-09T11:03:48+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCPHt56f4p6wVsPIDttxXZ2g",
+    "channel_name": "소유보다 경험 - 아이언 / 공모주",
+    "description": "인터엑스, 다비오의 실시간 공모주 경쟁의을 라이브로 제공합니다.\n자세한 정보는 유튜브 영상과 블로그를 참고해주세요.\nhttps://blog.naver.com/msql/\n-\n실시간으로 경쟁률을 보고 싶어하시는 분들을 위해,\n2020년 빅히트엔터테인먼트 청약부터 블로그 게시물과 댓글로 제공되던 정보를 유튜브라이브로 공개합니다. \n\n청약에 도움이 되었으면 좋겠습니다.\n-\n영상이 도움이 되셨거나, 함께 라이브방송으로 스터디를 하고 싶으시면 채널 멤버십에 가입으로 함께해주시면 큰 힘이 됩니다.\nhttps://www.youtube.com/channel/UCPHt56f4p6wVsPIDttxXZ2g/join",
+    "published": "2026-12-09T11:03:48+00:00",
+    "title": "[12/10] 다비오, 인터엑스 2일차 실시간 공모주 청약경쟁률 LIVE",
+    "video_id": "2x7gXVPhMsI"
+   },
+   "wait_checks": 0
+  },
   "2xKWELKf1wA": {
    "done_at": "2026-10-25T05:21:53+00:00",
    "errors": 0,
@@ -2769,6 +2784,17 @@
    "last_attempt": "2026-11-19T13:44:57+00:00",
    "notified": "2026-11-19T13:46:12+00:00",
    "published": "2026-11-13T08:00:35+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "3_VhnhXHse4": {
+   "done_at": "2026-12-09T11:05:04+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-09T11:04:47+00:00",
+   "last_attempt": "2026-12-09T11:04:48+00:00",
+   "notified": "2026-12-09T11:08:10+00:00",
+   "published": "2026-12-09T11:00:39+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
@@ -5597,6 +5623,22 @@
    "first_seen": "2026-10-09T08:14:33+00:00",
    "published": "2026-10-08T07:46:34+00:00",
    "status": "baseline"
+  },
+  "86S9N4sAzNM": {
+   "errors": 0,
+   "first_seen": "2026-12-09T11:04:44+00:00",
+   "last_attempt": "2026-12-09T11:05:54+00:00",
+   "published": "2026-12-09T11:00:20+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "매주 화요일 저녁 8시 생방송 (촬영일 : 26년 12월 8일)\n\n🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n자산 가격 급등락의 시대 부자도 놓쳤던 돈 버는 기회\n\"주식은 일찍 팔아서 후회합니다\" 부자도 놓쳤던 돈 버는 기회\n2026년 한국의 부자들은 모두 이렇게 부자가 됐습니다",
+    "published": "2026-12-09T11:00:20+00:00",
+    "title": "자산 가격 급등락의 시대, 부자도 놓쳤던 돈 버는 기회",
+    "video_id": "86S9N4sAzNM"
+   },
+   "wait_checks": 0
   },
   "88LFdKb8LW4": {
    "errors": 0,
@@ -11343,6 +11385,21 @@
     "published": "2026-12-07T03:30:29+00:00",
     "title": "세금 올려도 강남 집값 크게 안 떨어지는 진짜 이유 [조현승 박사]",
     "video_id": "IAnHxhjOg6E"
+   },
+   "wait_checks": 0
+  },
+  "ID8KZMrxYVY": {
+   "errors": 0,
+   "first_seen": "2026-12-09T11:04:39+00:00",
+   "published": "2026-12-09T11:00:09+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+    "channel_name": "에스오디 SOD",
+    "description": "#인공지능 #AI",
+    "published": "2026-12-09T11:00:09+00:00",
+    "title": "AI시대 무조건 살아남는 사람 특징",
+    "video_id": "ID8KZMrxYVY"
    },
    "wait_checks": 0
   },
@@ -26681,6 +26738,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "i2FWZdchl9M": {
+   "errors": 0,
+   "first_seen": "2026-12-09T11:04:38+00:00",
+   "published": "2026-12-09T11:00:02+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "고대 그리스가 자연철학을 꽃피우던 무렵, 중국에서는 무슨 일이 있었을까요?\n기원전 5~3세기 중국 전국시대에는 제자백가라 불리는 다양한 사상가들이 나타났습니다. 이들은 도(道)와 기(氣), 음양과 오행으로 세상의 근원과 변화를 설명하려 했고, 후기 묵가는 말의 뜻과 원인·결과를 논리적으로 따지며 카메라 옵스큐라 같은 현상을 기록하기도 했습니다. 그리고 기원전 2세기, 『회남자』는 흩어져 있던 사상들을 하나의 체계로 엮으려 했습니다.\n이번 영상에서는 1993년 발견된 죽간 〈태일생수〉와 탈레스의 물, 기 이론과 사체액설, 음양·오행과 사원소설, 후기 묵가의 논리와 관찰, 그리고 『회남자』가 그린 우주와 그 뒤의 운명까지 부산대학교 화학과 최정모 교수님과 함께 살펴봅니다.\n고대 중국과 고대 그리스의 자연철학, 여러분은 어떤 점이 가장 닮았다고 생각하시나요?\n\n#과학사 #고대중국 #제자백가 #음양오행 #묵가 #회남자 #자연철학 #최정모 #안될과학 #항성\n\n◆ Thanks to\nEditor : 서준영\nGuest : 부산대학교 화학과 최정모 교수\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
+    "published": "2026-12-09T11:00:02+00:00",
+    "title": "사주와 돌림자에 남은 고대 중국의 우주관, 제자백가는 세상을 어떻게 설명했나? (부산대 최정모 교수)",
+    "video_id": "i2FWZdchl9M"
+   },
+   "wait_checks": 0
+  },
   "i2RCbWiyY2w": {
    "first_seen": "2026-12-09T04:34:43+00:00",
    "published": "2026-11-17T11:00:09+00:00",
@@ -31171,6 +31243,17 @@
    "first_seen": "2026-11-25T00:56:23+00:00",
    "published": "2026-11-15T08:00:11+00:00",
    "status": "baseline"
+  },
+  "puA2MEkaTg8": {
+   "done_at": "2026-12-09T11:05:53+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-09T11:04:44+00:00",
+   "last_attempt": "2026-12-09T11:05:04+00:00",
+   "notified": "2026-12-09T11:08:09+00:00",
+   "published": "2026-12-09T11:00:23+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "pvRkqqlhtEo": {
    "first_seen": "2026-10-09T08:14:31+00:00",

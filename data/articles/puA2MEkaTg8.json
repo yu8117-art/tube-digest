@@ -1,0 +1,66 @@
+{
+ "video": {
+  "video_id": "puA2MEkaTg8",
+  "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+  "channel_name": "스마트튜브(스튜TV)",
+  "title": "이제 서울 안보고 경기도가 대세?",
+  "published": "2026-12-09T11:00:23+00:00",
+  "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+  "url": "https://www.youtube.com/watch?v=puA2MEkaTg8"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/puA2MEkaTg8/maxresdefault.jpg",
+ "source": "video",
+ "duration": 111,
+ "summary": {
+  "headline": "서울 집값 꺾였는데 경기도 전세는 왜 오를까",
+  "thumbnail_text": "서울 집값은 꺾였는데 경기도 전세는 서울보다 더 올랐습니다",
+  "thumbnail_answer": "서울에서 경기도로 수요가 이동하고 있으며 반도체 산업 등 경기 남부의 구매력이 전세값을 떠받치고 있기 때문이다.",
+  "conclusion": "서울 아파트값이 하락 전환한 주에도 경기도 전세값은 상승세를 기록했다. 수도권 외곽 지역과 경기 남부의 입주 물량 감소 및 풍부한 수요가 원인이다. 현재의 공급 부족은 향후 더 큰 희소성으로 이어질 전망이다.",
+  "key_points": [
+   "서울 아파트값은 하락세로 전환했으나 경기도 전세값은 오히려 상승했다.",
+   "서울 집값 하락 주간에 경기도 전세값은 0.14% 올랐다.",
+   "서울 외곽과 맞닿은 경기도 지역으로 수요가 이동하고 있다.",
+   "2027년 인천 등 수도권 입주 물량이 5년 평균보다 대폭 감소한다.",
+   "용인, 화성, 평택 등 반도체 중심 첨단 산업 급여가 구매력을 뒷받침한다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "서울 집값과 경기도 전세",
+    "points": [
+     "서울 집값은 꺾였으나 경기도 전세는 서울보다 더 올랐다.",
+     "분양 심리는 급감했으나 수도권에 대한 선호는 여전하다."
+    ]
+   },
+   {
+    "seconds": 22,
+    "title": "수도권 전세 상승 통계",
+    "points": [
+     "서울 아파트값은 하락 전환했으나 경기도 전세값은 상승했다.",
+     "수요가 이미 서울에서 경기도로 주소를 옮기고 있다."
+    ]
+   },
+   {
+    "seconds": 55,
+    "title": "입주 물량 감소와 전망",
+    "points": [
+     "2027년 인천 입주 물량이 5년 평균보다 대폭 적다.",
+     "건설사의 분양 미루기가 3년 뒤 희소성으로 이어진다."
+    ]
+   }
+  ],
+  "tags": [
+   "부동산",
+   "아파트",
+   "전세값",
+   "경기도",
+   "김학렬"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 12014,
+   "output_tokens": 678
+  }
+ },
+ "created_at": "2026-12-09T11:05:53+00:00"
+}
