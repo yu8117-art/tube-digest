@@ -24982,19 +24982,14 @@
    "wait_checks": 0
   },
   "egFCZAqAXh4": {
+   "done_at": "2026-12-09T13:35:27+00:00",
    "errors": 0,
    "first_seen": "2026-12-09T13:19:40+00:00",
-   "last_attempt": "2026-12-09T13:19:43+00:00",
+   "last_attempt": "2026-12-09T13:34:45+00:00",
+   "notified": "2026-12-09T13:35:28+00:00",
    "published": "2026-12-09T13:08:35+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCPHt56f4p6wVsPIDttxXZ2g",
-    "channel_name": "소유보다 경험 - 아이언 / 공모주",
-    "description": "다비오 vs 인터엑스(InterX)를 비교한 영상입니다.\n\n두 종목의 청약이 겹쳐 어디에 얼마나 청약할지 고민이 될 수 있는 상황입니다.\n상장일정, 업종, 기관투자자 수요예측 결과, 상장일 유통금액과 기존주주 비율을 중심으로 차이를 정리했습니다.\n\n자세한 내용과 비교 자료는 블로그에서도 확인하실 수 있습니다.\n\n확인된 오류나 변경 사항이 있다면 고정 댓글로 안내하겠습니다.\n-\n영상이 도움이 되셨거나, 함께 라이브방송으로 스터디를 하고 싶으시면 채널 멤버십에 가입으로 함께해주시면 큰 힘이 됩니다.\nhttps://www.youtube.com/channel/UCPHt56f4p6wVsPIDttxXZ2g/join",
-    "published": "2026-12-09T13:08:35+00:00",
-    "title": "[간략/핵심소개] 다비오 vs 인터엑스(InterX) / 청약해야 할까요?",
-    "video_id": "egFCZAqAXh4"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "egOF__fbJvc": {
