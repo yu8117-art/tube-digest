@@ -14548,6 +14548,21 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "Nt1H_0RWPZw": {
+   "errors": 0,
+   "first_seen": "2026-12-09T13:04:38+00:00",
+   "published": "2026-12-09T13:00:06+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCIk1-yPCTnFuzfgu4gyfWqw",
+    "channel_name": "과학드림 [Science Dream]",
+    "description": "태평양전쟁 때 일본군은 점령한 섬마다 왕달팽이를 비상식량으로 실어 날랐습니다. 그런데 삶아 먹어 본 학자는 국물 맛을 '기름진 숲 부엽토를 한 줌 넣은 맛'이라 했죠. 산호섬의 석회질로 껍질을 키운 왕달팽이는 전쟁 직후 나무와 집 벽까지 뒤덮었습니다.\n\n#왕달팽이 #외래종 #태평양전쟁",
+    "published": "2026-12-09T13:00:06+00:00",
+    "title": "일본군이 섬마다 왕달팽이를 푼 이유",
+    "video_id": "Nt1H_0RWPZw"
+   },
+   "wait_checks": 0
+  },
   "NvkvW3fV4_U": {
    "errors": 0,
    "first_seen": "2026-11-18T08:43:44+00:00",
@@ -25220,6 +25235,21 @@
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-10-08T02:00:02+00:00",
    "status": "baseline"
+  },
+  "f7IotFb2Knc": {
+   "errors": 0,
+   "first_seen": "2026-12-09T13:04:38+00:00",
+   "published": "2026-12-09T12:41:09+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCCQPdv4o4ywVZQkAMOlvFbw",
+    "channel_name": "오목교 전자상가",
+    "description": "※ 이 제품은 연구 목적으로 국내에 입수된 것으로,\n영상 제작에 앞서 보안당국 및 관계 당국과 협의를 마쳤음을 밝힙니다.\n\n\n세계에서 가장 폐쇄적인 국가 중 하나인 북한. 그런데 북한 주민들이 사용하는 최신 스마트폰을 만들기 위해서는 정작 세계 각국의 기술이 필요했습니다.\n\n오목교 전자상가팀은 북한의 최신 폴더블 스마트폰 ‘마두산 2222’의 정체를 파헤치기 위해 중국에서 북한 납품용으로 제작된 것으로 보이는 스마트폰을 직접 입수했습니다.\n북한에서 넘어온 실제 제품과 중국에서 구매한 제품을 나란히 놓고 소프트웨어부터 하드웨어까지 비교해 봤는데요.\n\n전문 엔지니어와 함께 스마트폰을 완전히 분해한 결과, 내부에서는 대만과 중국은 물론 미국 기업의 기술이 적용된 부품까지 확인할 수 있었습니다.\n\n그런데 이상한 점이 있었습니다. 일부 핵심 반도체에서 제조사와 제품을 식별할 수 있는 각인이 지워져 있었던 겁니다. 모든 부품의 각인이 지워진 것도 아니었습니다.\n어떤 부품은 그대로 남겨져 있었지만, 특정 부품에서는 유독 식별 정보를 확인하기 어려웠는데요.\n\n결국 메인보드에 장착된 반도체 칩을 직접 분리하고, 별도의 전문 장비를 이용해 메모리 내부에 접근하는 작업까지 진행했습니다. 하지만 이 과정에서도 일반적인 스마트폰과는 다른 독특한 암호화 구조가 발견됐습니다.\n\n여기에 북한 주민들의 스마트폰 사용 환경을 짐작할 수 있는 통신 설정과 단말기 식별번호, 중국 공급 업체의 지속적인 소프트웨어 개발 가능성을 보여주는 흔적까지 확인할 수 있었습니다.\n\n과연 북한의 스마트폰에는 왜 이런 흔적들이 남아 있는 걸까요?\n우리가 사용하는 스마트폰과는 무엇이, 얼마나 다른 걸까요?\n\n자세한 내용은 영상을 통해 확인해 주세요.\n\nCopyright © 2026 SBS · STUDIO161. All rights reserved.\n본 영상에 포함된 모든 콘텐츠(영상, 이미지, 음원, 자막 등)의 저작권은 SBS · STUDIO161에 있으며, 저작권법의 보호를 받습니다. 당사의 사전 서면 동의 없이 본 영상의 전부 또는 일부를 무단 복제, 배포, 전송, 2차 가공 및 상업적으로 이용하는 행위를 일체 금합니다.\n\nCopyright © 2026 SBS · STUDIO161. All rights reserved.\nAll content included in this video (video, images, audio, subtitles, etc.) is the exclusive property of SBS · STUDIO161 and is protected by copyright laws. Any unauthorized reproduction, distribution, transmission, modification, or commercial use of this video, in whole or in part, without prior written consent is strictly prohibited.\n\n------\n타임라인\n00:00 인트로\n01:24 짭퉁 마두산을 어떻게 구했을까?\n04:29 엑스레이 검사\n07:09 소프트웨어 자세히 살펴보기\n12:54 분해쇼\n25:18 어떻게 북한으로 넘어갔을까?\n30:10 마무리 요약",
+    "published": "2026-12-09T12:41:09+00:00",
+    "title": "미국산 부품에 중국 기술까지… 북한 최신 폴더블폰 분해쇼 / 오목교 전자상가",
+    "video_id": "f7IotFb2Knc"
+   },
+   "wait_checks": 0
   },
   "f7sIceaVPH8": {
    "first_seen": "2026-10-09T08:14:35+00:00",
