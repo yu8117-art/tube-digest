@@ -11406,15 +11406,7 @@
    "errors": 0,
    "first_seen": "2026-12-09T03:04:51+00:00",
    "published": "2026-12-09T02:55:47+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
-    "channel_name": "위폴 WePoll",
-    "description": "▶︎ 촬영일 : 2026. 12. 09\n     출연자 : 박종훈, 최보화, 김보성\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n\n#위폴 #박종훈 #주식 #국내주식 #미국주식 #버디버디 #나스닥 #잡주",
-    "published": "2026-12-09T02:55:47+00:00",
-    "title": "우리가 알던 겨울은 어디로",
-    "video_id": "IWrKh68J68w"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "IY42f2tjKKQ": {
