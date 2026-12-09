@@ -12748,6 +12748,21 @@
    },
    "wait_checks": 0
   },
+  "Kg3coc_-aTo": {
+   "errors": 0,
+   "first_seen": "2026-12-09T20:04:37+00:00",
+   "published": "2026-12-09T19:54:22+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-09T19:54:22+00:00",
+    "title": "이강인 벤치! AT마드리드 : PSV / 아스날 : 레알마드리드",
+    "video_id": "Kg3coc_-aTo"
+   },
+   "wait_checks": 0
+  },
   "KgBGifNxn4o": {
    "done_at": "2026-11-06T12:20:26+00:00",
    "errors": 0,
