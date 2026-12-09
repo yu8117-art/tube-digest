@@ -140,6 +140,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "-2CmSWwXTGY": {
+   "done_at": "2026-12-09T11:40:24+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-09T11:34:32+00:00",
+   "last_attempt": "2026-12-09T11:34:41+00:00",
+   "notified": "2026-12-09T11:40:26+00:00",
+   "published": "2026-12-09T11:29:38+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "-48AyBQY0pQ": {
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-09-20T08:00:31+00:00",
