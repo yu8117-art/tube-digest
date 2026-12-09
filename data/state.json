@@ -28295,6 +28295,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "l8fxD8H_rCs": {
+   "errors": 0,
+   "first_seen": "2026-12-09T08:49:33+00:00",
+   "published": "2026-12-09T08:40:36+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-09T08:40:36+00:00",
+    "title": "\"형편없는 경기였다\" 혹평 받는 김민재, 무너진 뮌헨 수비라인.. 챔스 충격패 / 수원시, 수원FC가 아니라 수원삼성을 성과로 홍보중?",
+    "video_id": "l8fxD8H_rCs"
+   },
+   "wait_checks": 0
+  },
   "l8kRYkK8ptc": {
    "first_seen": "2026-10-09T08:14:30+00:00",
    "published": "2026-09-30T10:31:21+00:00",
