@@ -1,0 +1,84 @@
+{
+ "video": {
+  "video_id": "bLR457JWRhM",
+  "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+  "channel_name": "스마트튜브(스튜TV)",
+  "title": "아파트 당첨 되면 더 무섭습니다! ‘이거’ 진짜 조심하세요!(열정로즈)",
+  "published": "2026-12-09T09:00:09+00:00",
+  "description": "12월 12일! 스마트튜브 2026년 마지막 오프라인 세미나 \n청약/분양권, 정비사업, 그리고 10대 트렌드 발표까지!\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=662\n\n* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #청약\n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+  "url": "https://www.youtube.com/watch?v=bLR457JWRhM"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/bLR457JWRhM/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1017,
+ "summary": {
+  "headline": "아파트 당첨 후 잔금과 대출의 위험성",
+  "thumbnail_text": "아파트 당첨 되면 더 무섭습니다 '이거' 진짜 조심하세요!",
+  "thumbnail_answer": "당첨보다 무서운 것은 잔금과 대출이다.",
+  "conclusion": "아파트 청약 당첨 후 잔금과 중도금 마련에 철저한 계획이 필요하다. 특히 다주택자의 경우 중도금 대출이 나오지 않는 경우가 많아 주의해야 한다. 청약은 확률의 게임이지만 분양권은 가격의 게임이다.",
+  "key_points": [
+   "계약금은 분양가의 5~20%로 지역별로 차이가 있다.",
+   "중도금 대출은 규제 지역 여부에 따라 비율이 다르다.",
+   "잔금 마련 시 주택담보대출 한도를 미리 확인해야 한다.",
+   "서울 분양권은 2023년부터 2025년까지 전성기를 맞았다.",
+   "청약은 당첨 확률이 낮지만 분양권은 가격과 자금이 중요하다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "오프닝",
+    "points": [
+     "당첨보다 무서운 잔금에 대한 이야기 시작"
+    ]
+   },
+   {
+    "seconds": 7,
+    "title": "당첨보다 무서운 건 잔금",
+    "points": [
+     "계약금, 중도금, 잔금 단계별 자금 마련 전략 설명"
+    ]
+   },
+   {
+    "seconds": 199,
+    "title": "중도금 대출과 자납",
+    "points": [
+     "규제 지역과 비규제 지역의 중도금 대출 비율 차이 안내"
+    ]
+   },
+   {
+    "seconds": 241,
+    "title": "잔금 대출과 전세 활용",
+    "points": [
+     "잔금 마련의 어려움과 전세 활용 시 주의사항 설명"
+    ]
+   },
+   {
+    "seconds": 633,
+    "title": "분양권 선정이 답이 되는 순간",
+    "points": [
+     "청약과 분양권의 차이점 및 서울 분양권 시장 분석"
+    ]
+   },
+   {
+    "seconds": 917,
+    "title": "분양권 사기 전 5가지 체크리스트",
+    "points": [
+     "전매 가능 여부, 실거주 의무, 세금, 자금, 가격 체크"
+    ]
+   }
+  ],
+  "tags": [
+   "부동산",
+   "아파트",
+   "청약",
+   "분양권",
+   "재테크"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 94550,
+   "output_tokens": 671
+  }
+ },
+ "created_at": "2026-12-09T09:24:52+00:00"
+}

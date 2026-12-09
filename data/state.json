@@ -15303,18 +15303,14 @@
    "wait_checks": 0
   },
   "PU_buE3-7lA": {
+   "done_at": "2026-12-09T09:23:09+00:00",
    "errors": 0,
    "first_seen": "2026-12-09T09:04:41+00:00",
+   "last_attempt": "2026-12-09T09:20:21+00:00",
+   "notified": "2026-12-09T09:25:37+00:00",
    "published": "2026-12-09T09:00:11+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n금값 앞으로가 진짜 무섭다? / 가진 금 싹다 '이렇게' 하세요\n거대한 부의 갈림길이 옵니다 / 10년 뒤에 후회하지 마세요\n금리 인상보다 무서운 게 온다? / 지금 현금 있다면 이렇게 하세요\n\n☞촬영일: 26년 12월 2일",
-    "published": "2026-12-09T09:00:11+00:00",
-    "title": "물가가 쉽게 안 잡히는 시대, 금과 현금을 어떻게 가져갈까 [신환종 박사 풀버전]",
-    "video_id": "PU_buE3-7lA"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "PVdeahe9kKQ": {
@@ -22690,18 +22686,14 @@
    "status": "baseline"
   },
   "bLR457JWRhM": {
+   "done_at": "2026-12-09T09:24:52+00:00",
    "errors": 0,
    "first_seen": "2026-12-09T09:04:40+00:00",
+   "last_attempt": "2026-12-09T09:23:09+00:00",
+   "notified": "2026-12-09T09:25:38+00:00",
    "published": "2026-12-09T09:00:09+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
-    "channel_name": "스마트튜브(스튜TV)",
-    "description": "12월 12일! 스마트튜브 2026년 마지막 오프라인 세미나 \n청약/분양권, 정비사업, 그리고 10대 트렌드 발표까지!\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=662\n\n* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #청약\n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
-    "published": "2026-12-09T09:00:09+00:00",
-    "title": "아파트 당첨 되면 더 무섭습니다! ‘이거’ 진짜 조심하세요!(열정로즈)",
-    "video_id": "bLR457JWRhM"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "bNenLCfgq3w": {
@@ -28719,6 +28711,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "leZE6XOUczc": {
+   "done_at": "2026-12-09T09:20:21+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-09T09:19:34+00:00",
+   "last_attempt": "2026-12-09T09:19:41+00:00",
+   "notified": "2026-12-09T09:25:39+00:00",
+   "published": "2026-12-09T09:15:29+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "lfcGwNh6hI8": {
    "errors": 0,
    "first_seen": "2026-11-13T15:09:53+00:00",
@@ -29593,6 +29596,7 @@
   "nEQf_dfdc3w": {
    "errors": 0,
    "first_seen": "2026-12-09T09:04:38+00:00",
+   "last_attempt": "2026-12-09T09:24:52+00:00",
    "published": "2026-12-09T08:59:23+00:00",
    "status": "pending",
    "video": {
