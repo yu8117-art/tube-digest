@@ -453,20 +453,15 @@
    "status": "baseline"
   },
   "-h30pcPIv9o": {
+   "done_at": "2026-12-09T07:24:35+00:00",
    "errors": 0,
    "first_seen": "2026-12-09T07:04:37+00:00",
-   "last_attempt": "2026-12-09T07:04:41+00:00",
+   "last_attempt": "2026-12-09T07:19:53+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:14:36)",
+   "notified": "2026-12-09T07:24:36+00:00",
    "published": "2026-12-09T07:00:30+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n서울 아파트 급매 쏟아진다 / 2027년까지 집 팔려는 이유\n\"내년까지 안 팔면 세금 다 털린다\" / 눈물의 급매 쏟아진다\n\"2027년 말까지 다 팔아라\" / 집주인들은 답답해 미칠지경\n\n☞촬영일: 26년 11월 30일",
-    "published": "2026-12-09T07:00:30+00:00",
-    "title": "2027년까지 서울 아파트 급매가 나오는 이유, 집주인이 알아야 할 매도 타이밍 [염지훈 세무사 풀버전]",
-    "video_id": "-h30pcPIv9o"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 1
   },
   "-hYSrZJEnJk": {
@@ -11096,6 +11091,17 @@
    "last_attempt": "2026-11-04T20:45:58+00:00",
    "notified": "2026-11-04T20:51:17+00:00",
    "published": "2026-11-04T05:35:27+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "HwICsV7oXUI": {
+   "done_at": "2026-12-09T07:19:53+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-09T07:19:38+00:00",
+   "last_attempt": "2026-12-09T07:19:39+00:00",
+   "notified": "2026-12-09T07:24:36+00:00",
+   "published": "2026-12-09T07:11:55+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
