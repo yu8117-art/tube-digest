@@ -12313,6 +12313,21 @@
    "published": "2026-10-01T10:14:14+00:00",
    "status": "baseline"
   },
+  "JyupcAoAo2g": {
+   "errors": 0,
+   "first_seen": "2026-12-09T09:49:42+00:00",
+   "published": "2026-12-09T07:51:51+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+    "channel_name": "언더스탠딩 : 세상의 모든 지식",
+    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
+    "published": "2026-12-09T07:51:51+00:00",
+    "title": "12/9(수) 대통령이 만든 민간조직 최대주주 문제 건드렸다 (김상훈 기자 / 언더스탠딩)",
+    "video_id": "JyupcAoAo2g"
+   },
+   "wait_checks": 0
+  },
   "K-nAWPCBRUw": {
    "done_at": "2026-10-18T08:38:18+00:00",
    "errors": 0,
