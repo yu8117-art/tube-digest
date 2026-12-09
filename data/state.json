@@ -5625,19 +5625,14 @@
    "status": "baseline"
   },
   "86S9N4sAzNM": {
+   "done_at": "2026-12-09T11:21:57+00:00",
    "errors": 0,
    "first_seen": "2026-12-09T11:04:44+00:00",
-   "last_attempt": "2026-12-09T11:05:54+00:00",
+   "last_attempt": "2026-12-09T11:21:02+00:00",
+   "notified": "2026-12-09T11:21:57+00:00",
    "published": "2026-12-09T11:00:20+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "매주 화요일 저녁 8시 생방송 (촬영일 : 26년 12월 8일)\n\n🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n자산 가격 급등락의 시대 부자도 놓쳤던 돈 버는 기회\n\"주식은 일찍 팔아서 후회합니다\" 부자도 놓쳤던 돈 버는 기회\n2026년 한국의 부자들은 모두 이렇게 부자가 됐습니다",
-    "published": "2026-12-09T11:00:20+00:00",
-    "title": "자산 가격 급등락의 시대, 부자도 놓쳤던 돈 버는 기회",
-    "video_id": "86S9N4sAzNM"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "88LFdKb8LW4": {
@@ -11389,18 +11384,14 @@
    "wait_checks": 0
   },
   "ID8KZMrxYVY": {
+   "done_at": "2026-12-09T11:20:06+00:00",
    "errors": 0,
    "first_seen": "2026-12-09T11:04:39+00:00",
+   "last_attempt": "2026-12-09T11:19:44+00:00",
+   "notified": "2026-12-09T11:21:58+00:00",
    "published": "2026-12-09T11:00:09+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
-    "channel_name": "에스오디 SOD",
-    "description": "#인공지능 #AI",
-    "published": "2026-12-09T11:00:09+00:00",
-    "title": "AI시대 무조건 살아남는 사람 특징",
-    "video_id": "ID8KZMrxYVY"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "IFC3sWCo0C4": {
@@ -12396,15 +12387,7 @@
    "errors": 0,
    "first_seen": "2026-12-09T09:49:42+00:00",
    "published": "2026-12-09T07:51:51+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-    "channel_name": "언더스탠딩 : 세상의 모든 지식",
-    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
-    "published": "2026-12-09T07:51:51+00:00",
-    "title": "12/9(수) 대통령이 만든 민간조직 최대주주 문제 건드렸다 (김상훈 기자 / 언더스탠딩)",
-    "video_id": "JyupcAoAo2g"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "K-nAWPCBRUw": {
@@ -26739,18 +26722,14 @@
    "wait_checks": 0
   },
   "i2FWZdchl9M": {
+   "done_at": "2026-12-09T11:21:02+00:00",
    "errors": 0,
    "first_seen": "2026-12-09T11:04:38+00:00",
+   "last_attempt": "2026-12-09T11:20:06+00:00",
+   "notified": "2026-12-09T11:21:59+00:00",
    "published": "2026-12-09T11:00:02+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
-    "channel_name": "안될과학 Unrealscience",
-    "description": "고대 그리스가 자연철학을 꽃피우던 무렵, 중국에서는 무슨 일이 있었을까요?\n기원전 5~3세기 중국 전국시대에는 제자백가라 불리는 다양한 사상가들이 나타났습니다. 이들은 도(道)와 기(氣), 음양과 오행으로 세상의 근원과 변화를 설명하려 했고, 후기 묵가는 말의 뜻과 원인·결과를 논리적으로 따지며 카메라 옵스큐라 같은 현상을 기록하기도 했습니다. 그리고 기원전 2세기, 『회남자』는 흩어져 있던 사상들을 하나의 체계로 엮으려 했습니다.\n이번 영상에서는 1993년 발견된 죽간 〈태일생수〉와 탈레스의 물, 기 이론과 사체액설, 음양·오행과 사원소설, 후기 묵가의 논리와 관찰, 그리고 『회남자』가 그린 우주와 그 뒤의 운명까지 부산대학교 화학과 최정모 교수님과 함께 살펴봅니다.\n고대 중국과 고대 그리스의 자연철학, 여러분은 어떤 점이 가장 닮았다고 생각하시나요?\n\n#과학사 #고대중국 #제자백가 #음양오행 #묵가 #회남자 #자연철학 #최정모 #안될과학 #항성\n\n◆ Thanks to\nEditor : 서준영\nGuest : 부산대학교 화학과 최정모 교수\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
-    "published": "2026-12-09T11:00:02+00:00",
-    "title": "사주와 돌림자에 남은 고대 중국의 우주관, 제자백가는 세상을 어떻게 설명했나? (부산대 최정모 교수)",
-    "video_id": "i2FWZdchl9M"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "i2RCbWiyY2w": {

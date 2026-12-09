@@ -1,0 +1,64 @@
+{
+ "video": {
+  "video_id": "ID8KZMrxYVY",
+  "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+  "channel_name": "에스오디 SOD",
+  "title": "AI시대 무조건 살아남는 사람 특징",
+  "published": "2026-12-09T11:00:09+00:00",
+  "description": "#인공지능 #AI",
+  "url": "https://www.youtube.com/watch?v=ID8KZMrxYVY"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/ID8KZMrxYVY/maxresdefault.jpg",
+ "source": "video",
+ "duration": 43,
+ "summary": {
+  "headline": "AI 시대에 살아남는 사람의 핵심 능력은 비판적 검증이다.",
+  "thumbnail_text": "AI 시대 무조건 살아남는 사람 특징",
+  "thumbnail_answer": "AI의 결과를 스스로 검증하고 문제를 걸러내는 능력을 가진 사람이다.",
+  "conclusion": "AI가 발전할수록 결과물은 쏟아지지만, 그 결과를 책임지고 판단하는 인간의 역할은 더욱 중요해진다. AI를 무조건 믿지 않고 스스로 생각하여 문제점을 가려내는 실력을 길러야 한다.",
+  "key_points": [
+   "AI가 가져온 결과물은 책임지지 않으므로 맹신할 수 없다.",
+   "인간은 AI의 결과물을 쓰되 스스로 생각하고 씨름해야 한다.",
+   "AI가 내놓는 답이 많아질수록 이를 검증하는 인간의 가치는 높아진다.",
+   "AI 시대에 필요한 역량은 AI를 안 쓰는 것이 아니라 AI의 문제점을 자기 머리로 가려내는 실력이다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "AI 결과물의 한계와 책임",
+    "points": [
+     "AI가 작성한 업무 내용과 결과물을 보여준다.",
+     "AI는 책임을 지지 않으므로 결과를 그대로 믿을 수 없다."
+    ]
+   },
+   {
+    "seconds": 6,
+    "title": "인간의 역할과 역량",
+    "points": [
+     "인간은 AI의 결과물을 쓰면서도 스스로 생각해야 한다.",
+     "AI가 가져온 문제점을 본인 머리로 가려내는 능력이 중요하다."
+    ]
+   },
+   {
+    "seconds": 24,
+    "title": "검증하는 인간의 가치",
+    "points": [
+     "역설적으로 AI가 내놓는 답이 많아질수록 이를 판단하고 쓸지 결정하는 사람이 귀해진다.",
+     "AI 시대에 배워야 할 것은 AI 결과물의 문제점을 찾아내는 비판적 실력이다."
+    ]
+   }
+  ],
+  "tags": [
+   "인공지능",
+   "AI",
+   "자기계발",
+   "미래일자리"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 5605,
+   "output_tokens": 518
+  }
+ },
+ "created_at": "2026-12-09T11:20:06+00:00"
+}
