@@ -105,6 +105,9 @@
   "UCsJ6RuBiTVWRX156FVbeaGg": {
    "initialized": "2026-10-09T08:14:30+00:00"
   },
+  "UCsbNh54XE17pOZrdqW3VyXQ": {
+   "initialized": "2026-12-09T04:34:43+00:00"
+  },
   "UCstI8HwGQsHdqLDgyH0PImw": {
    "initialized": "2026-10-09T08:14:35+00:00"
   },
@@ -444,6 +447,11 @@
    },
    "wait_checks": 0
   },
+  "-gvT3w-h7KM": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-10-30T09:00:09+00:00",
+   "status": "baseline"
+  },
   "-hYSrZJEnJk": {
    "first_seen": "2026-10-09T08:14:35+00:00",
    "published": "2026-10-07T09:30:36+00:00",
@@ -597,6 +605,11 @@
     "video_id": "-s0PzWnX0rU"
    },
    "wait_checks": 0
+  },
+  "-t30iUVslbc": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-11-03T09:00:06+00:00",
+   "status": "baseline"
   },
   "-w9KCCJk9TI": {
    "done_at": "2026-10-20T10:00:27+00:00",
@@ -1798,6 +1811,11 @@
    "published": "2026-11-21T01:00:23+00:00",
    "status": "skipped_old",
    "wait_checks": 0
+  },
+  "1wr0Y9HZdYg": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-12-04T09:00:10+00:00",
+   "status": "baseline"
   },
   "1xtFdZD3mMk": {
    "errors": 0,
@@ -5720,6 +5738,11 @@
    "status": "done",
    "wait_checks": 0
   },
+  "8WN51Kt4Tv8": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-11-20T09:00:10+00:00",
+   "status": "baseline"
+  },
   "8WXUg04sqKg": {
    "done_at": "2026-11-27T10:20:09+00:00",
    "errors": 0,
@@ -6256,6 +6279,11 @@
    "source": "video_notes",
    "status": "done",
    "wait_checks": 0
+  },
+  "9VaUmmj2j6s": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-11-24T09:00:06+00:00",
+   "status": "baseline"
   },
   "9VrDqRayNDs": {
    "errors": 0,
@@ -12015,6 +12043,11 @@
    "status": "done",
    "wait_checks": 0
   },
+  "JX3k318v164": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-11-11T09:00:11+00:00",
+   "status": "baseline"
+  },
   "JYKRXrbA5x4": {
    "errors": 0,
    "first_seen": "2026-10-22T09:03:38+00:00",
@@ -14087,6 +14120,11 @@
    "status": "done",
    "wait_checks": 0
   },
+  "NVz3rews8sg": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-11-30T09:00:09+00:00",
+   "status": "baseline"
+  },
   "NWpT4xAXcH0": {
    "done_at": "2026-10-23T23:07:59+00:00",
    "errors": 0,
@@ -14250,6 +14288,11 @@
   "NnOsM0rlDYg": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-08-16T10:32:20+00:00",
+   "status": "baseline"
+  },
+  "NnRgJ3x3UWU": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-10-27T09:00:08+00:00",
    "status": "baseline"
   },
   "NnUnhEwAyuQ": {
@@ -14548,6 +14591,11 @@
    "source": "video",
    "status": "done",
    "wait_checks": 0
+  },
+  "OSgYybfmnE8": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-11-13T09:00:11+00:00",
+   "status": "baseline"
   },
   "OT9TlRpIpeI": {
    "done_at": "2026-10-23T07:33:30+00:00",
@@ -22902,6 +22950,11 @@
    "status": "done",
    "wait_checks": 2
   },
+  "bx7VTeUJPH0": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-12-07T07:31:04+00:00",
+   "status": "baseline"
+  },
   "bxXBLLonel4": {
    "done_at": "2026-10-23T07:34:56+00:00",
    "errors": 0,
@@ -26432,6 +26485,11 @@
    "status": "done",
    "wait_checks": 0
   },
+  "i2RCbWiyY2w": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-11-17T11:00:09+00:00",
+   "status": "baseline"
+  },
   "i3h2VFWo2dk": {
    "errors": 0,
    "first_seen": "2026-11-25T11:04:35+00:00",
@@ -28013,6 +28071,11 @@
     "video_id": "ksS7PSO59l4"
    },
    "wait_checks": 0
+  },
+  "ksSeS6U-Oaw": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-11-27T09:00:08+00:00",
+   "status": "baseline"
   },
   "kvE_UlBzmgs": {
    "errors": 0,
@@ -32825,6 +32888,11 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "tVu4OsIprdE": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-12-07T08:08:18+00:00",
+   "status": "baseline"
+  },
   "tXWs9zUqR-g": {
    "done_at": "2026-10-30T10:22:48+00:00",
    "errors": 0,
@@ -33951,6 +34019,11 @@
    "status": "done",
    "wait_checks": 0
   },
+  "vDYbId1XntY": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-11-06T09:00:08+00:00",
+   "status": "baseline"
+  },
   "vF8wSRXcGnE": {
    "errors": 0,
    "first_seen": "2026-11-30T00:49:38+00:00",
@@ -34393,6 +34466,11 @@
   "vzYkWQllK-k": {
    "first_seen": "2026-10-09T08:14:39+00:00",
    "published": "2026-10-09T02:30:34+00:00",
+   "status": "baseline"
+  },
+  "w-r98_gfECw": {
+   "first_seen": "2026-12-09T04:34:43+00:00",
+   "published": "2026-11-04T09:00:02+00:00",
    "status": "baseline"
   },
   "w2yVT_RP3wE": {
