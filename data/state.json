@@ -20255,6 +20255,17 @@
    },
    "wait_checks": 0
   },
+  "Y1wOb918ig8": {
+   "done_at": "2026-12-09T22:05:04+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-09T22:04:41+00:00",
+   "last_attempt": "2026-12-09T22:04:43+00:00",
+   "notified": "2026-12-09T22:05:05+00:00",
+   "published": "2026-12-09T22:00:11+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Y2TmrgVsezU": {
    "first_seen": "2026-10-09T08:14:31+00:00",
    "published": "2026-09-23T03:00:39+00:00",
@@ -35346,6 +35357,21 @@
    "published": "2026-10-26T21:08:22+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "wmKp_zHTqjQ": {
+   "errors": 0,
+   "first_seen": "2026-12-09T22:04:42+00:00",
+   "published": "2026-12-09T21:54:32+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12.08\n     출연자 : 박종훈, 백찬규 센터장, 원성수 주임(NH투자증권)\n\n🔱🔱바이킹스: 투자의 항로 2027 구매 링크🔱🔱\n1. 교보문고 https://product.kyobobook.co.kr/detail/S000222120645\n2. 알라딘 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408500575\n3. 예스24 https://www.yes24.com/product/goods/203066292\n4. 북콘 응모 https://docs.google.com/forms/d/e/1FAIpQLScHHzpElrom1L6mqmXuuz_U244jpgQUMZ5IoufLPYNiwtPagA/viewform\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n \n#바이킹스 #박종훈 #주식 #미장 #S&P #나스닥 #다우존스 #트럼프 #서영재 # NH투자증권",
+    "published": "2026-12-09T21:54:32+00:00",
+    "title": "[바이킹스] FOMC, 만장일치 금리 인상 | 브로드컴 실적 발표 분석",
+    "video_id": "wmKp_zHTqjQ"
+   },
    "wait_checks": 0
   },
   "wnLRo_xXtd0": {
