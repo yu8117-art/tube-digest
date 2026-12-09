@@ -14137,6 +14137,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "NF4rpAYZyMU": {
+   "errors": 0,
+   "first_seen": "2026-12-09T12:04:40+00:00",
+   "published": "2026-12-09T12:00:17+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "⚠️양도세 신고하면 끝? 놓친 공제와 감면 확인하세요!\n부동산 세법은 자주 바뀌고 특례 요건도 복잡해, 받을 수 있던 감면이나 공제를 놓치기 쉽습니다.\n최근 5년 이내에 양도세를 신고하셨다면, 경정청구 기한이 끝나기 전에 숨은 감면과 공제가 있는지 택스아이에서 확인해 보세요.\n\n👇 신고한 양도세, 숨은 감면과 공제 찾기\nhttps://back.taxai.kr/?utm_source=youtube&utm_medium=social&utm_campaign=genesis_shorts_2612\n\n👇 아직 매도 전이라면, 예상 양도세 확인하기\nhttps://taxai.kr/tax/inform/light?utm_source=youtube&utm_medium=social&utm_campaign=genesis_shorts_2612\n\n🔎 검색창에 '택스아이'를 검색해도 바로 확인할 수 있어요.\n\n※ 택스아이는 세무대리 업무를 수행하지 않습니다.\n\n━━━━━━━━━━━━━━━━━━\n\n부동산 세금에 특화된 자산 세금 AI 솔루션, 택스아이\n\n🏆 국토교통부 창업경진대회 '단독 대상' 수상 알고리즘\n📜 부동산 세금 비교 기술 등록 특허 보유 (제10-2907828호)\n🤝 한국부동산원 등 공공기관 및 다수 금융기관 제휴\n🏛️ KDB산업은행, IBK기업은행 등 다수 국가 지원사업 선정",
+    "published": "2026-12-09T12:00:17+00:00",
+    "title": "양도세 신고하면 끝? 아직 5년 전이라면 기회입니다! #택스아이 #제네시스박",
+    "video_id": "NF4rpAYZyMU"
+   },
+   "wait_checks": 0
+  },
   "NGRxIgfJqQI": {
    "done_at": "2026-10-27T11:05:49+00:00",
    "errors": 0,
@@ -26346,6 +26361,21 @@
    "published": "2026-04-24T09:01:03+00:00",
    "status": "baseline"
   },
+  "hRzrpctYMpM": {
+   "errors": 0,
+   "first_seen": "2026-12-09T12:04:43+00:00",
+   "published": "2026-12-09T12:00:06+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 09\n     출연자 : 박종훈, 강재구(하나증권)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-09T12:00:06+00:00",
+    "title": "구글, IBM, 중국 정부 렛츠고",
+    "video_id": "hRzrpctYMpM"
+   },
+   "wait_checks": 0
+  },
   "hVuX02Ltkw0": {
    "errors": 0,
    "first_seen": "2026-11-05T07:54:56+00:00",
@@ -28486,15 +28516,7 @@
    "errors": 0,
    "first_seen": "2026-12-09T08:49:33+00:00",
    "published": "2026-12-09T08:40:36+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-09T08:40:36+00:00",
-    "title": "\"형편없는 경기였다\" 혹평 받는 김민재, 무너진 뮌헨 수비라인.. 챔스 충격패 / 수원시, 수원FC가 아니라 수원삼성을 성과로 홍보중?",
-    "video_id": "l8fxD8H_rCs"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "l8kRYkK8ptc": {
@@ -30174,6 +30196,21 @@
    "published": "2026-11-07T08:30:17+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "o5K5XeEhjmw": {
+   "errors": 0,
+   "first_seen": "2026-12-09T12:04:36+00:00",
+   "published": "2026-12-09T12:00:20+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/",
+    "published": "2026-12-09T12:00:20+00:00",
+    "title": "“승점 207점 삭감해야 한다” 충격의 맨시티 재정위반 사태, 징계 전 판결전문 공개..",
+    "video_id": "o5K5XeEhjmw"
+   },
    "wait_checks": 0
   },
   "o5_fc_DaRcI": {
