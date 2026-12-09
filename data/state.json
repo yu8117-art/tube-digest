@@ -452,6 +452,23 @@
    "published": "2026-10-30T09:00:09+00:00",
    "status": "baseline"
   },
+  "-h30pcPIv9o": {
+   "errors": 0,
+   "first_seen": "2026-12-09T07:04:37+00:00",
+   "last_attempt": "2026-12-09T07:04:41+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:14:36)",
+   "published": "2026-12-09T07:00:30+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n서울 아파트 급매 쏟아진다 / 2027년까지 집 팔려는 이유\n\"내년까지 안 팔면 세금 다 털린다\" / 눈물의 급매 쏟아진다\n\"2027년 말까지 다 팔아라\" / 집주인들은 답답해 미칠지경\n\n☞촬영일: 26년 11월 30일",
+    "published": "2026-12-09T07:00:30+00:00",
+    "title": "2027년까지 서울 아파트 급매가 나오는 이유, 집주인이 알아야 할 매도 타이밍 [염지훈 세무사 풀버전]",
+    "video_id": "-h30pcPIv9o"
+   },
+   "wait_checks": 1
+  },
   "-hYSrZJEnJk": {
    "first_seen": "2026-10-09T08:14:35+00:00",
    "published": "2026-10-07T09:30:36+00:00",
@@ -13794,15 +13811,7 @@
    "errors": 0,
    "first_seen": "2026-12-08T23:04:43+00:00",
    "published": "2026-12-08T23:03:26+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCPHt56f4p6wVsPIDttxXZ2g",
-    "channel_name": "소유보다 경험 - 아이언 / 공모주",
-    "description": "인터엑스, 다비오의 실시간 공모주 경쟁의을 라이브로 제공합니다.\n자세한 정보는 유튜브 영상과 블로그를 참고해주세요.\nhttps://blog.naver.com/msql/\n-\n실시간으로 경쟁률을 보고 싶어하시는 분들을 위해,\n2020년 빅히트엔터테인먼트 청약부터 블로그 게시물과 댓글로 제공되던 정보를 유튜브라이브로 공개합니다. \n\n청약에 도움이 되었으면 좋겠습니다.\n-\n영상이 도움이 되셨거나, 함께 라이브방송으로 스터디를 하고 싶으시면 채널 멤버십에 가입으로 함께해주시면 큰 힘이 됩니다.\nhttps://www.youtube.com/channel/UCPHt56f4p6wVsPIDttxXZ2g/join",
-    "published": "2026-12-08T23:03:26+00:00",
-    "title": "[12/9] 다비오, 인터엑스 1일차 실시간 공모주 청약경쟁률 LIVE",
-    "video_id": "Mt9v12yZDJI"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "Mxsf5cdyJF8": {
@@ -19640,6 +19649,21 @@
    "first_seen": "2026-10-09T08:14:35+00:00",
    "published": "2026-10-09T00:00:36+00:00",
    "status": "baseline"
+  },
+  "XBtoUWN9Q4g": {
+   "errors": 0,
+   "first_seen": "2026-12-09T07:04:41+00:00",
+   "published": "2026-12-09T07:00:39+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "조코딩의 바이브 코딩 1인 창업 책: https://www.yes24.com/product/goods/189855418\nAX 컨설팅 및 교육 문의: https://jocodingax.ai\n조코헌트: https://jocohunt.jocoding.io/\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, 천사슥님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#ai #tts #fish",
+    "published": "2026-12-09T07:00:39+00:00",
+    "title": "감정 표현 미쳐버린(p) TTS의 등장",
+    "video_id": "XBtoUWN9Q4g"
+   },
+   "wait_checks": 0
   },
   "XCIqZlsxouU": {
    "done_at": "2026-12-01T11:07:56+00:00",
