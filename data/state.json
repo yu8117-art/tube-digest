@@ -12783,6 +12783,17 @@
    "published": "2026-09-26T23:00:11+00:00",
    "status": "baseline"
   },
+  "KEocB5szKFw": {
+   "done_at": "2026-12-10T21:20:03+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T21:19:44+00:00",
+   "last_attempt": "2026-12-10T21:19:50+00:00",
+   "notified": "2026-12-10T21:20:05+00:00",
+   "published": "2026-12-10T21:06:51+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "KFWES9iuJ-w": {
    "errors": 0,
    "first_seen": "2026-12-03T22:34:45+00:00",
