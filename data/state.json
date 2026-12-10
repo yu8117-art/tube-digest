@@ -2385,6 +2385,17 @@
    "status": "done",
    "wait_checks": 1
   },
+  "2jfEijKZ2Hg": {
+   "done_at": "2026-12-10T22:08:55+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T22:04:44+00:00",
+   "last_attempt": "2026-12-10T22:04:47+00:00",
+   "notified": "2026-12-10T22:08:56+00:00",
+   "published": "2026-12-10T22:00:02+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "2kUnk3MUac8": {
    "done_at": "2026-11-14T19:35:25+00:00",
    "errors": 0,
