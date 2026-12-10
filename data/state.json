@@ -19371,6 +19371,17 @@
    "published": "2026-05-29T08:41:57+00:00",
    "status": "baseline"
   },
+  "W3DWmwr-A28": {
+   "done_at": "2026-12-10T08:35:07+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T08:34:38+00:00",
+   "last_attempt": "2026-12-10T08:34:47+00:00",
+   "notified": "2026-12-10T08:37:25+00:00",
+   "published": "2026-12-10T08:30:15+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "W3PYt7M1mnM": {
    "errors": 0,
    "first_seen": "2026-10-22T10:45:17+00:00",
@@ -22822,6 +22833,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "b-LDZeYFN2U": {
+   "done_at": "2026-12-10T08:36:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T08:34:38+00:00",
+   "last_attempt": "2026-12-10T08:35:07+00:00",
+   "notified": "2026-12-10T08:37:25+00:00",
+   "published": "2026-12-10T08:30:04+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "b-anvZsVWt4": {
    "done_at": "2026-11-08T01:42:12+00:00",
    "errors": 0,
@@ -24963,20 +24985,15 @@
    "status": "baseline"
   },
   "eEWraoAHor8": {
+   "done_at": "2026-12-10T08:37:23+00:00",
    "errors": 0,
    "first_seen": "2026-12-10T07:49:43+00:00",
-   "last_attempt": "2026-12-10T08:21:17+00:00",
+   "last_attempt": "2026-12-10T08:36:19+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
+   "notified": "2026-12-10T08:37:24+00:00",
    "published": "2026-12-10T07:33:24+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
-    "channel_name": "스마트튜브(스튜TV)",
-    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n*상동역 롯데캐슬 시그니처 문의*\n◆1668-3733◆\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #부천 #원미구 #상동역 #롯데캐슬시그니처  \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
-    "published": "2026-12-10T07:33:24+00:00",
-    "title": "1군 브랜드가 있고 고소득 수요가 몰리고, 모든 인프라인 있는 ‘이 곳’",
-    "video_id": "eEWraoAHor8"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 2
   },
   "eHbE4_rz9rY": {
@@ -25781,6 +25798,21 @@
    "published": "2026-10-21T22:00:19+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "fZhAkT8HRGA": {
+   "errors": 0,
+   "first_seen": "2026-12-10T08:34:42+00:00",
+   "published": "2026-12-10T08:30:05+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n잠실 34억 은마 27억 급매 나오자 사려는 사람들 생각은 이렇습니다\n\n☞촬영일: 26년 12월 4일",
+    "published": "2026-12-10T08:30:05+00:00",
+    "title": "잠실 34억 은마 27억 급매 나오자 사려는 사람들 생각은 이렇습니다 [플팩 강연옥 대표]",
+    "video_id": "fZhAkT8HRGA"
+   },
    "wait_checks": 0
   },
   "f_4NqeDmfKU": {
