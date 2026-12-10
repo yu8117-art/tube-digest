@@ -24925,6 +24925,23 @@
    "published": "2026-09-17T05:00:09+00:00",
    "status": "baseline"
   },
+  "eEWraoAHor8": {
+   "errors": 0,
+   "first_seen": "2026-12-10T07:49:43+00:00",
+   "last_attempt": "2026-12-10T07:49:49+00:00",
+   "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
+   "published": "2026-12-10T07:33:24+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n*상동역 롯데캐슬 시그니처 문의*\n◆1668-3733◆\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 #부천 #원미구 #상동역 #롯데캐슬시그니처  \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-10T07:33:24+00:00",
+    "title": "1군 브랜드가 있고 고소득 수요가 몰리고, 모든 인프라인 있는 ‘이 곳’",
+    "video_id": "eEWraoAHor8"
+   },
+   "wait_checks": 1
+  },
   "eHbE4_rz9rY": {
    "done_at": "2026-10-17T04:06:54+00:00",
    "errors": 0,
