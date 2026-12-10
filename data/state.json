@@ -18743,19 +18743,14 @@
    "wait_checks": 0
   },
   "UglBbApIAQQ": {
+   "done_at": "2026-12-10T10:20:22+00:00",
    "errors": 0,
    "first_seen": "2026-12-10T10:04:41+00:00",
-   "last_attempt": "2026-12-10T10:07:23+00:00",
+   "last_attempt": "2026-12-10T10:19:54+00:00",
+   "notified": "2026-12-10T10:20:22+00:00",
    "published": "2026-12-10T10:00:00+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#레알마드리드 #음바페 #아스날 #챔피언스리그",
-    "published": "2026-12-10T10:00:00+00:00",
-    "title": "\"아스날을 바보로 만들었다\" 음바페의 역습, 농락 당한 아스날 수비수들! 전반전에만 6골 나온 경기, 무리뉴 레알의 역습 정말 무섭다",
-    "video_id": "UglBbApIAQQ"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "Ui0fDlEW8P4": {
