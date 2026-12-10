@@ -4200,6 +4200,17 @@
    "transcript_status": "blocked:RequestBlocked",
    "wait_checks": 0
   },
+  "5rDm9etscUM": {
+   "done_at": "2026-12-10T14:05:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T14:04:37+00:00",
+   "last_attempt": "2026-12-10T14:04:47+00:00",
+   "notified": "2026-12-10T14:06:20+00:00",
+   "published": "2026-12-10T14:03:48+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "5whKPpyO_HI": {
    "errors": 0,
    "first_seen": "2026-12-06T06:04:37+00:00",
@@ -32752,6 +32763,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "rFAlD5tloP0": {
+   "errors": 0,
+   "first_seen": "2026-12-10T14:04:32+00:00",
+   "published": "2026-12-10T14:00:22+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdUcjkyZtf-1WJyPPiETF1g",
+    "channel_name": "ITSub잇섭",
+    "description": "*해당 제품은 엠바고 전 '젠틀몬스터'에서 제공받았습니다.",
+    "published": "2026-12-10T14:00:22+00:00",
+    "title": "오늘 공개된 젠틀몬스터 AI글래스 언빡싱 ㄷㄷ",
+    "video_id": "rFAlD5tloP0"
+   },
+   "wait_checks": 0
+  },
   "rFFN8t8_g44": {
    "errors": 0,
    "first_seen": "2026-11-29T00:34:38+00:00",
@@ -37752,6 +37778,17 @@
     "title": "2008년에 전 재산 날리고 깨달은 하락장 버티는 법 [라오어 작가]",
     "video_id": "zgBjeqaR8uk"
    },
+   "wait_checks": 0
+  },
+  "zh0GXAZWqa0": {
+   "done_at": "2026-12-10T14:06:18+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T14:04:35+00:00",
+   "last_attempt": "2026-12-10T14:05:20+00:00",
+   "notified": "2026-12-10T14:06:19+00:00",
+   "published": "2026-12-10T14:01:02+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "ziAG_TaTrE4": {

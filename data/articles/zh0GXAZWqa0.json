@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "zh0GXAZWqa0",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "벤투, 전북 오피셜! 빌드업 K리그에서 어떤 모습일까? 벤투의 전북, 어떻게 바뀌나",
+  "published": "2026-12-10T14:01:02+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#전북 #K리그 #축구 #벤투",
+  "url": "https://www.youtube.com/watch?v=zh0GXAZWqa0"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/zh0GXAZWqa0/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1413,
+ "summary": {
+  "headline": "벤투 감독 전북 부임, K리그 전술에 미칠 영향 분석",
+  "thumbnail_text": "벤투 부임 오피셜 전북 어떻게 바뀔까",
+  "thumbnail_answer": "명확한 전술 철학과 후방 빌드업 중심의 축구를 통해 팀의 경기 운영 체계를 고도화하고 경쟁력을 강화할 것이다.",
+  "conclusion": "파울루 벤투 감독이 전북 현대의 지휘봉을 잡으며 2년간 팀을 이끌 예정이다. 포르투갈 출신 코칭스태프와 함께 전북에 뚜렷한 전술 철학을 이식할 전망이다. 벤투 특유의 후방 빌드업과 기동력 있는 미드필더 운용이 K리그에서 어떻게 구현될지 기대를 모은다.",
+  "key_points": [
+   "파울루 벤투 감독이 2028년까지 2년간 전북 현대의 지휘봉을 잡는다.",
+   "포르투갈 출신 전문 코칭스태프 4명이 동반 합류해 체계적인 코칭 시스템을 구축한다.",
+   "벤투 감독의 연봉과 사단 임금은 역대급 규모로 전북의 파격적인 투자를 보여준다.",
+   "수비형 미드필더가 내려가고 풀백이 높이 올라가는 빌드업 체계를 도입한다.",
+   "기동력과 활동량이 좋은 미드필더들이 빌드업의 축과 탈압박을 담당한다.",
+   "측면과 중앙을 오가는 스위칭 플레이와 원터치 패스를 통한 공격 전개에 집중한다."
+  ],
+  "timeline": [],
+  "tags": [
+   "전북현대",
+   "파울루벤투",
+   "K리그",
+   "축구전술",
+   "새벽의축구전문가"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 130262,
+   "output_tokens": 439
+  }
+ },
+ "created_at": "2026-12-10T14:06:18+00:00"
+}
