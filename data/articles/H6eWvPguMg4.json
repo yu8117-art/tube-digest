@@ -1,0 +1,107 @@
+{
+ "video": {
+  "video_id": "H6eWvPguMg4",
+  "channel_id": "UCxZRFtsXhBlEsz9kSvNWaAQ",
+  "channel_name": "샘 호트만 : AI 엔지니어의 시선",
+  "title": "Claude Code·Codex, 코딩에만 쓰면 너무 손해입니다 (AI 브라우저 Egolite 한 달 사용기)",
+  "published": "2026-12-10T09:15:00+00:00",
+  "description": "📚 영상 설명\n- egolite 무료로 써 보기 : https://link.ego.app/ai-sam-hottman\nAI한테 웹 일을 시키면 꼭 로그인에서 막히거나, 일하는 동안 내 화면을 뺏기지 않나요?\n\negolite는 Codex와 Claude Code를 내 브라우저에 연결해서, 에이전트가 자기 Space에서 내 로그인으로 일하게 하는 무료 AI 브라우저입니다.\n한 달 넘게 쓰면서 확인한 작동 원리 5가지를 Space, snapshot, handOff 중심으로 풀었습니다.\n로그인 없이 되는 일과 로그인이 필요한 일을 Codex에게 Playwright MCP와 ego lite로 세 번씩 똑같이 시켜 시간과 결과를 쟀습니다.\n\n많이 물어보시는 Aside와는 출발점과 메모리 사용량을 비교했고, 인스타그램 레퍼런스 정리와 side panel 리서치처럼 제가 실제로 맡기는 일과 로그인 보안 확인 결과도 보여 드립니다.\n보고 나면 내 로그인으로 AI에게 맡길 일과 Playwright에 맡길 일을 나눠서 판단할 수 있습니다.\n\n어떤 분께 맞고 어떤 분께는 아직 필요 없는지는 영상 마지막에 정리했습니다.\n크롬은 이제 접어두고 egolite로 넘어오시죠!\n\n⌛ 타임스탬프\n00:00:00 ego lite로 AI 넷 동시 작업\n00:01:04 ego lite 설치·Space 원리\n00:02:04 snapshot과 handOff 원리\n00:03:07 Playwright MCP 3회 실측\n00:04:32 ego lite vs Aside 비교\n00:05:32 코덱스 브라우저로 맡기는 일\n00:06:32 ego lite 보안과 추천 대상\n00:07:40 ego lite 무료 다운로드 링크",
+  "url": "https://www.youtube.com/watch?v=H6eWvPguMg4"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/H6eWvPguMg4/maxresdefault.jpg",
+ "source": "video",
+ "duration": 489,
+ "summary": {
+  "headline": "Claude Code·Codex 사용자에게 최적화된 무료 AI 브라우저 ego lite 분석",
+  "thumbnail_text": "클로드코드 & 코덱스를 사용한다면 크롬 브라우저는 이제 그만!",
+  "thumbnail_answer": "ego lite는 기존 로그인 세션을 유지한 채 에이전트 전용 Space에서 작동하므로 화면 방해 없이 AI 웹 자동화를 처리한다.",
+  "conclusion": "ego lite는 사용자의 기존 브라우저 로그인 세션을 활용하여 보안 위협 없이 AI 웹 자동화를 구현한다. 독립된 Space에서 에이전트가 실행되므로 사용자 작업 화면을 뺏지 않는다. Codex나 Claude Code를 활발히 사용하며 로그인 기반 반복 웹 작업이 많은 환경에 가장 적합하다.",
+  "key_points": [
+   "ego lite는 크로미움 기반의 무료 AI 브라우저다.",
+   "에이전트가 독자적인 Space에서 작업하므로 사용자의 탭 작업에 방해를 주지 않는다.",
+   "사용자가 이미 로그인한 세션을 빌려 써서 비밀번호 제공 없이 자동화가 가능하다.",
+   "화면 스냅샷 방식을 써서 버튼과 링크 등의 요소를 번호로 지정해 정확히 제어한다.",
+   "2단계 인증이나 캡차가 발생하면 handOff 기능으로 사용자에게 안전하게 제어권을 넘긴다.",
+   "Playwright MCP 및 Aside 대비 로그인 필요 작업 성능과 메모리 효율 면에서 우수하다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "ego lite를 활용한 AI 동시 작업",
+    "points": [
+     "유튜브 지표 읽기, 인스타그램 댓글 조사, 블로그 점검 등 AI 4개의 동시 작업 시연",
+     "작업자 화면 방해 없이 배경에서 개별 Space를 띄워 실행"
+    ]
+   },
+   {
+    "seconds": 64,
+    "title": "ego lite 설치 및 Space 작동 원리",
+    "points": [
+     "크로미움 기반 무료 브라우저로 macOS 및 Windows 지원",
+     "에이전트별 독립된 Space를 할당하여 화면 방해 방지"
+    ]
+   },
+   {
+    "seconds": 124,
+    "title": "snapshot 및 handOff 시스템",
+    "points": [
+     "스크린샷 대신 스냅샷 기반으로 웹 요소에 번호를 부여해 제어",
+     "2단계 인증이나 캡차 발생 시 사용자에게 안전하게 넘기는 handOff 탑재"
+    ]
+   },
+   {
+    "seconds": 187,
+    "title": "Playwright MCP 3회 실측 비교",
+    "points": [
+     "공개 유튜브 검색에서는 Playwright MCP와 속도가 비슷함",
+     "로그인이 필요한 구독 피드 접근 시 Playwright는 멈추나 ego lite는 정상 완료"
+    ]
+   },
+   {
+    "seconds": 272,
+    "title": "Aside 브라우저와의 비교 분석",
+    "points": [
+     "기존 AI 도구(Codex, Claude Code) 연동 편의성 차이",
+     "메모리 사용량 측정 결과 ego lite가 Aside 대비 약 20% 적게 사용"
+    ]
+   },
+   {
+    "seconds": 332,
+    "title": "실제 업무 활용 사례",
+    "points": [
+     "인스타그램 저장 레퍼런스 및 캐러셀 14편 자동 정리",
+     "유튜브 아웃라이어 영상 리서치 및 지표 자동 수집"
+    ]
+   },
+   {
+    "seconds": 392,
+    "title": "ego lite 보안성 및 추천 대상",
+    "points": [
+     "로그인 쿠키 및 비밀번호에 대한 AI 접근 차단 보안 적용",
+     "채팅창 AI 사용자를 제외한 Codex/Claude Code 사용자에게 추천"
+    ]
+   },
+   {
+    "seconds": 460,
+    "title": "다운로드 링크 안내 및 마무리",
+    "points": [
+     "무료 다운로드 경로 안내 및 영상 정리"
+    ]
+   }
+  ],
+  "tags": [
+   "egolite",
+   "AI브라우저",
+   "ClaudeCode",
+   "Codex",
+   "웹자동화"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 46547,
+   "output_tokens": 734
+  }
+ },
+ "created_at": "2026-12-10T22:13:48+00:00",
+ "requested": "2026-12-10T22:13:48+00:00"
+}
