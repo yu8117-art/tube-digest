@@ -37231,15 +37231,7 @@
    "errors": 0,
    "first_seen": "2026-12-10T08:04:37+00:00",
    "published": "2026-12-10T07:57:27+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-10T07:57:27+00:00",
-    "title": "벤투 전북 부임 오피셜!! K리그에서 어떤 전술 보여줄까?",
-    "video_id": "zDiY_Yv-zpk"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "zEXwOuf3n4A": {
