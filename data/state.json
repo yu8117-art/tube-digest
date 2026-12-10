@@ -16393,6 +16393,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "Qi6BESvUIM0": {
+   "done_at": "2026-12-10T02:34:53+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T02:34:38+00:00",
+   "last_attempt": "2026-12-10T02:34:45+00:00",
+   "notified": "2026-12-10T02:34:54+00:00",
+   "published": "2026-12-10T02:30:03+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Qiun_B2VJkE": {
    "errors": 0,
    "first_seen": "2026-11-10T16:30:07+00:00",
