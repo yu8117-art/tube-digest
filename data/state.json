@@ -17811,15 +17811,7 @@
    "errors": 0,
    "first_seen": "2026-12-10T09:34:44+00:00",
    "published": "2026-12-10T07:50:30+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-    "channel_name": "언더스탠딩 : 세상의 모든 지식",
-    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
-    "published": "2026-12-10T07:50:30+00:00",
-    "title": "12/10(목) 삼성이 키운 베트남 이제는 기술까지 원한다 (고영경 교수/연세대 디지털통상연구센터)",
-    "video_id": "TBtV-3wQubY"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "TBuog5kGlAY": {
@@ -24028,6 +24020,17 @@
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-08-09T08:00:16+00:00",
    "status": "baseline"
+  },
+  "cGT1YhZLzyw": {
+   "done_at": "2026-12-10T11:20:17+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T11:19:42+00:00",
+   "last_attempt": "2026-12-10T11:19:43+00:00",
+   "notified": "2026-12-10T11:21:04+00:00",
+   "published": "2026-12-10T11:09:48+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "cHMz0km9Yr0": {
    "errors": 0,
@@ -32938,19 +32941,14 @@
    "wait_checks": 0
   },
   "rftDsf-1Y30": {
+   "done_at": "2026-12-10T11:21:03+00:00",
    "errors": 0,
    "first_seen": "2026-12-10T11:04:36+00:00",
-   "last_attempt": "2026-12-10T11:06:23+00:00",
+   "last_attempt": "2026-12-10T11:20:17+00:00",
+   "notified": "2026-12-10T11:21:03+00:00",
    "published": "2026-12-10T11:00:14+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
-    "channel_name": "안될과학 Unrealscience",
-    "description": "8,300톤에 달하는 축구장을 공기압으로 띄워 이동시키고, 경기장 잔디를 지하 30m에 보관한다?!\n심지어 카메라 조리개처럼 열리고 닫히는 거대한 지붕까지!\n\n우리가 스포츠를 즐기는 경기장에는 생각보다 놀라운 과학과 공학 기술이 숨어 있습니다.\n\n돔구장 천장에 야구공이 끼면 어떻게 될까요?\n수천 톤에 달하는 축구장을 움직이는 데 얼마나 큰 힘이 필요할까요?\n레알 마드리드는 왜 경기장 지하에 거대한 온실을 만들었을까요?\n\n국내 최초의 돔구장인 고척 스카이돔부터 제주월드컵경기장, 미국의 스테이트팜 스타디움, 일본의 삿포로돔, 레알 마드리드의 산티아고 베르나베우, 메르세데스 벤츠 스타디움까지!\n\n오늘은 항성, 신원상 박사님과 함께 전 세계의 기상천외한 경기장들을 살펴보고, 건축의 한계를 뛰어넘은 놀라운 공학 기술과 그 속에 숨겨진 과학적 원리를 알아봅니다.\n\n#건축 #건축공학 #돔구장 #경기장 #구조공학 #잠실야구장 #고척돔 #삿포로돔 #레알마드리드 #산티아고베르나베우 #메르세데스벤츠스타디움 #축구 #야구 #신원상 #안될과학 #항성 \n\n◆ Thanks to \nEditor : 박수빈\nGuest : 신원상 박사\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
-    "published": "2026-12-10T11:00:14+00:00",
-    "title": "건축공학의 끝판왕, 세계의 기상천외한 경기장들 (신원상 박사)",
-    "video_id": "rftDsf-1Y30"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "rgXdSNkZti0": {
