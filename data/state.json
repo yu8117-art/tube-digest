@@ -13178,6 +13178,17 @@
    "published": "2026-09-21T11:30:18+00:00",
    "status": "baseline"
   },
+  "LGnOHi4p1f0": {
+   "done_at": "2026-12-10T08:21:16+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T08:19:43+00:00",
+   "last_attempt": "2026-12-10T08:20:10+00:00",
+   "notified": "2026-12-10T08:25:07+00:00",
+   "published": "2026-12-10T08:12:15+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "LHxREeaUzy0": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-08-17T08:00:44+00:00",
@@ -24954,7 +24965,7 @@
   "eEWraoAHor8": {
    "errors": 0,
    "first_seen": "2026-12-10T07:49:43+00:00",
-   "last_attempt": "2026-12-10T07:49:49+00:00",
+   "last_attempt": "2026-12-10T08:21:17+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-10T07:33:24+00:00",
    "status": "pending",
@@ -24966,7 +24977,7 @@
     "title": "1군 브랜드가 있고 고소득 수요가 몰리고, 모든 인프라인 있는 ‘이 곳’",
     "video_id": "eEWraoAHor8"
    },
-   "wait_checks": 1
+   "wait_checks": 2
   },
   "eHbE4_rz9rY": {
    "done_at": "2026-10-17T04:06:54+00:00",
@@ -25217,19 +25228,14 @@
    "wait_checks": 0
   },
   "ee9_yWRNjlA": {
+   "done_at": "2026-12-10T08:25:06+00:00",
    "errors": 0,
    "first_seen": "2026-12-10T08:04:45+00:00",
-   "last_attempt": "2026-12-10T08:07:14+00:00",
+   "last_attempt": "2026-12-10T08:21:44+00:00",
+   "notified": "2026-12-10T08:25:06+00:00",
    "published": "2026-12-10T07:55:04+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-    "channel_name": "언더스탠딩 : 세상의 모든 지식",
-    "description": "💡내용 요약\n- 유진투자증권이 다올투자증권을 인수하는 과정에서 대주주의 주식을 시세보다 약 4배 비싸게 사기로 함.\n- 같은 회사의 주식을 가진 일반주주들은 이러한 혜택을 받지 못하면서 주주 차별 논란이 발생함.\n- 이를 막기 위해 의무공개매수제도를 도입하려 하지만, 기존 법안대로라면 여전히 대주주에게 유리한 거래가 가능함.\n- 반면 대주주와 일반주주의 주식을 무조건 같은 가격에 사도록 하면 기업 인수합병이 어려워지고 창업자의 노력에 대한 보상이 부족해질 수 있다는 반론도 있음.\n- 소액주주를 보호하면서도 기업 인수합병을 위축시키지 않는 제도를 어떻게 만들 것인지 논의함.\n\n결국 대주주와 소액주주가 가진 주식의 가치를 어디까지 동등하게 인정해야 하는지, 한국 주식시장의 근본적인 문제를 짚어보는 내용.\n\n📌핵심 주제\n대주주의 한 주와 소액주주의 한 주는 정말 같은가?\n유진투자증권의 다올투자증권 인수 논란으로 드러난 의무공개매수제도의 허점과 한국 자본시장의 구조적 문제.\n\n[AI로 영상을 요약한 내용입니다]\n\n👉언더스탠딩 문의: understanding.officialmail@gmail.com\n👉글로 읽는 \"언더스탠딩 텍스트\".  \nhttps://contents.premium.naver.com/backbriefing/news\n👉언더스탠딩 멤버십 가입\nhttps://www.youtube.com/channel/UCIUni4ScRp4mqPXsxy62L5w/join",
-    "published": "2026-12-10T07:55:04+00:00",
-    "title": "급제동 걸린 다올·유진 M&A. 50%+1주 의무공개매수 법안의 적나라한 허점 (김상훈 / 언더스탠딩 기자)",
-    "video_id": "ee9_yWRNjlA"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "eeS6L2xoq0E": {
@@ -30584,6 +30590,17 @@
    },
    "wait_checks": 0
   },
+  "o5SUWh7RdvU": {
+   "done_at": "2026-12-10T08:20:10+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T08:19:43+00:00",
+   "last_attempt": "2026-12-10T08:19:44+00:00",
+   "notified": "2026-12-10T08:25:08+00:00",
+   "published": "2026-12-10T08:15:14+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "o5_fc_DaRcI": {
    "done_at": "2026-10-28T09:26:49+00:00",
    "errors": 0,
@@ -33759,6 +33776,21 @@
    "published": "2026-10-24T21:40:02+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "tdAL--DRHUc": {
+   "errors": 0,
+   "first_seen": "2026-12-10T08:19:40+00:00",
+   "published": "2026-12-10T08:15:32+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "12월 12일! 스마트튜브 2026년 마지막 오프라인 세미나 - 청약/분양권, 정비사업, 그리고 10대 트렌드 발표까지!\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=662\n\n12월 13일! 건국대 무료 세미나 - 빠숑의 즉문즉답쇼!\nhttps://blog.naver.com/ppassong/224498590550\n\n인천 정규강의 온라인) 3주 만에 끝내는 인천 9개 구 완전정복!\nhttps://www.smarttube.kr/web/62?wmod=detail&idx=663\n\n서울 정규강의 온라인) 서울 25개구 사야 할 아파트 모두 짚어 드립니다! - 훨훨\nhttps://www.smarttube.kr/web/62?wmod=detail&idx=613\n\n경기 정규강의 온라인) 경기도 바닥까지 다 뒤져셔 추천합니다! \nhttps://www.smarttube.kr/web/62?wmod=detail&idx=637\n\n부동산 끝판왕, 트루카피의 지금 당장 사야 할 아파트 리스트 200!\nhttps://www.smarttube.kr/web/61?wmod=detail&idx=656\n\n온라인 한시 특강) 지금 경매에서 돈 버는 사람들의 투자 전략 - 달천 정민우\nhttps://www.smarttube.kr/web/64?wmod=detail&idx=631\n\n온라인 정규강의) 정비사업은 이렇게 하셔야 합니다! - 역사부터 방법, 물건 추천까지! 완벽!\nhttps://www.smarttube.kr/web/64?wmod=detail&idx=597\n\n스마트튜브 공식 단톡방입니다!\nhttps://open.kakao.com/o/gZknawQg\n\n* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자 결과에 대한 보장은 하지 않습니다.",
+    "published": "2026-12-10T08:15:32+00:00",
+    "title": "(앨리스허)2027년까지 기다리면 늦는다! 최고의 유망지역은 ‘여기’",
+    "video_id": "tdAL--DRHUc"
+   },
    "wait_checks": 0
   },
   "te1lfdp9NkY": {
