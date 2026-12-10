@@ -17766,6 +17766,21 @@
    "published": "2026-05-25T02:45:50+00:00",
    "status": "baseline"
   },
+  "TBtV-3wQubY": {
+   "errors": 0,
+   "first_seen": "2026-12-10T09:34:44+00:00",
+   "published": "2026-12-10T07:50:30+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+    "channel_name": "언더스탠딩 : 세상의 모든 지식",
+    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
+    "published": "2026-12-10T07:50:30+00:00",
+    "title": "12/10(목) 삼성이 키운 베트남 이제는 기술까지 원한다 (고영경 교수/연세대 디지털통상연구센터)",
+    "video_id": "TBtV-3wQubY"
+   },
+   "wait_checks": 0
+  },
   "TBuog5kGlAY": {
    "done_at": "2026-10-27T08:23:49+00:00",
    "errors": 0,
@@ -17897,6 +17912,17 @@
    "first_seen": "2026-11-20T02:44:52+00:00",
    "published": "2026-11-19T23:03:19+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "TOcTk_pjaQc": {
+   "done_at": "2026-12-10T09:35:07+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T09:34:40+00:00",
+   "last_attempt": "2026-12-10T09:34:45+00:00",
+   "notified": "2026-12-10T09:35:08+00:00",
+   "published": "2026-12-10T09:30:07+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "TPQ0AWSpC_U": {
@@ -19132,6 +19158,21 @@
     "published": "2026-11-21T05:44:21+00:00",
     "title": "튀르키예 근처에는 왜 색깔 바다가 많을까",
     "video_id": "VKR20A2K3oM"
+   },
+   "wait_checks": 0
+  },
+  "VLkyESQ6J9Q": {
+   "errors": 0,
+   "first_seen": "2026-12-10T09:34:38+00:00",
+   "published": "2026-12-10T09:29:52+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC7F6UDq3gykPZHWRhrj_BDw",
+    "channel_name": "사물궁이 잡학지식",
+    "description": "스푸트니크로부터 원고를 제공 받아 제작된 영상입니다.\n\n* 지옥과 맞먹는 독방의 공포\nhttps://sputnik.kr/news/view/3065\n\n- 사물궁이 유튜브 채널 구독 : https://youtube.com/@사물궁이\n- 사물궁이 시리즈 정주행 : https://youtube.com/playlist?list=PLs8vi5Jd35y55jcjDHMWIXfWjl206sSSF\n- 궁금증 제보 : https://forms.gle/xT6HQEpVTYbfe9EY8\n- 유튜브 멤버십 가입 : https://youtube.com/channel/UC7F6UDq3gykPZHWRhrj_BDw/join\n- E-Mail : facebookspeedwg@gmail.com",
+    "published": "2026-12-10T09:29:52+00:00",
+    "title": "교도소 독방에 갇히는 게 왜 중징계일까?",
+    "video_id": "VLkyESQ6J9Q"
    },
    "wait_checks": 0
   },
