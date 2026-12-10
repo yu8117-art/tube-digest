@@ -17200,6 +17200,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "RdreZRwCd1U": {
+   "done_at": "2026-12-10T21:50:01+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T21:49:41+00:00",
+   "last_attempt": "2026-12-10T21:49:45+00:00",
+   "notified": "2026-12-10T21:50:03+00:00",
+   "published": "2026-12-10T21:36:17+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "RfLoJGCN0Co": {
    "first_seen": "2026-10-09T08:14:32+00:00",
    "published": "2026-07-10T06:00:29+00:00",
