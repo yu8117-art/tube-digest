@@ -34497,6 +34497,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "uM0oOYxrnVQ": {
+   "errors": 0,
+   "first_seen": "2026-12-10T12:04:38+00:00",
+   "published": "2026-12-10T12:00:33+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/",
+    "published": "2026-12-10T12:00:33+00:00",
+    "title": "“수비만 고치면 된다” 맨유, 라이프치히전 무승부",
+    "video_id": "uM0oOYxrnVQ"
+   },
+   "wait_checks": 0
+  },
   "uMTtLwk3LFg": {
    "done_at": "2026-10-30T23:29:44+00:00",
    "errors": 0,
