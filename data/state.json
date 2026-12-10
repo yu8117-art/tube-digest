@@ -10932,6 +10932,21 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "HBMEvTN4Ni4": {
+   "errors": 0,
+   "first_seen": "2026-12-10T15:19:44+00:00",
+   "published": "2026-12-10T15:12:38+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "📌 연회원 6기 함께하기! (반드시 할인쿠폰 입력 바랍니다)\nhttps://www.genesispark.co.kr/classes/324608\n\n📌 가입문의 \n제네시스박 고객센터 (평일 오전10시~오후6시, 토/일/공휴일 휴무)\n- 카톡 : https://pf.kakao.com/_SfaRn\n- 문자 : 010-8341-9699 (문자만 가능합니다)",
+    "published": "2026-12-10T15:12:38+00:00",
+    "title": "이거 환장하겠네요",
+    "video_id": "HBMEvTN4Ni4"
+   },
+   "wait_checks": 0
+  },
   "HCLJqLCO8yY": {
    "errors": 0,
    "first_seen": "2026-11-17T18:52:25+00:00",
