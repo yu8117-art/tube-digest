@@ -18742,6 +18742,22 @@
    },
    "wait_checks": 0
   },
+  "UglBbApIAQQ": {
+   "errors": 0,
+   "first_seen": "2026-12-10T10:04:41+00:00",
+   "last_attempt": "2026-12-10T10:07:23+00:00",
+   "published": "2026-12-10T10:00:00+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#레알마드리드 #음바페 #아스날 #챔피언스리그",
+    "published": "2026-12-10T10:00:00+00:00",
+    "title": "\"아스날을 바보로 만들었다\" 음바페의 역습, 농락 당한 아스날 수비수들! 전반전에만 6골 나온 경기, 무리뉴 레알의 역습 정말 무섭다",
+    "video_id": "UglBbApIAQQ"
+   },
+   "wait_checks": 0
+  },
   "Ui0fDlEW8P4": {
    "done_at": "2026-11-06T07:42:57+00:00",
    "errors": 0,
@@ -19191,6 +19207,17 @@
    "first_seen": "2026-10-09T08:14:34+00:00",
    "published": "2026-08-14T10:00:15+00:00",
    "status": "baseline"
+  },
+  "VSQ0z7HI9cs": {
+   "done_at": "2026-12-10T10:06:29+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T10:04:35+00:00",
+   "last_attempt": "2026-12-10T10:04:51+00:00",
+   "notified": "2026-12-10T10:08:19+00:00",
+   "published": "2026-12-10T10:02:10+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
   },
   "VSQqNw-Z-bY": {
    "errors": 0,
@@ -22178,6 +22205,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "__2hFxDfefw": {
+   "done_at": "2026-12-10T10:07:23+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T10:04:47+00:00",
+   "last_attempt": "2026-12-10T10:06:29+00:00",
+   "notified": "2026-12-10T10:08:20+00:00",
+   "published": "2026-12-10T10:00:21+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "_bZb9_odt9c": {
    "errors": 0,
    "first_seen": "2026-11-20T10:32:34+00:00",
@@ -24069,6 +24107,21 @@
    "published": "2026-11-24T21:35:19+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "cTzSq-nwixM": {
+   "errors": 0,
+   "first_seen": "2026-12-10T10:04:36+00:00",
+   "published": "2026-12-10T09:52:56+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
+    "published": "2026-12-10T09:52:56+00:00",
+    "title": "이삭토스트 화제로 인해 관련주 등장?",
+    "video_id": "cTzSq-nwixM"
+   },
    "wait_checks": 0
   },
   "cV1-wm0gs_k": {
