@@ -13567,6 +13567,17 @@
    },
    "wait_checks": 0
   },
+  "LdSgL40skGs": {
+   "done_at": "2026-12-10T12:37:31+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T12:34:46+00:00",
+   "last_attempt": "2026-12-10T12:34:47+00:00",
+   "notified": "2026-12-10T12:37:32+00:00",
+   "published": "2026-12-10T12:25:01+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Ldq12B6DnDw": {
    "errors": 0,
    "first_seen": "2026-11-22T15:56:20+00:00",
