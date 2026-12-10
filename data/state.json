@@ -12520,6 +12520,17 @@
    "published": "2026-10-01T10:14:14+00:00",
    "status": "baseline"
   },
+  "JxIuOLskAdo": {
+   "done_at": "2026-12-10T09:05:16+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-10T09:04:39+00:00",
+   "last_attempt": "2026-12-10T09:04:45+00:00",
+   "notified": "2026-12-10T09:05:17+00:00",
+   "published": "2026-12-10T09:00:20+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Jxg8SV6ot4o": {
    "errors": 0,
    "first_seen": "2026-12-10T02:04:39+00:00",
@@ -13789,6 +13800,21 @@
     "published": "2026-11-20T09:00:09+00:00",
     "title": "50번만에 사람의 정밀함을 따라잡는 로봇 ㄷㄷ",
     "video_id": "LwSECD5SGAI"
+   },
+   "wait_checks": 0
+  },
+  "LxG7IsK22sI": {
+   "errors": 0,
+   "first_seen": "2026-12-10T09:04:36+00:00",
+   "published": "2026-12-10T09:02:33+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "광복 직후 차기 대선주자 1위는 김구도 이승만도 아니었다?! 🤔 신한청년당부터 3·1운동, 임시정부와 건국준비위원회, 좌우합작 7원칙까지 📜 한반도에서 좌파와 우파는 하나가 될 수 없을까요? 🤝 대한민국 광복의 아버지들, 여운형과 김규식으로 읽는 우리의 과거와 현재를 함께 살펴봅니다! 🕊️\n\n👉《역사 이야기꾼들》더 알아보기!\n교보문고 https://bit.ly/4zOoFLP\n예스24 https://bit.ly/4jli5pV\n알라딘 https://bit.ly/4jLRSSL\n\n#한국사 #임시정부 #독립운동 #광복 #역사이야기",
+    "published": "2026-12-10T09:02:33+00:00",
+    "title": "미국 프린스턴대 나온, 중국에서 영문학 가르친 독립운동가  #한국사 #독립운동",
+    "video_id": "LxG7IsK22sI"
    },
    "wait_checks": 0
   },
@@ -22886,6 +22912,21 @@
    "first_seen": "2026-10-09T08:14:31+00:00",
    "published": "2026-03-20T09:00:57+00:00",
    "status": "baseline"
+  },
+  "b1al8vVeYvk": {
+   "errors": 0,
+   "first_seen": "2026-12-10T09:04:44+00:00",
+   "published": "2026-12-10T09:00:06+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "조코딩의 바이브 코딩 1인 창업 책: https://www.yes24.com/product/goods/189855418\nAX 컨설팅 및 교육 문의: https://jocodingax.ai\n조코헌트: https://jocohunt.jocoding.io/\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, 천사슥님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#ai #vr #영상 #생성",
+    "published": "2026-12-10T09:00:06+00:00",
+    "title": "이젠 VR용 영상도 생성이 가능하다??",
+    "video_id": "b1al8vVeYvk"
+   },
+   "wait_checks": 0
   },
   "b1qh9DJRKek": {
    "first_seen": "2026-10-22T04:00:19+00:00",
