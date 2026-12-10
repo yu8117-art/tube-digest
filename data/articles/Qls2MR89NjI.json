@@ -1,0 +1,90 @@
+{
+ "video": {
+  "video_id": "Qls2MR89NjI",
+  "channel_id": "UC9HNi_aAXBgpI2zhibOAfAA",
+  "channel_name": "어썸코리아 Awesome Korea",
+  "title": "\"세계사적 미스터리\" 5000년동안 한반도를 지켜낸 레전드 장군 TOP3ㅣ국경없는 수다 EP.94",
+  "published": "2025-11-28T11:00:58+00:00",
+  "description": "전 세계사적 미스터리, 한국이 중국에게 정복당하지 않은 이유부터\n5000년 간 한반도 땅을 지켜낸 위대한 명장들까지!\n김재원 선생님과 함께하는 흥미로운 한국사 이야기📚\n\n00:00 하이라이트\n01:08한국이 중국에게 흡수되지 않은 이유\n11:13 한국 역사상 가장 위대한 명장 TOP3\n\n김재원 역사학자\nhttps://www.youtube.com/ ⁨@history_jaewonSSaem⁩  \n\n영국 피터\nhttps://www.instagram.com/peter_b83/\n\n미국 조셉\nhttps://www.youtube.com/@mijaejoseph\n\n일본 모모\nhttps://www.youtube.com/@WHITEPEACHTV\n\n폴란드 율리아\nhttps://www.youtube.com/@yullife\n\n👇🏻어썸코리아 출연문의👇🏻\nawesomekorea01@gmail.com\n\n어썸코리아 페이스북\n👉🏻https://www.facebook.com/profile.php?id=100076075216745",
+  "url": "https://www.youtube.com/watch?v=Qls2MR89NjI"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/Qls2MR89NjI/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1438,
+ "summary": {
+  "headline": "중국이 한국을 흡수하지 못한 역사적 이유",
+  "thumbnail_text": "중국이 한국만 흡수하지 못한 이유",
+  "thumbnail_answer": "문화적 차이와 지리적 어려움, 그리고 강력한 군사력 때문이다.",
+  "conclusion": "중국은 수많은 통일왕조를 거치며 주변국을 흡수했지만 한반도는 정복하지 못했다. 이는 언어와 생활 방식의 문화적 차이와 험난한 산악 지형 덕분이다. 또한 외부의 지속적인 침입에 맞서 군사력을 키워온 결과다.",
+  "key_points": [
+   "중국은 한반도를 중국 안으로 편입시킨 적이 없다.",
+   "한국은 언어와 생활 방식에서 중국과 명확한 문화적 차이를 보인다.",
+   "한반도는 산이 많고 지리적으로 침공하기 어려운 환경이다.",
+   "역사적으로 중국의 침략에 맞서 군사력을 지속적으로 강화했다.",
+   "한국사 최고의 명장으로 광개토대왕, 이성계, 강감찬이 꼽힌다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "오프닝",
+    "points": [
+     "중국이 한국을 흡수하지 못한 이유를 주제로 토론을 시작한다."
+    ]
+   },
+   {
+    "seconds": 68,
+    "title": "한국이 중국에게 흡수되지 않은 이유",
+    "points": [
+     "한국은 중국 왕조에 완전히 편입된 적이 없는 예외적인 국가다.",
+     "중국의 영향력이 커져도 한반도는 고유의 정체성을 유지했다."
+    ]
+   },
+   {
+    "seconds": 536,
+    "title": "첫 번째 이유: 문화적 차이",
+    "points": [
+     "중국인들은 한반도 사람들과의 종족적, 문화적 차이를 인지했다.",
+     "언어와 생활 방식이 달라 동류의식을 느끼기 어려웠다."
+    ]
+   },
+   {
+    "seconds": 633,
+    "title": "두 번째 이유: 지리적 어려움",
+    "points": [
+     "한반도는 산이 많고 험준하여 군사 이동이 매우 어렵다.",
+     "산성마다 방어하며 적을 막아내는 전술에 유리했다."
+    ]
+   },
+   {
+    "seconds": 999,
+    "title": "세 번째 이유: 군사력",
+    "points": [
+     "외부 침입이 잦아 군사력을 지속적으로 키울 수밖에 없었다.",
+     "고구려, 고려, 조선 모두 강력한 군사력을 유지했다."
+    ]
+   },
+   {
+    "seconds": 1113,
+    "title": "한국 역사상 가장 위대한 명장 TOP3",
+    "points": [
+     "이순신 장군을 제외한 역사 속 레전드 장군들을 살펴본다.",
+     "광개토대왕, 이성계, 강감찬 등이 대표적인 명장으로 꼽힌다."
+    ]
+   }
+  ],
+  "tags": [
+   "한국사",
+   "중국",
+   "역사",
+   "광개토대왕",
+   "이순신"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 132759,
+   "output_tokens": 798
+  }
+ },
+ "created_at": "2026-12-10T22:14:33+00:00",
+ "requested": "2026-12-10T22:14:33+00:00"
+}
