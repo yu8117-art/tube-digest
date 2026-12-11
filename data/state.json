@@ -28718,6 +28718,21 @@
    },
    "wait_checks": 0
   },
+  "k4JMYvtmia0": {
+   "errors": 0,
+   "first_seen": "2026-12-11T01:19:47+00:00",
+   "published": "2026-12-11T01:12:22+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 11\n     출연자 : 박종훈, 박승진(하나증권)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-11T01:12:22+00:00",
+    "title": "박승진 실장님 한 번 만 더 기회를 주세요",
+    "video_id": "k4JMYvtmia0"
+   },
+   "wait_checks": 0
+  },
   "k4qntP95bvw": {
    "done_at": "2026-11-30T10:10:03+00:00",
    "errors": 0,
