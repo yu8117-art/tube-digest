@@ -16412,6 +16412,17 @@
    },
    "wait_checks": 0
   },
+  "Q1WH_V74n24": {
+   "done_at": "2026-12-11T13:22:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-11T13:19:30+00:00",
+   "last_attempt": "2026-12-11T13:19:47+00:00",
+   "notified": "2026-12-11T13:22:07+00:00",
+   "published": "2026-12-11T13:10:04+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Q4-zBBvicQc": {
    "errors": 0,
    "first_seen": "2026-11-04T07:54:40+00:00",
@@ -37556,6 +37567,21 @@
    "published": "2026-10-15T08:30:15+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "y7V72VE-9Ts": {
+   "errors": 0,
+   "first_seen": "2026-12-11T13:19:34+00:00",
+   "published": "2026-12-11T13:05:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "'좌파=진보, 우파=보수'는 같은 말일까요? 💡스탈린과 히틀러, 진영은 갈렸는데 왜 비슷해 보일까요?  🗳️ 좌파와 우파는 어떻게 태어났을까요? 🧭 프랑스 혁명 의석 배치부터 에드먼드 버크, 보비오 스펙트럼, 아이젠크 성향 구분까지! 😲 내 가치는 어디에 가까울까요? 함께 고민해 보시죠:) 🌏\n\n#역사 #상식 #정치 #이념 #진보와보수 #좌파와우파 #두선생의역사공장",
+    "published": "2026-12-11T13:05:01+00:00",
+    "title": "의회 자리 때문에 생긴 좌파와 우파 #역사 #상식 #시사",
+    "video_id": "y7V72VE-9Ts"
+   },
    "wait_checks": 0
   },
   "yAvp4AtBG6A": {
