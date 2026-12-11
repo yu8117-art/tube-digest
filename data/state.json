@@ -7131,6 +7131,17 @@
    "published": "2026-09-29T05:00:13+00:00",
    "status": "baseline"
   },
+  "AY8mxCYpkqI": {
+   "done_at": "2026-12-11T06:35:05+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-11T06:34:35+00:00",
+   "last_attempt": "2026-12-11T06:34:43+00:00",
+   "notified": "2026-12-11T06:35:06+00:00",
+   "published": "2026-12-11T06:31:12+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Ab6pzz3najY": {
    "errors": 0,
    "first_seen": "2026-11-22T15:56:10+00:00",
@@ -15020,6 +15031,21 @@
    "first_seen": "2026-10-09T08:14:38+00:00",
    "published": "2026-09-30T22:39:50+00:00",
    "status": "baseline"
+  },
+  "O8H7hF5EH8s": {
+   "errors": 0,
+   "first_seen": "2026-12-11T06:34:32+00:00",
+   "published": "2026-12-10T14:44:38+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "🗺️ 홍해는 왜 세계에서 가장 중요하고, 가장 위험한 바다가 됐을까요? ⚓ 폭 29km 해협 때문에 전 세계 물가가 폭등한다?! 🌊 홍해의 가치는 물고기도 광물도 아닌 '지름길'에 있습니다. 🚢 대항해시대에 우회당했다가 운하 개통과 함께 다시 떠오른 홍해의 역사와 지정학을 두선생과 함께 알아보시죠! 😲\n\n🛫[지도로 읽는 세계사] 다른 편을 안 보셨다면?!🛬\n홍해 1편 https://youtu.be/yJ-j_dfEMO4\n하와이 1편 https://youtu.be/YQ6bCZOvpiI\n하와이 2편 https://youtu.be/b4M8AV2j9Co\n호주와 오세아니아 https://youtu.be/dHBhtl7aaHc\n스페인 vs 포르투갈 https://youtu.be/11gs1nyMBPo\n수도로 읽는 세계사 https://youtu.be/uPHZo7zsB00\n인도 vs 파키스탄 https://youtu.be/kBmNFAZ4lDs\n유럽의 작은 나라들 https://youtu.be/G7D18NcKPLU\n아메리카의 작은 나라들 https://youtu.be/qWa_UqE4PTk\n홍콩 vs 마카오 https://youtu.be/nY8VJOgxVBI\n그리스 vs 튀르키예 https://youtu.be/NpijOzYegUg\n그린란드 vs 아이슬란드 https://youtu.be/v-T12sXHQqU\n몽골 vs 신장 위구르 https://youtu.be/GafpQXlurno\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n『두선생의 지도로 읽는 세계사: 서양 편』 구매링크\n교보문고  https://bit.ly/3wPaskX\n『두선생의 지도로 읽는 세계사: 동양 편』 구매링크\n교보문고  https://bit.ly/3T6Aj1D\n예스24 https://bit.ly/45d9a4F\n알라딘 https://bit.ly/3T4R7pI\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n00:00 홍해의 지리(수도가 없는 바다)\n03:57 홍해의 역사(무역과 종교의 바다)\n07:32 홍해의 근대사(우회 당한 바다)\n11:37 홍해와 수에즈운하(지름길의 바다)\n16:55 홍해의 현대사(중동의 바다)\n19:40 홍해의 현재(가장 위험한 바다)\n\n#역사 #지리 #홍해 #수에즈운하 #지정학 #중동분쟁 #후티",
+    "published": "2026-12-10T14:44:38+00:00",
+    "title": "세계에서 가장 중요한, 가장 위험한 바다｜홍해의 지리, 역사, 지정학 아는 척하기",
+    "video_id": "O8H7hF5EH8s"
+   },
+   "wait_checks": 0
   },
   "O8SAkjMzmf0": {
    "errors": 0,
