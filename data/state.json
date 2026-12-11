@@ -1390,6 +1390,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "0tKpW02VBGI": {
+   "errors": 0,
+   "first_seen": "2026-12-11T23:34:39+00:00",
+   "published": "2026-12-11T23:30:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "",
+    "published": "2026-12-11T23:30:32+00:00",
+    "title": "지금 부동산 시장이 힘든 건 최상급지 때문입니다",
+    "video_id": "0tKpW02VBGI"
+   },
+   "wait_checks": 0
+  },
   "0vdUMi3DN6E": {
    "done_at": "2026-12-08T07:19:57+00:00",
    "errors": 0,
