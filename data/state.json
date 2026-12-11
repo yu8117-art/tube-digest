@@ -26718,6 +26718,21 @@
    "published": "2026-10-05T05:44:11+00:00",
    "status": "baseline"
   },
+  "gXcG8hKnbjw": {
+   "errors": 0,
+   "first_seen": "2026-12-11T03:34:39+00:00",
+   "published": "2026-12-11T03:30:19+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n임대사업자 집주인들이, 8억 집 6억에 파는 진짜 이유\n\n☞촬영일: 26년 12월 2일",
+    "published": "2026-12-11T03:30:19+00:00",
+    "title": "임대사업자 집주인들이, 8억 집 6억에 파는 진짜 이유 [아임해피]",
+    "video_id": "gXcG8hKnbjw"
+   },
+   "wait_checks": 0
+  },
   "g_AWc_p0j_4": {
    "done_at": "2026-12-10T07:20:24+00:00",
    "errors": 0,
