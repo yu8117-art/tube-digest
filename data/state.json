@@ -4784,15 +4784,7 @@
    "errors": 0,
    "first_seen": "2026-12-11T02:19:36+00:00",
    "published": "2026-12-11T02:12:26+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#벤투 #전북 #K리그",
-    "published": "2026-12-11T02:12:26+00:00",
-    "title": "K리그 역대 최고연봉! 벤투 전북행 비하인드 (w. 강성주 해설위원)",
-    "video_id": "6cyvW5UtWL8"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "6duVKQ-I_3Q": {
