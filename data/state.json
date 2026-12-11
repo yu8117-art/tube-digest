@@ -19639,6 +19639,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "VdKqEnwIqOM": {
+   "errors": 0,
+   "first_seen": "2026-12-11T06:49:33+00:00",
+   "published": "2026-12-11T06:47:52+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdUcjkyZtf-1WJyPPiETF1g",
+    "channel_name": "ITSub잇섭",
+    "description": "",
+    "published": "2026-12-11T06:47:52+00:00",
+    "title": "젠틀몬스터 AI 글래스 사왔는데 어디까지 될까?",
+    "video_id": "VdKqEnwIqOM"
+   },
+   "wait_checks": 0
+  },
   "Vdw0BGxQV4M": {
    "done_at": "2026-11-06T07:43:53+00:00",
    "errors": 0,
