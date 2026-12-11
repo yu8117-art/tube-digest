@@ -1832,15 +1832,7 @@
    "errors": 0,
    "first_seen": "2026-12-11T08:04:40+00:00",
    "published": "2026-12-11T06:39:18+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCsbNh54XE17pOZrdqW3VyXQ",
-    "channel_name": "정형돈의 제목없음TV",
-    "description": "채널에 가입하여 혜택을 누려보세요.\nhttps://www.youtube.com/channel/UCsbNh54XE17pOZrdqW3VyXQ/join\n\n시독자 여러분!!! 드디어 오셨습니다\n\n'독일 사람은 왜 목요일 마다 아픈가..?' \n의문만 남긴 채 1년이 넘은 이 시점에 \n다시 최준영 박사님이 찾아주셨습니다\n\n한때는 우리가 부러워했던 유럽!\n잘 사는 나라, 복지 좋은 나라 하면\n유럽을 떠올리곤 했었는데요~\n\n그런데 요즘 유럽이 좀 이상합니다...?\n프랑스 시위에 독일도 휘청이는 지금\n그렇게 부러워했던 북유럽의 복지에도 고민이 많다는데요!\n\n아니... 유럽아... 너 어쩌다가 이렇게 된 거니... 0__0;;\n\n자동차 산업부터 복지, 세금, 난민, 교육 문제까지!\n우리가 미처 몰랐던 유럽의 속사정을 들여다보면서\n\n과연 무슨 일이 벌어지고 있는지 확인해봅시다 !\n\n#정형돈 #박준형 #유럽 #경제위기 #독일 #프랑스 #이탈리아 #스웨덴",
-    "published": "2026-12-11T06:39:18+00:00",
-    "title": "꿈꾸던 유럽이 되었나요😮 로망은 개뿔. 현실은 쇼킹의 불바다🔥",
-    "video_id": "1o5mKi3nhk4"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "1otSqdH8F8U": {
@@ -15486,18 +15478,14 @@
    "wait_checks": 0
   },
   "OoFUEsMTuvg": {
+   "done_at": "2026-12-11T10:35:29+00:00",
    "errors": 0,
    "first_seen": "2026-12-11T10:04:40+00:00",
+   "last_attempt": "2026-12-11T10:34:45+00:00",
+   "notified": "2026-12-11T10:36:53+00:00",
    "published": "2026-12-11T10:00:03+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n\"지금 국가 마비 직전입니다\" 선진국 유럽이 몰락한 진짜 이유\n\"가스 미국보다 9배 비쌉니다\" 유럽이 무너진 진짜 이유\n기름값 조짐이 심상치 않다? 어마어마한 일 벌어질 겁니다\n\n☞촬영일: 26년 12월 10일",
-    "published": "2026-12-11T10:00:03+00:00",
-    "title": "“지금 국가 마비 직전입니다” 가스값 폭등에 가게·공장까지 문 닫는 유럽 지금 상황 [권효재 대표 1부]",
-    "video_id": "OoFUEsMTuvg"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "OpUhMk__nAk": {
@@ -17085,7 +17073,7 @@
   "R9SfgKPV_-Y": {
    "errors": 0,
    "first_seen": "2026-12-11T10:04:32+00:00",
-   "last_attempt": "2026-12-11T10:04:44+00:00",
+   "last_attempt": "2026-12-11T10:35:29+00:00",
    "published": "2026-12-11T10:00:28+00:00",
    "status": "pending",
    "video": {
