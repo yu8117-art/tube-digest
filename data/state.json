@@ -6725,6 +6725,17 @@
    },
    "wait_checks": 0
   },
+  "9gzhp8V-TUI": {
+   "done_at": "2026-12-11T12:38:36+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-11T12:34:37+00:00",
+   "last_attempt": "2026-12-11T12:34:46+00:00",
+   "notified": "2026-12-11T12:39:13+00:00",
+   "published": "2026-12-11T12:31:24+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "9j4cxLE4XZc": {
    "errors": 0,
    "first_seen": "2026-11-03T23:28:09+00:00",
@@ -21941,6 +21952,17 @@
    "notified": "2026-12-02T10:29:13+00:00",
    "published": "2026-12-02T10:00:22+00:00",
    "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "Z_YObdZPugg": {
+   "done_at": "2026-12-11T12:39:12+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-11T12:34:44+00:00",
+   "last_attempt": "2026-12-11T12:38:36+00:00",
+   "notified": "2026-12-11T12:39:14+00:00",
+   "published": "2026-12-11T12:25:23+00:00",
+   "source": "video",
    "status": "done",
    "wait_checks": 0
   },
