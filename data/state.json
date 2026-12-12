@@ -3836,6 +3836,17 @@
    "published": "2026-10-08T11:00:24+00:00",
    "status": "baseline"
   },
+  "4x_5i7-uqI4": {
+   "done_at": "2026-12-12T09:05:55+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-12T09:04:38+00:00",
+   "last_attempt": "2026-12-12T09:05:03+00:00",
+   "notified": "2026-12-12T09:05:57+00:00",
+   "published": "2026-12-12T09:00:04+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "4ycgI5NJuoQ": {
    "done_at": "2026-11-25T13:20:01+00:00",
    "errors": 0,
@@ -15960,6 +15971,17 @@
    "last_attempt": "2026-11-02T23:26:39+00:00",
    "notified": "2026-11-02T23:29:00+00:00",
    "published": "2026-11-02T11:00:07+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "PF9Qqt2UA5U": {
+   "done_at": "2026-12-12T09:05:03+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-12T09:04:34+00:00",
+   "last_attempt": "2026-12-12T09:04:41+00:00",
+   "notified": "2026-12-12T09:05:56+00:00",
+   "published": "2026-12-12T09:00:37+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0

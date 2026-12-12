@@ -1,0 +1,41 @@
+{
+ "video": {
+  "video_id": "PF9Qqt2UA5U",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"공격수 필요하다\" 맨유, 히샬리송 영입 노린다? 포체티노, 히샬리송은 좋은 선택일까",
+  "published": "2026-12-12T09:00:37+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#맨유 #히샬리송 #프리미어리그 #포체티노",
+  "url": "https://www.youtube.com/watch?v=PF9Qqt2UA5U"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/PF9Qqt2UA5U/maxresdefault.jpg",
+ "source": "video",
+ "duration": 680,
+ "summary": {
+  "headline": "토트넘에서 방출된 히샬리송, 맨유 이적설의 진실",
+  "thumbnail_text": "공격수 필요한 맨유, 히샬리송 영입 추진한다?",
+  "thumbnail_answer": "토트넘에서 제외된 히샬리송은 겨울 이적시장에서 맨유의 현실적인 공격수 보강 대안이 될 수 있다.",
+  "conclusion": "토트넘과 갈등을 빚고 있는 히샬리송은 맨유 이적설에 긍정적인 반응을 보였다. 지르크지의 부진과 세슈코의 부상으로 고민인 맨유 입장에서 겨울 이적시장의 나쁘지 않은 선택지다. 포체티노 감독의 전술적 성향에도 어느 정도 부합한다.",
+  "key_points": [
+   "토트넘 내부 기자 보도에 따르면 포체티노 감독이 히샬리송 영입을 고려하고 있다.",
+   "히샬리송은 맨유 이적 관련 SNS 게시물에 좋아요를 누르며 이적 의지를 간접적으로 드러냈다.",
+   "맨유는 세슈코의 부상과 지르크지의 부진으로 중앙 공격수가 절실한 상황이다.",
+   "히샬리송은 토트넘 1군 명단에서 제외되어 U-21 팀에서 뛰며 프로페셔널한 태도를 보여주었다.",
+   "겨울 이적시장에서 즉전감 공격수를 구하기 어려운 맨유에게 히샬리송은 현실적인 매물이다."
+  ],
+  "timeline": [],
+  "tags": [
+   "맨유",
+   "히샬리송",
+   "포체티노",
+   "프리미어리그",
+   "토트넘"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 63571,
+   "output_tokens": 405
+  }
+ },
+ "created_at": "2026-12-12T09:05:03+00:00"
+}
