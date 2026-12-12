@@ -7004,6 +7004,17 @@
    },
    "wait_checks": 0
   },
+  "A1grLLd7rz0": {
+   "done_at": "2026-12-12T11:06:14+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-12T11:04:33+00:00",
+   "last_attempt": "2026-12-12T11:05:28+00:00",
+   "notified": "2026-12-12T11:07:28+00:00",
+   "published": "2026-12-12T11:00:24+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "A1j-pOb-vYY": {
    "first_seen": "2026-10-09T08:14:30+00:00",
    "published": "2026-09-28T09:47:37+00:00",
@@ -19023,6 +19034,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "U6DiCbdHC88": {
+   "done_at": "2026-12-12T11:05:28+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-12T11:04:41+00:00",
+   "last_attempt": "2026-12-12T11:04:43+00:00",
+   "notified": "2026-12-12T11:07:30+00:00",
+   "published": "2026-12-12T11:00:25+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "U6Qk9ejZZ58": {
    "article_url": "https://yu8117-art.github.io/tube-digest/a/U6Qk9ejZZ58.html",
    "done_at": "2026-10-09T22:26:25+00:00",
@@ -25849,6 +25871,21 @@
    "first_seen": "2026-10-09T08:14:40+00:00",
    "published": "2026-10-01T07:17:04+00:00",
    "status": "baseline"
+  },
+  "e2CuKZzRygk": {
+   "errors": 0,
+   "first_seen": "2026-12-12T11:04:34+00:00",
+   "published": "2026-12-12T11:00:24+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "1초에 100만 번과 60번, 포항가속기연구소가 선택한 전략은 바로 정밀도였습니다. 약 1.1km에 달하는 4세대 방사광가속기 시설에서 수많은 장치가 정확한 타이밍에 작동하려면 기준 시간 신호를 안정적으로 전달하는 것이 중요한데요. 포항가속기연구소는 온도 변화에 따른 미세한 신호 오차까지 줄이기 위해 시간 신호를 전달하는 케이블에 별도의 온도 제어 시스템을 마련했습니다. 작은 오차도 놓치지 않는 대한민국 방사광가속기의 정밀한 기술을 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n제작 지원: 방송미디어통신위원회 방송통신발전기금\n\n#포항가속기연구소 #PAL #방사광가속기 #4세대방사광가속기 #PALXFEL #입자가속기 #안될과학",
+    "published": "2026-12-12T11:00:24+00:00",
+    "title": "포항가속기연구소가 정밀도에 승부를 건 이유?!",
+    "video_id": "e2CuKZzRygk"
+   },
+   "wait_checks": 0
   },
   "e2YBmABHBFY": {
    "article_url": "https://yu8117-art.github.io/tube-digest/a/e2YBmABHBFY.html",
@@ -35273,6 +35310,17 @@
     "title": "지금 강남이 문제가 아닙니다! #제네시스박",
     "video_id": "tpLvVaamplo"
    },
+   "wait_checks": 0
+  },
+  "trBIGx47fZ4": {
+   "done_at": "2026-12-12T11:07:27+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-12T11:04:40+00:00",
+   "last_attempt": "2026-12-12T11:06:15+00:00",
+   "notified": "2026-12-12T11:07:29+00:00",
+   "published": "2026-12-12T11:00:09+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "trd76aqk13E": {
