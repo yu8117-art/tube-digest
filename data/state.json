@@ -18477,6 +18477,7 @@
    "errors": 0,
    "first_seen": "2026-12-12T05:04:40+00:00",
    "last_attempt": "2026-12-12T05:04:44+00:00",
+   "notified": "2026-12-12T05:19:46+00:00",
    "published": "2026-12-12T05:00:06+00:00",
    "source": "video_notes",
    "status": "done",
