@@ -32861,6 +32861,17 @@
    "published": "2026-09-25T08:30:25+00:00",
    "status": "baseline"
   },
+  "ptKtV5gbWwk": {
+   "done_at": "2026-12-12T10:07:27+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-12T10:04:45+00:00",
+   "last_attempt": "2026-12-12T10:04:52+00:00",
+   "notified": "2026-12-12T10:07:28+00:00",
+   "published": "2026-12-12T10:00:24+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "ptmjG0qUiI4": {
    "errors": 0,
    "first_seen": "2026-12-01T04:04:41+00:00",
