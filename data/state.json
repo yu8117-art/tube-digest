@@ -34012,6 +34012,17 @@
    "published": "2026-10-06T07:31:29+00:00",
    "status": "baseline"
   },
+  "rf4jGjNm0H8": {
+   "done_at": "2026-12-12T11:51:15+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-12T11:49:29+00:00",
+   "last_attempt": "2026-12-12T11:49:38+00:00",
+   "notified": "2026-12-12T11:51:15+00:00",
+   "published": "2026-12-12T11:38:50+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "rfMHz0qB1Tk": {
    "errors": 0,
    "first_seen": "2026-10-14T08:41:33+00:00",
