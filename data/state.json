@@ -35751,6 +35751,21 @@
    },
    "wait_checks": 0
   },
+  "uPuYcNsBdlU": {
+   "errors": 0,
+   "first_seen": "2026-12-12T23:34:39+00:00",
+   "published": "2026-12-12T23:30:21+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "핵심은 한 가지 입니다",
+    "published": "2026-12-12T23:30:21+00:00",
+    "title": "재개발 투자가 일반 아파트 투자와 다른 점",
+    "video_id": "uPuYcNsBdlU"
+   },
+   "wait_checks": 0
+  },
   "uTjRl0PA0SE": {
    "done_at": "2026-11-01T02:06:01+00:00",
    "errors": 0,
