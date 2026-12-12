@@ -10083,6 +10083,17 @@
    },
    "wait_checks": 0
   },
+  "FJPA7ZCH1Eg": {
+   "done_at": "2026-12-12T08:06:47+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-12T08:04:42+00:00",
+   "last_attempt": "2026-12-12T08:04:45+00:00",
+   "notified": "2026-12-12T08:06:48+00:00",
+   "published": "2026-12-12T08:00:08+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "FLpdD66BKRU": {
    "done_at": "2026-10-21T12:58:33+00:00",
    "errors": 0,
