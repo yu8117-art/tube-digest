@@ -18472,6 +18472,16 @@
    "published": "2026-10-08T10:00:15+00:00",
    "status": "baseline"
   },
+  "TL3ts8o04TM": {
+   "done_at": "2026-12-12T05:09:47+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-12T05:04:40+00:00",
+   "last_attempt": "2026-12-12T05:04:44+00:00",
+   "published": "2026-12-12T05:00:06+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "TNWyWIg2Zlw": {
    "errors": 0,
    "first_seen": "2026-11-20T02:44:52+00:00",
@@ -22982,6 +22992,21 @@
    "published": "2026-10-16T09:00:07+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "_kaackP86LU": {
+   "errors": 0,
+   "first_seen": "2026-12-12T05:04:35+00:00",
+   "published": "2026-12-12T05:00:14+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-12T05:00:14+00:00",
+    "title": "광주 vs 서울이랜드!!! 승격 플레이오프 결정전!!!",
+    "video_id": "_kaackP86LU"
+   },
    "wait_checks": 0
   },
   "_me9Z0km3Sc": {
