@@ -25101,6 +25101,17 @@
    "published": "2026-09-21T10:43:39+00:00",
    "status": "baseline"
   },
+  "cOGyej6DUvM": {
+   "done_at": "2026-12-13T12:07:36+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T12:04:43+00:00",
+   "last_attempt": "2026-12-13T12:04:45+00:00",
+   "notified": "2026-12-13T12:07:37+00:00",
+   "published": "2026-12-13T11:55:15+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "cOgct68csgk": {
    "done_at": "2026-12-06T02:08:44+00:00",
    "errors": 0,
@@ -37515,6 +37526,21 @@
    "published": "2026-10-24T00:00:32+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "wfF2oH49R6Q": {
+   "errors": 0,
+   "first_seen": "2026-12-13T12:04:35+00:00",
+   "published": "2026-12-13T12:00:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCstI8HwGQsHdqLDgyH0PImw",
+    "channel_name": "최준영 박사의 지구본 연구소",
+    "description": "독일 벤츠 노사는 2027년부터 주당 근무시간을 35시간에서 37시간 30분으로 늘리기로 했습니다. 노조가 임금 인상 없이 근무 연장을 받아들인 대신 회사는 독일 투자와 공장 운영에 관해 무엇을 약속했을까요?\n\n사진 출처  Mercedes-Benz Group  ·  삽화  いらすとや\n\n#벤츠 #독일 #노동시간 #자동차산업 #지구본연구소",
+    "published": "2026-12-13T12:00:01+00:00",
+    "title": "벤츠 노조는 왜 임금 인상 없이 주 2시간 반 더 일하기로 했을까?",
+    "video_id": "wfF2oH49R6Q"
+   },
    "wait_checks": 0
   },
   "wiLNKyXIAWs": {
