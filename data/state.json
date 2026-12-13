@@ -5874,6 +5874,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "87oWGcTzo_0": {
+   "done_at": "2026-12-13T08:06:43+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T08:04:47+00:00",
+   "last_attempt": "2026-12-13T08:04:51+00:00",
+   "notified": "2026-12-13T08:07:32+00:00",
+   "published": "2026-12-13T08:00:25+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "88LFdKb8LW4": {
    "errors": 0,
    "first_seen": "2026-11-12T19:07:44+00:00",
@@ -25394,6 +25405,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "crNL8jRhFbk": {
+   "errors": 0,
+   "first_seen": "2026-12-13T08:04:43+00:00",
+   "published": "2026-12-13T08:01:49+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCstI8HwGQsHdqLDgyH0PImw",
+    "channel_name": "최준영 박사의 지구본 연구소",
+    "description": "차 한 대를 만드는 데 드는 생산직 인건비는 공장마다 얼마나 다를까요? 독일 공장을 100으로 놓으면 미국은 82, 헝가리는 25입니다. 벤츠가 헝가리 케치케메트 공장의 연간 생산능력을 35만 대까지 늘리려는 배경을 살펴봅니다.\n\n사진 출처  Mercedes-Benz Group  ·  삽화  いらすとや\n\n#벤츠 #헝가리 #인건비 #자동차산업 #지구본연구소",
+    "published": "2026-12-13T08:01:49+00:00",
+    "title": "벤츠 한 대당 인건비가 독일의 4분의 1인 헝가리 공장",
+    "video_id": "crNL8jRhFbk"
+   },
+   "wait_checks": 0
+  },
   "ct56zed7PxA": {
    "errors": 0,
    "first_seen": "2026-10-26T03:00:37+00:00",
@@ -31494,6 +31520,17 @@
    "first_seen": "2026-11-18T17:34:38+00:00",
    "published": "2026-11-18T10:00:08+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "n92eJ8wNw1w": {
+   "done_at": "2026-12-13T08:07:30+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T08:04:45+00:00",
+   "last_attempt": "2026-12-13T08:06:43+00:00",
+   "notified": "2026-12-13T08:07:31+00:00",
+   "published": "2026-12-13T08:00:01+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "nAOcaZgYhEk": {
