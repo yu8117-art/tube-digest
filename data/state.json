@@ -14754,6 +14754,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "MpWPmg3Y0mU": {
+   "errors": 0,
+   "first_seen": "2026-12-13T09:19:38+00:00",
+   "published": "2026-12-13T09:13:07+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC7F6UDq3gykPZHWRhrj_BDw",
+    "channel_name": "사물궁이 잡학지식",
+    "description": "- 사물궁이 유튜브 채널 구독 : https://youtube.com/@사물궁이\n- 사물궁이 시리즈 정주행 : https://youtube.com/playlist?list=PLs8vi5Jd35y55jcjDHMWIXfWjl206sSSF\n- 궁금증 제보 : https://forms.gle/xT6HQEpVTYbfe9EY8\n- 유튜브 멤버십 가입 : https://youtube.com/channel/UC7F6UDq3gykPZHWRhrj_BDw/join\n- E-Mail : facebookspeedwg@gmail.com",
+    "published": "2026-12-13T09:13:07+00:00",
+    "title": "달의 땅은 누구의 것일까?",
+    "video_id": "MpWPmg3Y0mU"
+   },
+   "wait_checks": 0
+  },
   "MquyQrOqYuI": {
    "errors": 0,
    "first_seen": "2026-10-14T08:11:22+00:00",
@@ -34642,6 +34657,17 @@
     "title": "원숭이는 왜 사람처럼 말을 하지 못할까?",
     "video_id": "sCHHh9lNw3E"
    },
+   "wait_checks": 0
+  },
+  "sFZcbkSMinQ": {
+   "done_at": "2026-12-13T09:20:40+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T09:19:36+00:00",
+   "last_attempt": "2026-12-13T09:19:46+00:00",
+   "notified": "2026-12-13T09:20:41+00:00",
+   "published": "2026-12-13T09:10:37+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "sFcABicBhDs": {
