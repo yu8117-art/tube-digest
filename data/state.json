@@ -9950,15 +9950,7 @@
    "errors": 0,
    "first_seen": "2026-12-13T12:49:34+00:00",
    "published": "2026-12-13T12:49:02+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-13T12:49:02+00:00",
-    "title": "광주 vs 서울이랜드!!! 승격 플레이오프 결정전!!!",
-    "video_id": "Ew2oFaqTkOE"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "Ex1oAlrq0jM": {
