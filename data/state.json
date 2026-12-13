@@ -5851,6 +5851,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "82ZPVHzBUz0": {
+   "done_at": "2026-12-13T09:05:07+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T09:04:39+00:00",
+   "last_attempt": "2026-12-13T09:04:44+00:00",
+   "notified": "2026-12-13T09:06:09+00:00",
+   "published": "2026-12-13T09:00:16+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "83Cz2zRbVKc": {
    "errors": 0,
    "first_seen": "2026-11-18T17:34:54+00:00",
@@ -10770,6 +10781,17 @@
    "last_attempt": "2026-11-11T08:24:11+00:00",
    "notified": "2026-11-11T08:38:54+00:00",
    "published": "2026-11-10T02:00:39+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "GEz5YfWQa9E": {
+   "done_at": "2026-12-13T09:06:07+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T09:04:34+00:00",
+   "last_attempt": "2026-12-13T09:05:07+00:00",
+   "notified": "2026-12-13T09:06:08+00:00",
+   "published": "2026-12-13T09:00:08+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
@@ -29772,6 +29794,21 @@
    "published": "2026-10-22T13:35:07+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "kEWVKWukX-I": {
+   "errors": 0,
+   "first_seen": "2026-12-13T09:04:43+00:00",
+   "published": "2026-12-13T09:00:36+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등",
+    "published": "2026-12-13T09:00:36+00:00",
+    "title": "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등",
+    "video_id": "kEWVKWukX-I"
+   },
    "wait_checks": 0
   },
   "kJOAC2wHRtU": {
