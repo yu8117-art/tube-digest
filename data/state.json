@@ -3087,6 +3087,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "3uBTSbbjt2M": {
+   "done_at": "2026-12-13T10:35:39+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T10:34:39+00:00",
+   "last_attempt": "2026-12-13T10:34:40+00:00",
+   "notified": "2026-12-13T10:35:40+00:00",
+   "published": "2026-12-13T10:28:28+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "3xGf9axR4hc": {
    "errors": 0,
    "first_seen": "2026-12-09T09:04:45+00:00",
