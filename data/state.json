@@ -19270,6 +19270,17 @@
    "published": "2026-06-19T08:00:24+00:00",
    "status": "baseline"
   },
+  "UNDOXnW5fq8": {
+   "done_at": "2026-12-13T02:07:20+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T02:04:34+00:00",
+   "last_attempt": "2026-12-13T02:06:21+00:00",
+   "notified": "2026-12-13T02:08:00+00:00",
+   "published": "2026-12-13T02:00:31+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "UNhz4wLPuu8": {
    "errors": 0,
    "first_seen": "2026-11-17T18:52:10+00:00",
@@ -24437,6 +24448,17 @@
    "status": "done",
    "wait_checks": 7
   },
+  "bmy7RpT3PfQ": {
+   "done_at": "2026-12-13T02:07:58+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T02:04:34+00:00",
+   "last_attempt": "2026-12-13T02:07:21+00:00",
+   "notified": "2026-12-13T02:08:00+00:00",
+   "published": "2026-12-13T02:00:04+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "bn--mwgIECk": {
    "done_at": "2026-12-01T08:35:22+00:00",
    "errors": 0,
@@ -26782,6 +26804,21 @@
    "published": "2026-11-05T09:00:30+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "fO4ARsc7cho": {
+   "errors": 0,
+   "first_seen": "2026-12-13T02:04:37+00:00",
+   "published": "2026-12-13T01:57:25+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "🗺️ 홍해는 왜 세계에서 가장 중요하고, 가장 위험한 바다가 됐을까요? ⚓ 폭 29km 해협 때문에 전 세계 물가가 폭등한다?! 🌊 홍해의 가치는 물고기도 광물도 아닌 '지름길'에 있습니다. 🚢 대항해시대에 우회당했다가 운하 개통과 함께 다시 떠오른 홍해의 역사와 지정학을 두선생과 함께 알아보시죠! 😲\n\n#역사 #지리 #홍해 #수에즈운하 #지정학 #중동분쟁 #후티",
+    "published": "2026-12-13T01:57:25+00:00",
+    "title": "세계 무역의 중심이 이동한 진짜 이유 #역사 #지정학 #세계사",
+    "video_id": "fO4ARsc7cho"
+   },
    "wait_checks": 0
   },
   "fPcp4D9-6Zg": {
@@ -34835,6 +34872,17 @@
    "last_attempt": "2026-10-24T11:05:00+00:00",
    "notified": "2026-10-24T11:07:04+00:00",
    "published": "2026-10-24T11:02:14+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "t0bj6MtT25I": {
+   "done_at": "2026-12-13T02:06:21+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T02:04:32+00:00",
+   "last_attempt": "2026-12-13T02:04:47+00:00",
+   "notified": "2026-12-13T02:07:59+00:00",
+   "published": "2026-12-13T02:02:17+00:00",
    "source": "video_notes",
    "status": "done",
    "wait_checks": 0
