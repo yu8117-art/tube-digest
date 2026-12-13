@@ -1,0 +1,90 @@
+{
+ "video": {
+  "video_id": "KYnCJn6R2mU",
+  "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+  "channel_name": "안될과학 Unrealscience",
+  "title": "한국 연구진이 만든 신물질 카고민, 극저온 양자컴퓨터의 시대는 끝날 수 있을까? (서울대 강민구 교수)",
+  "published": "2026-12-13T06:00:26+00:00",
+  "description": "◆ Thanks to \nEditor : 김소라\nGuest : 서울대학교 강민구 교수\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
+  "url": "https://www.youtube.com/watch?v=KYnCJn6R2mU"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/KYnCJn6R2mU/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1481,
+ "summary": {
+  "headline": "상온 양자 컴퓨터의 한계를 넘을 신물질 카고민 개발",
+  "thumbnail_text": "앞으로 10년 방향이 결정됐구나",
+  "thumbnail_answer": "상온에서 애니온을 구현할 수 있는 카고민 물질을 개발해 극저온 장벽을 넘을 돌파구를 찾았다.",
+  "conclusion": "서울대 강민구 교수팀은 상온에서 애니온을 구현할 수 있는 신물질 카고민을 세계 최초로 개발했다. 이 물질은 양자 컴퓨터의 가장 큰 난제인 온도 제약 문제를 해결할 열쇠를 쥐고 있다. 향후 상온 양자 컴퓨터 상용화의 발판을 마련했다.",
+  "key_points": [
+   "양자 컴퓨터는 정보 안정성을 위해 극저온 냉각 장치가 필수적이다.",
+   "위상 양자 컴퓨팅에 사용되는 애니온은 외부 열 노이즈에 강한 특성이 있다.",
+   "서울대 강민구 교수팀은 육각형과 삼각형이 반복되는 카고민 격자 구조를 구현했다.",
+   "카고민 내 전자는 질량이 무한대에 가까운 특성을 보여 상온에서도 양자 상태 유지가 가능하다.",
+   "이론적으로 상온에 가까운 290K에서 애니온 현상을 구현할 수 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "오프닝 및 교수 소개",
+    "points": [
+     "서울대 물리천문학부 강민구 교수 출연",
+     "양자 컴퓨터와 극저온 냉각 장치 소개"
+    ]
+   },
+   {
+    "seconds": 194,
+    "title": "양자 컴퓨터를 차갑게 유지해야 하는 이유",
+    "points": [
+     "양자 상태의 안정성을 높이기 위해 저온이 필요하다.",
+     "열적 노이즈로 인해 양자 정보가 뒤틀리는 것을 막는다."
+    ]
+   },
+   {
+    "seconds": 440,
+    "title": "위상 양자 컴퓨팅과 애니온",
+    "points": [
+     "위상 양자 컴퓨팅은 애니온 입자를 이용하는 방식이다.",
+     "애니온은 위상학적으로 보호되어 열 노이즈에 덜 민감하다."
+    ]
+   },
+   {
+    "seconds": 736,
+    "title": "전통적 입자 분류와 애니온의 차이점",
+    "points": [
+     "기존 양자역학은 입자를 페르미온과 보존으로 분류한다.",
+     "애니온은 두 입자를 교환했을 때 임의의 위상을 가질 수 있다."
+    ]
+   },
+   {
+    "seconds": 930,
+    "title": "신물질 카고민의 구조와 특징",
+    "points": [
+     "카고미 격자 패턴을 가진 2차원 물질 카고민을 개발했다.",
+     "그래핀과 달리 전자가 무한히 무겁게 움직이는 특성이 있다."
+    ]
+   },
+   {
+    "seconds": 1205,
+    "title": "상온 구현 가능성",
+    "points": [
+     "카고민의 무거운 전자를 이용하면 290K 상온 근처에서도 구현 가능하다.",
+     "서늘한 온도에서 양자 현상을 유지할 수 있다."
+    ]
+   }
+  ],
+  "tags": [
+   "양자컴퓨터",
+   "카고민",
+   "애니온",
+   "강민구교수",
+   "신물질"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 136612,
+   "output_tokens": 1032
+  }
+ },
+ "created_at": "2026-12-13T06:05:15+00:00"
+}
