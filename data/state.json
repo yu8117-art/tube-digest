@@ -37424,6 +37424,21 @@
    },
    "wait_checks": 0
   },
+  "wUA_6S3B_iw": {
+   "errors": 0,
+   "first_seen": "2026-12-13T19:04:38+00:00",
+   "published": "2026-12-13T18:50:57+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-13T18:50:57+00:00",
+    "title": "맨유 vs 팰리스 멸망전!! 패배하는 팀이 꼴등 된다",
+    "video_id": "wUA_6S3B_iw"
+   },
+   "wait_checks": 0
+  },
   "wUuftSOUwNU": {
    "errors": 0,
    "first_seen": "2026-12-10T11:04:38+00:00",
