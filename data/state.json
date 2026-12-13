@@ -6105,6 +6105,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "8VGJrjEi-Ck": {
+   "done_at": "2026-12-13T01:07:16+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T01:04:38+00:00",
+   "last_attempt": "2026-12-13T01:04:41+00:00",
+   "notified": "2026-12-13T01:08:15+00:00",
+   "published": "2026-12-13T01:00:39+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "8VY-U9WvhEE": {
    "done_at": "2026-11-03T22:56:12+00:00",
    "errors": 0,
@@ -27684,6 +27695,17 @@
     "title": "공간 자체가 우주의 데이터 연산과정에서 만들어진다는 연구",
     "video_id": "h6oZCFyKO7s"
    },
+   "wait_checks": 0
+  },
+  "h8uOLGZWTv4": {
+   "done_at": "2026-12-13T01:08:14+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-13T01:04:40+00:00",
+   "last_attempt": "2026-12-13T01:07:16+00:00",
+   "notified": "2026-12-13T01:08:15+00:00",
+   "published": "2026-12-13T01:00:17+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "h9lFhRCt72Y": {
