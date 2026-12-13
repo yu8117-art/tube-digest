@@ -29841,15 +29841,7 @@
    "errors": 0,
    "first_seen": "2026-12-13T09:04:43+00:00",
    "published": "2026-12-13T09:00:36+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
-    "channel_name": "조코딩 JoCoding",
-    "description": "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등",
-    "published": "2026-12-13T09:00:36+00:00",
-    "title": "IT뉴스 - GPT-6.3 Astra 미쳤다, 나노바나나 3, 엔트로픽 model 7, Claude Duet, Muse 한국 출시, 뇌 읽는 AI, MAI 신모델 등",
-    "video_id": "kEWVKWukX-I"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "kJOAC2wHRtU": {
@@ -30987,6 +30979,21 @@
    "published": "2026-11-03T11:00:26+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "lyniVXtWZCU": {
+   "errors": 0,
+   "first_seen": "2026-12-13T11:19:43+00:00",
+   "published": "2026-12-13T11:13:59+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "12/13(일) 라이브 입니다.\n\n📌 2027 연회원 멤버십 모집중! (지금 얼리버드 할인)\nhttps://www.genesispark.co.kr/classes/324608\n\n📌 '매도의 기술' 온라인 특강 오픈! (+ 1:1 코칭권 빠르게 선점하세요!)\nhttps://blog.naver.com/genesis421/224488190186\n\n📌 명동 본점 롯데백화점 세금 특강! + 1:1 현장 질문 (12/12, 토, 오후 2시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0001&yy=2026&lectSmsterCd=4&lectCd=0351\n\n📌 수원 타임빌라스 롯데백화점 세금 특강! + 1:1 현장 질문 (1/16, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0349&yy=2026&lectSmsterCd=4&lectCd=0245\n\n📌 부산 롯데백화점 세금 특강! + 1:1 현장 질문 (1/30, 토, 오후 4시 30분)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0005&yy=2026&lectSmsterCd=4&lectCd=0718\n\n📌 강남(한티역) 롯데백화점 세금 특강! + 1:1 현장 질문 (2/21, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0013&yy=2026&lectSmsterCd=4&lectCd=0403\n\n📌 관악 롯데백화점 세금 특강! + 1:1 현장 질문 (2/27, 토, 오후 1시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0006&yy=2026&lectSmsterCd=4&lectCd=0876\n\n📌 강의 공지 및 할인 이벤트 등\n문자 알림 신청하기!\nhttps://forms.gle/FUcrQcijfLk9tcdb8",
+    "published": "2026-12-13T11:13:59+00:00",
+    "title": "차라리 과태료 내고 던지세요! (재초환 주택수에 주임사 포함) / 집값 안 올라도 고가 아파트 세금 두 배 뛴다",
+    "video_id": "lyniVXtWZCU"
+   },
    "wait_checks": 0
   },
   "m4K7aZbXkqA": {
