@@ -22560,6 +22560,21 @@
    "published": "2026-10-16T12:25:24+00:00",
    "status": "baseline"
   },
+  "ZPYLPm6AV-Q": {
+   "errors": 0,
+   "first_seen": "2026-12-14T07:49:40+00:00",
+   "published": "2026-12-14T07:48:39+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "🗺️ 홍해는 왜 세계에서 가장 중요하고, 가장 위험한 바다가 됐을까요? ⚓ 폭 29km 해협 때문에 전 세계 물가가 폭등한다?! 🌊 홍해의 가치는 물고기도 광물도 아닌 '지름길'에 있습니다. 🚢 대항해시대에 우회당했다가 운하 개통과 함께 다시 떠오른 홍해의 역사와 지정학을 두선생과 함께 알아보시죠! 😲\n\n#역사 #지리 #대항해시대 #대서양 #지정학",
+    "published": "2026-12-14T07:48:39+00:00",
+    "title": "유럽인들이 목숨 걸고 대서양으로 나간 진짜 이유 #세계사 #대항해시대 #유럽사",
+    "video_id": "ZPYLPm6AV-Q"
+   },
+   "wait_checks": 0
+  },
   "ZPd9Q9Q_rxs": {
    "done_at": "2026-10-15T09:14:09+00:00",
    "errors": 0,
