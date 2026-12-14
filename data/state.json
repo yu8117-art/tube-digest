@@ -30330,6 +30330,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "kLvnTlgufUQ": {
+   "errors": 0,
+   "first_seen": "2026-12-14T10:49:36+00:00",
+   "published": "2026-12-14T10:40:46+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCstI8HwGQsHdqLDgyH0PImw",
+    "channel_name": "최준영 박사의 지구본 연구소",
+    "description": "엘살바도르에서 갱단을 대대적으로 단속한 뒤 살인율이 급감했습니다. 밤에도 안심하고 다닐 수 있게 됐다는 정부의 설명과 부당한 체포를 둘러싼 인권 논란을 함께 짚어봅니다.\n\n본편 보기  https://www.youtube.com/watch?v=uhLqH7E4OmY\n\n#엘살바도르 #부켈레 #치안 #인권 #지구본연구소\n\n사진 출처\nRep. María Elvira Salazar Press Office · https://commons.wikimedia.org/wiki/File:Nayib_Bukele_in_2024.jpg · Public domain\nCasa Presidencial El Salvador · https://commons.wikimedia.org/wiki/File:Vista_aérea_de_Biblioteca_Nacional_de_El_Salvador.jpg · CC0 1.0\n썸네일  AndreX · https://commons.wikimedia.org/wiki/File:Presidente_Bukele.jpg · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ · 정사각형 발췌 및 조판",
+    "published": "2026-12-14T10:40:46+00:00",
+    "title": "엘살바도르, 살인율이 떨어졌는데 왜 논란일까?",
+    "video_id": "kLvnTlgufUQ"
+   },
+   "wait_checks": 0
+  },
   "kMK87CUq9_8": {
    "done_at": "2026-11-01T21:17:07+00:00",
    "errors": 0,
