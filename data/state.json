@@ -280,6 +280,21 @@
    },
    "wait_checks": 0
   },
+  "-GLBokb9xxA": {
+   "errors": 0,
+   "first_seen": "2026-12-14T12:19:44+00:00",
+   "published": "2026-12-14T12:15:24+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 14\n     출연자 : 박종훈, 함정남 차장(IBK투자증권)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-14T12:15:24+00:00",
+    "title": "로봇주 언제까지 들고 있을까",
+    "video_id": "-GLBokb9xxA"
+   },
+   "wait_checks": 0
+  },
   "-HyKpr5N1Es": {
    "done_at": "2026-11-14T14:56:25+00:00",
    "errors": 0,
