@@ -6518,6 +6518,17 @@
    },
    "wait_checks": 0
   },
+  "8v6IGo-qLr8": {
+   "done_at": "2026-12-14T09:35:02+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T09:34:31+00:00",
+   "last_attempt": "2026-12-14T09:34:43+00:00",
+   "notified": "2026-12-14T09:37:35+00:00",
+   "published": "2026-12-14T09:23:13+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "8yPYAXPuxZU": {
    "first_seen": "2026-11-18T08:43:58+00:00",
    "published": "2026-11-16T06:00:31+00:00",
@@ -27111,6 +27122,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "f1dIbm6U3CU": {
+   "done_at": "2026-12-14T09:37:34+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T09:34:37+00:00",
+   "last_attempt": "2026-12-14T09:35:02+00:00",
+   "notified": "2026-12-14T09:37:35+00:00",
+   "published": "2026-12-14T09:00:01+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "f1tkcXZP_vE": {
    "done_at": "2026-10-27T11:04:07+00:00",
    "errors": 0,
@@ -35364,6 +35386,21 @@
     "published": "2026-12-12T01:32:54+00:00",
     "title": "독일을 뒤흔든 다섯 표",
     "video_id": "s_PyBfDJQUU"
+   },
+   "wait_checks": 0
+  },
+  "s_iuFAfWV-w": {
+   "errors": 0,
+   "first_seen": "2026-12-14T09:34:42+00:00",
+   "published": "2026-12-14T08:43:17+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+    "channel_name": "언더스탠딩 : 세상의 모든 지식",
+    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
+    "published": "2026-12-14T08:43:17+00:00",
+    "title": "12/14(월) 법은 정의가 아니라 효율을 따져야 합니다 (연세대 경제학부 한순구 교수)",
+    "video_id": "s_iuFAfWV-w"
    },
    "wait_checks": 0
   },
