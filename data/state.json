@@ -13049,6 +13049,17 @@
    },
    "wait_checks": 0
   },
+  "JbydcqhMS7U": {
+   "done_at": "2026-12-14T08:36:09+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T08:34:43+00:00",
+   "last_attempt": "2026-12-14T08:35:17+00:00",
+   "notified": "2026-12-14T08:36:10+00:00",
+   "published": "2026-12-14T08:30:08+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "JeLneCTkQUQ": {
    "done_at": "2026-11-29T11:19:49+00:00",
    "errors": 0,
@@ -15511,6 +15522,21 @@
     "published": "2026-12-12T22:30:07+00:00",
     "title": "종부세 1억씩 나와도 집주인들이 집 안 파는 진짜 이유 [망고쌤]",
     "video_id": "Nm-dAh4CxL4"
+   },
+   "wait_checks": 0
+  },
+  "Nmgp-LLDprA": {
+   "errors": 0,
+   "first_seen": "2026-12-14T08:34:41+00:00",
+   "published": "2026-12-14T08:28:05+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-14T08:28:05+00:00",
+    "title": "맨유 vs 팰리스 멸망전!! 패배하는 팀이 꼴등 된다",
+    "video_id": "Nmgp-LLDprA"
    },
    "wait_checks": 0
   },
@@ -22830,6 +22856,21 @@
     "published": "2026-11-28T03:30:37+00:00",
     "title": "강남 아파트 지금이 기회입니다, 10년에 한두 번 올까 말까 합니다 [빠숑]",
     "video_id": "ZerW9qWdW94"
+   },
+   "wait_checks": 0
+  },
+  "ZgiiINXSMX8": {
+   "errors": 0,
+   "first_seen": "2026-12-14T08:34:47+00:00",
+   "published": "2026-12-14T08:30:39+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n예전 집값 되길 기다리면 영원히 집 못 삽니다\n\n☞촬영일: 26년 12월 10일",
+    "published": "2026-12-14T08:30:39+00:00",
+    "title": "예전 집값 되길 기다리면 영원히 집 못 삽니다 [김효선 위원]",
+    "video_id": "ZgiiINXSMX8"
    },
    "wait_checks": 0
   },
@@ -39581,6 +39622,17 @@
    "first_seen": "2026-10-25T22:32:09+00:00",
    "published": "2026-10-25T22:28:01+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "zNIMe_VrJeg": {
+   "done_at": "2026-12-14T08:35:17+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T08:34:43+00:00",
+   "last_attempt": "2026-12-14T08:34:51+00:00",
+   "notified": "2026-12-14T08:36:11+00:00",
+   "published": "2026-12-14T08:30:20+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "zOqbBYi3k1A": {
