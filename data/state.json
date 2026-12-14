@@ -7774,6 +7774,21 @@
    },
    "wait_checks": 0
   },
+  "ArJ5_eQFFAg": {
+   "errors": 0,
+   "first_seen": "2026-12-14T13:34:44+00:00",
+   "published": "2026-12-14T13:30:10+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 14\n     출연자 : 박종훈, 최보화\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-14T13:30:10+00:00",
+    "title": "호주에서 30달러로 살아가는 법",
+    "video_id": "ArJ5_eQFFAg"
+   },
+   "wait_checks": 0
+  },
   "Au2jZfQ9-kU": {
    "errors": 0,
    "first_seen": "2026-11-25T09:34:45+00:00",
