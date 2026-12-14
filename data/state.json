@@ -17058,6 +17058,21 @@
    },
    "wait_checks": 0
   },
+  "Q66DHbmwC34": {
+   "errors": 0,
+   "first_seen": "2026-12-14T11:00:15+00:00",
+   "published": "2026-12-14T10:51:31+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "영상 협조 및 Credit: NAOJ & Asahi Shimbun\n이 방송은 아사히 신문과의 협의 후 이루어지는 방송이므로 협의없는 재송출을 금지합니다.\n\n◆ 당신의 사연을 노래로 만들어 선물드립니다!\n◆ 사연신청하기 : https://naver.me/xaTcSUnK \n\n◆ 모어사이언스 신상 굿즈 구경하러 가기!\nhttps://smartstore.naver.com/morescience\n\n◆신상 누리호 항공점퍼, 누리호 뱃지, 포스터, 누리호 텀블러\nhttps://smartstore.naver.com/morescience/search?q=누리호\n\n◆『우리는 어쩌다 과학을 믿게 되었을까?』\n예스24 https://t.ly/E0es4\n알라딘 https://t.ly/WpoQt\n교보문고 https://t.ly/0g_Yd",
+    "published": "2026-12-14T10:51:31+00:00",
+    "title": "2026 쌍둥이자리 유성우 생중계 - 보이는 라디오 [항성의 우주를 걷는 시간]",
+    "video_id": "Q66DHbmwC34"
+   },
+   "wait_checks": 0
+  },
   "Q9GQu0Jvc7k": {
    "errors": 0,
    "first_seen": "2026-11-25T08:16:30+00:00",
@@ -24401,6 +24416,21 @@
    "first_seen": "2026-10-22T04:00:19+00:00",
    "published": "2026-10-21T12:00:37+00:00",
    "status": "baseline"
+  },
+  "b1tfL7XHKTg": {
+   "errors": 0,
+   "first_seen": "2026-12-14T11:00:17+00:00",
+   "published": "2026-12-14T11:00:03+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+    "channel_name": "에스오디 SOD",
+    "description": "#에스오디 #과학 #기술 #휴머노이드 #lyris",
+    "published": "2026-12-14T11:00:03+00:00",
+    "title": "현재 휴머노이드 특이점이 온 이유 ㄷㄷ",
+    "video_id": "b1tfL7XHKTg"
+   },
+   "wait_checks": 0
   },
   "b270jMdTTsY": {
    "errors": 0,
