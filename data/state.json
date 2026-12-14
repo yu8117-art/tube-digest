@@ -27328,6 +27328,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "fXkAXZWfV8o": {
+   "done_at": "2026-12-14T07:36:24+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T07:34:40+00:00",
+   "last_attempt": "2026-12-14T07:34:40+00:00",
+   "notified": "2026-12-14T07:36:24+00:00",
+   "published": "2026-12-14T07:34:16+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "fZhAkT8HRGA": {
    "errors": 0,
    "first_seen": "2026-12-10T08:34:42+00:00",
