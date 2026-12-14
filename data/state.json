@@ -15259,6 +15259,17 @@
    },
    "wait_checks": 0
   },
+  "NJQPWqM6gB8": {
+   "done_at": "2026-12-14T09:06:01+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T09:04:42+00:00",
+   "last_attempt": "2026-12-14T09:05:28+00:00",
+   "notified": "2026-12-14T09:06:03+00:00",
+   "published": "2026-12-14T09:00:07+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "NKEJEBm4k10": {
    "done_at": "2026-11-21T00:28:45+00:00",
    "errors": 0,
@@ -20670,6 +20681,21 @@
    "first_seen": "2026-10-09T08:14:40+00:00",
    "published": "2026-05-29T08:41:57+00:00",
    "status": "baseline"
+  },
+  "W11cXpA5j40": {
+   "errors": 0,
+   "first_seen": "2026-12-14T09:04:35+00:00",
+   "published": "2026-12-14T09:00:29+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCstI8HwGQsHdqLDgyH0PImw",
+    "channel_name": "최준영 박사의 지구본 연구소",
+    "description": "지역 신문의 부고란, 연금 지급 공고, 유족이 남긴 글과 묘비까지. 사망 시점과 장소를 하나씩 대조해 전사자를 확인하는 과정을 따라갑니다.\n\n본편 보기  https://www.youtube.com/watch?v=QogJ2Llc4ig\n\n#러시아 #우크라이나 #전사자 #통계 #지구본연구소\n\n사진 출처\nNational Police of Ukraine / npu.gov.ua · https://commons.wikimedia.org/wiki/File:Bakhmut_during_the_battle_(2023-05-20)_01.jpg · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · 세로 발췌 및 명암 조정\nFopeteh · https://commons.wikimedia.org/wiki/File:2012-07-24_вид_из_самолёта_на_город_Абакан.jpg · CC0 1.0\nФоткал не Более Двух Часов Подряд · https://commons.wikimedia.org/wiki/File:2025-08-15_воинский_сектор_на_кладбище_№_7_(Абакан).jpg · CC0 1.0",
+    "published": "2026-12-14T09:00:29+00:00",
+    "title": "러시아 전사자 집계, 어떻게 하는 걸까?",
+    "video_id": "W11cXpA5j40"
+   },
+   "wait_checks": 0
   },
   "W3DWmwr-A28": {
    "done_at": "2026-12-10T08:35:07+00:00",
@@ -38963,6 +38989,17 @@
     "title": "의회 자리 때문에 생긴 좌파와 우파 #역사 #상식 #시사",
     "video_id": "y7V72VE-9Ts"
    },
+   "wait_checks": 0
+  },
+  "yA-7Ufx8WLA": {
+   "done_at": "2026-12-14T09:05:28+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T09:04:41+00:00",
+   "last_attempt": "2026-12-14T09:04:45+00:00",
+   "notified": "2026-12-14T09:06:02+00:00",
+   "published": "2026-12-14T09:00:08+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "yAvp4AtBG6A": {

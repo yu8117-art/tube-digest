@@ -1,0 +1,74 @@
+{
+ "video": {
+  "video_id": "yA-7Ufx8WLA",
+  "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+  "channel_name": "스마트튜브(스튜TV)",
+  "title": "매물 8만 건이면 집값 빠진다? 데이터는 '정반대'를 말합니다!(윤지해 평론가)",
+  "published": "2026-12-14T09:00:08+00:00",
+  "description": "27년 첫 무료 세미나 1월 10일! \nhttps://blog.naver.com/ppassong/224514811390\n\n인천 정규강의 온라인) 3주 만에 끝내는 인천 9개 구 완전정복!\nhttps://www.smarttube.kr/web/62?wmod=detail&idx=663\n\n서울 정규강의 온라인) 서울 25개구 사야 할 아파트 모두 짚어 드립니다! - 훨훨\nhttps://www.smarttube.kr/web/62?wmod=detail&idx=613\n\n경기 정규강의 온라인) 경기도 바닥까지 다 뒤져셔 추천합니다! \nhttps://www.smarttube.kr/web/62?wmod=detail&idx=637\n\n부동산 끝판왕, 트루카피의 지금 당장 사야 할 아파트 리스트 200!\nhttps://www.smarttube.kr/web/61?wmod=detail&idx=656\n\n온라인 한시 특강) 지금 경매에서 돈 버는 사람들의 투자 전략 - 달천 정민우\nhttps://www.smarttube.kr/web/64?wmod=detail&idx=631\n\n온라인 정규강의) 정비사업은 이렇게 하셔야 합니다! - 역사부터 방법, 물건 추천까지! 완벽!\nhttps://www.smarttube.kr/web/64?wmod=detail&idx=597\n\n스마트튜브 공식 단톡방입니다!\nhttps://open.kakao.com/o/gZknawQg\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+  "url": "https://www.youtube.com/watch?v=yA-7Ufx8WLA"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/yA-7Ufx8WLA/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1787,
+ "summary": {
+  "headline": "매물 증가와 집값 하락은 무관하다",
+  "thumbnail_text": "서울 집값 진짜 빠지나?",
+  "thumbnail_answer": "매물이 늘어도 수요가 뒷받침되지 않으면 집값 하락의 필수 조건이 되지 않는다.",
+  "conclusion": "매물 증가가 곧바로 집값 하락으로 이어지지 않는다. 공급량만큼 중요한 것은 실질 수요와 미분양 추이이다. 데이터 분석을 통해 시장의 본질을 정확히 파악해야 한다.",
+  "key_points": [
+   "LH 사장의 집값 급락 주장은 공급 증가와 금리 인상에 근거한다.",
+   "부동산원, KB, R114 등 기관별 지표는 산식과 표본의 차이로 변동성에 편차가 발생한다.",
+   "실거래가는 한 지점의 가격이고 시세는 평균이므로 둘은 다르다.",
+   "2022년 1월 마지막 주가 과거 하락 전환점이었으나 현재와는 패턴이 다르다.",
+   "서울 외곽지역은 장기간 급등 후 세금 부담과 저항감으로 차익 실현 욕구가 커진 상태다.",
+   "매물량 증가가 곧바로 집값 하락을 의미하지 않으며, 매물의 성질(고가/저가)을 함께 봐야 한다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "집값 급락 주장의 배경",
+    "points": [
+     "LH 사장이 언급한 집값 급락의 주요 이유는 공급 증가와 금리 인상이다."
+    ]
+   },
+   {
+    "seconds": 208,
+    "title": "부동산 기관별 지표 차이 분석",
+    "points": [
+     "부동산원, KB, R114의 조사 방식과 표본 차이를 설명한다.",
+     "전수조사와 표본조사의 차이 및 시세와 실거래가의 개념 차이를 다룬다."
+    ]
+   },
+   {
+    "seconds": 902,
+    "title": "추세 전환점과 서울 지역별 흐름",
+    "points": [
+     "2022년 1월 마지막 주 하락 전환점 당시와 현재 시장을 비교한다.",
+     "한강 벨트는 버티고 외곽 지역은 상승폭이 컸던 점을 분석한다."
+    ]
+   },
+   {
+    "seconds": 1705,
+    "title": "공급과 미분양 데이터의 진실",
+    "points": [
+     "공급량 증가가 집값 하락의 필수 조건이 아님을 설명한다.",
+     "준공 물량보다 미분양 물량과 수요자의 매수 의지가 더 중요하다."
+    ]
+   }
+  ],
+  "tags": [
+   "부동산",
+   "아파트",
+   "집값전망",
+   "매물량",
+   "윤지해"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 164844,
+   "output_tokens": 779
+  }
+ },
+ "created_at": "2026-12-14T09:05:28+00:00"
+}
