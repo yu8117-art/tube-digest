@@ -19532,6 +19532,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "U-Equ8LHAZ8": {
+   "done_at": "2026-12-14T11:08:49+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T11:04:35+00:00",
+   "last_attempt": "2026-12-14T11:04:47+00:00",
+   "notified": "2026-12-14T11:08:51+00:00",
+   "published": "2026-12-14T11:00:12+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "U0X0bFWdsX4": {
    "done_at": "2026-10-17T23:09:48+00:00",
    "errors": 0,
@@ -21053,6 +21064,21 @@
    "published": "2026-11-02T09:00:30+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "WN-hjGWr6SI": {
+   "errors": 0,
+   "first_seen": "2026-12-14T11:04:43+00:00",
+   "published": "2026-12-14T11:00:26+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-14T11:00:26+00:00",
+    "title": "서울 집값 드디어 떨어졌습니다!",
+    "video_id": "WN-hjGWr6SI"
+   },
    "wait_checks": 0
   },
   "WNNoOQvyT54": {
@@ -24462,6 +24488,21 @@
    "first_seen": "2026-10-09T08:14:32+00:00",
    "published": "2026-09-26T11:00:26+00:00",
    "status": "baseline"
+  },
+  "b2tnjfpCkBg": {
+   "errors": 0,
+   "first_seen": "2026-12-14T11:04:47+00:00",
+   "published": "2026-12-14T11:00:23+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 14\n     출연자 : 박종훈, 함정남 차장(IBK투자증권)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-14T11:00:23+00:00",
+    "title": "다시는 대한민국의 채권 금리를 무시하지 마라",
+    "video_id": "b2tnjfpCkBg"
+   },
+   "wait_checks": 0
   },
   "b4M8AV2j9Co": {
    "first_seen": "2026-10-09T08:14:34+00:00",
