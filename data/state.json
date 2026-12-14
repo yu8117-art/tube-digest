@@ -19901,6 +19901,21 @@
    "published": "2026-11-16T07:00:12+00:00",
    "status": "baseline"
   },
+  "UTILNXO9qlE": {
+   "errors": 0,
+   "first_seen": "2026-12-14T22:34:39+00:00",
+   "published": "2026-12-14T22:30:28+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "",
+    "published": "2026-12-14T22:30:28+00:00",
+    "title": "부동산 시장 살짝 바뀐 분위기",
+    "video_id": "UTILNXO9qlE"
+   },
+   "wait_checks": 0
+  },
   "UTq0nsKWzY8": {
    "errors": 0,
    "first_seen": "2026-11-01T09:23:22+00:00",
@@ -36330,6 +36345,21 @@
     "published": "2026-11-08T14:20:31+00:00",
     "title": "개발자는 끝났다",
     "video_id": "tb7fFBV3Pm0"
+   },
+   "wait_checks": 0
+  },
+  "tcZdptJ2MW4": {
+   "errors": 0,
+   "first_seen": "2026-12-14T22:34:43+00:00",
+   "published": "2026-12-14T22:30:37+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n대출 최대로 받아 올인해 집 사면 집값 내릴 때 지옥이 시작됩니다\n\n☞촬영일: 26년 12월 10일",
+    "published": "2026-12-14T22:30:37+00:00",
+    "title": "대출 최대로 받아 올인해 집 사면 집값 내릴 때 지옥이 시작됩니다 [김효선 위원]",
+    "video_id": "tcZdptJ2MW4"
    },
    "wait_checks": 0
   },
