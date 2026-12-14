@@ -13206,6 +13206,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "JuZdEyBgoI0": {
+   "errors": 0,
+   "first_seen": "2026-12-14T08:49:49+00:00",
+   "published": "2026-12-14T08:45:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 14\n     출연자 : 박종훈, 함정남 차장(IBK투자증권)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-14T08:45:32+00:00",
+    "title": "AI 시장이 풀리려고 하는데 왜 서버는 못 가나",
+    "video_id": "JuZdEyBgoI0"
+   },
+   "wait_checks": 0
+  },
   "JumtaQDNlAM": {
    "errors": 0,
    "first_seen": "2026-12-10T11:04:35+00:00",
