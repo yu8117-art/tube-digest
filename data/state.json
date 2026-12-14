@@ -14836,6 +14836,17 @@
    },
    "wait_checks": 0
   },
+  "MYzOY1A3Twg": {
+   "done_at": "2026-12-14T10:07:36+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T10:04:44+00:00",
+   "last_attempt": "2026-12-14T10:06:31+00:00",
+   "notified": "2026-12-14T10:09:40+00:00",
+   "published": "2026-12-14T10:00:15+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "MZgrL5Sru0g": {
    "errors": 0,
    "first_seen": "2026-11-12T19:07:44+00:00",
@@ -18082,6 +18093,17 @@
     "title": "이제 이런 거래는 다 잡힙니다! (어떤 위법사항이 잘 걸릴까?)",
     "video_id": "RaUWe8KLzX0"
    },
+   "wait_checks": 0
+  },
+  "RbGzRcAR3eY": {
+   "done_at": "2026-12-14T10:06:31+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T10:04:46+00:00",
+   "last_attempt": "2026-12-14T10:04:47+00:00",
+   "notified": "2026-12-14T10:09:41+00:00",
+   "published": "2026-12-14T10:00:37+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "RbTL5Y6vNOg": {
@@ -35453,6 +35475,17 @@
    "notified": "2026-10-14T09:49:24+00:00",
    "published": "2026-10-14T09:00:19+00:00",
    "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "sgDSAKZj5qE": {
+   "done_at": "2026-12-14T10:09:39+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-14T10:04:36+00:00",
+   "last_attempt": "2026-12-14T10:07:36+00:00",
+   "notified": "2026-12-14T10:09:40+00:00",
+   "published": "2026-12-14T10:00:07+00:00",
+   "source": "video_notes",
    "status": "done",
    "wait_checks": 0
   },
