@@ -15716,6 +15716,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "NxL5qZxQs6E": {
+   "errors": 0,
+   "first_seen": "2026-12-14T20:04:38+00:00",
+   "published": "2026-12-14T19:52:27+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-14T19:52:27+00:00",
+    "title": "헐시티 vs 토트넘!! 토트넘 승리하면 7위, 헐시티 승리하면 6위도 가능!!",
+    "video_id": "NxL5qZxQs6E"
+   },
+   "wait_checks": 0
+  },
   "O-MOI7KDw9Q": {
    "done_at": "2026-10-20T11:20:28+00:00",
    "errors": 0,
