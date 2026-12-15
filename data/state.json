@@ -7076,15 +7076,7 @@
    "errors": 0,
    "first_seen": "2026-12-15T09:34:44+00:00",
    "published": "2026-12-15T08:37:19+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-    "channel_name": "언더스탠딩 : 세상의 모든 지식",
-    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
-    "published": "2026-12-15T08:37:19+00:00",
-    "title": "12/15(화) 미국이 쿠바를 때리는 건, 중국 때문이다? (언더스탠딩 김상훈 기자)",
-    "video_id": "9jCGGOQhIQw"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "9jDMAZhUVtc": {
@@ -7514,7 +7506,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-15T10:34:45+00:00",
+   "last_attempt": "2026-12-15T10:49:48+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7526,7 +7518,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 24
+   "wait_checks": 25
   },
   "AJNTPMiyf_0": {
    "errors": 0,
@@ -15285,20 +15277,15 @@
    "status": "baseline"
   },
   "Ms1VxFj99ac": {
+   "done_at": "2026-12-15T10:55:29+00:00",
    "errors": 0,
    "first_seen": "2026-12-15T10:04:33+00:00",
-   "last_attempt": "2026-12-15T10:34:46+00:00",
+   "last_attempt": "2026-12-15T10:49:49+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~54:28)",
+   "notified": "2026-12-15T10:55:30+00:00",
    "published": "2026-12-15T10:00:26+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCoCvTlU0KpNYwnMIgs7MPrA",
-    "channel_name": "보다 BODA",
-    "description": "✅오늘의 출연자\n천문학자 지웅배 교수🚀 \n\n✅타임라인 \n00:00 오프닝\n02:16 파란 별은 왜 붉은 별보다 뜨거울까?\n14:56 만져보지도 않고 별의 온도를 알아내는 방법\n26:58 우주를 아무리 뒤져도 볼 수 없는 별의 색깔\n33:44 온도가 수만 도에 달하는데도 어두운 별의 정체\n40:02 별빛만 봐도 별의 성분을 알 수 있는 이유\n\n-------------------------------------------\n이번 강의를 보다가 ‘그럼 이건 왜 그렇지?’ 싶었던 순간이 있었나요?\n\n사소한 질문, 엉뚱한 질문 모두 OK!\n떠오른 궁금증을 네이버 '보다' 카페에 남겨주세요.\n\n여러분이 남겨주신 질문 중 하나를 골라\n'보다특강 - 천문학 4강' 오프닝에서 우주먼지님이 직접 읽고 답해드립니다!\n\n👇‘보다특강 천문학과’ 게시판\nhttps://m.cafe.naver.com/ca-fe/web/cafes/31032792/menus/38 \n-------------------------------------------\n\n\n📘어른을 위한 ‘과학을 보다’ 만화책!📚\n-교보문고: \nhttps://product.kyobobook.co.kr/detail/S000219348221\n-알라딘: \nhttps://www.aladin.co.kr/shop/wproduct.aspx?ItemId=387297438\n-예스24: \nhttps://www.yes24.com/product/goods/180507655 \n\n👀BODA 과학 굿즈 구경하기\nhttps://bodamall.store/ \n\n✔ 출연 및 제휴 문의: \nboooda.kr@gmail.com \n\n✔ BODA 인스타: \n/ boda_channel\n\n#보다 #보다특강  #우주먼지 #천문학",
-    "published": "2026-12-15T10:00:26+00:00",
-    "title": "별의 색깔에도 다 이유가 있다 | 보다특강 천문학과 ep.2",
-    "video_id": "Ms1VxFj99ac"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 1
   },
   "Mt81Ir2l7CA": {
