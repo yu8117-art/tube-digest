@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "cT3n-Uenzxw",
+  "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
+  "channel_name": "김작가 TV",
+  "title": "'이곳' 집은 당장 팔아라, 하나뿐인 목숨이 위험하다 (김시덕 박사)",
+  "published": "2026-12-14T08:30:19+00:00",
+  "description": "'이런 아파트' 절대 살지마세요, 잘못하면 대재앙을 겪는다 (김시덕 박사 3부)\n- 촬영일시: 12월 7일\n\n📚 김시덕 박사 『한국 도시 2027』 도서 구매\n👉 https://product.kyobobook.co.kr/detail/S000221876865\n\n📌 김작가 신간 『머니 트렌드 2027』 도서 구매\n👉 https://m.site.naver.com/2fq4e \n\n✔ 출연 신청/광고 문의/강연 신청: info@luckystudio7.com\n✔ 김작가 인스타그램: https://www.instagram.com/smilekdy7\n\n'이곳 아파트는' 당장 팔아라, 목숨마저 위험할 수 있습니다\n'이곳' 집은 당장 팔아라, 하나뿐인 목숨이 위험하다\n\n그랜드 하얏트 호텔 명당의 착각, 정말 충격적 진실 알려드리죠",
+  "url": "https://www.youtube.com/watch?v=cT3n-Uenzxw"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/cT3n-Uenzxw/maxresdefault.jpg",
+ "source": "video",
+ "duration": 898,
+ "summary": {
+  "headline": "산사태 위험 지역의 아파트는 당장 피해야 한다",
+  "thumbnail_text": "정부도 숨기고 있습니다 '이곳' 집은 당장 팔아라 하나뿐인 목숨이 위험하다",
+  "thumbnail_answer": "최근 폭우와 산사태로 피해를 입은 지역이나 수리 시설이 노후화된 산뷰 아파트는 안전을 위해 매각을 고려해야 한다.",
+  "conclusion": "도시의 확장은 토목 기술의 발전에 의해 이루어졌으며 풍수지리적 명당보다는 생활권과 교통망을 우선시해야 한다. 인구 감소 시대에 수도권과 비수도권의 양극화가 심화되므로 자산 가치 유지를 위해 입지 전략을 새롭게 점검해야 한다.",
+  "key_points": [
+   "숲세권이나 산뷰 아파트는 산사태 위험이 크므로 주의해야 한다.",
+   "집을 고를 때는 풍수보다 실거주와 투자를 분리해 보수적으로 접근해야 한다.",
+   "국가 교통망이 지나고 붕괴 위험이 적은 전통적인 노선 주변이 안전하다.",
+   "인구 감소와 함께 지방 도시와 구도심의 쇠퇴가 가속화된다.",
+   "서울 내에서도 고층 아파트의 필요성이 지속되나 고층 자체에 대한 두려움도 존재한다."
+  ],
+  "timeline": [],
+  "tags": [
+   "부동산",
+   "산사태",
+   "도시계획",
+   "김시덕",
+   "재테크"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 83583,
+   "output_tokens": 370
+  }
+ },
+ "created_at": "2026-12-15T20:43:42+00:00",
+ "requested": "2026-12-15T20:43:42+00:00"
+}
