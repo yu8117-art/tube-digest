@@ -1588,6 +1588,22 @@
    },
    "wait_checks": 0
   },
+  "1G_okg_ZTFY": {
+   "errors": 0,
+   "first_seen": "2026-12-15T07:04:48+00:00",
+   "last_attempt": "2026-12-15T07:04:48+00:00",
+   "published": "2026-12-15T07:03:40+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "00:00 인트로\n00:43 2027년 ETF 투자: 코어와 위성\n04:52 월가 전망과 AI 수혜 업종의 변화\n07:35 금리 위험과 빅테크 현금흐름\n12:06 반도체 비중 조절과 자산배분\n17:14 빅테크·국내 테마 ETF와 집중 위험\n22:32 전력 인프라와 금융 ETF 비교\n27:17 단기채·국채·금의 방어 역할\n29:56 아웃트로\n\n▶︎ 촬영일 : 2026. 12. 15 (화)\n출연자 : 박종훈, NH투자증권 박현지 과장\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-15T07:03:40+00:00",
+    "title": "2027년 ETF, 현명한 자산 배분을 위해 중심에 둘 것과 비중 조절할 것 (NH투자증권 자산관리컨설팅센터 박현지 과장) / 위폴 버디버디",
+    "video_id": "1G_okg_ZTFY"
+   },
+   "wait_checks": 0
+  },
   "1GgkHLUdAwE": {
    "done_at": "2026-10-15T08:05:05+00:00",
    "errors": 0,
@@ -4801,6 +4817,21 @@
    "first_seen": "2026-10-22T04:00:19+00:00",
    "published": "2026-08-07T08:20:34+00:00",
    "status": "baseline"
+  },
+  "6Td09Q2bX1w": {
+   "errors": 0,
+   "first_seen": "2026-12-15T07:04:38+00:00",
+   "published": "2026-12-15T07:00:25+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "2020년 코로나19가 확산하던 당시, 셀트리온은 항체 치료제 개발을 위해 포항가속기연구소에 도움을 요청했습니다. 방사광가속기를 활용하면 단백질의 구조를 원자 수준까지 정밀하게 분석할 수 있는데요. 연구진은 코로나19 바이러스의 스파이크 단백질과 항체의 결합 구조를 규명하고, 기존에 보고된 항체들과는 다른 결합 방식을 발견했습니다. 코로나19 치료제 개발에 기여한 포항가속기연구소와 연구자들의 이야기를 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n제작 지원: 방송미디어통신위원회 방송통신발전기금\n\n#포항가속기연구소 #PAL #방사광가속기 #셀트리온 #코로나19 #항체치료제 #단백질구조 #안될과학",
+    "published": "2026-12-15T07:00:25+00:00",
+    "title": "코로나19 치료제 개발에 방사광가속기가 활용됐다고?!",
+    "video_id": "6Td09Q2bX1w"
+   },
+   "wait_checks": 0
   },
   "6VvMoTf9Evc": {
    "done_at": "2026-12-03T10:05:59+00:00",
@@ -16400,6 +16431,21 @@
    "published": "2026-10-28T08:30:06+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "P0Q-JxRRcYI": {
+   "errors": 0,
+   "first_seen": "2026-12-15T07:04:47+00:00",
+   "published": "2026-12-15T07:00:30+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "조코딩의 바이브 코딩 1인 창업 책: https://www.yes24.com/product/goods/189855418\nAX 컨설팅 및 교육 문의: https://jocodingax.ai\n조코헌트: https://jocohunt.jocoding.io/\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, 천사슥님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#ai #나노바나나 #구글",
+    "published": "2026-12-15T07:00:30+00:00",
+    "title": "포토샵급 성능 보여준다는 나노바나나 3",
+    "video_id": "P0Q-JxRRcYI"
+   },
    "wait_checks": 0
   },
   "P13t65dbIdo": {
