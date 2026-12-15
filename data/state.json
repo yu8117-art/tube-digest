@@ -7473,7 +7473,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-15T07:21:07+00:00",
+   "last_attempt": "2026-12-15T07:34:58+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7485,7 +7485,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 12
+   "wait_checks": 13
   },
   "AJNTPMiyf_0": {
    "errors": 0,
@@ -25634,6 +25634,21 @@
    },
    "wait_checks": 0
   },
+  "cAelj2-YeTc": {
+   "errors": 0,
+   "first_seen": "2026-12-15T07:34:51+00:00",
+   "published": "2026-12-15T07:30:28+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n삼전 닉스가 무너지면 다른 주식도 다 같이 쓰러집니다\n\n☞촬영일: 26년 12월 11일",
+    "published": "2026-12-15T07:30:28+00:00",
+    "title": "삼전 닉스가 무너지면 다른 주식도 다 같이 쓰러집니다 [성승현 작가]",
+    "video_id": "cAelj2-YeTc"
+   },
+   "wait_checks": 0
+  },
   "cBCOhJlTuRk": {
    "done_at": "2026-10-12T06:18:11+00:00",
    "errors": 0,
@@ -35058,6 +35073,21 @@
    "first_seen": "2026-11-29T00:34:38+00:00",
    "published": "2026-11-29T00:24:37+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "rIaTCsDZaj8": {
+   "errors": 0,
+   "first_seen": "2026-12-15T07:34:57+00:00",
+   "published": "2026-12-15T07:26:36+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 15\n     출연자 : 박종훈, 박현지 과장(NH투자증권)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-15T07:26:36+00:00",
+    "title": "[Web발신] 과장님은위폴을존중해야한다위폴은7만명의구독자와수많은종목 탐색에적중했으며2026년머니코믹스에서분리된이후독립이진행중이고동시에매일오전시황방송을진행중이다",
+    "video_id": "rIaTCsDZaj8"
+   },
    "wait_checks": 0
   },
   "rJeu34q1sME": {
