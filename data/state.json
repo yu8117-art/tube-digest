@@ -7514,7 +7514,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-15T09:49:42+00:00",
+   "last_attempt": "2026-12-15T10:34:45+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7526,7 +7526,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 23
+   "wait_checks": 24
   },
   "AJNTPMiyf_0": {
    "errors": 0,
@@ -15287,7 +15287,8 @@
   "Ms1VxFj99ac": {
    "errors": 0,
    "first_seen": "2026-12-15T10:04:33+00:00",
-   "last_attempt": "2026-12-15T10:04:47+00:00",
+   "last_attempt": "2026-12-15T10:34:46+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~54:28)",
    "published": "2026-12-15T10:00:26+00:00",
    "status": "pending",
    "video": {
@@ -15298,7 +15299,7 @@
     "title": "별의 색깔에도 다 이유가 있다 | 보다특강 천문학과 ep.2",
     "video_id": "Ms1VxFj99ac"
    },
-   "wait_checks": 0
+   "wait_checks": 1
   },
   "Mt81Ir2l7CA": {
    "errors": 0,
@@ -19379,15 +19380,7 @@
    "errors": 0,
    "first_seen": "2026-12-15T09:19:35+00:00",
    "published": "2026-12-15T09:19:11+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-15T09:19:11+00:00",
-    "title": "헐시티 vs 토트넘!! 토트넘 승리하면 7위, 헐시티 승리하면 6위도 가능!!",
-    "video_id": "TK4v1UEZRQU"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "TKHg32AqP74": {
@@ -27963,19 +27956,14 @@
    "wait_checks": 0
   },
   "fP3xf9dyblk": {
+   "done_at": "2026-12-15T10:40:31+00:00",
    "errors": 0,
    "first_seen": "2026-12-15T10:04:42+00:00",
-   "last_attempt": "2026-12-15T10:19:41+00:00",
+   "last_attempt": "2026-12-15T10:38:31+00:00",
+   "notified": "2026-12-15T10:40:37+00:00",
    "published": "2026-12-15T10:00:08+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n환율 내려온 지금이 기회입니다, 저라면 현금 ‘여기로’ 옮깁니다\n지금 달러가 심상치 않습니다, 환율 내려온 지금 ‘이렇게’ 하세요\n환율 내린 지금 ‘이 자산’ 사두세요\n\n☞촬영일: 26년 12월 14일",
-    "published": "2026-12-15T10:00:08+00:00",
-    "title": "환율 내려온 지금이 기회입니다, 저라면 현금 ‘여기로’ 옮깁니다 [마경환 대표 1부]",
-    "video_id": "fP3xf9dyblk"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "fPcp4D9-6Zg": {
