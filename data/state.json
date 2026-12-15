@@ -7444,6 +7444,21 @@
    },
    "wait_checks": 0
   },
+  "AJN65lHkQTg": {
+   "errors": 0,
+   "first_seen": "2026-12-15T03:04:39+00:00",
+   "published": "2026-12-15T02:51:38+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "전문가 알려주는 추천단지가 궁금하다면\n바이집 멤버십 : https://www.buyzip.kr",
+    "published": "2026-12-15T02:51:38+00:00",
+    "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
+    "video_id": "AJN65lHkQTg"
+   },
+   "wait_checks": 0
+  },
   "AJNTPMiyf_0": {
    "errors": 0,
    "first_seen": "2026-11-06T05:25:43+00:00",
@@ -9908,6 +9923,21 @@
    "first_seen": "2026-10-09T08:14:39+00:00",
    "published": "2026-09-30T03:00:04+00:00",
    "status": "baseline"
+  },
+  "EV9uY8--MUs": {
+   "errors": 0,
+   "first_seen": "2026-12-15T03:04:42+00:00",
+   "published": "2026-12-15T03:00:03+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
+    "channel_name": "월급쟁이부자들TV",
+    "description": "비트코인이 망해도 나는 망하지 않는 구조를 짜고 계신가요?\n고위험 자산은 기술을 공부해 확신을 얻는 것보다 자산의 일부만 넣는 자금관리가 먼저입니다.\n\n#비트코인 #가상화폐 #자금관리 #주식투자 #직장인재테크 #너나위 #주간머니이슈\n\n👉 더 자세한 이야기가 궁금하다면 프로필 하단 풀버전 링크를 클릭해주세요!",
+    "published": "2026-12-15T03:00:03+00:00",
+    "title": "비트코인, 이제 끝난건가? 절대 망하지 않기 위해 알아야 할 '이것'",
+    "video_id": "EV9uY8--MUs"
+   },
+   "wait_checks": 0
   },
   "EVeLMRRsBo8": {
    "done_at": "2026-12-03T08:35:11+00:00",
