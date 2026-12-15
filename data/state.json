@@ -7550,7 +7550,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-15T16:34:46+00:00",
+   "last_attempt": "2026-12-15T16:49:48+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7562,7 +7562,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 47
+   "wait_checks": 48
   },
   "AJNTPMiyf_0": {
    "errors": 0,
@@ -34604,6 +34604,21 @@
    },
    "wait_checks": 0
   },
+  "q-7BhtV7OIQ": {
+   "errors": 0,
+   "first_seen": "2026-12-15T16:49:33+00:00",
+   "published": "2026-12-15T16:47:22+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCIk1-yPCTnFuzfgu4gyfWqw",
+    "channel_name": "과학드림 [Science Dream]",
+    "description": "후각순응과 페브리즈에 대한 이야기입니다. 인간의 후각에 대한 더 신기한 이야기들은 과학드림 채널의 \"코의 역습, 인간 후각의 위대한 능력\" 편에서 확인하실 수 있습니다.",
+    "published": "2026-12-15T16:47:22+00:00",
+    "title": "우리가 우리집 냄새를 못맡는 이유!",
+    "video_id": "q-7BhtV7OIQ"
+   },
+   "wait_checks": 0
+  },
   "q09xZ6Ql--k": {
    "done_at": "2026-11-27T09:36:08+00:00",
    "errors": 0,
@@ -39117,6 +39132,21 @@
    "first_seen": "2026-10-09T08:14:38+00:00",
    "published": "2026-10-03T06:00:04+00:00",
    "status": "baseline"
+  },
+  "wtsFShfGiYU": {
+   "errors": 0,
+   "first_seen": "2026-12-15T16:49:34+00:00",
+   "published": "2026-12-15T16:41:22+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCIk1-yPCTnFuzfgu4gyfWqw",
+    "channel_name": "과학드림 [Science Dream]",
+    "description": "식물 중에서 최초로 다른 식물의 잎의 생김새를 모방하는 것으로 알려진 보킬라 이야기입니다. 어떤 과학자들은 이들이 시각 기관을 가지고 있다고 생각합니다. 조금 더 자세한 내용이 알고 싶다면, 과학드림 채널에서 \"식물의 지능\" 영상을 시청해 주세요~!",
+    "published": "2026-12-15T16:41:22+00:00",
+    "title": "눈이 달린 식물이 있다? 식물의 의태",
+    "video_id": "wtsFShfGiYU"
+   },
+   "wait_checks": 0
   },
   "wvzQEMDc-5o": {
    "errors": 0,
