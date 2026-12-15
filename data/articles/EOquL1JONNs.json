@@ -1,0 +1,85 @@
+{
+ "video": {
+  "video_id": "EOquL1JONNs",
+  "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+  "channel_name": "에스오디 SOD",
+  "title": "\"이런 건 본 적이 없다\" 인터스텔라 중력 메시지 재현, 물리학 역사 새로 썼다;;",
+  "published": "2026-12-15T09:00:34+00:00",
+  "description": "영화 인터스텔라 속 중력 통신이 현실로 구현됐습니다.\n호주 연구팀이 중력으로 벽 너머로 문자를 보낸 연구, 영상으로 확인해보세요.\n\n- 하이젠버그에서 더 자세한 정보를 얻어가세요: https://heisenberg.kr\n\n- 인스타그램: https://www.instagram.com/softdragon__/\n\n- Chapter\n0:00 인트로\n1:28 인터스텔라\n2:41 연구 결과\n5:32 왜 하필 중력인가\n9:05 앞으로의 미래\n\n- 내용 출처\n1. The University of Queensland, \"UQ researchers send an unblockable message using gravity\", UQ News, 2026\n2. Andrew J. Groszek 외, \"Unblockable communication with gravity\", Science Advances, 2026\n3. Andrew Groszek 외, \"Unblockable Communication With Gravity\", 제26회 호주물리학회 발표 초록, 2026\n4.Kip Thorne, \"The Science of Interstellar\", W. W. Norton, 2014\n5. Jessica Taveau, \"NASA's Voyager 1 Makes History Reaching One Light-Day From Earth\", NASA, 2026\n6. Tobias Bothwell 외, \"Resolving the gravitational redshift across a millimetre-scale atomic sample\", Nature, 2022\n\n- BGM\n1. Ascended - Creative Cut - Minimal by Stephen Keech\n2. The Hidden Thread - Creative Cut - Orchestra by Roberto Prado\n3. Fuerza Delicada By Adrián Berenguer \n4. Boundary by kevin graham\n5. Above the Clouds - Creative Cut - Dreamy by Jamie Wright",
+  "url": "https://www.youtube.com/watch?v=EOquL1JONNs"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/EOquL1JONNs/maxresdefault.jpg",
+ "source": "video",
+ "duration": 666,
+ "summary": {
+  "headline": "중력으로 벽 너머 메시지 전송 성공, 현실판 인터스텔라 구현",
+  "thumbnail_text": "중력 메시지 전달 성공 ㄷㄷ \"시공간을 초월한 기술\" 현실판 인터스텔라",
+  "thumbnail_answer": "호주 연구진이 전파나 빛을 쓰지 않고 1.8톤 쇠떵이의 이동에 따른 미세 중력 변화만으로 벽 건너편에 'Gravity'라는 단어를 정확히 전송하는 데 성공했다.",
+  "conclusion": "호주 연구진이 엘리베이터 균형추의 위치 변화로 발생한 미세한 중력 차이를 감지해 2진수 문자를 전송하는 실험에 성공했다. 전자기파와 달리 중력은 콘크리트나 암석 등 인류가 아는 그 어떤 물질로도 막을 수 없다. 현재는 전송 속도가 느리고 출력이 약하지만, 인류 최초로 중력을 무선 통신 수단으로 검증했다는 점에서 큰 의미를 가진다.",
+  "key_points": [
+   "호주 퀸즐랜드대 연구진이 전파 없이 중력만으로 'Gravity' 문자 전송에 성공함.",
+   "1.8톤 엘리베이터 균형추를 위아래로 움직여 지구 중력의 2억분의 1 수준 미세 변화를 일으킴.",
+   "벽 너머 화장실에 놓인 중력 센서가 1과 0의 2진 신호를 감지함.",
+   "중력은 콘크리트, 납, 지구 자체로도 차단할 수 없는 유일한 통신 수단임.",
+   "신호가 약해 먼 거리를 전송하려면 대형 추와 정밀한 센서가 필요한 기술적 한계가 존재함.",
+   "과거 전보가 현재 스마트폰이 되었듯 미지의 양자 중력 분야 개척 가능성을 보여줌."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인트로",
+    "points": [
+     "인류 사상 최초로 중력을 이용해 시공간 초월 통신에 성공한 소식 전함.",
+     "학계 상위 0.04% 수준의 높은 관심을 받은 호주 연구진 논문 소개."
+    ]
+   },
+   {
+    "seconds": 88,
+    "title": "인터스텔라",
+    "points": [
+     "영화 인터스텔라 속 쿠퍼가 블랙홀 안에서 중력으로 과거에 메시지를 보내던 설정 언급.",
+     "현대 물리학의 난제인 양자역학과 상대성이론의 한계를 중력 통신으로 연결하는 개요."
+    ]
+   },
+   {
+    "seconds": 161,
+    "title": "연구 결과",
+    "points": [
+     "1950년대 엘리베이터의 1.8톤 균형추를 상하로 움직여 미세한 중력 변화를 유도함.",
+     "벽 건너편 화장실의 중력 센서가 지구 중력 2억분의 1 수준의 변화를 측정함.",
+     "1과 0의 신호를 조합해 'Gravity'라는 글자를 한 자의 오차 없이 전송함."
+    ]
+   },
+   {
+    "seconds": 332,
+    "title": "왜 하필 중력인가",
+    "points": [
+     "기존 전자기파 통신은 장애물이나 차폐 물질에 의해 신호가 약해지거나 끊김.",
+     "중력은 인류가 아는 어떤 물질로도 막을 수 없으며 지구 반대편 태양 중력처럼 통과함."
+    ]
+   },
+   {
+    "seconds": 545,
+    "title": "앞으로의 미래",
+    "points": [
+     "중력은 힘이 매우 약해 500m 전송에 수십 톤의 추를 움직여야 하는 한계가 존재함.",
+     "전보에서 휴대폰까지 발전했듯 향후 양자 중력학이 풀리면 새로운 통신의 시대가 열릴 것으로 기대함."
+    ]
+   }
+  ],
+  "tags": [
+   "중력통신",
+   "인터스텔라",
+   "물리학",
+   "상대성이론",
+   "양자중력",
+   "에스오디"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 62696,
+   "output_tokens": 1029
+  }
+ },
+ "created_at": "2026-12-15T09:07:13+00:00"
+}
