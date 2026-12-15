@@ -1,0 +1,115 @@
+{
+ "video": {
+  "video_id": "QIvLoo8ZeuE",
+  "channel_id": "UCJSX1LQgZJf4ACuc08qWrhw",
+  "channel_name": "AI 사업일지",
+  "title": "AI 에이전트, 대시보드는 죽었다… 데이터 회사 CEO가 AI에게 쥐여 주라는 3가지",
+  "published": "2026-12-10T01:30:18+00:00",
+  "description": "데이터 회사 Fivetran의 CEO 조지 프레이저가 AI Engineer 무대에서 한 발표 'The New Job of the Data Team Is Providing Context to AI'를 풀었습니다. 「AI 기본기」 24강입니다. Fivetran은 회사 곳곳에 흩어진 데이터를 창고 한 곳에 모아 주는 회사이고, 올해 6월 정리 도구 회사 dbt Labs와 합병을 마쳤습니다. 프레이저는 대시보드를 만들던 데이터팀의 옛 일이 끝났다고 말합니다. 이제 데이터팀은 AI를 회사 맥락에 연결해야 한다고 봅니다. 영상은 그가 AI 손에 쥐여 주라는 세 가지를 따라갑니다. 사람이 보던 정리된 데이터, 앱마다 꽂지 않은 창고 한 곳, 그리고 창고 안 설명서 한 장입니다. Ramp와 DoorDash의 사내 AI 분석가 사례와, 프레이저가 5시간 만에 만든 F1 데이터 분석가 시연까지 담았습니다.\n\n⏱ 챕터\n00:00 예고편\n00:51 대시보드가 죽었다\n02:25 앞서 간 회사들의 공통점\n03:49 거미줄은 실패한다\n06:03 설명서 한 장\n07:20 5시간짜리 AI 분석가\n09:47 모델이냐, 데이터냐\n10:40 처음 질문으로\n\n📚 출처\n- AI Engineer, The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran (원본 발표, 2026-12-05): https://www.youtube.com/watch?v=jluFLznjXSo\n- Fivetran, Fivetran and dbt Labs complete merger: https://www.fivetran.com/press/fivetran-dbt-labs-complete-merger-to-create-the-data-infrastructure-for-trusted-ai-agents\n- dbt Labs, dbt Labs and Fivetran sign definitive agreement to merge: https://getdbt.com/blog/dbt-labs-and-fivetran-sign-definitive-agreement-to-merge\n- Ramp, Meet Ramp Research: https://engineering.ramp.com/post/meet-ramp-research\n- DoorDash, Inside Vera, DoorDash's data agent: https://careersatdoordash.com/blog/inside-vera-doordashs-data-agent/\n- Claude 블로그, How Anthropic enables self-service data analytics with Claude: https://claude.com/blog/how-anthropic-enables-self-service-data-analytics-with-claude\n- Fivetran Context Layer 문서: https://fivetran.com/docs/context-layer\n- dbt Labs, agents_schema: https://github.com/dbt-labs/agents_schema\n\n※ 7,900억 원은 Fivetran과 dbt Labs가 합병을 발표할 때 밝힌 두 회사의 연 구독 매출(ARR) 합계, 6억 달러 가까이를 원화로 바꾼 값입니다. 이익은 공개되지 않았습니다. 73% 대 48%는 DoorDash가 같은 모델을 넣은 AI 둘에 100문항을 풀게 한 결과입니다. 1,476건과 66건은 Ramp가 블로그에 공개한 4주 치 숫자입니다. 5시간, F1 시연, 고객사 이야기는 프레이저가 무대에서 한 말입니다. 프레이저는 Fivetran의 CEO이고, Context Layer는 Fivetran이 공개 미리보기로 내놓은 기능입니다(무료 플랜 제외).\n※ 원본 영상 일부를 비평·해설 목적으로 인용했습니다. AI Engineer, Fivetran과 제휴하지 않은 해설 영상입니다.\n\n🎞 스톡 영상: lazarosv (pixabay.com, #242599), julientromeur (pixabay.com, #145864), Life-Of-Vids (pixabay.com, #2340), cipnt (pixabay.com, #14900), PhotoDhaba (pixabay.com, #43559), klimkin (pixabay.com, #1310), Nicolas_Garay (pixabay.com, #43459), Vimeo-Free-Videos (pixabay.com, #1295), Coverr-Free-Footage (pixabay.com, #5638), MuhammadAhmad10 (pixabay.com, #349087), Natures_Embrace (pixabay.com, #202987), Vimeo-Free-Videos (pixabay.com, #6424), Mohamed_hassan (pixabay.com, #262068)\n\nAI의 도움을 받아 운영하는 채널입니다.\n#AI기본기 #AI에이전트 #AI데이터분석 #MCP #Fivetran",
+  "url": "https://www.youtube.com/watch?v=QIvLoo8ZeuE"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/QIvLoo8ZeuE/maxresdefault.jpg",
+ "source": "video",
+ "duration": 720,
+ "summary": {
+  "headline": "대시보드는 끝났다, AI에게 쥐여줄 데이터 맥락 3가지",
+  "thumbnail_text": "대시보드의 시대, 이제 끝났다? Fivetran CEO의 AI 101",
+  "thumbnail_answer": "끝났다. 정적인 대시보드 대신 AI가 질의에 맞춰 즉석에서 아티팩트를 생성하기 때문에, 데이터팀의 역할은 대시보드 제작에서 AI에게 데이터 맥락을 연결해 주는 일로 완전히 바뀌었다.",
+  "conclusion": "기존 비즈니스 인텔리전스(BI)와 대시보드의 시대는 끝났다. 앞으로 기업의 경쟁력은 더 비싼 모델을 쓰는 것이 아니라, 사람이 보던 정제된 데이터 창고와 그 설명서를 AI에게 얼마나 정확히 쥐여주느냐에 달렸다. 복잡한 도구로 모델을 통제하려 하지 말고 단일 창고와 표준 스키마로 맥락을 열어줘야 한다.",
+  "key_points": [
+   "AI 에이전트가 SQL 작성과 차트 생성을 직접 수행하면서 기존 대시보드는 아티팩트로 대체된다.",
+   "각 앱(Salesforce, Slack 등)에 MCP로 AI를 개별 연결하는 거미줄 구조는 데이터 결합이 불가능해 실패한다.",
+   "Ramp, DoorDash, OpenAI, Anthropic 등 앞서가는 기업들은 정제된 단일 데이터 웨어하우스에 AI를 연결한다.",
+   "데이터베이스 앞에 비싼 맥락 도구를 둘 필요 없이, DB 내부에 메타데이터 설명서(agents.root) 한 장을 두는 것으로 충분하다.",
+   "DoorDash 실험 결과, 동일 모델이라도 정제된 데이터 지도를 쥐여준 AI(73%)가 범용 코딩 AI(48%)보다 월등히 높은 정답률을 기록했다.",
+   "데이터팀의 새로운 본업은 대시보드를 만드는 것이 아니라 비즈니스 정의와 데이터 맥락을 AI에 연결하는 것이다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "예고편",
+    "points": [
+     "Fivetran CEO 조지 프레이저의 발표를 바탕으로 BI 종말 선언을 소개한다.",
+     "복잡한 맥락 도구 없이 설명서 한 장으로 AI 분석가를 구현하는 원리를 예고한다."
+    ]
+   },
+   {
+    "seconds": 51,
+    "title": "대시보드가 죽었다",
+    "points": [
+     "AI가 SQL 쿼리 작성과 시각화를 사람보다 빠르게 처리한다.",
+     "미리 만든 고정 대시보드 대신 질문할 때마다 즉시 생성되는 아티팩트의 시대가 열린다.",
+     "데이터팀의 핵심 과제는 대시보드 제작에서 AI에게 비즈니스 맥락을 제공하는 것으로 전환된다."
+    ]
+   },
+   {
+    "seconds": 145,
+    "title": "앞서 간 회사들의 공통점",
+    "points": [
+     "Ramp 사내 분석 AI는 4주간 1,476건의 질의를 처리하며 데이터팀의 병목을 해소했다.",
+     "DoorDash, OpenAI, Anthropic 모두 기존 BI용 데이터 웨어하우스를 AI의 진실 공급원으로 활용한다.",
+     "사람이 보던 정제된 데이터 스택을 AI에게 그대로 연결하는 것이 성공 공식이다."
+    ]
+   },
+   {
+    "seconds": 229,
+    "title": "거미줄은 실패한다",
+    "points": [
+     "개별 앱마다 MCP 서버를 붙이는 'MCP 거미줄' 방식은 반패턴이다.",
+     "앱별 원시 검색 인터페이스로는 다중 소스 간 데이터 조인이나 깊이 있는 질의가 불가능하다.",
+     "MCP 프로토콜 자체는 유용하지만, 앱 개별 연결이 아닌 단일 창고 앞단에 연결해야 작동한다."
+    ]
+   },
+   {
+    "seconds": 363,
+    "title": "설명서 한 장",
+    "points": [
+     "DB 앞단에 붙이는 복잡한 상용 맥락 솔루션은 도입할 필요가 없다.",
+     "데이터베이스 안에 메타데이터를 담은 스키마(예: agents.root)를 만들어 두면 충분하다.",
+     "AI에게 시스템 프롬프트로 스키마 한 장의 위치만 지정하면 변경 사항도 자동 추적한다."
+    ]
+   },
+   {
+    "seconds": 440,
+    "title": "5시간짜리 AI 분석가",
+    "points": [
+     "Fivetran 커넥터 SDK와 Gemini를 활용해 F1 데이터 분석 AI를 5시간 만에 구축한 사례를 공유한다.",
+     "AI는 정규화된 30개 테이블 설명을 읽고 탐색 쿼리를 날려 스스로 복합 질문을 분석해낸다."
+    ]
+   },
+   {
+    "seconds": 587,
+    "title": "모델이냐, 데이터냐",
+    "points": [
+     "DoorDash 100문항 테스트에서 자체 정제 데이터를 가진 AI(73%)가 범용 AI(48%)를 압도했다.",
+     "승부는 모델 성능이 아니라 모델 바깥에서 주어지는 데이터 정제 계층에서 갈린다.",
+     "모델이 발전할수록 정제된 데이터 지도를 쥐여주는 구조가 더 강력한 성능을 발휘한다."
+    ]
+   },
+   {
+    "seconds": 640,
+    "title": "처음 질문으로",
+    "points": [
+     "AI 손에 쥐여줄 세 가지는 정리된 데이터, 단일 창고, 창고 안 설명서 한 장이다.",
+     "특정 벤더의 폐쇄적 솔루션에 갇히지 말고 표준 SQL과 데이터베이스 인프라를 활용해야 한다.",
+     "데이터팀이 회사 고유의 맥락 정의를 주도적으로 소유해야 한다."
+    ]
+   }
+  ],
+  "tags": [
+   "AI에이전트",
+   "데이터분석",
+   "Fivetran",
+   "비즈니스인텔리전스",
+   "MCP",
+   "데이터엔지니어링"
+  ],
+  "_usage": {
+   "model": "gemini-3.8-flash",
+   "input_tokens": 68263,
+   "output_tokens": 1457
+  }
+ },
+ "created_at": "2026-12-15T20:55:12+00:00",
+ "requested": "2026-12-15T20:55:12+00:00"
+}
