@@ -7550,7 +7550,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-15T21:38:28+00:00",
+   "last_attempt": "2026-12-15T22:04:42+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7562,7 +7562,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 62
+   "wait_checks": 63
   },
   "AJNTPMiyf_0": {
    "errors": 0,
@@ -24485,7 +24485,7 @@
   "aAWLLF1MmsU": {
    "errors": 0,
    "first_seen": "2026-12-15T21:49:42+00:00",
-   "last_attempt": "2026-12-15T21:53:55+00:00",
+   "last_attempt": "2026-12-15T22:04:43+00:00",
    "published": "2026-12-15T21:35:56+00:00",
    "status": "pending",
    "video": {
@@ -40143,6 +40143,21 @@
    "published": "2026-10-30T08:00:19+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "yPdy5w1z5hU": {
+   "errors": 0,
+   "first_seen": "2026-12-15T22:04:41+00:00",
+   "published": "2026-12-15T21:58:32+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12.16\n     출연자 : 박종훈, 강재구 위원(하나증권)\n\n🔱🔱바이킹스: 투자의 항로 2027 구매 링크🔱🔱\n1. 교보문고 https://product.kyobobook.co.kr/detail/S000222120645\n2. 알라딘 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408500575\n3. 예스24 https://www.yes24.com/product/goods/203066292\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n \n#바이킹스 #박종훈 #주식 #미장 #S&P #나스닥 #다우존스 #트럼프 #강재구 #하나증권",
+    "published": "2026-12-15T21:58:32+00:00",
+    "title": "[바이킹스] 단타와 테마가 난무하는 시장 | [버디버디] 알파벳은 네오클라우드에 왜 접근했나(하나증권 강재구 위원)",
+    "video_id": "yPdy5w1z5hU"
+   },
    "wait_checks": 0
   },
   "yQMjy-irSnw": {
