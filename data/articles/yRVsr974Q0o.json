@@ -1,0 +1,77 @@
+{
+ "video": {
+  "video_id": "yRVsr974Q0o",
+  "channel_id": "UCv2LZPw6RLarePE9oGLsAoA",
+  "channel_name": "엥지유니버스 | 로봇 엔지니어",
+  "title": "GPT와 Claude가 VLA를 대체한다고? | 8가지 핵심 연구로 보는 2026 Physical AI의 새로운 메타",
+  "published": "2026-12-12T08:30:21+00:00",
+  "description": "Physical AI 기술이 너무 빠르게 변해서, 무엇부터 공부해야 할지 막막하다면? 🤖 \n엥지유니버스가 『Physical AI 시스템 설계』에 전체 흐름과 시스템 관점을 정리했습니다.\n\n📚 교보문고: https://product.kyobobook.co.kr/detail/S000220340251\n📚 YES24: https://www.yes24.com/product/goods/192505185\n📚 알라딘: https://aladin.kr/p/KCG7L\n\n--------------------------------------------------------------------------------------------------\n\n어느덧 2026년도 끝나가고 있습니다. \n올 한 해 Physical AI 분야의 다양한 연구들을 살펴보면서, 불과 1년 사이에도 기술의 흐름이 정말 많이 달라졌다는 생각이 들었습니다.\n\n연초에는 VLA의 성능 향상과 로봇 학습 데이터 확보에 집중했다면, 중반에는 World Action Model이, 최근에는 GPT-6 Astra나 Claude Opus 5.5 같은 범용 AI를 활용한 Agentic Robotics가 주목받고 있습니다.\n\n이번 영상에서는 NVIDIA Astranomy, Apple AMP1, RoboColosseum, SOLVE 등의 연구를 통해 이러한 기술적 변화와 실제 로봇 제어 성능을 살펴봤습니다.\n\n개인적으로는 이러한 변화가 대규모 로봇 데이터를 확보하기 어려운 개인 개발자나 소규모 기업에도 새로운 기회가 될 수 있다는 점에서 더욱 기대됩니다.\n\nVLA에서 World Action Model, 그리고 Agentic Robotics까지. 2026년 Physical AI의 기술 흐름을 돌아보고, 앞으로 로봇 개발 방식은 어떻게 달라질지 함께 생각해보겠습니다.\n오늘도 영상 재밌게 시청해주세요! :)\n\n\n(Source)\nNVIDIA — Astranomy: An Empirical Study of GPT-6 Astra as a Native Robot Policy\nhttps://research.nvidia.com/labs/srl/projects/astranomy/\nApple — On Agentic Manipulation Policies (AMP1)\nhttps://apple-aiml-research.github.io/ml-amp/\nRoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild\nhttps://arxiv.org/abs/2611.02497\nSOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator\nhttps://serenos.github.io/solve-website/\nNVIDIA — GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation\nhttps://research.nvidia.com/labs/gear/gr00t-2/\n\n00:00 인트로\n02:12 범용 AI는 어떻게 로봇 전용 AI를 대체하기 시작했을까?\n09:53 Agentic Robotics의 실제 성능과 남아 있는 한계\n18:48 아웃트로\n\n\n#PhysicalAI #피지컬AI #AgenticRobotics #로봇AI #VLA #GPT6Astra #ClaudeOpus #WorldActionModel #로봇학습 #엥지유니버스",
+  "url": "https://www.youtube.com/watch?v=yRVsr974Q0o"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/yRVsr974Q0o/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1271,
+ "summary": {
+  "headline": "범용 AI로 진화하는 2026년 피지컬 AI 기술 흐름",
+  "thumbnail_text": "더 이상 로봇 학습은 필요 없다고?",
+  "thumbnail_answer": "로봇 학습이 사라지는 것은 아니며 범용 AI의 추론 능력과 코딩 능력이 로봇 제어에 적극적으로 활용되는 메타로 진화하고 있다.",
+  "conclusion": "범용 AI는 복잡한 명령 이해와 작업 방법 설계에서 뛰어난 능력을 보여준다. 하지만 물체와 접촉하며 힘을 조절하거나 빠르게 변하는 환경에 대응하는 능력은 아직 개선이 필요하다. 앞으로 Physical AI 개발에서 데이터 확보의 병목이 크게 줄어들 것이다.",
+  "key_points": [
+   "연초 VLA에서 중반 World Action Model을 거쳐 최근 Agentic Robotics로 기술이 진화했다.",
+   "GPT-6 Astra와 Claude Opus 5.5 같은 범용 AI를 로봇 제어에 직접 활용하는 연구가 활발하다.",
+   "Apple AMP1과 NVIDIA Astranomy 등은 범용 AI의 추론 및 코드 작성 능력을 로봇 제어에 접목한다.",
+   "Agentic Policy는 별도의 로봇 파인튜닝 없이도 높은 작업 진행률을 보여준다.",
+   "다만 추론 속도와 비용 문제, 그리고 물리적 접촉이 많은 구간에서의 제어 한계는 여전히 과제로 남아 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인트로",
+    "points": [
+     "2026년 피지컬 AI 기술 흐름의 변화를 소개한다.",
+     "VLA에서 World Action Model, 그리고 Agentic Robotics로의 진화를 예고한다."
+    ]
+   },
+   {
+    "seconds": 132,
+    "title": "범용 AI는 어떻게 로봇 전용 AI를 대체하기 시작했을까?",
+    "points": [
+     "기존 VLA 모델의 구조와 학습 방식을 설명한다.",
+     "멀티모달 AI의 발전으로 로봇 제어에 범용 AI를 직접 활용하는 흐름을 짚어본다.",
+     "Direct Policy, Agentic Policy, Orchestrated Policy의 구조를 비교한다."
+    ]
+   },
+   {
+    "seconds": 593,
+    "title": "Agentic Robotics의 실제 성능과 남아 있는 한계",
+    "points": [
+     "RoboLab-120 벤치마크를 통해 각 모델의 작업 성공률을 비교한다.",
+     "Apple AMP1의 Harness SDK와 Python 코드 기반 제어 방식을 분석한다.",
+     "추론 속도, 비용, 그리고 물리적 접촉 상황에서의 한계와 개선 방향을 제시한다."
+    ]
+   },
+   {
+    "seconds": 1128,
+    "title": "아웃트로",
+    "points": [
+     "올해 Physical AI 분야의 메타 변화를 종합한다.",
+     "소규모 개발자와 기업에도 찾아올 새로운 기회를 언급하며 영상을 마친다."
+    ]
+   }
+  ],
+  "tags": [
+   "PhysicalAI",
+   "AgenticRobotics",
+   "GPT6Astra",
+   "ClaudeOpus",
+   "WorldActionModel"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 118044,
+   "output_tokens": 761
+  }
+ },
+ "created_at": "2026-12-15T20:55:36+00:00",
+ "requested": "2026-12-15T20:55:36+00:00"
+}
