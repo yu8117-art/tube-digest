@@ -7473,7 +7473,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-15T07:34:58+00:00",
+   "last_attempt": "2026-12-15T07:50:05+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7485,7 +7485,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 13
+   "wait_checks": 14
   },
   "AJNTPMiyf_0": {
    "errors": 0,
@@ -38971,6 +38971,17 @@
    "first_seen": "2026-11-18T17:34:38+00:00",
    "published": "2026-11-18T10:11:22+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "xQq-HSL9W9g": {
+   "done_at": "2026-12-15T07:50:05+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-15T07:49:39+00:00",
+   "last_attempt": "2026-12-15T07:49:48+00:00",
+   "notified": "2026-12-15T07:50:49+00:00",
+   "published": "2026-12-15T07:35:10+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "xSxnii4W-Pc": {
