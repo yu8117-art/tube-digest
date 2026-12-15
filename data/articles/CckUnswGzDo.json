@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "CckUnswGzDo",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"선수들에게 아스날, 브라이튼 영상 보낸다\" 이정효 전술, 아스날-브라이튼과 얼마나 비슷할까?",
+  "published": "2026-12-15T11:30:25+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#수원 #이정효 #k리그 #아스날 #브라이튼",
+  "url": "https://www.youtube.com/watch?v=CckUnswGzDo"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/CckUnswGzDo/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1133,
+ "summary": {
+  "headline": "이정효 감독 전술과 아스날·브라이튼의 공통점 분석",
+  "thumbnail_text": "이정효와 아스날-브라이튼 얼마나 비슷할까?",
+  "thumbnail_answer": "풀백의 다재다능한 움직임과 상대 수비를 끌어내는 전술적 형태가 매우 유사하다.",
+  "conclusion": "이정효 감독은 아스날과 브라이튼의 전술을 벤치마킹하여 수원을 이끌고 있다. 특히 풀백이 안쪽으로 들어와 빌드업에 가담하고 공간을 만드는 역할이 핵심이다. 이러한 세부 전술은 수원 경기의 안정성과 최소 실점으로 이어졌다.",
+  "key_points": [
+   "이정효 감독은 아스날, 브라이튼, 맨시티의 경기를 직관하며 전술을 연구한다.",
+   "수원은 아스날의 벤 화이트처럼 풀백을 중앙으로 좁혀 3백을 형성한다.",
+   "풀백이 안쪽으로 들어가 상대 수비를 끌어당기고 측면 공간을 창출한다.",
+   "브라이튼처럼 수비 시 밸런스를 맞추며 역습을 효과적으로 차단한다.",
+   "이건희와 이상민 등 풀백 자원의 다재다능한 움직임이 전술의 핵심이다.",
+   "수원은 이정효 감독의 요구에 맞춰 다재다능한 풀백 자원 보강이 필요하다."
+  ],
+  "timeline": [],
+  "tags": [
+   "이정효",
+   "수원",
+   "아스날",
+   "브라이튼",
+   "전술분석"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 104871,
+   "output_tokens": 391
+  }
+ },
+ "created_at": "2026-12-15T11:35:59+00:00"
+}
