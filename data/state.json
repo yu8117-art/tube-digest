@@ -3624,6 +3624,21 @@
    "published": "2026-10-19T12:25:03+00:00",
    "status": "baseline"
   },
+  "4ViP3XjFzPQ": {
+   "errors": 0,
+   "first_seen": "2026-12-15T23:04:37+00:00",
+   "published": "2026-12-15T23:00:22+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCFhF5oooL5ugxHKvTxBD75Q",
+    "channel_name": "땅집고",
+    "description": "🏠8주 먼저 계약하면 8.8% 할인!\n\n이사 공백, 인테리어 공사, 발령·파견까지\n잠시 머물 집이 필요하다면 단단홈즈에서 찾아보세요.\n\n✔ 이벤트 기간 : 2026.11.25 ~ 2027.1.31\n\n👉 방 둘러보러 가기\nhttps://ader.dandanhomes.com/tvt76qo\n\n👉 프로모션 자세히 보기\nhttps://ader.dandanhomes.com/d1aan4l\n\n📌 땅집고TV 구독하고 남들보다 빠른 부동산 안목을 키우세요\n​👉 지금 바로 구독·좋아요·알림설정까지! http://bit.ly/3RmNLky\n오늘 영상에 대한 여러분의 의견도 댓글로 자유롭게 남겨주세요💬",
+    "published": "2026-12-15T23:00:22+00:00",
+    "title": "GTX 발표만 믿었다가 낭패? 완공까지 12년 걸리는 이유 #shorts",
+    "video_id": "4ViP3XjFzPQ"
+   },
+   "wait_checks": 0
+  },
   "4XtYClZfiG8": {
    "done_at": "2026-11-30T14:21:11+00:00",
    "errors": 0,
@@ -7550,7 +7565,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-15T22:49:53+00:00",
+   "last_attempt": "2026-12-15T23:04:46+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7562,7 +7577,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 66
+   "wait_checks": 67
   },
   "AJNTPMiyf_0": {
    "errors": 0,
