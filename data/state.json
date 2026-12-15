@@ -7499,7 +7499,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-15T09:08:21+00:00",
+   "last_attempt": "2026-12-15T09:20:13+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7511,7 +7511,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 20
+   "wait_checks": 21
   },
   "AJNTPMiyf_0": {
    "errors": 0,
@@ -8326,6 +8326,21 @@
     "published": "2026-10-13T05:29:25+00:00",
     "title": "세 끼고 어떻게 팔라는 건가요? 말소임대주택 세제혜택 축소",
     "video_id": "BjqqO1KITa0"
+   },
+   "wait_checks": 0
+  },
+  "BkSGX7H-s_s": {
+   "errors": 0,
+   "first_seen": "2026-12-15T09:19:37+00:00",
+   "published": "2026-12-15T09:10:29+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC7F6UDq3gykPZHWRhrj_BDw",
+    "channel_name": "사물궁이 잡학지식",
+    "description": "- 사물궁이 유튜브 채널 구독 : https://youtube.com/@사물궁이\n- 사물궁이 시리즈 정주행 : https://youtube.com/playlist?list=PLs8vi5Jd35y55jcjDHMWIXfWjl206sSSF\n- 궁금증 제보 : https://forms.gle/xT6HQEpVTYbfe9EY8\n- 유튜브 멤버십 가입 : https://youtube.com/channel/UC7F6UDq3gykPZHWRhrj_BDw/join\n- E-Mail : facebookspeedwg@gmail.com",
+    "published": "2026-12-15T09:10:29+00:00",
+    "title": "술 취한 사람은 왜 더 무겁게 느껴질까?",
+    "video_id": "BkSGX7H-s_s"
    },
    "wait_checks": 0
   },
@@ -19314,6 +19329,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "TK4v1UEZRQU": {
+   "errors": 0,
+   "first_seen": "2026-12-15T09:19:35+00:00",
+   "published": "2026-12-15T09:19:11+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-15T09:19:11+00:00",
+    "title": "헐시티 vs 토트넘!! 토트넘 승리하면 7위, 헐시티 승리하면 6위도 가능!!",
+    "video_id": "TK4v1UEZRQU"
+   },
+   "wait_checks": 0
+  },
   "TKHg32AqP74": {
    "errors": 0,
    "first_seen": "2026-11-30T22:34:39+00:00",
@@ -27259,6 +27289,17 @@
    "notified": "2026-11-06T12:25:05+00:00",
    "published": "2026-11-06T10:00:09+00:00",
    "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "eWecZQo_Hsw": {
+   "done_at": "2026-12-15T09:20:13+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-15T09:19:31+00:00",
+   "last_attempt": "2026-12-15T09:19:44+00:00",
+   "notified": "2026-12-15T09:20:45+00:00",
+   "published": "2026-12-15T09:05:39+00:00",
+   "source": "video",
    "status": "done",
    "wait_checks": 0
   },
