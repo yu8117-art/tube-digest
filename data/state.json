@@ -5308,6 +5308,17 @@
    },
    "wait_checks": 0
   },
+  "70fqh_KXjeY": {
+   "done_at": "2026-12-15T12:05:30+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-15T12:04:47+00:00",
+   "last_attempt": "2026-12-15T12:04:48+00:00",
+   "notified": "2026-12-15T12:06:49+00:00",
+   "published": "2026-12-15T12:00:37+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "71eUErJxSfI": {
    "errors": 0,
    "first_seen": "2026-11-16T08:08:58+00:00",
@@ -7517,7 +7528,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-15T11:49:46+00:00",
+   "last_attempt": "2026-12-15T12:06:02+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7529,7 +7540,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 29
+   "wait_checks": 30
   },
   "AJNTPMiyf_0": {
    "errors": 0,
@@ -10473,6 +10484,21 @@
    "published": "2026-11-10T09:15:16+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "FASjC51h65Y": {
+   "errors": 0,
+   "first_seen": "2026-12-15T12:04:34+00:00",
+   "published": "2026-12-15T11:30:11+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCCQPdv4o4ywVZQkAMOlvFbw",
+    "channel_name": "오목교 전자상가",
+    "description": "듀얼센스 압력 트리거까지 살려\n아이폰 듀오에서 사이버펑크 2077을 돌렸습니다.\n공개된 맥용 포팅 프로젝트를\nAI로 세팅해 실행한 덕분이었습니다.\n\nAI 에이전트가 일상을 처리하는 시대에\n애플은 왜 하필 게임을 꺼냈을까요?\n\n예약이나 쇼핑처럼 앱을 안 열수록 편한 일과 달리,\n게임은 유저가 직접 손맛을 느껴야 하니까요.\n\n이번 게임쇼에서 애플이 강조한 핵심은\n유명세와 하드웨어 두 가지로 좁혀집니다.\n\n포켓몬, 나 혼자만 레벨업: 카르마,\n산리오 같은 검증된 IP의 힘은\nAI 프롬프트로 흉내 내기 어렵습니다.\n\n여기에 A20 Pro의 몬스터 헌터 아웃랜더스,\nMetal 레이 트레이싱의 명일방주 엔드필드,\n온디바이스 AI로 캐릭터가 판단하는 인조이는\n그래픽과 AI를 함께 굴리는 하드웨어 경쟁력을 보여줬죠.\n\n결국 AI 에이전트 시대에도 남는 건\n사람들의 마음을 움직이는 건 검증된 IP와\n그 경험을 온전히 구현해 내는 하드웨어의 힘일지 모릅니다.\n\nAI 시대 게임과 애플의 미래, 여러분은 어떻게 보시나요?",
+    "published": "2026-12-15T11:30:11+00:00",
+    "title": "이와중에 도쿄에 게임 쇼케이스 연 애플 근황 / 오목교 전자상가",
+    "video_id": "FASjC51h65Y"
+   },
    "wait_checks": 0
   },
   "FBIwZuJuMIQ": {
@@ -15433,6 +15459,21 @@
    "published": "2026-10-23T10:00:02+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "N-q43WAQNDs": {
+   "errors": 0,
+   "first_seen": "2026-12-15T12:04:42+00:00",
+   "published": "2026-12-15T12:00:15+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-15T12:00:15+00:00",
+    "title": "서울 진짜 하락했을까? 까보니...!!",
+    "video_id": "N-q43WAQNDs"
+   },
    "wait_checks": 0
   },
   "N0B6uLEGRjM": {
@@ -33139,6 +33180,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "nqoIPXf0r6k": {
+   "errors": 0,
+   "first_seen": "2026-12-15T12:04:38+00:00",
+   "published": "2026-12-15T12:00:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/",
+    "published": "2026-12-15T12:00:32+00:00",
+    "title": "\"강등위기\" 맨유, 공격이 문제일까? 수비가 문제일까?",
+    "video_id": "nqoIPXf0r6k"
+   },
+   "wait_checks": 0
+  },
   "nrk3SM1ogEY": {
    "errors": 0,
    "first_seen": "2026-10-27T09:44:57+00:00",
@@ -35047,6 +35103,17 @@
    "last_attempt": "2026-12-04T09:22:15+00:00",
    "notified": "2026-12-04T09:24:10+00:00",
    "published": "2026-12-04T09:00:11+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "qrFvVRiT7BY": {
+   "done_at": "2026-12-15T12:06:02+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-15T12:04:40+00:00",
+   "last_attempt": "2026-12-15T12:05:30+00:00",
+   "notified": "2026-12-15T12:06:49+00:00",
+   "published": "2026-12-15T11:53:17+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
