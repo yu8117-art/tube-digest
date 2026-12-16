@@ -9997,15 +9997,7 @@
    "errors": 0,
    "first_seen": "2026-12-16T03:04:50+00:00",
    "published": "2026-12-16T02:57:12+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
-    "channel_name": "위폴 WePoll",
-    "description": "▶︎ 촬영일 : 2026. 12. 16\n     출연자 : 박종훈, 최보화, 이춘광 대표(레그넘 투자자문), 김보성\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n\n#위폴 #박종훈 #주식 #국내주식 #미국주식 #버디버디 #나스닥 #잡주",
-    "published": "2026-12-16T02:57:12+00:00",
-    "title": "[아마일보] 모두의 AI, 출시! 국산 AI는 세금 낭비인가 | 점심시간을 제패하러 온 춘멘",
-    "video_id": "E7CmQwehC8Y"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "E7ZFWx3ElEk": {
