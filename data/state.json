@@ -11673,6 +11673,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "GSQJUgbMGok": {
+   "errors": 0,
+   "first_seen": "2026-12-16T09:34:45+00:00",
+   "published": "2026-12-16T09:30:18+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "조코딩의 바이브 코딩 1인 창업 책: https://www.yes24.com/product/goods/189855418\nAX 컨설팅 및 교육 문의: https://jocodingax.ai\n조코헌트: https://jocohunt.jocoding.io/\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, 천사슥님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#ai #마이크로소프트 #음성인식 #mai",
+    "published": "2026-12-16T09:30:18+00:00",
+    "title": "1시간 녹음을 6초 만에 받아쓴다는 MS 모델??",
+    "video_id": "GSQJUgbMGok"
+   },
+   "wait_checks": 0
+  },
   "GThp8JMV5NY": {
    "errors": 0,
    "first_seen": "2026-11-18T08:43:55+00:00",
@@ -18148,6 +18163,21 @@
    "published": "2026-12-04T08:31:50+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "QUxIb-_1MaY": {
+   "errors": 0,
+   "first_seen": "2026-12-16T09:34:34+00:00",
+   "published": "2026-12-16T09:30:08+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdUcjkyZtf-1WJyPPiETF1g",
+    "channel_name": "ITSub잇섭",
+    "description": "📨 Business contacts.\n itsub@itud.io",
+    "published": "2026-12-16T09:30:08+00:00",
+    "title": "애플이랑 삼성이 숨겨둔 배터리 꿀팁?!",
+    "video_id": "QUxIb-_1MaY"
+   },
    "wait_checks": 0
   },
   "QVJwKti1Ets": {
@@ -28732,6 +28762,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "fSRj410fcOk": {
+   "done_at": "2026-12-16T09:36:25+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-16T09:34:37+00:00",
+   "last_attempt": "2026-12-16T09:35:35+00:00",
+   "notified": "2026-12-16T09:37:09+00:00",
+   "published": "2026-12-16T09:30:07+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "fSqFioGT9FE": {
    "first_seen": "2026-10-09T08:14:40+00:00",
    "published": "2025-02-14T00:17:50+00:00",
@@ -30602,6 +30643,17 @@
     "title": "\"방향전환 패스\" 모레노가 보여준 이강인 활용법! 에이스 이강인, 더 확실하게 활용해야 한다",
     "video_id": "iPfPJQGVTxs"
    },
+   "wait_checks": 0
+  },
+  "iRvXbWHstbk": {
+   "done_at": "2026-12-16T09:35:35+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-16T09:34:39+00:00",
+   "last_attempt": "2026-12-16T09:34:48+00:00",
+   "notified": "2026-12-16T09:37:09+00:00",
+   "published": "2026-12-16T09:30:38+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "iSXvOaSD7JU": {
@@ -32867,6 +32919,22 @@
     "published": "2026-10-26T08:30:44+00:00",
     "title": "신혼부부 대출 4억으로 줄면 결국 '이렇게' 됩니다 [김인만 소장]",
     "video_id": "lwlPiAlecWw"
+   },
+   "wait_checks": 0
+  },
+  "lwpgJRKMTZw": {
+   "errors": 0,
+   "first_seen": "2026-12-16T09:34:35+00:00",
+   "last_attempt": "2026-12-16T09:36:25+00:00",
+   "published": "2026-12-16T09:24:32+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "말이 끝나기도 전에 마우스가 움직이고, AI가 알아서 작업을 시작합니다!\n\n오픈AI가 공개한 새로운 컴퓨터 조작 기능 ‘스카이다이브(Skydive)’.\n컴퓨터 화면과 사용자의 음성을 실시간으로 인식하면서 기존 대비 반응 속도가 최대 26배 빨라졌는데요.\n\n어떻게 동일한 AI 모델로 이런 속도 차이를 만들어낸 걸까요?\n앞으로는 복잡한 프로그램의 사용법을 배우지 않아도 될까요?\n그리고 내 컴퓨터 화면 전체를 AI와 공유해도 괜찮을까요?\n\n스카이다이브의 작동 원리부터 성능과 활용 가능성, 개인정보 보호와 보안 문제까지!\n\n오늘 항성의 우주속으로에서는 오픈AI 스카이다이브가 가져올 컴퓨터 사용 방식의 변화에 대해 알아봅니다.\n\n#OpenAI #Skydive #스카이다이브 #오픈AI #챗GPT #ChatGPT #AI에이전트 #인공지능 #멀티모달 #안될과학 #항성의우주속으로 #항성 #AI\n\n◆ Thanks to \nEditor : 이재현\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
+    "published": "2026-12-16T09:24:32+00:00",
+    "title": "OpenAI 스카이다이브 출시! 이제 프로그램 사용법도 배울 필요가 없어질까?",
+    "video_id": "lwpgJRKMTZw"
    },
    "wait_checks": 0
   },
