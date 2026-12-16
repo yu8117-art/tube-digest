@@ -14747,7 +14747,7 @@
   "LMwg5cWx_40": {
    "errors": 0,
    "first_seen": "2026-12-16T07:19:42+00:00",
-   "last_attempt": "2026-12-16T09:50:16+00:00",
+   "last_attempt": "2026-12-16T13:23:58+00:00",
    "published": "2026-12-16T07:14:27+00:00",
    "status": "pending",
    "video": {
@@ -26485,15 +26485,7 @@
    "errors": 0,
    "first_seen": "2026-12-16T11:34:34+00:00",
    "published": "2026-12-16T11:28:13+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-16T11:28:13+00:00",
-    "title": "맨시티 징계 승점삭감, 벌금, 이적금지, 퇴출까지 고려중 / 루니 \"맨유는 망신스러운 팀\", 캐러거 \"맨유 역습 좀 해라\"",
-    "video_id": "bzyBO2DUI9A"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "c0EwxHb4Q2w": {
@@ -26934,18 +26926,14 @@
    "wait_checks": 0
   },
   "cUjpCEBaz5A": {
+   "done_at": "2026-12-16T13:20:40+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T12:49:40+00:00",
+   "last_attempt": "2026-12-16T13:19:49+00:00",
+   "notified": "2026-12-16T13:28:50+00:00",
    "published": "2026-12-16T12:45:30+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCA_hgsFzmynpv1zkvA5A7jA",
-    "channel_name": "지식인사이드",
-    "description": "오늘은 웬디스즈키 교수 님을 모시고\n\n주말 내내 쉬어도 피곤한 진짜 이유와 불안한 뇌를 단번에 회복하는 법에 대해 들어봤습니다.\n\n영상이 유익 했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요!\n\n#지식인사이드 #웬디스즈키 #뇌과학 #불안 #수면 #운동 #뇌\n\n\n00:00 인트로\n01:20 깨끗한 뇌를 유지하는 최고의 습관 \n03:59 스트레스 받는 동안 뇌 속에서 생기는 변화\n07:10 좋은 불안과 나쁜 불안의 결정적 차이 ‘2가지’\n11:49 운동 딱 한 번 했을 때, 뇌에서 나타난 놀라운 변화\n15:16 주말에 몰아서 자도 월요일이 피곤한 이유\n19:36 뇌과학자가 가족을 잃고 가장 먼저 한 일\n23:37 뇌를 30년간 연구하고 깨달은 인생에서 가장 중요한 한 가지  \n\n* 본 촬영은 TEO Nomad in NYC에서 진행되었습니다 \n\n\n👇지식인사이드에 출연을 원하신다면 여기를 눌러주세요\nhttps://forms.gle/u4LxVcwFdhvkLH8m6\nknowledgeinside7@gmail.com\n\n👇 다양한 채널에서 지식인사이드의 지식을 얻고 싶다면 여기를 눌러주세요\n인스타그램: https://www.instagram.com/knowledgeins_kr/\n페이스북: https://www.facebook.com/knowledgeIns7?mibextid=LQQJ4d\n네이버 TV: https://tv.naver.com/purejboy2\n틱톡: https://www.tiktok.com/@allstorieskr?lang=ko-KR\n네이버 카페: https://cafe.naver.com/knowledgeins\n\nCopyright Ⓒ 지식인사이드. All rights reserved.\n\n본 콘텐츠(영상, 이미지, 음성, 대본, 편집물, 썸네일 포함)는 저작권 및 관련 권리의 보호를 받습니다.\n\n저작권자의 사전 승인 없이 복제, 배포, 수정, 재가공, 업로드, AI 학습 및 데이터셋 구축, 2차 저작물 제작(쇼츠·릴스 포함) 등 일체의 상업적 이용 및 수익화를 금지합니다.\n\n📧 콘텐츠 사용 및 협의 문의: knowledgeinside7@gmail.com",
-    "published": "2026-12-16T12:45:30+00:00",
-    "title": "“잠 안 올 때 딱 2가지만 해보세요” 뉴욕대 뇌과학자가 말하는 최적의 수면법 ㅣ 글로벌초대석 EP.17 『뉴욕 촬영 』",
-    "video_id": "cUjpCEBaz5A"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "cV1-wm0gs_k": {
@@ -33102,19 +33090,14 @@
    "wait_checks": 0
   },
   "lwpgJRKMTZw": {
+   "done_at": "2026-12-16T13:23:58+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T09:34:35+00:00",
-   "last_attempt": "2026-12-16T09:36:25+00:00",
+   "last_attempt": "2026-12-16T13:20:40+00:00",
+   "notified": "2026-12-16T13:28:51+00:00",
    "published": "2026-12-16T09:24:32+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
-    "channel_name": "안될과학 Unrealscience",
-    "description": "말이 끝나기도 전에 마우스가 움직이고, AI가 알아서 작업을 시작합니다!\n\n오픈AI가 공개한 새로운 컴퓨터 조작 기능 ‘스카이다이브(Skydive)’.\n컴퓨터 화면과 사용자의 음성을 실시간으로 인식하면서 기존 대비 반응 속도가 최대 26배 빨라졌는데요.\n\n어떻게 동일한 AI 모델로 이런 속도 차이를 만들어낸 걸까요?\n앞으로는 복잡한 프로그램의 사용법을 배우지 않아도 될까요?\n그리고 내 컴퓨터 화면 전체를 AI와 공유해도 괜찮을까요?\n\n스카이다이브의 작동 원리부터 성능과 활용 가능성, 개인정보 보호와 보안 문제까지!\n\n오늘 항성의 우주속으로에서는 오픈AI 스카이다이브가 가져올 컴퓨터 사용 방식의 변화에 대해 알아봅니다.\n\n#OpenAI #Skydive #스카이다이브 #오픈AI #챗GPT #ChatGPT #AI에이전트 #인공지능 #멀티모달 #안될과학 #항성의우주속으로 #항성 #AI\n\n◆ Thanks to \nEditor : 이재현\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
-    "published": "2026-12-16T09:24:32+00:00",
-    "title": "OpenAI 스카이다이브 출시! 이제 프로그램 사용법도 배울 필요가 없어질까?",
-    "video_id": "lwpgJRKMTZw"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "lwt2FcXfa3U": {
