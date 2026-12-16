@@ -1912,7 +1912,7 @@
   "1hgD4tO4NxU": {
    "errors": 0,
    "first_seen": "2026-12-16T08:34:40+00:00",
-   "last_attempt": "2026-12-16T08:34:50+00:00",
+   "last_attempt": "2026-12-16T11:49:46+00:00",
    "published": "2026-12-16T08:30:24+00:00",
    "status": "pending",
    "video": {
@@ -32002,15 +32002,7 @@
    "errors": 0,
    "first_seen": "2026-12-16T09:49:39+00:00",
    "published": "2026-12-16T08:36:55+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-    "channel_name": "언더스탠딩 : 세상의 모든 지식",
-    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
-    "published": "2026-12-16T08:36:55+00:00",
-    "title": "12/16(수) 중국차 생존 전쟁, 내년엔 한국까지 덮친다 (압권 류종은 기자)",
-    "video_id": "kSbMpfkltvc"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "kSeekqh0mmY": {
