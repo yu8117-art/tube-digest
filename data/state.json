@@ -25746,7 +25746,7 @@
   "b7L_HrmmFkE": {
    "errors": 0,
    "first_seen": "2026-12-16T08:04:42+00:00",
-   "last_attempt": "2026-12-16T16:19:49+00:00",
+   "last_attempt": "2026-12-16T17:51:03+00:00",
    "published": "2026-12-16T08:00:13+00:00",
    "status": "pending",
    "video": {
@@ -29843,19 +29843,14 @@
    "wait_checks": 0
   },
   "h9gYY-HX48w": {
+   "done_at": "2026-12-16T17:51:02+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T10:04:38+00:00",
-   "last_attempt": "2026-12-16T16:14:14+00:00",
+   "last_attempt": "2026-12-16T17:49:46+00:00",
+   "notified": "2026-12-16T17:54:10+00:00",
    "published": "2026-12-16T10:00:08+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCuKKkBSGK4e9fuaquWXorJg",
-    "channel_name": "B tv 이동진의 파이아키아",
-    "description": "🥹2026년, 이것만 기다렸다면 믿어줄래?!\n(출연자: 이동진 평론가, SK브로드밴드 현호준 매니저)\n\n🏜️듄스데이가 드디어 우리 곁으로 왔습니다\n드니 빌뇌브 [듄] 3부작 대장정의 마무리!!\n\n[듄: 파트 3]가 사실 OOO 장르에 더 가깝다고?\n폴이 원하는 건 우주가 아니라고?\n\n스포일러 없는 [듄: 파트 3]에 대한\n더 재밌는 이야기가 궁금하다면? \n\n지금 영상에서 확인하세요!\n\n와이파이 6·7·8, 숫자가 클수록 빠를까요?\n 👉 호준 매니저가 상세히 알려주는 와이파이 6·7·8 총정리: https://youtu.be/91AkjgZREU8?si=-FCH9hCJKz4NiMep\n👉 SK브로드밴드 기가 와이파이 7 알아보기: https://bit.ly/4tSmXYI\n\n콘텐츠, 가성비, 동시시청 모두 MAX\nOTT 비교할수록 결론은 B tv+ max!\n👉 B tv+ max 더 알아보기: https://bit.ly/4f2UI2a\n\n※ 욕설, 비방, 광고성 댓글은 삭제될 수 있습니다\n※ 이미지 출처\nⒸ Getty Images / 게티이미지코리아",
-    "published": "2026-12-16T10:00:08+00:00",
-    "title": "우주 제패해도 좋은 게 하나 없는 황제의 속죄기 [듄: 파트 3] 가이드 리뷰",
-    "video_id": "h9gYY-HX48w"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "h9lFhRCt72Y": {
