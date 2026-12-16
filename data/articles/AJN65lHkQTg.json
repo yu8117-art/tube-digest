@@ -1,0 +1,40 @@
+{
+ "video": {
+  "video_id": "AJN65lHkQTg",
+  "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+  "channel_name": "부읽남TV_내집마련부터건물주까지",
+  "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
+  "published": "2026-12-15T02:51:38+00:00",
+  "description": "전문가 알려주는 추천단지가 궁금하다면\n바이집 멤버십 : https://www.buyzip.kr",
+  "url": "https://www.youtube.com/watch?v=AJN65lHkQTg"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/AJN65lHkQTg/hqdefault.jpg",
+ "source": "metadata",
+ "duration": null,
+ "summary": {
+  "headline": "8억 자산 무직 20대, 예금과 미국 지수 투자 중 선택은?",
+  "thumbnail_text": "자산 8억 무직 20대는 뭘 해야 할까요? 예금 vs 미국 지수 투자, 뭐가 답인가요?",
+  "thumbnail_answer": "영상 본문을 직접 시청할 수 없어 명확한 투자 해답은 제공되지 않는다.",
+  "conclusion": "영상 내용을 직접 시청하지 못해 제목과 설명란 정보만을 바탕으로 요약했다. 정확한 세부 상담 내용은 본 영상 시청이 필요하다.",
+  "key_points": [
+   "상담자는 자산 8억을 보유한 무직 20대 청년이다.",
+   "주요 고민은 예금과 미국 지수 투자 중 올바른 선택지를 찾는 것이다.",
+   "부읽남TV 채널을 통해 전문가의 자산 배분 조언을 다룬다.",
+   "구체적인 추천 단지 및 정보는 바이집 멤버십을 통해 제공된다."
+  ],
+  "timeline": [],
+  "tags": [
+   "자산관리",
+   "재테크",
+   "미국지수투자",
+   "예금",
+   "부읽남"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 673,
+   "output_tokens": 290
+  }
+ },
+ "created_at": "2026-12-16T02:51:45+00:00"
+}
