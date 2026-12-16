@@ -20964,19 +20964,14 @@
    "status": "baseline"
   },
   "UeNAZmuubQ8": {
+   "done_at": "2026-12-16T17:35:29+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T12:49:37+00:00",
-   "last_attempt": "2026-12-16T15:34:47+00:00",
+   "last_attempt": "2026-12-16T17:34:53+00:00",
+   "notified": "2026-12-16T17:37:54+00:00",
    "published": "2026-12-16T12:46:03+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
-    "channel_name": "소수몽키",
-    "description": "⭐️소몽 2027 특강 오픈!\n혼란의 장세, 기준 잡고 위기를 기회로 만들기!\nhttps://www.somonglounge.com/p/somong_landing",
-    "published": "2026-12-16T12:46:03+00:00",
-    "title": "'올해의 인물'로 선정되면 조심할 신호? 타임지의 저주 이번엔 깨질까",
-    "video_id": "UeNAZmuubQ8"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "UeVskmkH3Uc": {
@@ -38141,7 +38136,7 @@
   "tf5Q5lYDJ1Q": {
    "errors": 0,
    "first_seen": "2026-12-16T10:04:33+00:00",
-   "last_attempt": "2026-12-16T15:56:33+00:00",
+   "last_attempt": "2026-12-16T17:35:29+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~45:04)",
    "published": "2026-12-16T10:00:11+00:00",
    "status": "pending",
