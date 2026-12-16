@@ -7565,7 +7565,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-16T00:49:45+00:00",
+   "last_attempt": "2026-12-16T01:04:46+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7577,7 +7577,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 74
+   "wait_checks": 75
   },
   "AJNTPMiyf_0": {
    "errors": 0,
@@ -32482,6 +32482,21 @@
    "published": "2026-10-19T10:00:36+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "mPajtfPJ4ec": {
+   "errors": 0,
+   "first_seen": "2026-12-16T01:04:37+00:00",
+   "published": "2026-12-16T00:59:45+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCstI8HwGQsHdqLDgyH0PImw",
+    "channel_name": "최준영 박사의 지구본 연구소",
+    "description": "병력을 더 동원할수록 후방에서 공장을 돌리고 일상을 지킬 사람은 줄어듭니다. 러시아가 전쟁을 얼마나 더 이어갈 수 있을지 판단하려면 병력 규모와 함께 무엇을 봐야 할까요?\n\n본편 보기  https://www.youtube.com/watch?v=QogJ2Llc4ig\n\n#러시아 #우크라이나 #전쟁경제 #노동력 #지구본연구소\n\n사진 출처\nOlgaBook · https://commons.wikimedia.org/wiki/File:Цех_сборки_.jpg · CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ · 세로 발췌 및 명암 조정\nState Border Guard Service of Ukraine / dpsu.gov.ua · https://commons.wikimedia.org/wiki/File:Bakhmut_during_the_battle,_2023-03.jpg · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · 세로 발췌 및 명암 조정\nRIA Novosti archive, image 348 / Vsevolod Tarasevich · https://commons.wikimedia.org/wiki/File:RIAN_archive_348_During_the_siege.jpg · CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ · 세로 발췌 및 명암 조정\nПресс-служба Президента России / Kremlin.ru · https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2024-05-31).jpg · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · 세로 발췌 및 명암 조정",
+    "published": "2026-12-16T00:59:45+00:00",
+    "title": "러시아와 우크라이나, 모두 전쟁터에 가면 누가 일할까?",
+    "video_id": "mPajtfPJ4ec"
+   },
    "wait_checks": 0
   },
   "mPs_RWwp-5g": {
