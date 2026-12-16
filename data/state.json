@@ -4504,6 +4504,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "5mwAaRArm40": {
+   "done_at": "2026-12-16T06:06:23+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-16T06:04:46+00:00",
+   "last_attempt": "2026-12-16T06:04:47+00:00",
+   "notified": "2026-12-16T06:06:24+00:00",
+   "published": "2026-12-16T06:00:16+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "5nVidZkAC6A": {
    "first_seen": "2026-10-09T08:14:39+00:00",
    "published": "2026-09-24T10:51:28+00:00",
@@ -14261,6 +14272,21 @@
     "published": "2026-11-20T11:00:15+00:00",
     "title": "한 집에서 오래 살면 무조건 손해 보는 이유",
     "video_id": "Kn6KHCHvkR8"
+   },
+   "wait_checks": 0
+  },
+  "Ko--o-jb-_8": {
+   "errors": 0,
+   "first_seen": "2026-12-16T06:04:42+00:00",
+   "published": "2026-12-16T06:00:26+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-16T06:00:26+00:00",
+    "title": "금리 또 올라가요! 대출이자 또 올라가요!",
+    "video_id": "Ko--o-jb-_8"
    },
    "wait_checks": 0
   },
@@ -34048,6 +34074,21 @@
     "published": "2026-10-09T22:30:31+00:00",
     "title": "인센티브 받은 삼성전자 임직원들 '여기'로 몰려갑니다 [빠숑]",
     "video_id": "oNujAwYEh5I"
+   },
+   "wait_checks": 0
+  },
+  "oP9iKz3R2Rw": {
+   "errors": 0,
+   "first_seen": "2026-12-16T06:04:47+00:00",
+   "published": "2026-12-16T05:58:08+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "모두의 AI 중 에이닷올은 식당 예약처럼 본인 확인이 필요 없는 일을 맡기면 내 번호로 대신 전화를 걸어 줍니다. 그런데 기자 체험에선 연결까지 15분쯤 걸렸고, 상대가 거절했는데도 메뉴를 계속 물었다는 통화 내용이 공개됐습니다.\n반전은 통신 3사가 고객센터로 걸려 오는 AI 비서 상담을 제한하기로 했고, 그중 하나가 에이닷올을 만든 SK텔레콤이라는 점입니다.\n\n전체 정리는 롱폼에서: https://youtu.be/yXjpcPJeU7o\n\n#모두의AI #에이닷올 #shorts",
+    "published": "2026-12-16T05:58:08+00:00",
+    "title": "AI가 내 번호로 대신 전화를? 모두의 AI 전화 대행의 반전 #shorts",
+    "video_id": "oP9iKz3R2Rw"
    },
    "wait_checks": 0
   },
