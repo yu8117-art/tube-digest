@@ -27626,19 +27626,14 @@
    "wait_checks": 0
   },
   "dNyaQ8mqQKo": {
+   "done_at": "2026-12-16T16:14:14+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T10:04:42+00:00",
-   "last_attempt": "2026-12-16T13:56:33+00:00",
+   "last_attempt": "2026-12-16T16:06:13+00:00",
+   "notified": "2026-12-16T16:18:46+00:00",
    "published": "2026-12-16T10:00:10+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n\"반도체만 쳐다볼 때가 아닙니다\" 지금 조선주를 봐야 하는 진짜 이유\n반도체 다음 제2의 수출 대박, 이미 한국에 있습니다\n반도체 다음은 조선주? 압도적 수주, 폭탄 전망 나왔다\n\n☞촬영일: 26년 12월 14일",
-    "published": "2026-12-16T10:00:10+00:00",
-    "title": "\"반도체만 쳐다볼 때가 아닙니다\" 지금 조선주를 봐야 하는 진짜 이유 [엄경아 위원 1부]",
-    "video_id": "dNyaQ8mqQKo"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "dPkRF9divYY": {
@@ -29860,7 +29855,7 @@
   "h9gYY-HX48w": {
    "errors": 0,
    "first_seen": "2026-12-16T10:04:38+00:00",
-   "last_attempt": "2026-12-16T14:04:45+00:00",
+   "last_attempt": "2026-12-16T16:14:14+00:00",
    "published": "2026-12-16T10:00:08+00:00",
    "status": "pending",
    "video": {
