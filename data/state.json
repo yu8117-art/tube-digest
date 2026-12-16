@@ -1909,6 +1909,22 @@
    },
    "wait_checks": 0
   },
+  "1hgD4tO4NxU": {
+   "errors": 0,
+   "first_seen": "2026-12-16T08:34:40+00:00",
+   "last_attempt": "2026-12-16T08:34:50+00:00",
+   "published": "2026-12-16T08:30:24+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "📌 홈즈부동산 성남 재개발 특강\n👉 https://homesclass.com/\n\n홈즈 부동산 밴드(급매 정보, 성남 투자시 필수)\n: https://band.us/band/91293447\n\n홈즈부동산 전화번호*  : 031-752-4984, 010-2082-0826\n(상담 및 매물 접수)\n\n네이버 블로그: https://blog.naver.com/11jhlee1199\n카카오톡 상담 채널: http://pf.kakao.com/_ciEcK\n\n홈즈 부동산 종합 링크 \nhttps://link.inpock.co.kr/homesrealestate\n\n주소: 경기도 성남시 수정구 산성대로 207, 109호(수진역 4번출구)",
+    "published": "2026-12-16T08:30:24+00:00",
+    "title": "2027년 부동산 시장 확 바뀝니다(feat.공명)",
+    "video_id": "1hgD4tO4NxU"
+   },
+   "wait_checks": 0
+  },
   "1hkhFH91ebQ": {
    "first_seen": "2026-12-16T02:34:46+00:00",
    "published": "2026-12-15T06:00:37+00:00",
@@ -9950,6 +9966,21 @@
    "first_seen": "2026-10-09T08:14:39+00:00",
    "published": "2026-10-05T10:34:50+00:00",
    "status": "baseline"
+  },
+  "Dtz_3jGtOyI": {
+   "errors": 0,
+   "first_seen": "2026-12-16T08:34:43+00:00",
+   "published": "2026-12-16T08:30:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n이번 상승장 끝물에는, 4~5억 집값 결국 이렇게 됩니다\n\n☞촬영일: 26년 12월 9일",
+    "published": "2026-12-16T08:30:32+00:00",
+    "title": "이번 상승장 끝물에는, 4~5억 집값 결국 이렇게 됩니다 [망고쌤]",
+    "video_id": "Dtz_3jGtOyI"
+   },
+   "wait_checks": 0
   },
   "DuFvLnm8RJM": {
    "done_at": "2026-10-13T11:48:26+00:00",
