@@ -14124,18 +14124,14 @@
    "status": "baseline"
   },
   "KSNVLhYRkSc": {
+   "done_at": "2026-12-16T09:50:16+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T09:04:56+00:00",
+   "last_attempt": "2026-12-16T09:49:41+00:00",
+   "notified": "2026-12-16T09:51:04+00:00",
    "published": "2026-12-16T09:00:10+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCelFN6fJ6OY6v8pbc_SLiXA",
-    "channel_name": "티타임즈TV",
-    "description": "올해 수능부터 스마트 안경은 시험장 반입 금지 물품이 됐습니다. 대학 논술 시험에서 AI 안경을 쓴 수험생이 적발되면서, 삼성 AI 안경이 막 나온 한국에서 AI 안경은 '커닝 안경'이라는 꼬리표부터 달았죠. \n\n그런데 AI 안경을 먼저 쓰기 시작한 중국의 분위기는 조금 다릅니다. 중국도 시험 부정은 철저히 막지만, AI 안경을 누구나 AI를 쓸 수 있게 해주는 중요한 도구로 받아들입니다. 회의에 안경을 쓰고 들어가 자연스럽게 이야기하고, 사진이나 영상을 찍을 땐 \"찍어도 됩니까?\" 하고 먼저 묻는 식으로 쓰는 법이 문화가 돼 가고 있다고 합니다.\n\n그렇다면 지금 파는 AI 안경으로 정말 커닝이 될까요? 스마트 글래스 150여 개를 써 본 전진수 볼드스텝 대표는 쉽지 않다고 봅니다. 상용 AI글래스 대부분의 제품이 음성 컨트롤 방식이라 시험장에서 중얼거려야 하고, 계속 문제를 보게 하면 배터리가 길게 버티지 못합니다. 조용한 시험장에서는 소리가 밖으로 새어나갈 수도 있죠. 인터넷 없이 안경 안에서 도는 온디바이스 AI도 아직 수능 만점을 받을 만큼 똑똑하지 않습니다. 커닝 논란 너머 AI 안경이 우리 일상과 산업에 어떻게 자리 잡을지 알아봅니다.\n\n편집 : 강채은 영상 디자이너\n촬영 : 장민주 PD\n자료 : 이사민 기자\n진행 : 홍재의 기자\n섬네일 : 이소민 영상 디자이너\n\n▶티타임즈 공식 홈페이지\nhttp://www.ttimes.co.kr/index.html\n▶비즈니스 문의 \nttimes6000@gmail.com\n\n#AI글래스 #스마트글래스 #XR\n\n00:00 ’멀티 AI 에이전트를 고용하라’ 강좌 오픈\n00:19 하이라이트\n01:48 AI 글래스 촬영 논란과 사용 문화\n08:40 시각장애인·고령자를 돕는 스마트 글래스\n13:19 AI 글래스 부정행위와 시험의 변화\n15:31 스마트폰 대체보다 산업 현장에 먼저 쓰이는 글래스\n21:02 XR로 로봇을 훈련하고 월드 모델로 공간을 만들다",
-    "published": "2026-12-16T09:00:10+00:00",
-    "title": "상용 AI글래스로 컨닝하면 걸릴 수밖에 없는 이유 (전진수 볼드스텝 대표)",
-    "video_id": "KSNVLhYRkSc"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "KSnCwFe1MYw": {
@@ -14710,7 +14706,7 @@
   "LMwg5cWx_40": {
    "errors": 0,
    "first_seen": "2026-12-16T07:19:42+00:00",
-   "last_attempt": "2026-12-16T07:49:45+00:00",
+   "last_attempt": "2026-12-16T09:50:16+00:00",
    "published": "2026-12-16T07:14:27+00:00",
    "status": "pending",
    "video": {
@@ -31879,6 +31875,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "kSbMpfkltvc": {
+   "errors": 0,
+   "first_seen": "2026-12-16T09:49:39+00:00",
+   "published": "2026-12-16T08:36:55+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+    "channel_name": "언더스탠딩 : 세상의 모든 지식",
+    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 한국언론진흥재단\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
+    "published": "2026-12-16T08:36:55+00:00",
+    "title": "12/16(수) 중국차 생존 전쟁, 내년엔 한국까지 덮친다 (압권 류종은 기자)",
+    "video_id": "kSbMpfkltvc"
+   },
+   "wait_checks": 0
+  },
   "kSeekqh0mmY": {
    "errors": 0,
    "first_seen": "2026-12-06T22:34:39+00:00",
@@ -36830,6 +36841,21 @@
    "published": "2026-11-25T07:22:12+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "s3X3dHQ2rIs": {
+   "errors": 0,
+   "first_seen": "2026-12-16T09:49:41+00:00",
+   "published": "2026-12-16T09:44:57+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "내년 예산 2,500억 원이 잡힌 모두의 AI는 이름은 하나지만 에이닷올(전화·문자), 톡톡박사(카카오톡), 이음큐브(스마트폰·TV) 셋으로 나뉘어 있습니다. 되는 일도 달라 여러 앱을 오가야 한다는 불만이 나왔습니다.\n정부가 왜 셋으로 나눴는지 공식 설명은 찾지 못했지만, 사업자 평가 100점 중 50점이 접근성과 이용자 확보 전략이었다는 단서가 있습니다.\n\n전체 정리는 롱폼에서: https://youtu.be/yXjpcPJeU7o\n\n#모두의AI #AI비서 #shorts",
+    "published": "2026-12-16T09:44:57+00:00",
+    "title": "이름은 하나인데 앱은 셋? 모두의 AI가 셋으로 나뉜 이유 #shorts",
+    "video_id": "s3X3dHQ2rIs"
+   },
    "wait_checks": 0
   },
   "s3r_OdIJIyM": {
