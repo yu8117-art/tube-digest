@@ -14740,19 +14740,14 @@
    "wait_checks": 0
   },
   "LMwg5cWx_40": {
+   "done_at": "2026-12-16T15:53:18+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T07:19:42+00:00",
-   "last_attempt": "2026-12-16T13:23:58+00:00",
+   "last_attempt": "2026-12-16T15:50:46+00:00",
+   "notified": "2026-12-16T16:05:36+00:00",
    "published": "2026-12-16T07:14:27+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCRCNBeNS8MrOwFV6h6Yjemw",
-    "channel_name": "시황맨TV",
-    "description": "주식 시황. 전약 증시 후강으로 살려낸 돌발 뉴스. DC 과세, 금리 등 악재 분석. 오후에 나온 호재 의미는. 결사적 지지선 만든 대장주. 증시 대결투 구간 진입. 주의할 점은 \n\n방송 요약\n밀렸던 증시 살려낸 돌발 뉴스. \n데이터센터 과세, 금리 등 악재 분석. \n증시 올린 호재들 의미는. \n오라클 실적, 앤트로픽 매출 내용\n미,중 반도체 뉴스 다른 의미\n결사적 지지선 만든 대장주. 중요한 이유\n증시 대결투 구간 진입. 주의할 점은 \n수급, 주요 특징주 정리\n\n#삼성전자, #테슬라 ,#채권 ,#에코프로비엠 ,#sk하이닉스 ,#주식시황 ,#에코프로 ,#애플 ,#엔비디아 ,#국제유가 ,#증시전망 ,#환율 ,#국채금리 ,#마이크론테크,#코스닥 ,#엘앤에프 ,#미국주식,#해외증시 ,#다우지수 ,#마이크론테크 ,#채권금리 ,#LG에너지솔루션 ,#반도체주식 ,#HBM관련주 ,#FOMC ,#비트코인 ,#LG에너지솔루션 ,#가상화폐 ,#암호화폐 ,#셀트리온,#셀트리온제약 ,#ai관련주 ,#TSMC,#KB금융 ,#저PBR ,#밸류업 ,#기아 ,#한미반도체 ,#파월의장 ,#경기선행지수 ,#한미약품 ,#엘앤에프 , #태양광관련주 ,#구리관련주 ,#TSMC ,#PCE ,#대차대조표 ,#HLB ,#CPI ,#JP모건 ,#모건스탠리 ,#셀트리온 ,#삼성전자HBM ,#CPI ,#달러차트 ,#HLB ,#삼성전자HBM ,#미국고용지표  ,#알테오젠 ,#트럼프 ,#ISM제조업지수 ,#BTS ,#금투세 ,#모건스탠리 ,#밸류업지수 ,#북한 ,#고려아연 ,#금양 ,#엔달러 ,#엔캐리트레이드 ,#로봇관련주 ,#레인보우로보틱스 ,#딥시크 ,#DeepSeek ,#관세 ,#트럼프관세 ,#무역전쟁 ,#관세전쟁 ,#세법개정안 ,#스테이블코인 ,#주식양도세 ,#파운드리 ,#PPI ,#생산자물가지수 ,#데이터센터 ,#양적긴축 ,#부동산정책 ,#부동산대책 ,#FOMC ,#주주환원 ,#관세협상 ,#ADR ,#HBM ,#HBM4 ,#마이클버리 ,#빅쇼트 ,#사이드카 ,#매출채권 ,#제미나이3 ,#TPU ,#오라클 ,#잭슨홀 ,#환헤지 ,#전략적환헤지, #잭슨홀미팅 ,#SMR ,#BTS ,#블루아울 ,#IEEPA ,#국제비상경제권한법 ,#이란전쟁 ,#호르무즈 ,#호르무즈해협 ,#에이비엘바이오 ,#휴전 ,#스페이스X ,#젠슨황 ,#케빈워시 ,#마이크론실적 ,#삼성전자ETF ,#EUV ,#DUV ,#서킷브레이커 ,#아스트라AI ,#CXMT ,#코어위브 ,#중간선거 ,#블루웨이브",
-    "published": "2026-12-16T07:14:27+00:00",
-    "title": "주식 시황. 전약 증시 후강으로 살려낸 돌발 뉴스. DC 과세, 금리 등 악재 분석. 오후에 나온 호재 의미는. 결사적 지지선 만든 대장주. 증시 대결투 구간 진입. 주의할 점은",
-    "video_id": "LMwg5cWx_40"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "LMz9UPRZbYE": {
@@ -23526,19 +23521,14 @@
    "wait_checks": 0
   },
   "Yrdh_oxgsO4": {
+   "done_at": "2026-12-16T15:50:46+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T13:04:41+00:00",
-   "last_attempt": "2026-12-16T13:05:36+00:00",
+   "last_attempt": "2026-12-16T15:49:44+00:00",
+   "notified": "2026-12-16T16:05:37+00:00",
    "published": "2026-12-16T12:56:44+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCXql5C57vS4ogUt6CPEWWHA",
-    "channel_name": "김지윤의 지식Play",
-    "description": "#재키량 #미국인종차별 #뉴욕지하철\n\n뉴욕 지하철에서 숨진 재키 량, 미국 정치는 왜 아시아계의 목소리에 조용할까 | 아시아계 미국인, 증오범죄, 뉴욕\n\n즐거움과 유익함이 가득가득, 김지윤의 지식Play!\nkimjyTV@gmail.com\n\n📑 참고문헌 📑\nHellmann, M. (2026, December 12). Killing of Jacky Liang Jie Cai renews debate about trying children as adults. The Guardian. https://www.theguardian.com/us-news/2026/dec/12/jacky-liang-jie-cai-justice\n\nCohen, M. G., & Marcius, C. R. (2026, December 7). Liang Jiecai’s fatal beating on Brooklyn Subway platform rekindles passengers’ fears. The New York Times. https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html\n\nFahy, C. (2026, December 12). What we know about Liang Jiecai’s fatal subway attack. The New York Times. https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html\n\nHalpert, M., & Goodwin, G. E. (2026, December 11). What we know about New York subway killing of chef Jacky Liang. BBC News. https://please.untaint.us/?url=https:%2F%2Fwww.bbc.co.uk%2Fnews%2Farticles%2Fcj5y175vxe9ko\n\nGell-Redman, M., Visalvanich, N., Crabtree, C., & Fariss, C. J. (2018). It’s All about Race: How State Legislators Respond to Immigrant Constituents. Political Research Quarterly, 71(3), 517–531. http://www.jstor.org/stable/45106679\n\nCongressional Record, Volume 172 issue 187 (Wednesday, December 9, 2026). (2026, December 9). https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6611.htm\n\nDevos T, Ma DS. Is Kate Winslet more American than Lucy Liu? The impact of construal processes on the implicit ascription of a national identity. Br J Soc Psychol. 2008 Jun;47(Pt 2):191-215. \n\nPetersen, W. (1966, January 9). Success story, Japanese-American style. The New York Times Magazine, 20–21, 33, 36, 38, 40–41, 43.\n\nSuccess story of one minority group in U.S. (1966, December 26). U.S. News & World Report, 73–76. \n\nElection.org. (2026, August 25). U.S. voter turnout by race and ethnicity, 1980–2024. https://election.org/chart/voter-turnout-by-race-and-ethnicity-1980-2024",
-    "published": "2026-12-16T12:56:44+00:00",
-    "title": "뉴욕 지하철 재키 량 사망 사건, 미국 아시아계가 분노하는 이유 | 아시아계 미국인, 증오범죄, 뉴욕",
-    "video_id": "Yrdh_oxgsO4"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "Yt6u3q4lSlk": {
@@ -27069,19 +27059,14 @@
    "wait_checks": 0
   },
   "ceFsToXoLrI": {
+   "done_at": "2026-12-16T15:56:33+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T13:34:47+00:00",
-   "last_attempt": "2026-12-16T13:34:55+00:00",
+   "last_attempt": "2026-12-16T15:53:18+00:00",
+   "notified": "2026-12-16T16:05:38+00:00",
    "published": "2026-12-16T13:30:33+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#매디슨 #토트넘 #데제르비",
-    "published": "2026-12-16T13:30:33+00:00",
-    "title": "“공격수들이 득점을 못한다\" 토트넘, 겨울에 공격수 영입할까? 최악의 결정력, 공격수가 필요하다",
-    "video_id": "ceFsToXoLrI"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "cfmhqdTIQIw": {
@@ -38166,7 +38151,7 @@
   "tf5Q5lYDJ1Q": {
    "errors": 0,
    "first_seen": "2026-12-16T10:04:33+00:00",
-   "last_attempt": "2026-12-16T13:49:53+00:00",
+   "last_attempt": "2026-12-16T15:56:33+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~45:04)",
    "published": "2026-12-16T10:00:11+00:00",
    "status": "pending",
