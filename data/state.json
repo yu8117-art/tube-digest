@@ -7272,6 +7272,22 @@
    "status": "done",
    "wait_checks": 0
   },
+  "9hx55f67KIE": {
+   "errors": 0,
+   "first_seen": "2026-12-16T11:34:29+00:00",
+   "last_attempt": "2026-12-16T11:34:42+00:00",
+   "published": "2026-12-16T11:26:04+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "0:00 아시아 이민자 사망 사건으로 난리난 미국 뉴욕\n8:03 미국 촉법 연령에 대한 문제의식\n14:57 트럼프 '폭력 범죄 퇴치 위한 국가 협약 수립' 행정서명\n16:26 소위 '참교육' 컨텐츠로 가득했던 요즘\n21:10 대한민국 촉법소년 연령 13세로 하향",
+    "published": "2026-12-16T11:26:04+00:00",
+    "title": "아시아 이민자 사망사건으로 도마 위에 오른 촉법소년 제도",
+    "video_id": "9hx55f67KIE"
+   },
+   "wait_checks": 0
+  },
   "9j4cxLE4XZc": {
    "errors": 0,
    "first_seen": "2026-11-03T23:28:09+00:00",
@@ -26424,6 +26440,21 @@
     "published": "2026-10-10T02:30:12+00:00",
     "title": "서울 집 고집할 필요 없습니다, 집값엔 '강남 접근성'이 더 중요합니다 [빠숑]",
     "video_id": "bzfPor4KzKE"
+   },
+   "wait_checks": 0
+  },
+  "bzyBO2DUI9A": {
+   "errors": 0,
+   "first_seen": "2026-12-16T11:34:34+00:00",
+   "published": "2026-12-16T11:28:13+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-16T11:28:13+00:00",
+    "title": "맨시티 징계 승점삭감, 벌금, 이적금지, 퇴출까지 고려중 / 루니 \"맨유는 망신스러운 팀\", 캐러거 \"맨유 역습 좀 해라\"",
+    "video_id": "bzyBO2DUI9A"
    },
    "wait_checks": 0
   },
