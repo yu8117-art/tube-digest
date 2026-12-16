@@ -1,0 +1,73 @@
+{
+ "video": {
+  "video_id": "PcCasZvwxVI",
+  "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+  "channel_name": "스마트튜브(스튜TV)",
+  "title": "(1.17 오프라인 세미나)2027년 주식·부동산 전망과 전략",
+  "published": "2026-12-16T13:00:27+00:00",
+  "description": "(1.17 오프라인 세미나) 2027년 주식·부동산 전망과 전략\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=666",
+  "url": "https://www.youtube.com/watch?v=PcCasZvwxVI"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/PcCasZvwxVI/maxresdefault.jpg",
+ "source": "video",
+ "duration": 66,
+ "summary": {
+  "headline": "2027년 주식·부동산 전망과 전략 오프라인 세미나 개최",
+  "thumbnail_text": "(1.17 오프라인 세미나) 2027년 주식·부동산 전망과 전략",
+  "thumbnail_answer": "박세익 대표와 김학열 소장이 출연해 2027년 주식과 부동산 시장의 전망과 투자 전략을 제시한다.",
+  "conclusion": "2027년 주식과 부동산 시장 전망을 확인하고 각자의 상황에 맞는 투자 기준을 세운다. 박세익 대표와 김학열 소장이 강연하며 현장 Q&A와 퀴즈 이벤트가 진행된다. 세미나는 2027년 1월 17일 세텍 컨벤션센터에서 열린다.",
+  "key_points": [
+   "스마트튜브 경제아카데미 오프라인 세미나이다.",
+   "2027년 1월 17일 일요일 오후 1시부터 5시까지 진행된다.",
+   "장소는 세텍(SETEC) 컨벤션센터 컨벤션홀이다.",
+   "주식 부문은 박세익 대표가 담당한다.",
+   "부동산 부문은 김학열 소장이 담당한다.",
+   "이호선 MC가 행사를 진행하고 참여 퀴즈와 Q&A를 이끈다.",
+   "참가 비용은 33,000원이다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "세미나 소개 및 안내",
+    "points": [
+     "2027년 주식·부동산 전망과 전략 오프라인 세미나를 안내한다."
+    ]
+   },
+   {
+    "seconds": 21,
+    "title": "강연자 소개",
+    "points": [
+     "주식 세션의 박세익 대표와 부동산 세션의 김학열 소장을 소개한다."
+    ]
+   },
+   {
+    "seconds": 37,
+    "title": "행사 진행 및 이벤트",
+    "points": [
+     "이호선 MC와 함께하는 참여 퀴즈와 현장 Q&A를 소개한다."
+    ]
+   },
+   {
+    "seconds": 55,
+    "title": "신청 안내",
+    "points": [
+     "일시, 장소, 비용 등 세미나 참여 방법을 안내한다."
+    ]
+   }
+  ],
+  "tags": [
+   "주식전망",
+   "부동산전망",
+   "재테크세미나",
+   "박세익",
+   "김학열",
+   "스마트튜브"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 7771,
+   "output_tokens": 644
+  }
+ },
+ "created_at": "2026-12-16T13:05:36+00:00"
+}

@@ -17678,6 +17678,17 @@
    },
    "wait_checks": 0
   },
+  "PcCasZvwxVI": {
+   "done_at": "2026-12-16T13:05:36+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-16T13:04:44+00:00",
+   "last_attempt": "2026-12-16T13:04:49+00:00",
+   "notified": "2026-12-16T13:07:50+00:00",
+   "published": "2026-12-16T13:00:27+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "PegIIIZ2UYc": {
    "errors": 0,
    "first_seen": "2026-12-06T14:04:40+00:00",
@@ -23521,6 +23532,22 @@
     "published": "2026-10-30T03:30:38+00:00",
     "title": "보유세 못 내면 압구정도 팔고 나가고 부자만 남게 될 겁니다 [아기곰]",
     "video_id": "YrOtTFLy5nM"
+   },
+   "wait_checks": 0
+  },
+  "Yrdh_oxgsO4": {
+   "errors": 0,
+   "first_seen": "2026-12-16T13:04:41+00:00",
+   "last_attempt": "2026-12-16T13:05:36+00:00",
+   "published": "2026-12-16T12:56:44+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCXql5C57vS4ogUt6CPEWWHA",
+    "channel_name": "김지윤의 지식Play",
+    "description": "#재키량 #미국인종차별 #뉴욕지하철\n\n뉴욕 지하철에서 숨진 재키 량, 미국 정치는 왜 아시아계의 목소리에 조용할까 | 아시아계 미국인, 증오범죄, 뉴욕\n\n즐거움과 유익함이 가득가득, 김지윤의 지식Play!\nkimjyTV@gmail.com\n\n📑 참고문헌 📑\nHellmann, M. (2026, December 12). Killing of Jacky Liang Jie Cai renews debate about trying children as adults. The Guardian. https://www.theguardian.com/us-news/2026/dec/12/jacky-liang-jie-cai-justice\n\nCohen, M. G., & Marcius, C. R. (2026, December 7). Liang Jiecai’s fatal beating on Brooklyn Subway platform rekindles passengers’ fears. The New York Times. https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html\n\nFahy, C. (2026, December 12). What we know about Liang Jiecai’s fatal subway attack. The New York Times. https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html\n\nHalpert, M., & Goodwin, G. E. (2026, December 11). What we know about New York subway killing of chef Jacky Liang. BBC News. https://please.untaint.us/?url=https:%2F%2Fwww.bbc.co.uk%2Fnews%2Farticles%2Fcj5y175vxe9ko\n\nGell-Redman, M., Visalvanich, N., Crabtree, C., & Fariss, C. J. (2018). It’s All about Race: How State Legislators Respond to Immigrant Constituents. Political Research Quarterly, 71(3), 517–531. http://www.jstor.org/stable/45106679\n\nCongressional Record, Volume 172 issue 187 (Wednesday, December 9, 2026). (2026, December 9). https://www.govinfo.gov/content/pkg/CREC-2026-12-09/html/CREC-2026-12-09-pt1-PgH6611.htm\n\nDevos T, Ma DS. Is Kate Winslet more American than Lucy Liu? The impact of construal processes on the implicit ascription of a national identity. Br J Soc Psychol. 2008 Jun;47(Pt 2):191-215. \n\nPetersen, W. (1966, January 9). Success story, Japanese-American style. The New York Times Magazine, 20–21, 33, 36, 38, 40–41, 43.\n\nSuccess story of one minority group in U.S. (1966, December 26). U.S. News & World Report, 73–76. \n\nElection.org. (2026, August 25). U.S. voter turnout by race and ethnicity, 1980–2024. https://election.org/chart/voter-turnout-by-race-and-ethnicity-1980-2024",
+    "published": "2026-12-16T12:56:44+00:00",
+    "title": "뉴욕 지하철 재키 량 사망 사건, 미국 아시아계가 분노하는 이유 | 아시아계 미국인, 증오범죄, 뉴욕",
+    "video_id": "Yrdh_oxgsO4"
    },
    "wait_checks": 0
   },
@@ -38148,6 +38175,13 @@
    },
    "wait_checks": 0
   },
+  "tg1vmOMTb1Q": {
+   "errors": 0,
+   "first_seen": "2026-12-16T13:04:37+00:00",
+   "published": "2026-12-14T03:24:01+00:00",
+   "status": "skipped_old",
+   "wait_checks": 0
+  },
   "tg4S_iWWl4o": {
    "errors": 0,
    "first_seen": "2026-10-15T11:08:19+00:00",
@@ -39786,6 +39820,21 @@
    "first_seen": "2026-10-09T08:14:30+00:00",
    "published": "2026-09-23T10:00:30+00:00",
    "status": "baseline"
+  },
+  "w6lUmSmgz3Q": {
+   "errors": 0,
+   "first_seen": "2026-12-16T13:04:35+00:00",
+   "published": "2026-12-16T13:00:02+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCIk1-yPCTnFuzfgu4gyfWqw",
+    "channel_name": "과학드림 [Science Dream]",
+    "description": "파킨슨병을 냄새만으로 진단하는 여성에 대한 이야기입니다. 인간의 후각에 대한 더 신기한 이야기들은 과학드림 채널의 \"코의 역습, 인간 후각의 위대한 능력\" 편에서 확인하실 수 있습니다.",
+    "published": "2026-12-16T13:00:02+00:00",
+    "title": "파킨슨병 냄새를 맡는 여자",
+    "video_id": "w6lUmSmgz3Q"
+   },
+   "wait_checks": 0
   },
   "w7b_oqMVJEg": {
    "first_seen": "2026-10-09T08:14:31+00:00",
