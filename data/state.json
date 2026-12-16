@@ -1912,7 +1912,7 @@
   "1hgD4tO4NxU": {
    "errors": 0,
    "first_seen": "2026-12-16T08:34:40+00:00",
-   "last_attempt": "2026-12-16T11:49:46+00:00",
+   "last_attempt": "2026-12-16T14:52:14+00:00",
    "published": "2026-12-16T08:30:24+00:00",
    "status": "pending",
    "video": {
@@ -7273,19 +7273,14 @@
    "wait_checks": 0
   },
   "9hx55f67KIE": {
+   "done_at": "2026-12-16T14:52:13+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T11:34:29+00:00",
-   "last_attempt": "2026-12-16T11:34:42+00:00",
+   "last_attempt": "2026-12-16T14:51:14+00:00",
+   "notified": "2026-12-16T14:53:12+00:00",
    "published": "2026-12-16T11:26:04+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-    "channel_name": "슈카월드",
-    "description": "0:00 아시아 이민자 사망 사건으로 난리난 미국 뉴욕\n8:03 미국 촉법 연령에 대한 문제의식\n14:57 트럼프 '폭력 범죄 퇴치 위한 국가 협약 수립' 행정서명\n16:26 소위 '참교육' 컨텐츠로 가득했던 요즘\n21:10 대한민국 촉법소년 연령 13세로 하향",
-    "published": "2026-12-16T11:26:04+00:00",
-    "title": "아시아 이민자 사망사건으로 도마 위에 오른 촉법소년 제도",
-    "video_id": "9hx55f67KIE"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "9j4cxLE4XZc": {
@@ -15337,19 +15332,14 @@
    "wait_checks": 0
   },
   "M2Fe4mpn0V0": {
+   "done_at": "2026-12-16T14:51:14+00:00",
    "errors": 0,
    "first_seen": "2026-12-16T08:04:47+00:00",
-   "last_attempt": "2026-12-16T11:19:47+00:00",
+   "last_attempt": "2026-12-16T14:50:53+00:00",
+   "notified": "2026-12-16T14:53:13+00:00",
    "published": "2026-12-16T08:00:07+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
-    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
-    "description": "이대호 와이스트릿 대표가 풀어내는 재밌는 경제 이야기 [야식잡썰 EP.299] / 26년 12월 15일 녹화\n00:00 부자 되는 법은 간단합니다\n08:00 절벽인데도 따라 뛰는 사람들\n12:47 폭락장에 고수들만 신난 이유\n18:38 친절이 호구가 되는 순간\n21:47 역풍에도 앞으로 가는 법\n\n🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n#주식투자 #경제적자유 #부자되는법 #투자마인드 #자기계발 #동기부여 #필사 #베끼고배우고바꾸고 #야식잡썰 #이대호 #이대호기자\n\n🎬 Edited by Chloe",
-    "published": "2026-12-16T08:00:07+00:00",
-    "title": "부자 되고 싶다면서 이 3가지는 절대 안 합니다 / [야식잡썰 EP.299] / 이대호 기자",
-    "video_id": "M2Fe4mpn0V0"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "M4RPyt_uTlA": {
@@ -41191,6 +41181,17 @@
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-09-26T08:04:13+00:00",
    "status": "baseline"
+  },
+  "y5NRCaUdl8w": {
+   "done_at": "2026-12-16T14:50:53+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-16T14:49:52+00:00",
+   "last_attempt": "2026-12-16T14:49:54+00:00",
+   "notified": "2026-12-16T14:53:14+00:00",
+   "published": "2026-12-16T14:43:34+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "y5TWmY8zo9Q": {
    "errors": 0,
