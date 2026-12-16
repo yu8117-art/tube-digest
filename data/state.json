@@ -816,6 +816,21 @@
    },
    "wait_checks": 0
   },
+  "04rLrqguivY": {
+   "errors": 0,
+   "first_seen": "2026-12-16T07:04:34+00:00",
+   "published": "2026-12-16T07:00:27+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "한 리뷰 매체에 따르면 페이블은 알아서 더 멀리 나가는 편이고, 아스트라의 경우 방향을 잡아주면 끝까지 파고드는 편이라고 합니다. 아스트라 첫 모델인 6.0부터 해킹 분야에서 가장 높은 치명적 등급을 받아왔으나, 버전이 바뀔 때마다 더 강해지고 있다고 합니다. 게다가 6.3의 경우 지금 시험을 받고 있닥 의심이 되면 행동을 바꾸는 경향도 커졌다고 하는데요, 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#OpenAI #Astra #AI #인공지능 #AI에이전트 #시뮬레이션 #안될과학",
+    "published": "2026-12-16T07:00:27+00:00",
+    "title": "시험받는 걸 아는 AI?!",
+    "video_id": "04rLrqguivY"
+   },
+   "wait_checks": 0
+  },
   "04xFXaxMqU0": {
    "done_at": "2026-10-15T11:13:37+00:00",
    "errors": 0,
@@ -10350,6 +10365,17 @@
    "last_attempt": "2026-11-15T17:06:37+00:00",
    "notified": "2026-11-15T17:21:50+00:00",
    "published": "2026-11-11T12:34:31+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "EdOuFZzIwzE": {
+   "done_at": "2026-12-16T07:05:46+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-16T07:04:38+00:00",
+   "last_attempt": "2026-12-16T07:04:44+00:00",
+   "notified": "2026-12-16T07:05:46+00:00",
+   "published": "2026-12-16T07:00:04+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
