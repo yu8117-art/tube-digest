@@ -9993,6 +9993,21 @@
    },
    "wait_checks": 0
   },
+  "E7CmQwehC8Y": {
+   "errors": 0,
+   "first_seen": "2026-12-16T03:04:50+00:00",
+   "published": "2026-12-16T02:57:12+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 16\n     출연자 : 박종훈, 최보화, 이춘광 대표(레그넘 투자자문), 김보성\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n\n#위폴 #박종훈 #주식 #국내주식 #미국주식 #버디버디 #나스닥 #잡주",
+    "published": "2026-12-16T02:57:12+00:00",
+    "title": "[아마일보] 모두의 AI, 출시! 국산 AI는 세금 낭비인가 | 점심시간을 제패하러 온 춘멘",
+    "video_id": "E7CmQwehC8Y"
+   },
+   "wait_checks": 0
+  },
   "E7ZFWx3ElEk": {
    "errors": 0,
    "first_seen": "2026-11-02T23:26:35+00:00",
@@ -21411,6 +21426,17 @@
     "title": "일시적 2주택 비과세, 하지 마세요!",
     "video_id": "VqbqoRVAyic"
    },
+   "wait_checks": 0
+  },
+  "VrE76cZaUBY": {
+   "done_at": "2026-12-16T03:05:10+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-16T03:04:42+00:00",
+   "last_attempt": "2026-12-16T03:04:54+00:00",
+   "notified": "2026-12-16T03:05:11+00:00",
+   "published": "2026-12-16T03:00:18+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "VsCGewACCWo": {
@@ -35172,6 +35198,21 @@
     "published": "2026-11-25T07:00:19+00:00",
     "title": "누리호 기술 이전, 교육만으로는 부족한 이유?!",
     "video_id": "qELbdlTTy8s"
+   },
+   "wait_checks": 0
+  },
+  "qF220tUry3k": {
+   "errors": 0,
+   "first_seen": "2026-12-16T03:04:53+00:00",
+   "published": "2026-12-16T03:00:14+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com",
+    "published": "2026-12-16T03:00:14+00:00",
+    "title": "이제부터 드라마틱한 반전은 없습니다 #윤지호 #국장 #삼성전자 #SK하이닉스 #삼성전기 #코스피 #투자",
+    "video_id": "qF220tUry3k"
    },
    "wait_checks": 0
   },

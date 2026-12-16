@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "VrE76cZaUBY",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "“바에나 없는 왼쪽 공격” 이강인이 대체 가능할까? 무너진 AT마드리드의 공격라인, 어떻게 해야 하나",
+  "published": "2026-12-16T03:00:18+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\\\n\n#AT마드리드 #이강인 #라리가",
+  "url": "https://www.youtube.com/watch?v=VrE76cZaUBY"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/VrE76cZaUBY/maxresdefault.jpg",
+ "source": "video",
+ "duration": 893,
+ "summary": {
+  "headline": "바에나 부상 공백, 이강인으로 왼쪽 공격을 메울 수 있을까",
+  "thumbnail_text": "바에나 없는 AT마드리드 이강인이 대체 가능한가",
+  "thumbnail_answer": "이강인과 다른 선수들을 왼쪽에 배치해 실험했으나 완벽한 대체는 어렵고 왼쪽 공격 전체가 흔들리고 있다.",
+  "conclusion": "바에나의 부상 이후 AT마드리드는 왼쪽 공격에서 확실한 대체자를 찾지 못하고 있다. 이강인이 왼쪽에 기용되기도 하지만 왼발 잡이로서의 한계와 동선 문제로 완벽한 효과를 내지 못한다. 시메오네 감독은 다양한 조합을 실험 중이지만 당분간 왼쪽 공격의 답답함은 이어질 전망이다.",
+  "key_points": [
+   "알렉스 바에나가 허벅지 근육 부상으로 한 달 가량 결장하게 되었다.",
+   "루크만과 알바레스 등 다른 자원들도 부상으로 이탈해 왼쪽 공격진에 공백이 생겼다.",
+   "시메오네 감독은 이강인을 비롯해 시메오네, 오르티스, 카르도소 등을 왼쪽에 기용하며 실험하고 있다.",
+   "이강인은 왼발잡이 특성상 왼쪽 측면에서 접고 들어오는 플레이가 한정적이라 아쉬움을 남긴다.",
+   "그리말도와 카르도소 등도 왼쪽에서 1대1 돌파나 마무리 능력이 부족해 완벽한 대안이 되지 못한다.",
+   "바에나가 담당하던 마무리와 플레이메이킹 역할을 대체할 선수가 없는 것이 현재 AT마드리드의 가장 큰 문제다."
+  ],
+  "timeline": [],
+  "tags": [
+   "AT마드리드",
+   "이강인",
+   "라리가",
+   "바에나",
+   "축구분석"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 82942,
+   "output_tokens": 442
+  }
+ },
+ "created_at": "2026-12-16T03:05:10+00:00"
+}
