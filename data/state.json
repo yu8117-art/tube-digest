@@ -3461,6 +3461,21 @@
    },
    "wait_checks": 0
   },
+  "47jqTJNO2Ew": {
+   "errors": 0,
+   "first_seen": "2026-12-16T22:04:42+00:00",
+   "published": "2026-12-16T22:00:01+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12.15\n     출연자 : 박종훈, 서영재 과장(NH투자증권)\n\n🔱🔱바이킹스: 투자의 항로 2027 구매 링크🔱🔱\n1. 교보문고 https://product.kyobobook.co.kr/detail/S000222120645\n2. 알라딘 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408500575\n3. 예스24 https://www.yes24.com/product/goods/203066292\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n \n#바이킹스 #박종훈 #주식 #미장 #S&P #나스닥 #다우존스 #트럼프 #박현지 #NH투자증권",
+    "published": "2026-12-16T22:00:01+00:00",
+    "title": "[바이킹스] 반도체 섹터 급등, 과연 바닥일까 | [버디버디] AI 생존 경쟁의 현 상황(NH투자증권 서영재 과장)",
+    "video_id": "47jqTJNO2Ew"
+   },
+   "wait_checks": 0
+  },
   "4ApzUMdalGg": {
    "errors": 0,
    "first_seen": "2026-11-17T01:56:19+00:00",
@@ -7104,6 +7119,21 @@
    "first_seen": "2026-10-20T23:15:14+00:00",
    "published": "2026-10-20T22:58:33+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "9Tgb5tnzXuI": {
+   "errors": 0,
+   "first_seen": "2026-12-16T22:04:44+00:00",
+   "published": "2026-12-16T22:00:25+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Jenna",
+    "published": "2026-12-16T22:00:25+00:00",
+    "title": "삼성전자의 미래가 반도체라고 말 할 수 있을까? #삼성전자 #SK하이닉스 #로봇 #휴머노이드 #산업로봇 #AI #반도체 #메모리 #윤지호",
+    "video_id": "9Tgb5tnzXuI"
+   },
    "wait_checks": 0
   },
   "9Tt05OXby2M": {
@@ -23273,6 +23303,22 @@
    "published": "2026-10-24T05:55:36+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "YR2gmSkOPQI": {
+   "errors": 0,
+   "first_seen": "2026-12-16T22:04:41+00:00",
+   "last_attempt": "2026-12-16T22:04:45+00:00",
+   "published": "2026-12-16T22:00:18+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
+    "channel_name": "월급쟁이부자들TV",
+    "description": "📌 하루 만에 뒤집힌 미국 증시, 그러나 주가보다 먼저 확인해야 할 한 가지 (소요시간 : 3분)\n👉 [무료 칼럼] https://link.weolbu.com/4tXcY4a\n\n📌 계좌 개설부터 ETF 선택, 포트폴리오 구성까지 미국주식의 전 과정을 순서대로 알려드립니다.\n👉 https://link.weolbu.com/4ALEtQd\n\n📖 이재용님 신간 『재무덕후 이재용의 숫자로 기업 읽기』\n👉 https://aladin.kr/p/ShgGa\n\n#주식 #코스피 #재무제표 #직장인재테크 #이재용 #월부강의 #월부후기",
+    "published": "2026-12-16T22:00:18+00:00",
+    "title": "저는 이렇게 '저평가된 주식'을 찾아냅니다 (이재용 회계사)",
+    "video_id": "YR2gmSkOPQI"
+   },
    "wait_checks": 0
   },
   "YS6kLmscvm8": {
