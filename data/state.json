@@ -7565,7 +7565,7 @@
   "AJN65lHkQTg": {
    "errors": 0,
    "first_seen": "2026-12-15T03:04:39+00:00",
-   "last_attempt": "2026-12-16T01:49:40+00:00",
+   "last_attempt": "2026-12-16T02:04:44+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-15T02:51:38+00:00",
    "status": "pending",
@@ -7577,7 +7577,7 @@
     "title": "자산8억,무직20대는뭘해야할까요/예금vs미국지수투자,뭐가답인가요/ [상담하는남자들]",
     "video_id": "AJN65lHkQTg"
    },
-   "wait_checks": 78
+   "wait_checks": 79
   },
   "AJNTPMiyf_0": {
    "errors": 0,
@@ -24761,6 +24761,21 @@
    "first_seen": "2026-10-22T04:00:19+00:00",
    "published": "2026-10-21T09:00:38+00:00",
    "status": "baseline"
+  },
+  "agB6sR2e_uc": {
+   "errors": 0,
+   "first_seen": "2026-12-16T02:04:33+00:00",
+   "published": "2026-12-16T02:00:30+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "전기차와 에너지저장장치에 활용되는 리튬인산철(LFP) 배터리의 급속 충전 과정에는 어떤 비밀이 숨어 있을까요? 연구자들은 방사광가속기를 활용해 배터리가 실제로 작동하는 순간을 관측했고, 충전과 방전이 끝난 뒤에는 확인하기 어려웠던 '준안정상'이라는 중간 상태를 발견했습니다. 이러한 발견은 배터리의 급속 충전 원리를 이해하고 더 빠르게 충전할 수 있는 소재를 설계하는 데 중요한 단서가 될 수 있는데요. 배터리 기술의 발전에 기여하는 방사광가속기의 역할을 알아보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n제작 지원: 방송미디어통신위원회 방송통신발전기금\n\n#포항가속기연구소 #PAL #방사광가속기 #LFP배터리 #리튬인산철 #급속충전 #전기차배터리 #이차전지 #안될과학",
+    "published": "2026-12-16T02:00:30+00:00",
+    "title": "LFP 배터리의 급속 충전에 숨겨진 비밀?!",
+    "video_id": "agB6sR2e_uc"
+   },
+   "wait_checks": 0
   },
   "agWROFbeIWg": {
    "done_at": "2026-11-05T16:42:47+00:00",
