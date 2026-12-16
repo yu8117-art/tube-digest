@@ -1,0 +1,68 @@
+{
+ "video": {
+  "video_id": "Snz2UrZP7P0",
+  "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+  "channel_name": "안될과학 Unrealscience",
+  "title": "해커에게 AI를 쥐여줬더니 전 세계에서 벌어지고 있는 일 (노말틱)",
+  "published": "2026-12-16T05:34:52+00:00",
+  "description": "CIA와 FBI, 미국 재무부에 이어 미 공군의 클라우드 시스템까지!\n미국의 핵심 정부기관에서 잇따라 알려진 해킹 사건. 여기에 AI를 활용한 해킹 위협도 커지고 있습니다.\n\n인간 해커와 AI 해킹의 결정적인 차이는 무엇일까요?\nAI로 공격한다면 AI로 방어하면 되는 것 아닐까요?\n그리고 대한민국은 이러한 위협에 얼마나 대비하고 있을까요?\n\n오늘은 정보보안 전문가 노말틱과 함께 AI가 바꾸고 있는 해킹의 판도와 사이버 보안의 미래를 알아봅니다.\n#AI #AI해킹 #해킹 #CIA #FBI #노말틱 #사이버보안 #정보보안 #클라우드 #인공지능 #안될과학 #항성\n\n◆ Thanks to \nEditor : 김주현\nGuest : 노말틱\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
+  "url": "https://www.youtube.com/watch?v=Snz2UrZP7P0"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/Snz2UrZP7P0/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1110,
+ "summary": {
+  "headline": "AI 해킹으로 3주 만에 털린 미국 주요 정부기관 시스템",
+  "thumbnail_text": "CIA·FBI 시스템까지 3주 만에 털렸다",
+  "thumbnail_answer": "AI 기반 해킹 도구와 수법을 활용한 연쇄 해킹으로 미국 주요 기관들이 실제로 뚫렸다.",
+  "conclusion": "AI 기반 해킹은 인간보다 훨씬 빠르고 병렬적으로 취약점을 찾아내어 보안을 무력화한다. 미국 주요 기관들의 연쇄 해킹은 전 세계 모든 조직과 개인에게 경각심을 준다. 따라서 디지털 자산의 안전을 철저히 점검하고 대비해야 한다.",
+  "key_points": [
+   "해커들이 AI를 활용해 악성코드를 만들고 핫한 이슈를 이용해 유포한다.",
+   "3주 동안 CIA, FBI, 재무부, 미 공군 클라우드 등이 연쇄 해킹을 당했다.",
+   "AI 해킹은 기존 인간 해커의 직렬적 방식과 달리 수백 명의 분신처럼 병렬적으로 작동한다.",
+   "방어자 입장에서도 AI를 쓰지만 모든 권한을 주지 못해 빈틈이 생긴다.",
+   "대학교와 중소기업, 국내외를 가리지 않고 관리 소홀한 시스템이 주요 타겟이다.",
+   "개인과 기업 모두 자산 현황을 파악하고 디지털 보안을 강화해야 한다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "도입 및 GTA6 사칭 악성코드",
+    "points": [
+     "AI를 이용해 악성코드를 만드는 것이 더 쉬워졌다.",
+     "GTA6 PC 버전 출시 루머를 악용해 악성코드가 대거 유포되고 있다."
+    ]
+   },
+   {
+    "seconds": 28,
+    "title": "미국 정부 기관 연쇄 해킹 사건",
+    "points": [
+     "CIA, FBI, 재무부, 미 공군 클라우드 등 핵심 기관들이 3주 만에 해킹을 당했다.",
+     "미국 대학 입학시험 SAT를 주관하는 칼리지보드도 공격을 받았다."
+    ]
+   },
+   {
+    "seconds": 718,
+    "title": "AI 해킹의 실체와 기존 해킹과의 차이",
+    "points": [
+     "앤트로픽 미토스 등 AI 해킹 도구 사용 정황이 발견되었다.",
+     "AI는 기존의 직렬적 해킹 과정을 수백 명 분의 병렬 처리로 동시에 수행한다."
+    ]
+   }
+  ],
+  "tags": [
+   "AI해킹",
+   "사이버보안",
+   "CIA",
+   "FBI",
+   "노말틱",
+   "안될과학"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 102997,
+   "output_tokens": 852
+  }
+ },
+ "created_at": "2026-12-16T05:50:23+00:00"
+}
