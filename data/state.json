@@ -27638,7 +27638,7 @@
   "dNyaQ8mqQKo": {
    "errors": 0,
    "first_seen": "2026-12-16T10:04:42+00:00",
-   "last_attempt": "2026-12-16T10:19:47+00:00",
+   "last_attempt": "2026-12-16T13:56:33+00:00",
    "published": "2026-12-16T10:00:10+00:00",
    "status": "pending",
    "video": {
@@ -38161,7 +38161,8 @@
   "tf5Q5lYDJ1Q": {
    "errors": 0,
    "first_seen": "2026-12-16T10:04:33+00:00",
-   "last_attempt": "2026-12-16T10:04:49+00:00",
+   "last_attempt": "2026-12-16T13:49:53+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~45:04)",
    "published": "2026-12-16T10:00:11+00:00",
    "status": "pending",
    "video": {
@@ -38172,7 +38173,7 @@
     "title": "세계 최강이라 자신하던 일본 해군 멸망의 날(역대급 해전..)ㅣ그날을 보다 EP.57",
     "video_id": "tf5Q5lYDJ1Q"
    },
-   "wait_checks": 0
+   "wait_checks": 1
   },
   "tg1vmOMTb1Q": {
    "errors": 0,
