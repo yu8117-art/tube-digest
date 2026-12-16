@@ -15328,7 +15328,7 @@
   "M2Fe4mpn0V0": {
    "errors": 0,
    "first_seen": "2026-12-16T08:04:47+00:00",
-   "last_attempt": "2026-12-16T08:19:47+00:00",
+   "last_attempt": "2026-12-16T11:19:47+00:00",
    "published": "2026-12-16T08:00:07+00:00",
    "status": "pending",
    "video": {
@@ -20403,6 +20403,21 @@
     "published": "2026-11-18T07:00:01+00:00",
     "title": "지니어스 때와 180도 달라진 오현민?!",
     "video_id": "Twa27F61UAM"
+   },
+   "wait_checks": 0
+  },
+  "TxLfFnoohY8": {
+   "errors": 0,
+   "first_seen": "2026-12-16T11:19:45+00:00",
+   "published": "2026-12-16T11:15:37+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "오픈AI의 초청으로 성수동에 마련된 국내 첫 챗GPT 팝업스토어 ‘닷생본부’에 미리 다녀왔습니다. 오픈AI의 최고전략책임자(CSO) Jason Kwon님도 만나 뵐 수 있었네요!!\n\n챗GPT 무료 이용자라면 현장에서 Plus 1개월 무료 이용권을 받을 수 있는데요. AI 에이전트 ‘닷츠’와 함께 새해 계획도 세워보고, 기존 유료 구독자를 위한 닷츠 키링 등 다양한 기념품도 마련되어 있습니다!\n\n📍 성수동 쎈느 (서울 성동구 연무장5길 20)\n📅 12월 17일(목)~20일(일), 단 4일간\n🔍 네이버 ‘ChatGPT 닷생본부’ 검색 후 예약 또는 현장 대기 등록\n\n이번 주 일요일까지만 진행되니 관심 있으신 분들은 저장해 두셨다가 방문해 보세요!\n\n#챗GPT #ChatGPT #OpenAI #닷생본부 #성수팝업 @OpenAIKorea",
+    "published": "2026-12-16T11:15:37+00:00",
+    "title": "🎁 챗GPT Plus(29,000원) 한 달 구독권 공짜로 받아 가세요!!",
+    "video_id": "TxLfFnoohY8"
    },
    "wait_checks": 0
   },
