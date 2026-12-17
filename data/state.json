@@ -36321,6 +36321,22 @@
    "published": "2026-12-12T11:29:00+00:00",
    "status": "baseline"
   },
+  "qP4qddEBSBg": {
+   "errors": 0,
+   "first_seen": "2026-12-17T10:34:42+00:00",
+   "last_attempt": "2026-12-17T10:34:53+00:00",
+   "published": "2026-12-17T10:26:51+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "0:00 산타랠리, 올 수 있을까?\n14:24 각종 분야에서 인간의 고정관념을 부수고 있는 AI\n19:55 AI 안경 내돈내산 체험\n25:31 말이 안되는 수준의 나노 바나나3 공개\n\n셀카 한 장으로 K-POP 아이돌 엔딩 요정이 될 수 있다면?\n구글 제미나이 K-POP 메이크업 스타일팩으로 지금 확인해 보세요 ➡ https://goo.gle/stylepack_syukaworld\n\n#구글제미나이 #나노바나나3 #스타일팩 #GoogleGemini #NanoBanana3 #Stylepack",
+    "published": "2026-12-17T10:26:51+00:00",
+    "title": "AI 안경은 돌파구가 될 수 있을까?",
+    "video_id": "qP4qddEBSBg"
+   },
+   "wait_checks": 0
+  },
   "qPExQe_Dzc8": {
    "done_at": "2026-11-28T05:07:45+00:00",
    "errors": 0,
