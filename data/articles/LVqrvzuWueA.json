@@ -1,0 +1,90 @@
+{
+ "video": {
+  "video_id": "LVqrvzuWueA",
+  "channel_id": "UC0Ircmn8TqkVEqBhJhPOGzQ",
+  "channel_name": "에셋플러스자산운용",
+  "title": "[Monthly퉄] 앤트로픽보다 유리한 '두 기업'? | $40조 시장이 열린다",
+  "published": "2026-12-17T08:02:27+00:00",
+  "description": "※ 촬영 날짜 : 2026.12.07.\n\n#에셋플러스자산운용 #etf추천 #주식투자 #테슬라 #ai투자 #빅테크 #앤트로픽 #미국주식투자 #클로드 #에이전트ai #해외주식 #ai관련주 #오픈ai #미국etf #주식전망 \n\n◾ 펀드앱 다운로드 : https://www.assetplus.co.kr/main2.do\n◾ 홈페이지(PC) : https://www.assetplus.co.kr\n◾ 홈페이지(모바일) : https://m.assetplus.co.kr/main.do\n◾ 1:1 방문예약 : https://booking.naver.com/booking/6/bizes/7608347",
+  "url": "https://www.youtube.com/watch?v=LVqrvzuWueA"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/LVqrvzuWueA/maxresdefault.jpg",
+ "source": "video",
+ "duration": 495,
+ "summary": {
+  "headline": "앤트로픽보다 유리한 빅테크 두 곳과 40조 달러 AI 시장",
+  "thumbnail_text": "앤트로픽보다 유리한 '두 기업'? $40조 시장 열린다",
+  "thumbnail_answer": "앤트로픽보다 유리한 기업은 강력한 기존 캐시카우와 소비자 접점을 가진 알파벳과 메타이다.",
+  "conclusion": "AI 시장은 단순 토큰 판매를 넘어 일을 완수하는 Task-as-a-Service로 진화한다. 지식 노동자 인건비 40조 달러 시장을 타겟으로 한다. 프론티어 모델을 보유하고 소비자 접점을 가진 빅테크가 투자 관점에서 유리하다.",
+  "key_points": [
+   "AI 비즈니스는 토큰 판매에서 일의 완수를 파는 Task-as-a-Service로 진화한다.",
+   "지식 노동자의 전체 인건비 시장은 연간 약 40조 달러 규모에 달한다.",
+   "업무 수행을 완벽하게 마무리하는 에이전틱 AI 서비스가 핵심이다.",
+   "프론티어 모델을 직접 개발하는 기업이 밸류체인을 흡수할 가능성이 높다.",
+   "알파벳과 메타는 강력한 캐시카우와 소비자 접점을 모두 보유하고 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "오프닝 및 AI 시장의 변화",
+    "points": [
+     "11월 월간 주요 이슈로 AI 서비스 변화를 다룬다.",
+     "토큰 판매를 넘어선 새로운 비즈니스 모델을 고민해야 한다."
+    ]
+   },
+   {
+    "seconds": 37,
+    "title": "Task-as-a-Service 개념",
+    "points": [
+     "스탠리 드러켄밀러가 언급한 Task-as-a-Service 개념을 설명한다.",
+     "모델 사용료를 넘어 업무 수행 전반의 대가를 받는 구조로 진화한다."
+    ]
+   },
+   {
+    "seconds": 137,
+    "title": "에이전틱 AI와 토큰 판매의 한계",
+    "points": [
+     "오픈클로 이후 에이전틱 AI가 급격히 발전했다.",
+     "구매자의 지불 능력에 한계가 있으므로 업무 완수 능력이 중요하다."
+    ]
+   },
+   {
+    "seconds": 244,
+    "title": "40조 달러 지식 노동자 인건비 시장",
+    "points": [
+     "지식 노동자의 전체 인건비 시장은 연간 약 40조 달러 규모이다.",
+     "개발, 회계, 영업 등 태스크를 완성해 주는 시장이 열린다."
+    ]
+   },
+   {
+    "seconds": 356,
+    "title": "다양한 서비스 시장과 TAM",
+    "points": [
+     "보험 중개 수수료와 전자상거래 등 연결 서비스 시장이 타겟이다.",
+     "태스크 자체를 전체 시장 규모로 접근하는 것이 중요하다."
+    ]
+   },
+   {
+    "seconds": 442,
+    "title": "투자자 관점에서의 프론티어 모델",
+    "points": [
+     "프론티어 모델을 직접 보유한 기업이 핵심 경쟁력을 가진다.",
+     "소비자 접점과 모델 고도화 역량이 모두 중요하다."
+    ]
+   }
+  ],
+  "tags": [
+   "AI투자",
+   "빅테크",
+   "알파벳",
+   "메타",
+   "에이전틱AI"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 46868,
+   "output_tokens": 943
+  }
+ },
+ "created_at": "2026-12-17T08:20:58+00:00"
+}
