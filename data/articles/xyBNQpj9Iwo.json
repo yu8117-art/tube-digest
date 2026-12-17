@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "xyBNQpj9Iwo",
+  "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+  "channel_name": "채널 제네시스박",
+  "title": "\"집주인, 진짜 살고 있나요?\" 전기, 수도, 카드내역까지 본다! [데일리뉴스 810]",
+  "published": "2026-12-17T10:49:38+00:00",
+  "description": "토허제 주택을 매수하면\n곧바로 '전입' 의무가 발생합니다. \n\n만약 전입하지 않을 경우\n이행명령을 하고\n이를 지키지 않는다면 최대 매매가의 10%\n과태료가 나올 수 있습니다. \n\n정부는 이를 체크하기 위해\n전기, 수도는 물론 \n개인 카드사용내역까지 체크하겠다고 합니다. \n\n좀 심한 거 아닌가요?\n\n그나저나, 집값이 떨어진다는데\n그럼 토허제 풀어야죠?\n\n영상에서 더 자세히 살펴봅니다!\n\n📌 2027 연회원 멤버십 모집중! (지금 얼리버드 할인)\nhttps://www.genesispark.co.kr/classes/324608\n\n📌 '매도의 기술' 온라인 특강 오픈! (+ 1:1 코칭권 빠르게 선점하세요!)\nhttps://blog.naver.com/genesis421/224488190186\n\n📌 수원 타임빌라스 롯데백화점 세금 특강! + 1:1 현장 질문 (1/16, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0349&yy=2026&lectSmsterCd=4&lectCd=0245\n\n📌 부산 롯데백화점 세금 특강! + 1:1 현장 질문 (1/30, 토, 오후 4시 30분)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0005&yy=2026&lectSmsterCd=4&lectCd=0718\n\n📌 강남(한티역) 롯데백화점 세금 특강! + 1:1 현장 질문 (2/21, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0013&yy=2026&lectSmsterCd=4&lectCd=0403\n\n📌 관악 롯데백화점 세금 특강! + 1:1 현장 질문 (2/27, 토, 오후 1시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0006&yy=2026&lectSmsterCd=4&lectCd=0876\n\n📌 강의 공지 및 할인 이벤트 등\n문자 알림 신청하기!\nhttps://forms.gle/FUcrQcijfLk9tcdb8",
+  "url": "https://www.youtube.com/watch?v=xyBNQpj9Iwo"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/xyBNQpj9Iwo/maxresdefault.jpg",
+ "source": "video",
+ "duration": 734,
+ "summary": {
+  "headline": "토허제 실거주 확인, 전기·수도·카드내역까지 조사한다",
+  "thumbnail_text": "집주인, 진짜 살고 있나요? 전기, 수도, 카드내역까지 본다!",
+  "thumbnail_answer": "지자체는 토지거래허가구역 실거주 여부를 확인하기 위해 주민등록 전입뿐만 아니라 전기, 수도, 가스 사용량과 신용카드 및 교통카드 이용 내역까지 조사한다.",
+  "conclusion": "토지거래허가구역 아파트를 매수했다면 허가일로부터 4개월 이내에 전입하고 2년간 실제 거주해야 한다. 실거주 의무를 위반하면 최대 10%의 이행강제금이 부과될 수 있다. 세금은 원칙대로 성실히 납부해야 한다.",
+  "key_points": [
+   "토지거래허가구역 아파트는 취득 후 4개월 이내에 전입해야 한다.",
+   "취득 후 최소 2년간 실제로 거주해야 한다.",
+   "지자체는 전입 여부 확인을 위해 전기, 수도, 가스 사용량을 본다.",
+   "신용카드 및 교통카드 이용 내역까지 조사 대상에 포함된다.",
+   "필요시 현장조사를 통해 임차인이나 실거주 여부를 확인한다.",
+   "실거주 의무 위반 시 토지 취득가액의 최대 10%에 해당하는 이행강제금이 부과된다."
+  ],
+  "timeline": [],
+  "tags": [
+   "토지거래허가구역",
+   "실거주",
+   "이행강제금",
+   "부동산세금",
+   "주민등록"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 69116,
+   "output_tokens": 408
+  }
+ },
+ "created_at": "2026-12-17T11:36:03+00:00"
+}
