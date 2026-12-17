@@ -21429,6 +21429,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "Uxvd--lLCf8": {
+   "done_at": "2026-12-17T09:05:54+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-17T09:04:37+00:00",
+   "last_attempt": "2026-12-17T09:05:12+00:00",
+   "notified": "2026-12-17T09:07:54+00:00",
+   "published": "2026-12-17T09:00:07+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "UyxokpLbnNA": {
    "errors": 0,
    "first_seen": "2026-10-30T22:58:41+00:00",
@@ -24608,6 +24619,17 @@
     "title": "수도권 집값 상승이 나에게 미치는 영향",
     "video_id": "_5g-aVChKWA"
    },
+   "wait_checks": 0
+  },
+  "_6TDh_nE7ps": {
+   "done_at": "2026-12-17T09:06:59+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-17T09:04:36+00:00",
+   "last_attempt": "2026-12-17T09:05:55+00:00",
+   "notified": "2026-12-17T09:07:54+00:00",
+   "published": "2026-12-17T09:00:04+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "_6dNsZ3eMZA": {
@@ -28283,6 +28305,17 @@
     "title": "삼전 닉스가 550조 버는데 결국 '이것'만 보는 진짜 이유 [이형수 대표]",
     "video_id": "e9nQgOoNogA"
    },
+   "wait_checks": 0
+  },
+  "e9xh-teJ1hI": {
+   "done_at": "2026-12-17T09:07:52+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-17T09:04:35+00:00",
+   "last_attempt": "2026-12-17T09:06:59+00:00",
+   "notified": "2026-12-17T09:07:53+00:00",
+   "published": "2026-12-17T09:00:02+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "e9zUYTzsIbo": {
@@ -42616,6 +42649,17 @@
    "first_seen": "2026-11-11T08:22:34+00:00",
    "published": "2026-11-11T03:15:58+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "zmuwfouG-qU": {
+   "done_at": "2026-12-17T09:05:12+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-17T09:04:41+00:00",
+   "last_attempt": "2026-12-17T09:04:41+00:00",
+   "notified": "2026-12-17T09:07:55+00:00",
+   "published": "2026-12-17T09:00:40+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "zpXk6OXJkso": {
