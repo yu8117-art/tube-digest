@@ -15309,6 +15309,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "Lj_mStQytB0": {
+   "errors": 0,
+   "first_seen": "2026-12-17T08:35:02+00:00",
+   "published": "2026-12-17T08:30:14+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n환율 내려온 지금이 기회다? 저라면 지금 현금 '여기로' 옮깁니다\n\n☞촬영일: 26년 12월 14일",
+    "published": "2026-12-17T08:30:14+00:00",
+    "title": "환율 내려온 지금이 기회다? 저라면 지금 현금 '여기로' 옮깁니다 [마경환 대표]",
+    "video_id": "Lj_mStQytB0"
+   },
+   "wait_checks": 0
+  },
   "Lk7zYvFPzzM": {
    "done_at": "2026-11-02T16:45:53+00:00",
    "errors": 0,
