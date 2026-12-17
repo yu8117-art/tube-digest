@@ -3004,6 +3004,21 @@
    },
    "wait_checks": 0
   },
+  "3L_YFjm-3Oo": {
+   "errors": 0,
+   "first_seen": "2026-12-17T22:34:38+00:00",
+   "published": "2026-12-17T22:30:14+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "",
+    "published": "2026-12-17T22:30:14+00:00",
+    "title": "성남 성호시장 드디어 개발 들어간다",
+    "video_id": "3L_YFjm-3Oo"
+   },
+   "wait_checks": 0
+  },
   "3ND2sRBMoNQ": {
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-09-14T09:13:26+00:00",
@@ -35144,6 +35159,21 @@
    "published": "2026-11-05T10:00:27+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "oKF7vrep3Wc": {
+   "errors": 0,
+   "first_seen": "2026-12-17T22:34:42+00:00",
+   "published": "2026-12-17T22:30:07+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n은퇴 자금 S&P500에 다 넣을 생각 정말 위험한 착각입니다\n\n☞촬영일: 26년 12월 14일",
+    "published": "2026-12-17T22:30:07+00:00",
+    "title": "은퇴 자금 S&P500에 다 넣을 생각 정말 위험한 착각입니다 [마경환 대표]",
+    "video_id": "oKF7vrep3Wc"
+   },
    "wait_checks": 0
   },
   "oKGNXCdXj6s": {
