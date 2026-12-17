@@ -18668,6 +18668,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "QbFDgMIT8ac": {
+   "errors": 0,
+   "first_seen": "2026-12-17T13:04:45+00:00",
+   "published": "2026-12-17T13:00:30+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCIk1-yPCTnFuzfgu4gyfWqw",
+    "channel_name": "과학드림 [Science Dream]",
+    "description": "식물도 동물처럼 마취가 됩니다. 마취가 된 식물은 어떻게 될까요?",
+    "published": "2026-12-17T13:00:30+00:00",
+    "title": "식물을 마취시키면 어떻게 될까?",
+    "video_id": "QbFDgMIT8ac"
+   },
+   "wait_checks": 0
+  },
   "Qbh9NZNWtMg": {
    "done_at": "2026-11-03T14:19:24+00:00",
    "errors": 0,
