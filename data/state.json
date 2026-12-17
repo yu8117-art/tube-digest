@@ -14976,6 +14976,17 @@
    },
    "wait_checks": 0
   },
+  "LYKp0qfefZI": {
+   "done_at": "2026-12-17T03:06:38+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-17T03:04:33+00:00",
+   "last_attempt": "2026-12-17T03:05:22+00:00",
+   "notified": "2026-12-17T03:06:40+00:00",
+   "published": "2026-12-17T03:00:09+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "LYP-gPh18NA": {
    "first_seen": "2026-10-09T08:14:35+00:00",
    "published": "2026-09-19T23:00:11+00:00",
@@ -37076,6 +37087,17 @@
    "last_attempt": "2026-11-26T18:19:42+00:00",
    "notified": "2026-11-26T18:23:20+00:00",
    "published": "2026-11-26T08:30:50+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "ryznuN7qLc4": {
+   "done_at": "2026-12-17T03:05:22+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-17T03:04:31+00:00",
+   "last_attempt": "2026-12-17T03:04:44+00:00",
+   "notified": "2026-12-17T03:06:39+00:00",
+   "published": "2026-12-17T03:00:25+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0

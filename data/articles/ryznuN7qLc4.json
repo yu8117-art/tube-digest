@@ -1,0 +1,83 @@
+{
+ "video": {
+  "video_id": "ryznuN7qLc4",
+  "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+  "channel_name": "안될공학 - IT 테크 신기술",
+  "title": "GPU 1황이 만든, 무려 윈도우 기반 AI 데스크톱, 24시간 AI를 돌려도 토큰값이 공짜? 젠슨 황이 말한 ‘미터기 없는 AI’의 현실 | RTX Spark 리뷰",
+  "published": "2026-12-17T03:00:25+00:00",
+  "description": "AI 에이전트를 24시간 돌리면서 토큰 사용료를 걱정하지 않아도 된다면 어떨까요? 애플의 맥 미니가 AI 에이전트 열풍에 품귀 현상까지 겪는 가운데, 엔비디아도 작은 윈도우 데스크톱을 내놨습니다. 젠슨 황이 직접 ‘미터기 없는 에이전트’를 이야기하며 소개한 RTX Spark입니다.\n\n이번에는 엔비디아로부터 ASUS ProArt GR1X를 대여해 직접 사용해 봤습니다. AI 에이전트에게 윈도우 애플리케이션을 조작하도록 시켜 보고, 1,200억 파라미터의 Nemotron 3.5 Super 모델도 구동해 봤습니다. 128GB의 통합 메모리와 300GB/s의 메모리 대역폭이 실제 AI 성능에 어떤 영향을 미치는지, ComfyUI를 이용한 이미지 생성에서는 어떤 차이가 나타나는지도 살펴봤습니다.\n\n그런데 이렇게 비싼 컴퓨터를 사는 게 정말 경제적일까요? 클로드 API 사용료와 전기료를 비교해 어느 정도 사용해야 기기값을 회수할 수 있는지도 계산해 봤습니다. Arm 기반 윈도우가 가진 호환성 문제와 실제 사용하면서 느낀 불편함도 짚어봤습니다.\n\n그래픽카드를 팔던 엔비디아가 직접 CPU를 설계하고 윈도우 데스크톱 시장까지 뛰어든 이유는 무엇일까요? 애플이 먼저 공략한 로컬 AI 시장에서 엔비디아가 어떤 승부수를 던졌는지 함께 알아보겠습니다.\n#엔비디아 #RTXSpark #엔비디아PC \n\n\nWritten by 패치\nEdited by 이재현\n\nunrealtech2021@gmail.com",
+  "url": "https://www.youtube.com/watch?v=ryznuN7qLc4"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/ryznuN7qLc4/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1157,
+ "summary": {
+  "headline": "엔비디아 RTX Spark로 돌리는 미터기 없는 로컬 AI",
+  "thumbnail_text": "GPU 장인이 만든 괴물 AI 윈도우 데스크톱 직접 돌려봤습니다",
+  "thumbnail_answer": "RTX Spark는 엔비디아 GPU와 Arm CPU를 결합한 128GB 통합 메모리 데스크톱으로, 클라우드 API 비용 걱정 없이 24시간 대형 AI 모델과 에이전트를 로컬에서 구동할 수 있다.",
+  "conclusion": "RTX Spark는 고가의 기기값이 들지만 API 비용 절감과 데이터 보안 측면에서 확실한 장점이 있다. 다만 Arm 기반 윈도우의 앱 호환성과 비싼 가격은 여전히 극복해야 할 과제이다. 애플의 맥 미니가 장악하던 로컬 AI 시장에 엔비디아가 강력한 대항마를 내놓았다.",
+  "key_points": [
+   "엔비디아 RTX Spark는 GPU와 Grace CPU를 통합한 128GB 메모리 구성의 소형 윈도우 데스크톱이다.",
+   "1,200억 파라미터 규모의 Nemotron 모델을 Q4_K_M 양자화와 MOE 구조로 로컬에서 원활하게 돌린다.",
+   "클로드 API 비용과 비교했을 때 24시간 구동 시 약 20~34개월이면 기기값을 회수할 수 있다.",
+   "KV 캐시를 로컬 메모리에 유지해 대화가 길어져도 추가 토큰 비용이 발생하지 않는다.",
+   "블랙웰 5세대 텐서 코어와 NVFP4 기술로 이미지 생성 속도와 메모리 효율을 극대화했다.",
+   "Arm 기반 윈도우 환경이라 일부 x86 게임이나 안티치트 프로그램 호환성에 제약이 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "서론 및 RTX Spark 소개",
+    "points": [
+     "애플 맥 미니에 이어 엔비디아가 참전한 로컬 AI 데스크톱 등장",
+     "젠슨 황이 언급한 미터기 없는 AI 에이전트 개념 소개"
+    ]
+   },
+   {
+    "seconds": 125,
+    "title": "RTX Spark 하드웨어 스펙",
+    "points": [
+     "Grace CPU 20코어와 Blackwell RTX GPU 탑재",
+     "LPDDR5X-9400 128GB 통합 메모리와 NVLink-C2C 구조"
+    ]
+   },
+   {
+    "seconds": 501,
+    "title": "윈도우 AI 에이전트 구동 테스트",
+    "points": [
+     "헤르메스 에이전트와 UIAutomation을 통한 윈도우 앱 제어",
+     "로컬 환경에서 음성 지시로 윈도우 기능을 수행하는 모습 시연"
+    ]
+   },
+   {
+    "seconds": 641,
+    "title": "API 비용 vs 기기값 회수 기간",
+    "points": [
+     "클로드 API 사용료와 RTX Spark 기기값 비교",
+     "하루 종일 구동 시 약 20개월에서 34개월 내 회수 가능"
+    ]
+   },
+   {
+    "seconds": 1109,
+    "title": "대형 모델 120B 구동 및 속도",
+    "points": [
+     "Nvidia Nemotron 3.5 Super 120B 모델 로컬 구동",
+     "MOE 구조를 통한 토큰 생성 속도와 효율성 확인"
+    ]
+   }
+  ],
+  "tags": [
+   "엔비디아",
+   "RTXSpark",
+   "인공지능",
+   "데스크톱",
+   "하드웨어"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 107413,
+   "output_tokens": 1240
+  }
+ },
+ "created_at": "2026-12-17T03:05:22+00:00"
+}
