@@ -2214,6 +2214,21 @@
    "published": "2026-12-13T03:00:10+00:00",
    "status": "baseline"
   },
+  "27wgscQ47Eg": {
+   "errors": 0,
+   "first_seen": "2026-12-17T10:19:43+00:00",
+   "published": "2026-12-17T10:09:23+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "한 기자가 모두의 AI 세 곳(에이닷올·톡톡박사·이음큐브)에 같은 문제를 냈습니다. 정비소에 맡긴 차를 찾으러 갈 때 집 차를 몰고 갈지, 버스를 탈지. 세 곳 모두 거리와 교통비는 따졌지만, 혼자서는 차 두 대를 몰 수 없다는 점은 놓쳤습니다.\n기차표 예매는 같은 말만 되풀이했고, 증명서는 신청 페이지 주소만 넘겨줬다는 후기도 나왔습니다.\n\n전체 정리는 롱폼에서: https://youtu.be/yXjpcPJeU7o\n\n#모두의AI #AI비서 #shorts",
+    "published": "2026-12-17T10:09:23+00:00",
+    "title": "AI 세 곳에 같은 문제를 냈더니, 셋 다 놓친 한 가지 #shorts",
+    "video_id": "27wgscQ47Eg"
+   },
+   "wait_checks": 0
+  },
   "28VtYHRgSfw": {
    "errors": 0,
    "first_seen": "2026-11-30T08:49:38+00:00",
@@ -3281,15 +3296,7 @@
    "errors": 0,
    "first_seen": "2026-12-17T08:49:44+00:00",
    "published": "2026-12-17T08:40:19+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-17T08:40:19+00:00",
-    "title": "이강인 선발!! 아로사 vs AT마드리드!! 위기의 시메오네, 이강인이 구할까?",
-    "video_id": "3lwQH9zvdhg"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "3mN7bBMkC0g": {
@@ -10183,7 +10190,7 @@
   "DrUu28ZcT5E": {
    "errors": 0,
    "first_seen": "2026-12-17T10:04:50+00:00",
-   "last_attempt": "2026-12-17T10:04:56+00:00",
+   "last_attempt": "2026-12-17T10:19:43+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~42:10)",
    "published": "2026-12-17T10:00:30+00:00",
    "status": "pending",
