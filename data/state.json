@@ -10180,6 +10180,23 @@
    },
    "wait_checks": 0
   },
+  "DrUu28ZcT5E": {
+   "errors": 0,
+   "first_seen": "2026-12-17T10:04:50+00:00",
+   "last_attempt": "2026-12-17T10:04:56+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~42:10)",
+   "published": "2026-12-17T10:00:30+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n삼전 닉스 지금 안 팔고 버티면 장기적으로 '이렇게' 될 겁니다\n삼성전자가 심상치 않다? 보유주식 싹다 '이렇게' 하세요\n삼전닉스 분위기 심상치 않다? 물린 주식 싹다 '이렇게' 하세요\n\n☞촬영일: 26년 12월 16일",
+    "published": "2026-12-17T10:00:30+00:00",
+    "title": "삼전 닉스 지금 안 팔고 버티면 장기적으로 '이렇게' 될 겁니다 [김민수 대표 1부]",
+    "video_id": "DrUu28ZcT5E"
+   },
+   "wait_checks": 1
+  },
   "DtAwTT8Lhos": {
    "first_seen": "2026-10-09T08:14:39+00:00",
    "published": "2026-10-05T10:34:50+00:00",
