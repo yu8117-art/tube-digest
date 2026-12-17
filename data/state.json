@@ -38668,6 +38668,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "tUSXbmJ7PdI": {
+   "errors": 0,
+   "first_seen": "2026-12-17T22:49:35+00:00",
+   "published": "2026-12-17T22:45:06+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCstI8HwGQsHdqLDgyH0PImw",
+    "channel_name": "최준영 박사의 지구본 연구소",
+    "description": "이스라엘 새 정부가 기한 안에 예산안을 통과시키지 못하면 의회는 어떻게 될까요? 네타냐후가 조기 총선에 기대를 거는 이유를 짚어봅니다.\n\n본편 보기  https://www.youtube.com/watch?v=ihG-7RkzzVI\n\n#이스라엘 #네타냐후 #예산안 #조기총선 #지구본연구소\n\n사진 출처\nTia Dufour / U.S. Department of Homeland Security\nhttps://www.dhs.gov/medialibrary/assets/61106",
+    "published": "2026-12-17T22:45:06+00:00",
+    "title": "네타냐후가 복귀할 수도 있다고?",
+    "video_id": "tUSXbmJ7PdI"
+   },
+   "wait_checks": 0
+  },
   "tVZgAWT02UM": {
    "errors": 0,
    "first_seen": "2026-11-04T10:46:15+00:00",
