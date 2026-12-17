@@ -41692,6 +41692,17 @@
    "published": "2026-12-15T23:30:09+00:00",
    "status": "baseline"
   },
+  "yYBE0efF9xo": {
+   "done_at": "2026-12-17T07:20:08+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-17T07:19:39+00:00",
+   "last_attempt": "2026-12-17T07:19:43+00:00",
+   "notified": "2026-12-17T07:20:08+00:00",
+   "published": "2026-12-17T07:05:18+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "yagCF3JqwAE": {
    "errors": 0,
    "first_seen": "2026-11-14T14:49:38+00:00",
