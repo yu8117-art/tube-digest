@@ -711,6 +711,21 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "-y3dcT3HDrA": {
+   "errors": 0,
+   "first_seen": "2026-12-17T07:04:39+00:00",
+   "published": "2026-12-17T07:00:04+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "AI에게 자동차 설계를 맡기면 어떤 결과가 나올까요? 일본 자동차 기업 마쓰다는 OpenAI와 함께 AI를 활용한 자동차 설계에 도전했습니다. AI가 스스로 부품의 형태를 바꾸고 시뮬레이션을 반복한 결과, 기존 초기 설계보다 가벼우면서도 충돌 에너지를 두 배 가까이 흡수하는 부품을 찾아냈는데요. 여러 AI 에이전트가 서로의 연구 결과를 공유하며 자동차 전체의 공기 저항을 9.3% 줄일 수 있는 디자인도 시뮬레이션을 통해 찾아냈습니다. 자동차 설계의 새로운 가능성을 보여주는 AI의 활용 사례를 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#OpenAI #Astra #마쓰다 #AI #인공지능 #AI에이전트 #자동차설계 #시뮬레이션 #안될과학",
+    "published": "2026-12-17T07:00:04+00:00",
+    "title": "AI에게 자동차 설계를 맡겼더니 벌어진 일?!",
+    "video_id": "-y3dcT3HDrA"
+   },
+   "wait_checks": 0
+  },
   "-ybXbu2DPoA": {
    "done_at": "2026-11-25T09:08:27+00:00",
    "errors": 0,
@@ -3116,6 +3131,17 @@
    "last_attempt": "2026-11-06T11:31:00+00:00",
    "notified": "2026-11-06T11:37:08+00:00",
    "published": "2026-11-06T10:00:27+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "3b45KbeFdUw": {
+   "done_at": "2026-12-17T07:06:03+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-17T07:04:44+00:00",
+   "last_attempt": "2026-12-17T07:04:51+00:00",
+   "notified": "2026-12-17T07:06:04+00:00",
+   "published": "2026-12-17T07:00:14+00:00",
    "source": "video_notes",
    "status": "done",
    "wait_checks": 0
