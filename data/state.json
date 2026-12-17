@@ -3262,6 +3262,21 @@
    },
    "wait_checks": 0
   },
+  "3lwQH9zvdhg": {
+   "errors": 0,
+   "first_seen": "2026-12-17T08:49:44+00:00",
+   "published": "2026-12-17T08:40:19+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-17T08:40:19+00:00",
+    "title": "이강인 선발!! 아로사 vs AT마드리드!! 위기의 시메오네, 이강인이 구할까?",
+    "video_id": "3lwQH9zvdhg"
+   },
+   "wait_checks": 0
+  },
   "3mN7bBMkC0g": {
    "done_at": "2026-10-14T11:11:13+00:00",
    "errors": 0,
