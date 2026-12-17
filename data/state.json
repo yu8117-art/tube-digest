@@ -9477,6 +9477,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "CjVV1ekGDyA": {
+   "errors": 0,
+   "first_seen": "2026-12-17T14:19:57+00:00",
+   "published": "2026-12-17T14:15:13+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+    "channel_name": "언더스탠딩 : 세상의 모든 지식",
+    "description": "💡내용 요약\n\n법경제학의 관점 : 정의와 도덕보다 사회 전체의 부와 효율성을 높이는 법이 좋은 법이라고 본다. 경제적 경쟁력을 높인 법과 제도가 살아남고 확산된다는 설명이다.\n\n처벌의 진짜 목적 : 과거 범죄에 대한 응징보다 미래의 범죄를 예방하는 것이 중요하다. 무조건 형량을 높이면 오히려 범죄가 흉악해지는 부작용이 발생할 수 있다.\n\n무죄 추정의 경제학 : 억울한 처벌에 대한 공포가 확산되면 국민의 사회·경제활동이 위축될 수 있다는 관점에서 무죄 추정의 원칙을 설명한다.\n\n징역형보다 효율적인 벌금형 : 범죄 억제 효과가 동일하다면 수감 비용과 경제활동 중단을 줄일 수 있는 벌금형이 사회적으로 더 효율적이다.\n\n판결보다 효율적인 합의 : 당사자 간 협상을 우선하고, 협상이 어렵다면 합의했을 때 나왔을 결과를 고려해 판결하는 것이 바람직하다.\n\n시장경제 속 기업의 역설 : 자유시장경제를 이끄는 기업이 내부적으로는 명령과 지시를 통해 운영되는 이유는 매번 협상하는 데 발생하는 거래비용 때문이다.\n\n📌핵심 주제\n법은 과거의 잘못을 심판하는 것에 그치지 않고, 미래의 인간 행동을 설계하는 제도다.\n\n[AI로 영상을 요약한 내용입니다]",
+    "published": "2026-12-17T14:15:13+00:00",
+    "title": "무조건 형량을 높이면 오히려 범죄가 흉악해진다",
+    "video_id": "CjVV1ekGDyA"
+   },
+   "wait_checks": 0
+  },
   "CjWS4ijFhDI": {
    "errors": 0,
    "first_seen": "2026-11-20T10:32:41+00:00",
@@ -36877,15 +36892,7 @@
    "errors": 0,
    "first_seen": "2026-12-17T12:04:42+00:00",
    "published": "2026-12-16T15:11:57+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
-    "channel_name": "안될과학 Unrealscience",
-    "description": "◆신상 누리호 항공점퍼, 누리호 뱃지, 포스터, 누리호 텀블러\nhttps://smartstore.naver.com/morescience/search?q=누리호\n\n◆ 모어사이언스 신상 굿즈 구경하러 가기!\nhttps://smartstore.naver.com/morescience\n\n◆『우리는 어쩌다 과학을 믿게 되었을까?』\n예스24 https://t.ly/E0es4\n알라딘 https://t.ly/WpoQt\n교보문고 https://t.ly/0g_Yd",
-    "published": "2026-12-16T15:11:57+00:00",
-    "title": "뜨거운 티라노, 차가운 스테고사우루스? 공룡의 체온 논란 한방정리! [안될과학 랩미팅]",
-    "video_id": "qw97dDtxOpI"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "qxgEFk7zimo": {
