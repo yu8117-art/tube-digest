@@ -29109,15 +29109,7 @@
    "errors": 0,
    "first_seen": "2026-12-18T02:04:39+00:00",
    "published": "2026-12-18T01:50:35+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-18T01:50:35+00:00",
-    "title": "모레노 감독, 정식감독 취임 인터뷰!! 모레노가 생각하는 세대교체는?",
-    "video_id": "elvXbPQ73B0"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "emJPRnfuk3s": {
