@@ -18877,6 +18877,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "Q_5_rwniaPk": {
+   "errors": 0,
+   "first_seen": "2026-12-18T09:04:45+00:00",
+   "published": "2026-12-18T09:00:39+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
+    "channel_name": "월급쟁이부자들TV",
+    "description": "전월세에 살더라도 매매시장에 꾸준히 관심을 갖는 것,\n그것이 시장에 기회가 왔을 때 놓치지 않고 잡는 사람들의 공통점입니다.\n#내집마련 #서울집값 #부동산 #부동산투자 #너나위 #주간머니이슈\n\n👉 더 자세한 이야기가 궁금하다면 프로필 하단 풀버전 링크를 클릭해주세요!",
+    "published": "2026-12-18T09:00:39+00:00",
+    "title": "시장에 기회가 왔을 때, 그 기회를 잡는 사람들의 공통점 딱 1가지!",
+    "video_id": "Q_5_rwniaPk"
+   },
+   "wait_checks": 0
+  },
   "Q_pIoNNj9k4": {
    "done_at": "2026-11-06T02:49:45+00:00",
    "errors": 0,
@@ -21529,15 +21544,7 @@
    "errors": 0,
    "first_seen": "2026-12-18T07:04:41+00:00",
    "published": "2026-12-18T06:48:04+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#축구 #파주 #K리그",
-    "published": "2026-12-18T06:48:04+00:00",
-    "title": "[이거 말해도 되나?] 파주 해체위기 비하인드 | 황보관 사태 거부  (w. 강성주 해설위원)",
-    "video_id": "UYipeZG00b8"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "UYmSEyGpxiQ": {
@@ -24528,6 +24535,17 @@
    "last_attempt": "2026-11-25T08:50:37+00:00",
    "notified": "2026-11-25T08:53:53+00:00",
    "published": "2026-11-24T22:00:39+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "ZJ47TCtLpiw": {
+   "done_at": "2026-12-18T09:09:17+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T09:04:43+00:00",
+   "last_attempt": "2026-12-18T09:08:20+00:00",
+   "notified": "2026-12-18T09:09:21+00:00",
+   "published": "2026-12-18T09:00:01+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
@@ -29882,6 +29900,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "fb5yBpB50KE": {
+   "done_at": "2026-12-18T09:08:01+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T09:04:39+00:00",
+   "last_attempt": "2026-12-18T09:04:49+00:00",
+   "notified": "2026-12-18T09:09:20+00:00",
+   "published": "2026-12-18T09:00:37+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "fbzkTLuChj0": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-08-24T09:33:48+00:00",
@@ -34372,6 +34401,17 @@
    "last_attempt": "2026-10-20T07:47:49+00:00",
    "notified": "2026-10-20T07:48:54+00:00",
    "published": "2026-10-20T07:30:14+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "miFMYYB7fm0": {
+   "done_at": "2026-12-18T09:08:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T09:04:43+00:00",
+   "last_attempt": "2026-12-18T09:08:01+00:00",
+   "notified": "2026-12-18T09:09:20+00:00",
+   "published": "2026-12-18T09:00:28+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0

@@ -1,0 +1,83 @@
+{
+ "video": {
+  "video_id": "fb5yBpB50KE",
+  "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+  "channel_name": "에스오디 SOD",
+  "title": "\"핵폭탄급 AI 등장\" 5톤 중장비 갖고 노는 수준, 피지컬AI 천지개벽 시작 ㄷㄷ",
+  "published": "2026-12-18T09:00:37+00:00",
+  "description": "손정의 회장의 소프트뱅크는 중장비를 피지컬AI로 바꾸는 그라비스에 2억 달러를 베팅했습니다.\n피지컬 AI 시대에 가장 먼저 큰돈이 몰릴 곳은 공사장과 농장일지도 모릅니다.\n\n- 하이젠버그에서 더 자세한 정보를 얻어가세요: https://heisenberg.kr\n\n- 인스타그램: https://www.instagram.com/softdragon__/\n\n- Chapter\n0:00 인트로\n1:12 손정의의 베팅\n4:53 결과\n8:22 앞으로의 미래\n\n- 내용 출처\n1. Pierre-Jean Lorentz 외 11명, \"Heavy Metal Acrobatics: Learning Dynamic Control for Skid-Steer Loaders\", Science Robotics(arXiv 저자본), 2026\n2. leggedrobotics.com, \"Heavy metal acrobatics — Learning Dynamic Control for Skid-Steer Loaders\"(연구팀 영상 페이지), Google Sites, 2026\n3. Gravis Robotics, \"Reshaping the Physical World: Gravis Robotics Raises $200M for Construction Autonomy\", Gravis Robotics, 2026\n4. Seo Miteum, \"Unmanned Excavator Deployed for the First Time: HD Hyundai Site Solution Achieves European Milestone\", 아시아경제, 2026\n5. 하종훈, \"미·중·일 '무인 중장비' 땅 파고 짐 운반… 한국은 아직도 '실험 중'\", 서울신문, 2026\n6. 건설근로자공제회 조사연구센터, \"[월별 통계] 피공제자 동향 분석 자료('26.8월 말 기준)\", 건설근로자공제회 홍보센터, 2026\n7. 국가데이터처 사회통계국 농어업통계과, \"2025년 농림어업총조사 결과(확정)\", KDI 경제교육·정보센터 게재본, 2026\n8. John Deere, \"Autonomy will support Deere customers across agriculture, construction, and commercial landscaping\", John Deere CES 2025, 2025\n9. Jemin Hwangbo 외 6명, \"Learning agile and dynamic motor skills for legged robots\", Science Robotics(arXiv 저자본), 2019\n10. KAIST, \"라이보2, 4족보행 로봇 세계최초 마라톤 풀코스 완주 성공\", KAIST 뉴스, 2024\n\n- BGM\n1. rutal Force by Randy Sharp\n2. Lumos by Jimit\n3. Apple Groove - No Backing Vocals by IamDayLight\n4. Groovy Panda by IamDayLight\n5. High Voltage by Icarus",
+  "url": "https://www.youtube.com/watch?v=fb5yBpB50KE"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/fb5yBpB50KE/maxresdefault.jpg",
+ "source": "video",
+ "duration": 676,
+ "summary": {
+  "headline": "중장비가 피지컬 AI를 만나 일으킬 천지개벽",
+  "thumbnail_text": "핵폭탄급 AI 등장 특이점 이미 넘었다 피지컬AI 최대 수혜 분야 ㄷㄷ",
+  "thumbnail_answer": "피지컬 AI의 최대 수혜 분야는 인간의 세상에 맞추는 휴머노이드가 아니라 이미 기계화 환경이 갖춰진 공사장과 농장이다.",
+  "conclusion": "피지컬 AI는 휴머노이드보다 기존 중장비가 널린 공사장과 농장에서 가장 먼저 거대한 자본과 수익을 만들어낸다. 엔지니어들이 일일이 조종법을 프로그래밍할 필요 없이 AI가 스스로 기계의 특성을 학습하여 운전을 터득하고 있다. 이미 존재하는 하드웨어에 제어 장치만 달면 되기 때문에 중장비 제조사들이 모두 잠재 고객이 되는 안드로이드 같은 사업 모델이 펼쳐진다.",
+  "key_points": [
+   "소프트뱅크는 중장비를 피지컬 AI로 바꾸는 그라비스에 2억 달러를 투자했다.",
+   "휴머노이드는 인간의 도구를 다루기 어렵지만 건설 현장과 농장은 이미 기계화되어 있어 로봇 도입이 훨씬 유리하다.",
+   "건설 및 농업 현장은 인력 부족과 고령화가 심각해 무인화 수요가 전례 없이 증가하고 있다.",
+   "연구팀은 5톤짜리 중장비를 조이스틱으로 조작한 데이터를 바탕으로 평범한 노트북과 구세대 그래픽카드로 AI를 학습시켰다.",
+   "AI에게 구체적인 조종법을 가르쳐주지 않고 두 바퀴로 서는 등의 목표만 주어 스스로 시행착오를 겪게 했다.",
+   "기존 중장비 지붕에 자율 제어 장치를 설치하면 새로 로봇을 살 필요 없이 기존 기계를 그대로 활용할 수 있다.",
+   "구글 안드로이드가 모든 스마트폰 제조사에 탑재되어 영향력을 얻은 것처럼 특정 AI 기업이 중장비 두뇌를 장악할 것이다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인트로",
+    "points": [
+     "AI가 5톤짜리 중장비를 장난감처럼 다루는 모습 공개",
+     "사람이 AI에게 묘기를 보여준 적이 없는 현실판 트랜스포머의 등장",
+     "스위스 로봇 기업 그라비스에 소프트뱅크가 2억 달러 이상 투자"
+    ]
+   },
+   {
+    "seconds": 72,
+    "title": "손정의의 베팅",
+    "points": [
+     "휴머노이드 로봇 개발에는 천문학적인 돈이 들지만 공사장과 농장은 이미 기계가 깔려 있다",
+     "로봇의 몸체를 개발할 필요도 없고 새로운 시장을 개척할 필요도 없는 최적의 분야",
+     "그라비스는 굴삭기를 직접 만들지 않고 기존 현장의 중장비에 장치를 달아 피지컬 AI 로봇으로 바꾼다",
+     "전 세계 건설·농업 현장은 인력 부족과 노동자 고령화로 무인화 수요가 폭증하고 있다"
+    ]
+   },
+   {
+    "seconds": 293,
+    "title": "결과",
+    "points": [
+     "수 톤짜리 유압 기계를 정교하게 제어하는 것은 단추 채우기보다 단순 토공 작업이 훨씬 쉽다",
+     "연구팀은 1시간 반 동안 중장비를 운전하며 조이스틱 조작에 따른 바퀴 반응 데이터를 수집했다",
+     "평범한 노트북과 구세대 RTX 2070 SUPER 그래픽카드로 AI를 학습시켰다",
+     "시행착오를 거치며 5톤짜리 중장비를 두 바퀴로 세워 75cm 둔덕을 넘는 묘기를 스스로 터득했다"
+    ]
+   },
+   {
+    "seconds": 502,
+    "title": "앞으로의 미래",
+    "points": [
+     "공사장은 환경이 계속 바뀌기 때문에 엔지니어가 모든 상황을 일일이 프로그래밍할 수 없다",
+     "AI가 하이브리드 방식으로 실제 기계의 움직임을 흉내 내고 가상의 중장비를 운전하며 학습을 완성했다",
+     "소형 굴삭기부터 5배 큰 중장비까지 별도의 맞춤형 프로그램 없이 구동이 가능하다",
+     "안드로이드가 스마트폰 시장을 장악했듯 특정 AI 기업이 전 세계 중장비의 두뇌를 차지할 전망이다"
+    ]
+   }
+  ],
+  "tags": [
+   "피지컬AI",
+   "소프트뱅크",
+   "그라비스",
+   "로봇",
+   "중장비"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 63766,
+   "output_tokens": 1134
+  }
+ },
+ "created_at": "2026-12-18T09:08:01+00:00"
+}
