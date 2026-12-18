@@ -21477,6 +21477,21 @@
    },
    "wait_checks": 0
   },
+  "UYipeZG00b8": {
+   "errors": 0,
+   "first_seen": "2026-12-18T07:04:41+00:00",
+   "published": "2026-12-18T06:48:04+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#축구 #파주 #K리그",
+    "published": "2026-12-18T06:48:04+00:00",
+    "title": "[이거 말해도 되나?] 파주 해체위기 비하인드 | 황보관 사태 거부  (w. 강성주 해설위원)",
+    "video_id": "UYipeZG00b8"
+   },
+   "wait_checks": 0
+  },
   "UYmSEyGpxiQ": {
    "done_at": "2026-11-26T22:22:26+00:00",
    "errors": 0,
@@ -22491,6 +22506,17 @@
    "first_seen": "2026-10-21T02:25:36+00:00",
    "published": "2026-10-16T07:55:36+00:00",
    "status": "baseline"
+  },
+  "W83YHii6sGE": {
+   "done_at": "2026-12-18T07:05:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T07:04:47+00:00",
+   "last_attempt": "2026-12-18T07:04:48+00:00",
+   "notified": "2026-12-18T07:05:07+00:00",
+   "published": "2026-12-18T07:00:34+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "W8HeIldtNww": {
    "done_at": "2026-12-03T21:35:04+00:00",
