@@ -42067,6 +42067,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "xS6yPMItcjc": {
+   "errors": 0,
+   "first_seen": "2026-12-18T23:34:41+00:00",
+   "published": "2026-12-18T23:30:08+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "",
+    "published": "2026-12-18T23:30:08+00:00",
+    "title": "성남 신축들 더 빠지네요",
+    "video_id": "xS6yPMItcjc"
+   },
+   "wait_checks": 0
+  },
   "xSxnii4W-Pc": {
    "errors": 0,
    "first_seen": "2026-10-26T03:00:47+00:00",
