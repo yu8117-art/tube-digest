@@ -9863,6 +9863,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "D67Xh0GEi3A": {
+   "done_at": "2026-12-18T07:20:48+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T07:19:43+00:00",
+   "last_attempt": "2026-12-18T07:19:47+00:00",
+   "notified": "2026-12-18T07:20:49+00:00",
+   "published": "2026-12-18T07:17:19+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "D7AVY_VPoEY": {
    "first_seen": "2026-10-09T08:14:34+00:00",
    "published": "2026-09-19T01:20:35+00:00",
