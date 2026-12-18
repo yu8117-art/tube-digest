@@ -5580,6 +5580,17 @@
    },
    "wait_checks": 0
   },
+  "6qYj8jF_Qsg": {
+   "done_at": "2026-12-18T10:13:43+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T10:04:38+00:00",
+   "last_attempt": "2026-12-18T10:04:52+00:00",
+   "notified": "2026-12-18T10:15:26+00:00",
+   "published": "2026-12-18T10:00:46+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "6qqadtQtqSk": {
    "done_at": "2026-11-23T01:56:37+00:00",
    "errors": 0,
@@ -23644,6 +23655,22 @@
     "published": "2026-12-04T14:51:01+00:00",
     "title": "말소임대주택, 막판 뒤집기 가나요? #제네시스박",
     "video_id": "XvTfziH6zK4"
+   },
+   "wait_checks": 0
+  },
+  "Xx6IhzN5zxM": {
+   "errors": 0,
+   "first_seen": "2026-12-18T10:04:47+00:00",
+   "last_attempt": "2026-12-18T10:13:43+00:00",
+   "published": "2026-12-18T10:00:15+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n12월 산타 랠리 올 겁니다, 단 이때는 꼭 '이렇게' 하세요\n삼전닉스 분위기 심상치 않다? 물린 주식 '이렇게' 하세요\n코스피 급등락의 진짜 이유, 지금 가진 주식 '이렇게' 하세요\n\n☞촬영일: 26년 12월 17일",
+    "published": "2026-12-18T10:00:15+00:00",
+    "title": "12월 산타 랠리 올 겁니다, 단 이때는 꼭 '이렇게' 하세요 [빈센트 위원 1부]",
+    "video_id": "Xx6IhzN5zxM"
    },
    "wait_checks": 0
   },
