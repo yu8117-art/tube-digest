@@ -7203,6 +7203,17 @@
    },
    "wait_checks": 0
   },
+  "9AtHupNL_kk": {
+   "done_at": "2026-12-18T08:35:29+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T08:34:43+00:00",
+   "last_attempt": "2026-12-18T08:34:51+00:00",
+   "notified": "2026-12-18T08:38:49+00:00",
+   "published": "2026-12-18T08:30:26+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "9BErrR9TiYo": {
    "errors": 0,
    "first_seen": "2026-12-14T23:04:45+00:00",
@@ -30053,6 +30064,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "g2cEIJlCGhs": {
+   "errors": 0,
+   "first_seen": "2026-12-18T08:34:46+00:00",
+   "published": "2026-12-18T08:30:28+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n3억 가지고 월 500만 원 번다? 정말 솔직하게 말씀드립니다\n\n☞촬영일: 26년 12월 14일",
+    "published": "2026-12-18T08:30:28+00:00",
+    "title": "3억 가지고 월 500만 원 번다? 정말 솔직하게 말씀드립니다 [마경환 대표]",
+    "video_id": "g2cEIJlCGhs"
+   },
+   "wait_checks": 0
+  },
   "g2wDGdx7qQg": {
    "done_at": "2026-10-31T08:10:09+00:00",
    "errors": 0,
@@ -40683,6 +40709,17 @@
     "title": "오현민이 직접 밝힌 돌아온 장오연합의 비하인드?",
     "video_id": "vmT5vl-DR-8"
    },
+   "wait_checks": 0
+  },
+  "vmjXpnTH2nM": {
+   "done_at": "2026-12-18T08:38:48+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T08:34:44+00:00",
+   "last_attempt": "2026-12-18T08:35:29+00:00",
+   "notified": "2026-12-18T08:38:50+00:00",
+   "published": "2026-12-18T08:30:12+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "vnXw776yunw": {
