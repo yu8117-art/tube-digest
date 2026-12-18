@@ -13285,6 +13285,17 @@
    },
    "wait_checks": 0
   },
+  "IRvQwKH1bpc": {
+   "done_at": "2026-12-18T02:53:54+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T02:47:20+00:00",
+   "last_attempt": "2026-12-18T02:47:21+00:00",
+   "notified": "2026-12-18T02:53:55+00:00",
+   "published": "2026-12-18T02:45:17+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "ISNr46u_vP4": {
    "first_seen": "2026-11-18T08:43:58+00:00",
    "published": "2026-11-16T00:07:45+00:00",
