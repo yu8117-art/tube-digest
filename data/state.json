@@ -14200,6 +14200,7 @@
   "JVPfuYJIWEk": {
    "errors": 0,
    "first_seen": "2026-12-18T11:04:49+00:00",
+   "last_attempt": "2026-12-18T11:21:02+00:00",
    "published": "2026-12-18T11:00:14+00:00",
    "status": "pending",
    "video": {
@@ -39332,6 +39333,17 @@
    "notified": "2026-10-27T22:29:30+00:00",
    "published": "2026-10-27T22:00:21+00:00",
    "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "td4fJruC600": {
+   "done_at": "2026-12-18T11:21:02+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T11:19:38+00:00",
+   "last_attempt": "2026-12-18T11:19:51+00:00",
+   "notified": "2026-12-18T11:22:09+00:00",
+   "published": "2026-12-18T11:15:07+00:00",
+   "source": "video",
    "status": "done",
    "wait_checks": 0
   },
