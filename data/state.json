@@ -394,15 +394,7 @@
    "errors": 0,
    "first_seen": "2026-12-18T07:49:49+00:00",
    "published": "2026-12-18T06:28:06+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCsbNh54XE17pOZrdqW3VyXQ",
-    "channel_name": "정형돈의 제목없음TV",
-    "description": "채널에 가입하여 혜택을 누려보세요.\nhttps://www.youtube.com/channel/UCsbNh54XE17pOZrdqW3VyXQ/join\n\n안녕하십니까 시독자 여러분!!\n2026년 최준영 박사님 2편으로 돌아왔습니다.\n오늘의 이야기는 2차 대전 히틀러 나치의 복지!?? 인간을 넘어 동물권ㅋㅋ\n다시 돌아와 복지의 함정에 빠진 프랑스 회생 방안은 있을까?\n아니!? 전쟁 시대랑 지금은 다르지 않은가!\n그리고 대한민국의 미래는 어찌해야 하는 것일까!\n심지어 폴란드와 러시아 제3차대전까지.,ㄷㄷㄷㄷㄷㄷㄷ\n무한!!! 지구적 이야기!! 발사!! 함께 보시죠.\n\n#정형돈 #최준영박사 #히틀러 #독일 #프랑스 #유럽 #복지국가",
-    "published": "2026-12-18T06:28:06+00:00",
-    "title": "인간답게? 누구 돈으로? 무슨 돈으로?🤑🏴‍☠️복지의 히틀러 만물설🏴‍☠️",
-    "video_id": "-QfzgV75IEU"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "-TI5Uxv7yyY": {
@@ -3799,6 +3791,17 @@
    "first_seen": "2026-11-26T08:04:45+00:00",
    "published": "2026-11-26T07:50:57+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "4Nz5QDQDCwI": {
+   "done_at": "2026-12-18T09:52:39+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T09:49:51+00:00",
+   "last_attempt": "2026-12-18T09:50:20+00:00",
+   "notified": "2026-12-18T09:52:40+00:00",
+   "published": "2026-12-18T07:02:20+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "4O4tolNO4Jk": {
@@ -21536,6 +21539,21 @@
    },
    "wait_checks": 0
   },
+  "UXt65XhPikk": {
+   "errors": 0,
+   "first_seen": "2026-12-18T09:49:46+00:00",
+   "published": "2026-12-18T09:35:04+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "토허제, 집값 떨어지는데 왜 또 연장했을까요? 🤔\n\n🚨 12월 18일 국토부 발표\n✔ 서울 25개 구 전역 + 경기 12곳(분당·과천·수지 등)\n✔ 토지거래허가구역 2027년 6월 30일까지 6개월 연장\n✔ 투기과열지구·조정대상지역도 그대로 유지\n\n📉 그런데 집값은?\n서울 아파트값 이번 주 -0.10%, 3주 연속 하락\n(한국부동산원 기준)\n\n❓ 왜 1년이 아니라 딱 6개월?\n지금 풀면 \"바닥이다\" → 매수 신호로 읽히고\n내년 상반기 전월세 불안과 맞물려 집값이 다시 튈 수 있다는 판단\n\n📌 체크포인트\n- 전세 끼고 사는 갭투자, 계속 막힘\n- 실거주 의무(허가 후 4개월 내 입주·2년)·대출 규제 유지\n- 6개월 뒤(2027.6.30) 다시 결정\n- 실수요자라면? 조급해하지 말고 급매 고를 시간이 6개월 더 생긴 셈\n\n※ 개별 상황에 따라 달라질 수 있어요. 매수 전 꼭 확인하세요.\n\n📚 규제·세금 핵심은 《제네시스박의 부동산 세금 트렌드 2027》에 정리해뒀어요.\n\n👉 여러분은 이번 연장, 어떻게 보세요? 댓글로 남겨주세요!\n새 소식 가장 먼저 받아보려면 팔로우 ✅\n\n#제네시스박 #부동산세금트렌드2027 #토지거래허가구역 #토허제 #갭투자",
+    "published": "2026-12-18T09:35:04+00:00",
+    "title": "토허제, 결국 6개월 더 연장! #제네시스박",
+    "video_id": "UXt65XhPikk"
+   },
+   "wait_checks": 0
+  },
   "UYT8X3UL3pc": {
    "errors": 0,
    "first_seen": "2026-10-19T07:19:11+00:00",
@@ -34658,6 +34676,17 @@
    "status": "skipped_live",
    "wait_checks": 8
   },
+  "n-MXyAyiwQI": {
+   "done_at": "2026-12-18T09:50:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T09:49:40+00:00",
+   "last_attempt": "2026-12-18T09:49:51+00:00",
+   "notified": "2026-12-18T09:52:40+00:00",
+   "published": "2026-12-18T09:45:29+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "n1Kr-uSnvv4": {
    "errors": 0,
    "first_seen": "2026-10-18T11:33:08+00:00",
@@ -39441,6 +39470,21 @@
    "published": "2026-12-07T07:16:38+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "triiOvfMHE0": {
+   "errors": 0,
+   "first_seen": "2026-12-18T09:49:48+00:00",
+   "published": "2026-12-18T07:52:16+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+    "channel_name": "언더스탠딩 : 세상의 모든 지식",
+    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 새도약기금\n\n▶ https://www.musinsa.com/curator/shop/GyVEuRcF\n*본 링크는 무신사 큐레이터 활동의 일환으로 링크를 통해 구매가 발생할 경우 일정 수수료를 제공 받습니다",
+    "published": "2026-12-18T07:52:16+00:00",
+    "title": "12/18(금) 러-우 전쟁, 이래서 못 끝냅니다 (임명묵 작가)",
+    "video_id": "triiOvfMHE0"
+   },
    "wait_checks": 0
   },
   "tslIptN1_uQ": {
