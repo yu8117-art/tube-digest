@@ -18722,6 +18722,17 @@
    "published": "2026-10-04T09:00:18+00:00",
    "status": "baseline"
   },
+  "QEw0F1RCYD0": {
+   "done_at": "2026-12-18T12:37:24+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T12:35:03+00:00",
+   "last_attempt": "2026-12-18T12:35:05+00:00",
+   "notified": "2026-12-18T12:37:25+00:00",
+   "published": "2026-12-18T12:25:11+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "QEyi0a9Zc8Q": {
    "errors": 0,
    "first_seen": "2026-10-21T10:42:15+00:00",
@@ -38477,6 +38488,21 @@
     "published": "2026-10-24T04:30:24+00:00",
     "title": "아틀라스 손가락이 4개인 이유",
     "video_id": "sLQcVJ4M1pQ"
+   },
+   "wait_checks": 0
+  },
+  "sN9yrU5MRB8": {
+   "errors": 0,
+   "first_seen": "2026-12-18T12:34:54+00:00",
+   "published": "2026-12-18T11:53:07+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCCQPdv4o4ywVZQkAMOlvFbw",
+    "channel_name": "오목교 전자상가",
+    "description": "올해 미국, 중국, 일본, 영국을 오가며 제가 출장을 무려 13번이나 다녀왔더라고요.이쯤 되면 짐 싸는 요령이 생겨서 짐이 좀 줄어들 법도 한데, 왜 제 캐리어에는 공유기랑 4L짜리 가습기까지 들어 있는 걸까요? 보조배터리가 통째로 분리되는 맥세이프 충전기부터 스위치 하나로 모든 기기에 VPN을 적용하는 5만 원대 공유기까지해외 출장을 다니면서 직접 써보고 최근에 새롭게 바꾼 전자제품들을 소개합니다.\n\n인터넷 연결은 자유롭게, 보안은 든든하게. 노드VPN!\n할인 링크 :point_right: https://nordvpn.com/omgvpn\n최대 84% 할인 + 4개월 보너스 (쿠폰코드: omgvpn)\n10대 기기 동시 연결 / 30일내 환불 보장",
+    "published": "2026-12-18T11:53:07+00:00",
+    "title": "테크충이 여행 캐리어에 꼭 챙기는 여행 꿀템 아이템 다섯가지 / 오목교전자상가",
+    "video_id": "sN9yrU5MRB8"
    },
    "wait_checks": 0
   },
