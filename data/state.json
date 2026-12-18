@@ -17909,6 +17909,17 @@
    },
    "wait_checks": 0
   },
+  "PDHSgAsz_IE": {
+   "done_at": "2026-12-18T22:08:11+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-18T22:04:53+00:00",
+   "last_attempt": "2026-12-18T22:04:55+00:00",
+   "notified": "2026-12-18T22:08:12+00:00",
+   "published": "2026-12-18T22:00:15+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "PE-sTohpQhw": {
    "errors": 0,
    "first_seen": "2026-12-17T13:34:53+00:00",
@@ -25993,6 +26004,21 @@
     "published": "2026-10-17T22:30:15+00:00",
     "title": "삼성전자 지금 안 팔고 버티면 장기적으로 '이렇게' 될 겁니다 [박정호 교수]",
     "video_id": "a4r78nGkR9k"
+   },
+   "wait_checks": 0
+  },
+  "a4zpJj9HapE": {
+   "errors": 0,
+   "first_seen": "2026-12-18T22:04:55+00:00",
+   "published": "2026-12-18T22:00:34+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Jenna",
+    "published": "2026-12-18T22:00:34+00:00",
+    "title": "AI 전쟁의 최후 승자 지금부터 눈여겨볼 것 #AI #자본 #메타 #아마존 #구글 #빅테크 #피클 #스타트업 #버블 #박병창",
+    "video_id": "a4zpJj9HapE"
    },
    "wait_checks": 0
   },
