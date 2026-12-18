@@ -35995,19 +35995,14 @@
    "wait_checks": 0
   },
   "om3961q2ca8": {
+   "done_at": "2026-12-18T13:38:41+00:00",
    "errors": 0,
    "first_seen": "2026-12-18T13:19:32+00:00",
-   "last_attempt": "2026-12-18T13:19:43+00:00",
+   "last_attempt": "2026-12-18T13:34:54+00:00",
+   "notified": "2026-12-18T13:38:42+00:00",
    "published": "2026-12-18T13:15:38+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#맨유 #프리미어리그 #축구 #포체티노 #아스날 #아르테타",
-    "published": "2026-12-18T13:15:38+00:00",
-    "title": "\"20위 멸망전\" 맨유, 아스날전에도 수비라인 올릴까? 포체티노의 선택은",
-    "video_id": "om3961q2ca8"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "onOrYHHD19M": {
