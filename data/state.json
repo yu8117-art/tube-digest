@@ -3912,6 +3912,17 @@
    },
    "wait_checks": 0
   },
+  "4R-grAsjJYc": {
+   "done_at": "2026-12-19T22:09:23+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T22:04:43+00:00",
+   "last_attempt": "2026-12-19T22:04:45+00:00",
+   "notified": "2026-12-19T22:09:24+00:00",
+   "published": "2026-12-19T22:00:30+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "4SJFrXDtMA0": {
    "errors": 0,
    "first_seen": "2026-10-13T12:08:47+00:00",
@@ -34816,6 +34827,21 @@
    "published": "2026-12-05T00:00:26+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "mGfbXeTLfYM": {
+   "errors": 0,
+   "first_seen": "2026-12-19T22:04:44+00:00",
+   "published": "2026-12-19T22:00:36+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Jenna",
+    "published": "2026-12-19T22:00:36+00:00",
+    "title": "단타냐 장투냐 그게 중요한 게 아닙니다 #국장 #코스피 #코스닥 #단타 #장투 #장기투자 #가치투자 #박병창",
+    "video_id": "mGfbXeTLfYM"
+   },
    "wait_checks": 0
   },
   "mHcbcjlkSuY": {
