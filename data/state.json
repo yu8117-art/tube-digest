@@ -11953,7 +11953,7 @@
   "G2kvg2jl3fs": {
    "errors": 0,
    "first_seen": "2026-12-19T01:04:46+00:00",
-   "last_attempt": "2026-12-19T01:49:46+00:00",
+   "last_attempt": "2026-12-19T02:11:56+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~48:52)",
    "published": "2026-12-19T01:00:12+00:00",
    "status": "pending",
@@ -35455,6 +35455,21 @@
    },
    "wait_checks": 0
   },
+  "njW5_szYnxw": {
+   "errors": 0,
+   "first_seen": "2026-12-19T02:04:42+00:00",
+   "published": "2026-12-19T01:53:06+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "12/19(토) 라이브 입니다.\n\n📌 2027 연회원 멤버십 모집중! (지금 얼리버드 할인)\nhttps://www.genesispark.co.kr/classes/324608\n\n📌 '매도의 기술' 온라인 특강 오픈! (+ 1:1 코칭권 빠르게 선점하세요!)\nhttps://blog.naver.com/genesis421/224488190186\n\n📌 명동 본점 롯데백화점 세금 특강! + 1:1 현장 질문 (12/12, 토, 오후 2시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0001&yy=2026&lectSmsterCd=4&lectCd=0351\n\n📌 수원 타임빌라스 롯데백화점 세금 특강! + 1:1 현장 질문 (1/16, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0349&yy=2026&lectSmsterCd=4&lectCd=0245\n\n📌 부산 롯데백화점 세금 특강! + 1:1 현장 질문 (1/30, 토, 오후 4시 30분)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0005&yy=2026&lectSmsterCd=4&lectCd=0718\n\n📌 강남(한티역) 롯데백화점 세금 특강! + 1:1 현장 질문 (2/21, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0013&yy=2026&lectSmsterCd=4&lectCd=0403\n\n📌 관악 롯데백화점 세금 특강! + 1:1 현장 질문 (2/27, 토, 오후 1시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0006&yy=2026&lectSmsterCd=4&lectCd=0876\n\n📌 강의 공지 및 할인 이벤트 등\n문자 알림 신청하기!\nhttps://forms.gle/FUcrQcijfLk9tcdb8",
+    "published": "2026-12-19T01:53:06+00:00",
+    "title": "토허제 결국 6개월 연장! (집값 떨어진다는데) / 수도권 집 세주고 지방가면 월 463만원 현금흐름? 숨겨진 함정!",
+    "video_id": "njW5_szYnxw"
+   },
+   "wait_checks": 0
+  },
   "njoqjvXaAqg": {
    "done_at": "2026-12-07T05:20:08+00:00",
    "errors": 0,
@@ -36759,6 +36774,17 @@
     "title": "28년 29년 지나면 전월세 진짜 난리나는 이유 [김건우 대표]",
     "video_id": "paBKlgscxRQ"
    },
+   "wait_checks": 0
+  },
+  "padF1PJ4Jo4": {
+   "done_at": "2026-12-19T02:11:55+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T02:04:35+00:00",
+   "last_attempt": "2026-12-19T02:04:45+00:00",
+   "notified": "2026-12-19T02:15:43+00:00",
+   "published": "2026-12-19T02:00:41+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "pdiiGVBF0ks": {
