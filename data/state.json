@@ -6282,6 +6282,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "7g9-jlDDV-M": {
+   "done_at": "2026-12-19T09:09:37+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T09:04:54+00:00",
+   "last_attempt": "2026-12-19T09:08:24+00:00",
+   "notified": "2026-12-19T09:10:36+00:00",
+   "published": "2026-12-19T09:00:17+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "7hvmTFb7XO4": {
    "done_at": "2026-10-28T03:33:04+00:00",
    "errors": 0,
@@ -19348,6 +19359,21 @@
    },
    "wait_checks": 0
   },
+  "Qido0s8ZXzA": {
+   "errors": 0,
+   "first_seen": "2026-12-19T09:05:03+00:00",
+   "published": "2026-12-19T09:00:17+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "통화 내용을 통신사 서버에서 들여다보면 통신비밀보호법상 도감청이 됩니다. 그래서 보이스피싱 탐지는 휴대폰 안에서만 됩니다.\n갤럭시라면 전화 앱 → 메뉴 → 설정 → '보이스피싱 의심 전화 알림'. 원UI 8.0 이상은 기본으로 켜져 있고, 삼성 발표로는 4월 기준 이용자 약 84%가 쓰고 있었습니다. 부모님 폰, 오늘 이 스위치부터 열어 보세요.\n아이폰이라면 이 스위치가 없으니, 가족끼리만 아는 확인 질문 하나를 미리 정해 두세요.\n\n전체 정리(부모님 폰 3겹 방어)는 롱폼에서: https://youtu.be/4Nz5QDQDCwI\n\n▶ 부모님과 같이 보기 좋은 책 (쿠팡 파트너스)\n· 알기 쉬운 보이스피싱 예방과 대처법 https://link.coupang.com/a/jzPIrMNnOu\n· 사기예방 30초 습관 – 보이스피싱·문자링크 50사례 https://link.coupang.com/a/jzPIuWEBy0\n· 신중년을 위한 스마트폰 활용 교육 백서 https://link.coupang.com/a/jzPIxL4HWS\n이 글에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n\n#보이스피싱 #갤럭시설정 #부모님폰 #shorts",
+    "published": "2026-12-19T09:00:17+00:00",
+    "title": "통신사는 보이스피싱 통화를 못 듣는다? 부모님 갤럭시, 이 스위치부터 #shorts",
+    "video_id": "Qido0s8ZXzA"
+   },
+   "wait_checks": 0
+  },
   "Qiun_B2VJkE": {
    "errors": 0,
    "first_seen": "2026-11-10T16:30:07+00:00",
@@ -30692,6 +30718,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "gCPF6AwrcBA": {
+   "done_at": "2026-12-19T09:07:59+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T09:04:53+00:00",
+   "last_attempt": "2026-12-19T09:05:03+00:00",
+   "notified": "2026-12-19T09:10:35+00:00",
+   "published": "2026-12-19T09:01:31+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "gCtXDtgmWI8": {
    "errors": 0,
    "first_seen": "2026-11-23T21:52:32+00:00",
@@ -38879,6 +38916,17 @@
    },
    "wait_checks": 0
   },
+  "sHym29rzgRk": {
+   "done_at": "2026-12-19T09:08:24+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T09:04:52+00:00",
+   "last_attempt": "2026-12-19T09:07:59+00:00",
+   "notified": "2026-12-19T09:10:35+00:00",
+   "published": "2026-12-19T09:00:30+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "sIaqdExjphk": {
    "errors": 0,
    "first_seen": "2026-11-17T09:55:38+00:00",
@@ -39680,6 +39728,17 @@
     "title": "네타냐후가 복귀할 수도 있다고?",
     "video_id": "tUSXbmJ7PdI"
    },
+   "wait_checks": 0
+  },
+  "tUXLBcryusQ": {
+   "done_at": "2026-12-19T09:10:34+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T09:04:57+00:00",
+   "last_attempt": "2026-12-19T09:09:37+00:00",
+   "notified": "2026-12-19T09:10:36+00:00",
+   "published": "2026-12-19T09:00:05+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "tVZgAWT02UM": {
