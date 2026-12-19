@@ -10048,6 +10048,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "DHguKIZJhfk": {
+   "done_at": "2026-12-19T00:10:59+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T00:04:44+00:00",
+   "last_attempt": "2026-12-19T00:10:00+00:00",
+   "notified": "2026-12-19T00:11:01+00:00",
+   "published": "2026-12-18T23:55:55+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "DIOWx683NdU": {
    "first_seen": "2026-12-16T02:34:44+00:00",
    "published": "2026-12-08T14:51:11+00:00",
@@ -10901,6 +10912,17 @@
     "title": "1분만에 1시간 전으로 가는 액티비티 #국제뉴스 #스페인 #포르투갈 #액티비티 #스페인여행",
     "video_id": "EaVlq8-oPMU"
    },
+   "wait_checks": 0
+  },
+  "EbaowFeiaAw": {
+   "done_at": "2026-12-19T00:10:00+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T00:04:39+00:00",
+   "last_attempt": "2026-12-19T00:09:19+00:00",
+   "notified": "2026-12-19T00:11:01+00:00",
+   "published": "2026-12-19T00:00:04+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "EcHgekbZ57Q": {
@@ -25784,6 +25806,17 @@
    },
    "wait_checks": 0
   },
+  "_dbpj6X-QJM": {
+   "done_at": "2026-12-19T00:09:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T00:04:45+00:00",
+   "last_attempt": "2026-12-19T00:07:24+00:00",
+   "notified": "2026-12-19T00:11:02+00:00",
+   "published": "2026-12-19T00:00:17+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "_eWuBKq8riU": {
    "errors": 0,
    "first_seen": "2026-11-10T08:23:13+00:00",
@@ -35194,6 +35227,17 @@
    "last_attempt": "2026-10-16T11:19:32+00:00",
    "notified": "2026-10-16T11:24:21+00:00",
    "published": "2026-10-16T11:00:02+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "nQ4NV2reFvM": {
+   "done_at": "2026-12-19T00:07:24+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T00:04:39+00:00",
+   "last_attempt": "2026-12-19T00:04:46+00:00",
+   "notified": "2026-12-19T00:11:00+00:00",
+   "published": "2026-12-19T00:00:26+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
