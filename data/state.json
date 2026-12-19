@@ -1448,6 +1448,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "0jpoqPyLHK0": {
+   "done_at": "2026-12-19T23:09:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T23:04:47+00:00",
+   "last_attempt": "2026-12-19T23:08:07+00:00",
+   "notified": "2026-12-19T23:09:07+00:00",
+   "published": "2026-12-19T23:00:10+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "0kk-7mOr9b8": {
    "errors": 0,
    "first_seen": "2026-11-21T07:30:38+00:00",
@@ -16209,6 +16220,17 @@
     "title": "3억으로 300억 번 트레이더가 싸다고 안 사는 진짜 이유 [트레이더 전황]",
     "video_id": "MCSS76ksnS0"
    },
+   "wait_checks": 0
+  },
+  "MD1eXMK4nEQ": {
+   "done_at": "2026-12-19T23:08:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T23:04:43+00:00",
+   "last_attempt": "2026-12-19T23:04:51+00:00",
+   "notified": "2026-12-19T23:09:07+00:00",
+   "published": "2026-12-19T23:00:16+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "MDi75Pj7xbY": {
