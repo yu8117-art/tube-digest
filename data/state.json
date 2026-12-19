@@ -11953,7 +11953,7 @@
   "G2kvg2jl3fs": {
    "errors": 0,
    "first_seen": "2026-12-19T01:04:46+00:00",
-   "last_attempt": "2026-12-19T01:08:24+00:00",
+   "last_attempt": "2026-12-19T01:19:51+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~48:52)",
    "published": "2026-12-19T01:00:12+00:00",
    "status": "pending",
@@ -11965,7 +11965,7 @@
     "title": "김주애가 김정은보다 더 악랄한 '독재자'가 될 수밖에 없는 이유ㅣ지식인초대석: 합석 EP.32 (조한범 X 이일규)",
     "video_id": "G2kvg2jl3fs"
    },
-   "wait_checks": 1
+   "wait_checks": 2
   },
   "G3G4inPpGSY": {
    "first_seen": "2026-10-09T08:14:35+00:00",
