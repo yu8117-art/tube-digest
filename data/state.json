@@ -1515,6 +1515,17 @@
    },
    "wait_checks": 0
   },
+  "0oOvGjI8qnw": {
+   "done_at": "2026-12-19T11:06:03+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T11:04:46+00:00",
+   "last_attempt": "2026-12-19T11:04:52+00:00",
+   "notified": "2026-12-19T11:06:04+00:00",
+   "published": "2026-12-19T11:00:24+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "0qu3mBtFBMs": {
    "done_at": "2026-11-26T22:08:47+00:00",
    "errors": 0,
@@ -13060,6 +13071,21 @@
    "published": "2026-12-06T06:00:09+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "HTdVIAEqq2g": {
+   "errors": 0,
+   "first_seen": "2026-12-19T11:04:37+00:00",
+   "published": "2026-12-19T11:00:06+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "AI가 사용자의 말이 끝나기도 전에 컴퓨터를 조작하기 시작한다면 어떨까요? OpenAI가 공개한 스카이다이브(Skydive)는 컴퓨터 화면과 사용자의 음성을 실시간으로 처리해 작업을 수행합니다. 기존처럼 동작을 할 때마다 화면을 캡처해 분석할 필요 없이 화면의 변화를 지속적으로 파악하고, 작업 도중에도 사용자의 추가 요청을 반영할 수 있는데요. 사람과 AI가 실시간으로 소통하며 함께 작업하는 새로운 방식을 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#OpenAI #Skydive #스카이다이브 #ChatGPT #AI에이전트 #인공지능 #컴퓨터사용 #멀티모달AI #안될과학",
+    "published": "2026-12-19T11:00:06+00:00",
+    "title": "말이 끝나기도 전에 작업을 시작하는 AI?!",
+    "video_id": "HTdVIAEqq2g"
+   },
    "wait_checks": 0
   },
   "HVNqLSZUcgg": {
