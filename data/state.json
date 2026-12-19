@@ -2581,6 +2581,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "2VDtl-luQv4": {
+   "done_at": "2026-12-19T08:05:20+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T08:04:40+00:00",
+   "last_attempt": "2026-12-19T08:04:54+00:00",
+   "notified": "2026-12-19T08:07:07+00:00",
+   "published": "2026-12-19T08:00:30+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "2ZjPRUtdDYc": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-08-09T04:30:36+00:00",
@@ -11500,6 +11511,17 @@
    "notified": "2026-11-05T17:39:53+00:00",
    "published": "2026-11-05T11:00:17+00:00",
    "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "FRc-OOYNBTQ": {
+   "done_at": "2026-12-19T08:07:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T08:04:47+00:00",
+   "last_attempt": "2026-12-19T08:05:20+00:00",
+   "notified": "2026-12-19T08:07:07+00:00",
+   "published": "2026-12-19T08:00:15+00:00",
+   "source": "video_notes",
    "status": "done",
    "wait_checks": 0
   },
@@ -31569,6 +31591,21 @@
     "published": "2026-11-05T11:00:19+00:00",
     "title": "메타한테 진짜 실망한 이유",
     "video_id": "hgFCDPLqlYk"
+   },
+   "wait_checks": 0
+  },
+  "hj6eXC2csnw": {
+   "errors": 0,
+   "first_seen": "2026-12-19T08:04:51+00:00",
+   "published": "2026-12-19T08:00:27+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "디노티시아가 AX인재전쟁에서\nAI Engineer (FDE, Forward Deployed Engineer)를 찾아요.\n디노티시아의 제품과 서비스를 고객 현장의 최전선에서 구축하고 프로젝트를 이끌어내는 사람이에요.\n\n디노티시아가 찾는 사람\n① AI·인프라 기술의 원리를 이해하고 고객 현장 문제에 응용할 수 있는 사람\n② 주어진 과제에 머물지 않고 스스로 문제를 정의해 돌파하는 사람\n③ 자신의 기술적 판단을 논리적이고, 당당하게 말할 수 있는 사람\n\n📌 AX인재전쟁 온라인 × 디노티시아\n✅ 디노티시아가 낸 실무 문제를 AI로 풀어 온라인으로 제출해요\n✅ 문제 공개 12월 28일, 신청·제출 마감 1월 4일\n✅ 우수 참가자는 디노티시아 채용 전형에 참여할 기회\n\n👉 지금 신청하기: https://jocodingax.ai/go/m57y8\n\n#AX인재전쟁 #디노티시아 #FDE #AI취업 #AI엔지니어",
+    "published": "2026-12-19T08:00:27+00:00",
+    "title": "결과물로 증명하는 AI Engineer, 디노티시아에서 찾습니다.",
+    "video_id": "hj6eXC2csnw"
    },
    "wait_checks": 0
   },
