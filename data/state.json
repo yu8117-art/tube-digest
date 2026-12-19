@@ -5878,6 +5878,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "7B_lGmKJANs": {
+   "errors": 0,
+   "first_seen": "2026-12-19T08:20:02+00:00",
+   "published": "2026-12-19T08:17:12+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "AI 비서 앱 '피클'로 유치원 15곳에 문의 전화를 맡긴 기자 체험입니다.\n11곳과 통화해 46가지를 확인하는 데 48분. 그런데 받아 온 요약에서 틀린 내용 9개를 기자가 직접 바로잡았습니다.\n전화는 맡기고, 확인은 내가 하세요.\n\n▶ 피클로 실제로 된 것 · 안 된 것 전체 정리(롱폼): https://youtu.be/bXEoe452ceg\n\n📌 참고: AI매터스 기자 체험 기사(2026-12-01). 화면 속 전화·요약 카드는 이해를 돕기 위한 재현 그래픽입니다.\n\n▶ AI 비서·에이전트 더 알아보기 좋은 책 (쿠팡 파트너스)\n· 퇴근을 앞당기는 AI 업무 활용 루틴 https://link.coupang.com/a/jci9UeZktw\n· AI 에이전트 트렌드 & 활용백과 https://link.coupang.com/a/jci9KDMOyW\n· 일하는 AI 에이전트, 설계하는 사람 https://link.coupang.com/a/jci9Kntv0C\n이 글에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n\n#피클 #AI비서 #AI에이전트 #Shorts",
+    "published": "2026-12-19T08:17:12+00:00",
+    "title": "AI가 유치원 15곳에 전화를 대신… 그런데 틀린 내용 9개 #shorts",
+    "video_id": "7B_lGmKJANs"
+   },
+   "wait_checks": 0
+  },
   "7CVPyiXARvI": {
    "errors": 0,
    "first_seen": "2026-12-13T14:19:41+00:00",
@@ -27284,6 +27299,17 @@
    "last_attempt": "2026-10-15T06:46:45+00:00",
    "notified": "2026-10-15T06:47:04+00:00",
    "published": "2026-10-15T06:15:26+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "bXEoe452ceg": {
+   "done_at": "2026-12-19T08:20:36+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T08:20:02+00:00",
+   "last_attempt": "2026-12-19T08:20:03+00:00",
+   "notified": "2026-12-19T08:20:37+00:00",
+   "published": "2026-12-19T08:13:51+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
