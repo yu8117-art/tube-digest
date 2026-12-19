@@ -11140,6 +11140,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "ErXhht8ZhB8": {
+   "errors": 0,
+   "first_seen": "2026-12-19T23:34:44+00:00",
+   "published": "2026-12-19T23:30:05+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "",
+    "published": "2026-12-19T23:30:05+00:00",
+    "title": "지금 토허제는 하락 증폭기입니다",
+    "video_id": "ErXhht8ZhB8"
+   },
+   "wait_checks": 0
+  },
   "EtNDC9293MA": {
    "first_seen": "2026-10-09T08:14:30+00:00",
    "published": "2026-10-05T10:01:07+00:00",
