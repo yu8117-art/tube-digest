@@ -20396,6 +20396,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "SexZrNf2bWw": {
+   "done_at": "2026-12-19T05:06:39+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-19T05:04:45+00:00",
+   "last_attempt": "2026-12-19T05:04:51+00:00",
+   "notified": "2026-12-19T05:06:39+00:00",
+   "published": "2026-12-19T05:00:06+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "SfRUFw4AEFY": {
    "done_at": "2026-11-01T09:24:39+00:00",
    "errors": 0,
@@ -43707,6 +43718,21 @@
    "first_seen": "2026-11-21T00:26:37+00:00",
    "published": "2026-11-21T00:00:37+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "zTMwaaVbulU": {
+   "errors": 0,
+   "first_seen": "2026-12-19T05:04:40+00:00",
+   "published": "2026-12-19T05:00:13+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "1995년 2월 8일, 국내 기술로 설계하고 건설한 연구용 원자로 '하나로(HANARO)'가 첫 임계에 도달했습니다. 임계란 원자로 내부에서 핵분열 연쇄반응이 스스로 유지되는 상태를 의미하는데요. 오랜 연구개발 끝에 역사적인 성과를 이뤄낸 연구자들에게는 지금도 잊을 수 없는 특별한 에피소드가 있다고 합니다. 대한민국 원자력 기술의 발전을 이끌어 온 연구자들의 이야기를 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n제작 지원: 방송미디어통신위원회 방송통신발전기금\n\n#한국원자력연구원 #KAERI #하나로 #HANARO #연구용원자로 #핵분열 #원자력 #과학자 #안될과학",
+    "published": "2026-12-19T05:00:13+00:00",
+    "title": "원자로 첫 임계에 성공하고 집에서 혼난 과학자?!",
+    "video_id": "zTMwaaVbulU"
+   },
    "wait_checks": 0
   },
   "zTNwkYQowlI": {
