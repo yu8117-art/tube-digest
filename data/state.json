@@ -31808,6 +31808,17 @@
    },
    "wait_checks": 0
   },
+  "hiFnjFxRrTU": {
+   "done_at": "2026-12-20T00:09:38+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T00:04:51+00:00",
+   "last_attempt": "2026-12-20T00:04:51+00:00",
+   "notified": "2026-12-20T00:09:39+00:00",
+   "published": "2026-12-20T00:00:10+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "hj6eXC2csnw": {
    "errors": 0,
    "first_seen": "2026-12-19T08:04:51+00:00",
