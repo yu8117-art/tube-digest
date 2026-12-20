@@ -14680,15 +14680,7 @@
    "errors": 0,
    "first_seen": "2026-12-20T11:34:45+00:00",
    "published": "2026-12-20T11:22:07+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-    "channel_name": "슈카월드",
-    "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
-    "published": "2026-12-20T11:22:07+00:00",
-    "title": "[슈카월드] 나스닥 급등, AI 서사는 부활하는가 / G20에서 보여준 글로벌 분열 / BBC는 살려야 하는가 / 글로벌 Top3 매출을 기록한 신세계 / 부자들의 절세 방법",
-    "video_id": "JegD6xIB1JY"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "JhyUW-WJ4Wk": {
@@ -16043,7 +16035,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-20T14:20:10+00:00",
+   "last_attempt": "2026-12-20T14:34:50+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16055,7 +16047,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 16
+   "wait_checks": 17
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
@@ -33717,6 +33709,21 @@
    "published": "2026-11-14T05:55:05+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "jttgCQC82_I": {
+   "errors": 0,
+   "first_seen": "2026-12-20T14:34:45+00:00",
+   "published": "2026-12-20T14:28:08+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "우리 집 공시가격, 그냥 두면 내년 세금이 달라집니다 🏠\n\n📈 2027 표준단독주택 공시가격(안)\n· 전국 평균 +2.83%\n· 서울 +5.45% → 전국의 거의 2배!\n· 아파트가 아닌 단독·다가구 보유세의 기준\n\n💸 공시가격이 오르면 줄줄이\n· 재산세·종부세 등 보유세\n· 지역가입자 건강보험료\n· 기초연금 수급 여부까지 영향\n\n📅 꼭 기억할 날짜\n· 2027년 1월 4일(월) : 의견제출 마감\n· 2027년 1월 22일 : 표준주택 최종 공시\n· 부동산 공시가격 알리미 또는 시·군·구청에서 열람\n\n✅ 체크포인트\n· 우리 집(주변 표준주택) 공시가격(안) 확인\n· 주변 시세와 비교해 보고, 과하다 싶으면 1월 4일 전에 의견제출\n· 의견을 낸다고 자동으로 낮아지는 건 아니에요\n※ 개별 사실관계에 따라 달라질 수 있어요, 사전 상담 권장\n\n📘 보유세부터 양도·증여까지, 2027년 세금 흐름은\n《제네시스박의 부동산 세금 트렌드 2027》 한 권으로!\n\n👉 새로운 세금 소식, 팔로우하고 편하게 받아가세요!\n\n#제네시스박 #부동산세금트렌드2027 #공시가격 #단독주택 #보유세",
+    "published": "2026-12-20T14:28:08+00:00",
+    "title": "서울 단독주택 보유세, 이 날 놓치시면 안 됩니다! #제네시스박",
+    "video_id": "jttgCQC82_I"
+   },
    "wait_checks": 0
   },
   "jusQSDQU-Rc": {
