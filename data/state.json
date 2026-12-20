@@ -4519,15 +4519,7 @@
    "errors": 0,
    "first_seen": "2026-12-20T09:04:49+00:00",
    "published": "2026-12-20T09:04:05+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
-    "channel_name": "조코딩 JoCoding",
-    "description": "IT뉴스 - Skydive, GPT-Live-1.2, Gemini Helium, Gemini Live, Meta Video, Kling 4.5, DeepSeek 1214 등",
-    "published": "2026-12-20T09:04:05+00:00",
-    "title": "IT뉴스 - Skydive, GPT-Live-1.2, Gemini Helium, Gemini Live, Meta Video, Kling 4.5, DeepSeek 1214 등",
-    "video_id": "5DG2uvxfKYM"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "5E3KoL3lJDE": {
@@ -16051,7 +16043,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-20T11:35:05+00:00",
+   "last_attempt": "2026-12-20T11:49:45+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16063,7 +16055,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 5
+   "wait_checks": 6
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
@@ -32529,15 +32521,7 @@
    "errors": 0,
    "first_seen": "2026-12-20T10:34:55+00:00",
    "published": "2026-12-20T10:21:17+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
-    "channel_name": "채널 제네시스박",
-    "description": "12/20(일) 라이브 입니다.\n\n📌 2027 연회원 멤버십 모집중! (지금 얼리버드 할인)\nhttps://www.genesispark.co.kr/classes/324608\n\n📌 '매도의 기술' 온라인 특강 오픈! (+ 1:1 코칭권 빠르게 선점하세요!)\nhttps://blog.naver.com/genesis421/224488190186\n\n📌 명동 본점 롯데백화점 세금 특강! + 1:1 현장 질문 (12/12, 토, 오후 2시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0001&yy=2026&lectSmsterCd=4&lectCd=0351\n\n📌 수원 타임빌라스 롯데백화점 세금 특강! + 1:1 현장 질문 (1/16, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0349&yy=2026&lectSmsterCd=4&lectCd=0245\n\n📌 부산 롯데백화점 세금 특강! + 1:1 현장 질문 (1/30, 토, 오후 4시 30분)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0005&yy=2026&lectSmsterCd=4&lectCd=0718\n\n📌 강남(한티역) 롯데백화점 세금 특강! + 1:1 현장 질문 (2/21, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0013&yy=2026&lectSmsterCd=4&lectCd=0403\n\n📌 관악 롯데백화점 세금 특강! + 1:1 현장 질문 (2/27, 토, 오후 1시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0006&yy=2026&lectSmsterCd=4&lectCd=0876\n\n📌 강의 공지 및 할인 이벤트 등\n문자 알림 신청하기!\nhttps://forms.gle/FUcrQcijfLk9tcdb8",
-    "published": "2026-12-20T10:21:17+00:00",
-    "title": "서울 6억대까지 번진 집주인 대출 / 대출, 세금 규제에 고금리까지...내년 서울 집값 상승세 꺾이나",
-    "video_id": "i7Hd7fZ2oNk"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "i9FO8hjEwQk": {
