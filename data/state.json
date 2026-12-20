@@ -6885,6 +6885,21 @@
    },
    "wait_checks": 0
   },
+  "8S5j__pKCGk": {
+   "errors": 0,
+   "first_seen": "2026-12-20T22:04:43+00:00",
+   "published": "2026-12-20T22:02:46+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12.21\n     출연자 : 박종훈, 박상준 이사(CMS 증권)\n\n🔱🔱바이킹스: 투자의 항로 2027 구매 링크🔱🔱\n1. 교보문고 https://product.kyobobook.co.kr/detail/S000222120645\n2. 알라딘 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408500575\n3. 예스24 https://www.yes24.com/product/goods/203066292\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n \n#바이킹스 #박종훈 #주식 #미장 #S&P #나스닥 #다우존스 #트럼프 #함정남 #IBK투자증권",
+    "published": "2026-12-20T22:02:46+00:00",
+    "title": "[바이킹스] 이번주 산타랠리 올까요? | 대정남의 2027년 1분기 관전 포인트 (IBK투자증권 함정남 차장)",
+    "video_id": "8S5j__pKCGk"
+   },
+   "wait_checks": 0
+  },
   "8SO1z6eQMeE": {
    "errors": 0,
    "first_seen": "2026-11-18T17:35:06+00:00",
@@ -16034,7 +16049,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-20T21:50:17+00:00",
+   "last_attempt": "2026-12-20T22:05:02+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16046,7 +16061,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 48
+   "wait_checks": 49
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
@@ -19428,6 +19443,17 @@
    "notified": "2026-10-23T12:51:05+00:00",
    "published": "2026-10-23T12:24:09+00:00",
    "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "QY8_PnXw1Jw": {
+   "done_at": "2026-12-20T22:05:02+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T22:04:41+00:00",
+   "last_attempt": "2026-12-20T22:04:46+00:00",
+   "notified": "2026-12-20T22:05:47+00:00",
+   "published": "2026-12-20T22:00:20+00:00",
+   "source": "video",
    "status": "done",
    "wait_checks": 0
   },
@@ -30288,6 +30314,21 @@
    "published": "2026-11-10T08:30:01+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "eh8dFfbPhlg": {
+   "errors": 0,
+   "first_seen": "2026-12-20T22:04:45+00:00",
+   "published": "2026-12-20T22:00:23+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Jenna",
+    "published": "2026-12-20T22:00:23+00:00",
+    "title": "잘 고른 주식이라면 지금의 손실이 실패는 아니다 #코스피 #코스닥 #국장 #투자 #공감 #위로 #종목 #가치투자 #박병창",
+    "video_id": "eh8dFfbPhlg"
+   },
    "wait_checks": 0
   },
   "ei_IiiPuzNs": {
