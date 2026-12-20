@@ -10308,6 +10308,21 @@
    },
    "wait_checks": 0
   },
+  "DRAJGlQlz3I": {
+   "errors": 0,
+   "first_seen": "2026-12-20T11:04:37+00:00",
+   "published": "2026-12-20T11:00:12+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "OpenAI의 스카이다이브(Skydive)는 기존 컴퓨터 조작 기능보다 최대 26배 빠른 반응 속도를 보여줬으며, 실제 컴퓨터 작업을 평가하는 벤치마크에서도 과제 수행 시간을 약 11분에서 2분으로 단축했습니다. 하지만 이러한 기술의 발전은 단순히 업무 효율을 높이는 데 그치지 않는데요. 손을 자유롭게 사용하기 어려운 사람들도 목소리만으로 컴퓨터를 조작하고 영상 편집과 같은 창작 활동을 할 수 있게 됐습니다. AI 기술이 가져올 새로운 가능성과 변화를 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#OpenAI #Skydive #스카이다이브 #ChatGPT #AI에이전트 #인공지능 #디지털접근성 #보조기술 #안될과학",
+    "published": "2026-12-20T11:00:12+00:00",
+    "title": "AI가 컴퓨터를 대신 조작하면 생기는 변화?!",
+    "video_id": "DRAJGlQlz3I"
+   },
+   "wait_checks": 0
+  },
   "DRE0CmfrbFM": {
    "errors": 0,
    "first_seen": "2026-11-18T23:34:55+00:00",
@@ -16021,7 +16036,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-20T10:49:50+00:00",
+   "last_attempt": "2026-12-20T11:14:35+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16033,7 +16048,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 1
+   "wait_checks": 2
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
@@ -24621,6 +24636,17 @@
    },
    "wait_checks": 0
   },
+  "YFrTCoq3pX8": {
+   "done_at": "2026-12-20T11:14:34+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T11:04:36+00:00",
+   "last_attempt": "2026-12-20T11:09:44+00:00",
+   "notified": "2026-12-20T11:14:36+00:00",
+   "published": "2026-12-20T11:00:10+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "YIFRjO22I9s": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-07-15T12:00:38+00:00",
@@ -26487,6 +26513,17 @@
    "last_attempt": "2026-12-03T06:49:40+00:00",
    "notified": "2026-12-03T06:50:58+00:00",
    "published": "2026-12-03T06:46:34+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "_o1aoIbK5aI": {
+   "done_at": "2026-12-20T11:09:44+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T11:04:43+00:00",
+   "last_attempt": "2026-12-20T11:04:49+00:00",
+   "notified": "2026-12-20T11:14:37+00:00",
+   "published": "2026-12-20T11:00:20+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
