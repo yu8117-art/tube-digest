@@ -15936,15 +15936,7 @@
    "errors": 0,
    "first_seen": "2026-12-20T09:04:38+00:00",
    "published": "2026-12-20T08:58:36+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
-    "channel_name": "안될과학 Unrealscience",
-    "description": "지난 15차 시험비행에선 스타십이 발사탑으로 돌아왔지만, \n1단 부스터는 회수를 중단하고 바다로 향했습니다. \n이번 16차에선 두 기체 모두를 발사탑으로 회수하는 데 도전합니다.\n\n발사 약 6분 뒤에는 1단 부스터가, \n약 22시간 32분 뒤에는 지구를 돌고 온 스타십이 발사탑으로 돌아올 예정입니다. \n두 기체를 모두 잡을 수 있을지, 안될과학 생중계에서 함께 하시죠!\n\n◆ 모어사이언스 신상 굿즈 구경하러 가기!\nhttps://smartstore.naver.com/morescience\n\n◆신상 누리호 항공점퍼, 누리호 뱃지, 포스터, 누리호 텀블러\nhttps://smartstore.naver.com/morescience/search?q=누리호",
-    "published": "2026-12-20T08:58:36+00:00",
-    "title": "스페이스X 스타십 16차 시험 발사 생중계 (1단 수퍼헤비, 2단 스타십 타워 캐치 시도!) [항성의 우주속으로]",
-    "video_id": "LatXrCWEBHY"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "LbubtuQWwcc": {
@@ -16042,7 +16034,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-20T20:34:48+00:00",
+   "last_attempt": "2026-12-20T21:05:07+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16054,7 +16046,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 43
+   "wait_checks": 44
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
@@ -23876,6 +23868,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "WwVnYtyEknw": {
+   "done_at": "2026-12-20T21:05:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T21:04:40+00:00",
+   "last_attempt": "2026-12-20T21:04:50+00:00",
+   "notified": "2026-12-20T21:05:51+00:00",
+   "published": "2026-12-20T20:45:20+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Wx2LS6edFUQ": {
    "first_seen": "2026-10-09T08:14:32+00:00",
    "published": "2026-09-27T02:00:33+00:00",
@@ -26212,6 +26215,21 @@
     "published": "2026-10-28T06:30:45+00:00",
     "title": "삼전 닉스 실적 더 잘 나오면 주가는 결국 '이렇게' 됩니다 [이효석 대표]",
     "video_id": "_P1j3y9rfJw"
+   },
+   "wait_checks": 0
+  },
+  "_PdHow5J6po": {
+   "errors": 0,
+   "first_seen": "2026-12-20T21:04:43+00:00",
+   "published": "2026-12-20T20:34:15+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "27년 첫 무료 세미나 1월 10일! \nhttps://blog.naver.com/ppassong/224514811390\n\n27년 첫 대구 세미나 1월 14일! 무료 세미나입니다!\nhttps://blog.naver.com/ppassong/224519017376\n\n27년 첫 오프라인 세미나 1월 17일(일) - 박세익 & 김학렬\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=666\n\n인천 정규강의 온라인) 3주 만에 끝내는 인천 9개 구 완전정복!\nhttps://www.smarttube.kr/web/62?wmod=detail&idx=663\n\n서울 정규강의 온라인) 서울 25개구 사야 할 아파트 모두 짚어 드립니다! - 훨훨\nhttps://www.smarttube.kr/web/62?wmod=detail&idx=613\n\n경기 정규강의 온라인) 경기도 바닥까지 다 뒤져셔 추천합니다! \nhttps://www.smarttube.kr/web/62?wmod=detail&idx=637\n\n부동산 끝판왕, 트루카피의 지금 당장 사야 할 아파트 리스트 200!\nhttps://www.smarttube.kr/web/61?wmod=detail&idx=656\n\n온라인 한시 특강) 지금 경매에서 돈 버는 사람들의 투자 전략 - 달천 정민우\nhttps://www.smarttube.kr/web/64?wmod=detail&idx=631\n\n온라인 정규강의) 정비사업은 이렇게 하셔야 합니다! - 역사부터 방법, 물건 추천까지! 완벽!\nhttps://www.smarttube.kr/web/64?wmod=detail&idx=597\n\n스마트튜브 공식 단톡방입니다!\nhttps://open.kakao.com/o/gZknawQg\n\n* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자 결과에 대한 보장은 하지 않습니다.",
+    "published": "2026-12-20T20:34:15+00:00",
+    "title": "시장이 자리를 바꿀 때...",
+    "video_id": "_PdHow5J6po"
    },
    "wait_checks": 0
   },
