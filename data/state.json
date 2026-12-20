@@ -5043,6 +5043,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "627nMlv2lkg": {
+   "done_at": "2026-12-20T01:07:05+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T01:04:44+00:00",
+   "last_attempt": "2026-12-20T01:04:48+00:00",
+   "notified": "2026-12-20T01:08:01+00:00",
+   "published": "2026-12-20T01:00:20+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "62Mwc8CHslY": {
    "errors": 0,
    "first_seen": "2026-11-29T23:04:39+00:00",
@@ -25886,6 +25897,17 @@
     "title": "꺼진 컴퓨터에서도 비밀번호를 훔칠 수 있을까?",
     "video_id": "_LkgNISFY1A"
    },
+   "wait_checks": 0
+  },
+  "_NDUEhWL4II": {
+   "done_at": "2026-12-20T01:08:00+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T01:04:46+00:00",
+   "last_attempt": "2026-12-20T01:07:05+00:00",
+   "notified": "2026-12-20T01:08:01+00:00",
+   "published": "2026-12-20T01:00:09+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "_NmzLX2bGU4": {
