@@ -26109,6 +26109,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "_Y-mhS0tE0w": {
+   "done_at": "2026-12-20T07:23:57+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T07:19:57+00:00",
+   "last_attempt": "2026-12-20T07:20:04+00:00",
+   "notified": "2026-12-20T07:23:58+00:00",
+   "published": "2026-12-20T07:15:18+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "_Y2LW5dMgqU": {
    "done_at": "2026-10-25T21:34:59+00:00",
    "errors": 0,
