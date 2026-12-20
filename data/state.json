@@ -2536,6 +2536,21 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "2S9wbAIGZBk": {
+   "errors": 0,
+   "first_seen": "2026-12-20T00:34:41+00:00",
+   "published": "2026-12-20T00:30:16+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "코앞에 붙어 있는데 면적은 33배, 성격은 정반대? 🤔 '일국양제'의 두 섬, 홍콩과 마카오는 왜 전혀 다른 도시가 됐을까요? 🗺️ 442년 식민지와 99년 임대, 금융과 카지노로 갈린 두 도시의 지리·역사·현재를 몰아보기로 정리했습니다! 🎰\n\n#역사 #지리 #홍콩 #마카오 #중국 #일국양제 #카지노 #지정학",
+    "published": "2026-12-20T00:30:16+00:00",
+    "title": "중국이 홍콩을 이용해 돈을 번 방법 #지정학 #중국 #금융",
+    "video_id": "2S9wbAIGZBk"
+   },
+   "wait_checks": 0
+  },
   "2SYNXdTjRKs": {
    "errors": 0,
    "first_seen": "2026-10-29T05:21:57+00:00",
