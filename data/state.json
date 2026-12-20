@@ -22990,6 +22990,17 @@
    "published": "2026-12-13T14:52:45+00:00",
    "status": "baseline"
   },
+  "W-3j23i3NPk": {
+   "done_at": "2026-12-20T08:05:25+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T08:04:50+00:00",
+   "last_attempt": "2026-12-20T08:04:54+00:00",
+   "notified": "2026-12-20T08:06:41+00:00",
+   "published": "2026-12-20T08:00:13+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "W11cXpA5j40": {
    "errors": 0,
    "first_seen": "2026-12-14T09:04:35+00:00",
@@ -28869,6 +28880,17 @@
    "first_seen": "2026-10-09T08:14:35+00:00",
    "published": "2026-10-08T08:48:49+00:00",
    "status": "baseline"
+  },
+  "czr3_bk5QO8": {
+   "done_at": "2026-12-20T08:06:39+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T08:04:47+00:00",
+   "last_attempt": "2026-12-20T08:05:25+00:00",
+   "notified": "2026-12-20T08:06:40+00:00",
+   "published": "2026-12-20T08:00:04+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "d-JldAz1H_E": {
    "first_seen": "2026-12-16T02:49:42+00:00",
@@ -35255,6 +35277,21 @@
    "source": "video_notes",
    "status": "done",
    "wait_checks": 1
+  },
+  "mfSfawEhaxk": {
+   "errors": 0,
+   "first_seen": "2026-12-20T08:04:43+00:00",
+   "published": "2026-12-20T08:00:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCQPdv4o4ywVZQkAMOlvFbw",
+    "channel_name": "오목교 전자상가",
+    "description": "듀얼센스 압력 트리거까지 살려\n아이폰 듀오에서 사이버펑크 2077을 돌렸습니다.\n공개된 맥용 포팅 프로젝트를\nAI로 세팅해 실행한 덕분이었습니다.\n\nAI 에이전트가 일상을 처리하는 시대에\n애플은 왜 하필 게임을 꺼냈을까요?\n\n예약이나 쇼핑처럼 앱을 안 열수록 편한 일과 달리,\n게임은 유저가 직접 손맛을 느껴야 하니까요.\n\n이번 게임쇼에서 애플이 강조한 핵심은\n유명세와 하드웨어 두 가지로 좁혀집니다.\n\n포켓몬, 나 혼자만 레벨업: 카르마,\n산리오 같은 검증된 IP의 힘은\nAI 프롬프트로 흉내 내기 어렵습니다.\n\n여기에 A20 Pro의 몬스터 헌터 아웃랜더스,\nMetal 레이 트레이싱의 명일방주 엔드필드,\n온디바이스 AI로 캐릭터가 판단하는 인조이는\n그래픽과 AI를 함께 굴리는 하드웨어 경쟁력을 보여줬죠.\n\n결국 AI 에이전트 시대에도 남는 건\n사람들의 마음을 움직이는 건 검증된 IP와\n그 경험을 온전히 구현해 내는 하드웨어의 힘일지 모릅니다.\n\nAI 시대 게임과 애플의 미래, 여러분은 어떻게 보시나요?",
+    "published": "2026-12-20T08:00:32+00:00",
+    "title": "이와중에 도쿄에 게임 쇼케이스 연 애플 근황 #shorts",
+    "video_id": "mfSfawEhaxk"
+   },
+   "wait_checks": 0
   },
   "mfnH2MuxwMo": {
    "done_at": "2026-11-13T21:27:09+00:00",
