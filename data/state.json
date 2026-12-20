@@ -14342,6 +14342,17 @@
    "published": "2026-10-07T07:00:35+00:00",
    "status": "baseline"
   },
+  "JERbonr8c8k": {
+   "done_at": "2026-12-20T04:15:05+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T04:04:37+00:00",
+   "last_attempt": "2026-12-20T04:04:49+00:00",
+   "notified": "2026-12-20T04:15:06+00:00",
+   "published": "2026-12-20T03:56:22+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "JFtx8IXlz5c": {
    "done_at": "2026-10-20T10:25:21+00:00",
    "errors": 0,
@@ -23785,6 +23796,21 @@
    "published": "2026-12-05T11:55:33+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "XA9pbrJ7aLk": {
+   "errors": 0,
+   "first_seen": "2026-12-20T04:04:44+00:00",
+   "published": "2026-12-20T04:00:19+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-20T04:00:19+00:00",
+    "title": "근거가 하나도 없는 토허제 규제!",
+    "video_id": "XA9pbrJ7aLk"
+   },
    "wait_checks": 0
   },
   "XBqWO1N7s3s": {
