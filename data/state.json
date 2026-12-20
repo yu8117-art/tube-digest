@@ -16043,7 +16043,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-20T12:34:47+00:00",
+   "last_attempt": "2026-12-20T12:50:32+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16055,7 +16055,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 9
+   "wait_checks": 10
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
@@ -22328,15 +22328,7 @@
    "errors": 0,
    "first_seen": "2026-12-20T10:49:41+00:00",
    "published": "2026-12-20T10:43:57+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
-    "channel_name": "소수몽키",
-    "description": "⭐️소몽 2027 특강 오픈!\n2027 주도주와 메인 키워드 미리 파악하기!\nhttps://www.somonglounge.com/p/somong_landing\n\n\n🏆소몽 입문반 강의★\n🌟미국 주식 시작할 때 반드시 알아야 할 핵심 정보부터, \n실전 매매에 필요한 알짜 노하우까지 아낌없이 담았습니다!\n📌[소몽의 미국주식 베이직클래스] 신청하러가기\nhttps://us-campus.co.kr/products/academy237",
-    "published": "2026-12-20T10:43:57+00:00",
-    "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/ AI 못 믿는 시대, 아날로그가 다시 뜬다?",
-    "video_id": "UfVkC8ad44M"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "UfwnDQNYiLI": {
@@ -23370,6 +23362,17 @@
    "last_attempt": "2026-11-14T23:22:48+00:00",
    "notified": "2026-11-14T23:32:40+00:00",
    "published": "2026-11-11T09:00:32+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "WEQLU6MOYvI": {
+   "done_at": "2026-12-20T12:50:31+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-20T12:49:40+00:00",
+   "last_attempt": "2026-12-20T12:49:48+00:00",
+   "notified": "2026-12-20T12:50:49+00:00",
+   "published": "2026-12-20T12:40:48+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
