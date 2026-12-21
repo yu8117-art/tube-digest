@@ -401,15 +401,7 @@
    "errors": 0,
    "first_seen": "2026-12-21T07:34:42+00:00",
    "published": "2026-12-21T07:23:38+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-21T07:23:38+00:00",
-    "title": "\"20위로 떨어졌을 때 88%가 강등\" 맨유의 대위기, 반전 가능한가 / 김민수, 엄지성, 황희찬 득점! 왼쪽 경쟁 시작했다 / 이강인 제로톱 \"정말 별로였다\"",
-    "video_id": "-SjANfzT7Pk"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "-TI5Uxv7yyY": {
@@ -16163,7 +16155,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-21T09:08:07+00:00",
+   "last_attempt": "2026-12-21T09:19:49+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16175,7 +16167,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 95
+   "wait_checks": 96
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
