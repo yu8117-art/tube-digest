@@ -7278,6 +7278,17 @@
    },
    "wait_checks": 0
   },
+  "8pTeFuhVxSw": {
+   "done_at": "2026-12-21T08:08:48+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-21T08:04:43+00:00",
+   "last_attempt": "2026-12-21T08:04:47+00:00",
+   "notified": "2026-12-21T08:13:22+00:00",
+   "published": "2026-12-21T08:00:23+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "8rK-WIICq10": {
    "errors": 0,
    "first_seen": "2026-10-19T02:09:17+00:00",
@@ -12900,6 +12911,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "GweMF2eS3EI": {
+   "done_at": "2026-12-21T08:09:35+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-21T08:04:44+00:00",
+   "last_attempt": "2026-12-21T08:08:48+00:00",
+   "notified": "2026-12-21T08:13:23+00:00",
+   "published": "2026-12-21T08:00:09+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Gy9zZfrYwUo": {
    "first_seen": "2026-10-09T08:14:30+00:00",
    "published": "2026-09-28T13:18:09+00:00",
@@ -16138,7 +16160,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-21T07:50:55+00:00",
+   "last_attempt": "2026-12-21T08:12:42+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16150,7 +16172,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 90
+   "wait_checks": 91
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
@@ -20079,6 +20101,21 @@
     "published": "2026-12-19T08:30:03+00:00",
     "title": "반토막 난 삼성전자 '이 가격' 찍히면 솔직히 들어가야 됩니다 [김민수 대표]",
     "video_id": "RAxDfU6FWZI"
+   },
+   "wait_checks": 0
+  },
+  "RBK24ETEO1Y": {
+   "errors": 0,
+   "first_seen": "2026-12-21T08:04:43+00:00",
+   "published": "2026-12-21T08:00:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCAVdqlngIAxHtwlCA2hjv3A",
+    "channel_name": "집코노미",
+    "description": "전용면적에 안 들어가는 '공짜 공간'의 정체는?\n\n#서비스면적 #발코니확장 #전용면적 #실평수 #3면발코니\n\n한국경제신문 구독하기\n📰https://members.hankyung.com/#rep-products\n\n한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기\n✅http://www.hankyung.com/premium9\n✅'한국경제' 앱에서도 이용할 수 있습니다\n✅한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정)\n프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다\n\n❤비즈니스 문의 jipconomytv@gmail.com\n\nⓒ영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다\n영상 내 일부 이미지는 게티이미지뱅크의 정식 라이선스를 받아 사용했습니다\n\n영상의 맥락과 상관없는 비방이나 악의적인 댓글은 예고 없이 삭제됩니다",
+    "published": "2026-12-21T08:00:01+00:00",
+    "title": "우리 집을 넓혀주는 마법재료 🪄",
+    "video_id": "RBK24ETEO1Y"
    },
    "wait_checks": 0
   },
@@ -42280,6 +42317,17 @@
    "notified": "2026-10-18T22:19:52+00:00",
    "published": "2026-10-18T22:00:15+00:00",
    "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "vZMXomJKevg": {
+   "done_at": "2026-12-21T08:12:42+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-21T08:04:45+00:00",
+   "last_attempt": "2026-12-21T08:09:35+00:00",
+   "notified": "2026-12-21T08:13:24+00:00",
+   "published": "2026-12-21T07:55:12+00:00",
+   "source": "video_notes",
    "status": "done",
    "wait_checks": 0
   },
