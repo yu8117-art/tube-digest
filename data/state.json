@@ -9492,6 +9492,21 @@
    },
    "wait_checks": 0
   },
+  "COL0Lt-VSuw": {
+   "errors": 0,
+   "first_seen": "2026-12-21T07:19:37+00:00",
+   "published": "2026-12-21T07:12:42+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "소수가 무한히 많다는 사실은 이미 약 2,300년 전에 증명됐습니다! 1보다 큰 모든 자연수는 소수 또는 소수의 곱으로 유일하게 나타낼 수 있는데요. 유클리드는 소수가 유한하다고 가정한 뒤, 모든 소수를 곱하고 1을 더하는 방법으로 그 가정에 모순이 생긴다는 것을 보여주었습니다. 이를 통해 소수가 무한히 많다는 사실을 증명했죠. 자연수의 곱셈 구조를 이해하는 핵심인 소수와 유클리드의 증명에 대해 알아보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#소수 #소인수분해 #유클리드 #산술의기본정리 #수학적증명 #리만가설 #수학 #안될과학",
+    "published": "2026-12-21T07:12:42+00:00",
+    "title": "2,300년 전에 밝혀낸 소수의 비밀?!",
+    "video_id": "COL0Lt-VSuw"
+   },
+   "wait_checks": 0
+  },
   "COXgs5AA_b0": {
    "first_seen": "2026-10-09T08:14:35+00:00",
    "published": "2026-09-18T09:30:22+00:00",
@@ -16097,7 +16112,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-21T07:04:48+00:00",
+   "last_attempt": "2026-12-21T07:19:47+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16109,7 +16124,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 87
+   "wait_checks": 88
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
@@ -41674,6 +41689,21 @@
     "published": "2026-10-11T22:30:19+00:00",
     "title": "중국이 벌써 점유율 10%까지 왔습니다, \"삼전 닉스, 계속 돈 벌어오지 못합니다\" [김대종 교수]",
     "video_id": "ukcOmAK_sSg"
+   },
+   "wait_checks": 0
+  },
+  "ukl1fkkKTDw": {
+   "errors": 0,
+   "first_seen": "2026-12-21T07:19:38+00:00",
+   "published": "2026-12-21T07:17:09+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "사극 속 “황제 폐하, 주상 전하, 세자 저하”는 왜 다를까요? 👑 폐하·전하·저하·합하·각하의 공통점은 모두 ‘건물 아래’에 있다? 🏯 짐과 과인부터 귀하·휘하·슬하, ‘조카’의 어원까지 우리가 무심코 사용하는 호칭에 숨은 역사와 권력의 언어를 만나보세요. 🤔\n\n#폐하 #전하 #각하 #사극 #한국사 #세계사 #역사상식 #두선생",
+    "published": "2026-12-21T07:17:09+00:00",
+    "title": "아는 만큼 보이는 궁궐 건물 이름의 비밀 #한국사 #상식 #역사",
+    "video_id": "ukl1fkkKTDw"
    },
    "wait_checks": 0
   },
