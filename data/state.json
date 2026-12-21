@@ -42415,19 +42415,14 @@
    "wait_checks": 0
   },
   "vXDvAC6g9fA": {
+   "done_at": "2026-12-21T10:50:01+00:00",
    "errors": 0,
    "first_seen": "2026-12-21T10:19:45+00:00",
-   "last_attempt": "2026-12-21T10:38:14+00:00",
+   "last_attempt": "2026-12-21T10:49:52+00:00",
+   "notified": "2026-12-21T10:50:02+00:00",
    "published": "2026-12-21T10:10:10+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#이강인 #at마드리드 #atleticomadrid #라리가 #축구",
-    "published": "2026-12-21T10:10:10+00:00",
-    "title": "시메오네의 이강인 제로톱 실험, 경기력 정말 별로였다.. 압박 못이겨낸 이강인, 버티는 힘이 필요하다",
-    "video_id": "vXDvAC6g9fA"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "vXZOubI2UOg": {
