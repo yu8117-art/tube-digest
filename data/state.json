@@ -7119,19 +7119,14 @@
    "wait_checks": 0
   },
   "8ddeXdSKfKk": {
+   "done_at": "2026-12-21T10:38:14+00:00",
    "errors": 0,
    "first_seen": "2026-12-21T10:04:38+00:00",
-   "last_attempt": "2026-12-21T10:05:14+00:00",
+   "last_attempt": "2026-12-21T10:34:53+00:00",
+   "notified": "2026-12-21T10:38:31+00:00",
    "published": "2026-12-21T10:00:01+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCoCvTlU0KpNYwnMIgs7MPrA",
-    "channel_name": "보다 BODA",
-    "description": "※이 영상은 레이어랩의 지원을 받아 제작되었습니다.※\n\n인간은 왜 피부에 이토록 집착할까요?\n가장 큰 장기중 하나인 피부, 과학적으로 건강한 피부와 동물들의 피부 관리까지\n건강한 피부를 위한 레이어랩과 함께 파헤쳐 보았습니다.\n\n👉 영상에서 소개한 판테놀 세럼 첫 구매 특가 중\nhttps://layerlab.co.kr/product/detail.html?product_no=378\n\n🎁EVENT🎁\n여러분이 가진 피부 고민과 영상 시청 소감을 댓글에 남겨주세요!\n추첨을 통해 총 50분께 레이어랩의 판테놀 세럼 20ML 본품을 드립니다.\n\n✅️ 신청 기간 : 12/21 ~ 12/28\n✅️ 참여방법\n      1) 피부고민과 영상 시청 후기 댓글 남기기\n      2) 댓글 캡쳐 후 아래 링크로 폼 작성 및 제출하기\n        👉 https://forms.gle/ssMyHHZx7s6SjtY3A\n\n✅️ 당첨자 개별 발표 : 12/29\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n돌아온 과학을보다 특별편 '광기의 과학자들'!\n즐겁게 시청 부탁드립니다😊 \n\n🔎  오늘의 출연자\n1. MC 정영진\n2. 갈로아 \n3. 화학자 장홍제 교수\n4. 화학자 최정모 교수\n5. 생물학자 안주현 박사\n\n✅타임라인\n00:00 오프닝\n03:31 왜 우리는 피부에 이토록 집착할까?\n06:26 인류가 건강에 좋다고 믿었던 최악의 물질들\n14:13 곤충도 예뻐지기 위해 노력할까?\n15:30 과학적으로 건강한 피부란 어떤 걸까?\n17:58 인간만큼 외모에 신경 쓰는 동물들\n22:36 지구상에서 가장 피부가 좋은 동물\n25:33 여드름은 왜 하필 얼굴에 많이 날까?\n35:28 좋은 성분도 많이 넣으면 오히려 독이 될까?\n\n\n👀BODA 티셔츠 구경하기\nhttps://bodamall.store/ \n\n🚀 ‘과학을 보다’ 질문 게시판  \nhttps://cafe.naver.com/boda100\n\n\n✔ 출연 및 제휴 문의: \nboooda.kr@gmail.com \n\n✔ BODA 인스타: \n/ boda_channel\n\n#보다 #레이어랩 #과학 \n\n광고 및 비즈니스 문의:  boooda.kr@gmail.com",
-    "published": "2026-12-21T10:00:01+00:00",
-    "title": "과거 인류가 방사능을 만병통치약이라 믿었던 이유ㅣ광기의 과학자들 Ep.03",
-    "video_id": "8ddeXdSKfKk"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "8en7SoQcbUo": {
@@ -42422,7 +42417,7 @@
   "vXDvAC6g9fA": {
    "errors": 0,
    "first_seen": "2026-12-21T10:19:45+00:00",
-   "last_attempt": "2026-12-21T10:21:48+00:00",
+   "last_attempt": "2026-12-21T10:38:14+00:00",
    "published": "2026-12-21T10:10:10+00:00",
    "status": "pending",
    "video": {
