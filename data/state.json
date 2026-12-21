@@ -16097,7 +16097,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-21T03:19:50+00:00",
+   "last_attempt": "2026-12-21T03:34:50+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16109,7 +16109,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 72
+   "wait_checks": 73
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
@@ -36048,6 +36048,21 @@
    "published": "2026-12-09T11:56:59+00:00",
    "status": "baseline"
   },
+  "n7N29Fy993w": {
+   "errors": 0,
+   "first_seen": "2026-12-21T03:34:44+00:00",
+   "published": "2026-12-21T03:30:25+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n주식으로 돈 번 사람들이 BJ한테 돈 쏘는 진짜 이유\n\n☞촬영일: 26년 12월 11일",
+    "published": "2026-12-21T03:30:25+00:00",
+    "title": "주식으로 돈 번 사람들이 BJ한테 돈 쏘는 진짜 이유 [이승우 변호사]",
+    "video_id": "n7N29Fy993w"
+   },
+   "wait_checks": 0
+  },
   "n7wNk6HAu2o": {
    "errors": 0,
    "first_seen": "2026-11-19T13:44:28+00:00",
@@ -38894,6 +38909,21 @@
    "published": "2026-11-27T03:00:25+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "r9MBSP8wtF8": {
+   "errors": 0,
+   "first_seen": "2026-12-21T03:34:37+00:00",
+   "published": "2026-12-21T03:23:33+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+    "channel_name": "안될공학 - IT 테크 신기술",
+    "description": "AI가 그림을 그리는 과정까지 영상으로 생성한 걸까요?\n놀랍게도 이 영상은 실제 작업 화면을 녹화한 것이라고 합니다.\n\nGPT-6.3은 스스로 작성한 코드를 이용해 웹 기반 그림판인 JS Paint에서 빈 캔버스부터 모나리자를 그려냈는데요.\n\n그 과정에서 사용된 드로잉 경로는 무려 55,759개\n\n다빈치의 붓을 대신한 건 AI가 직접 작성한 코드였습니다\n\n출처: Josh Bickett / X\n\n#GPT #아스트라 #모나리자 #그림판 #코딩 #OpenAI",
+    "published": "2026-12-21T03:23:33+00:00",
+    "title": "그림판으로 모나리자를 그려달라고 했더니… (GPT-6.3 Astra)",
+    "video_id": "r9MBSP8wtF8"
+   },
    "wait_checks": 0
   },
   "r9YdmogqooU": {
