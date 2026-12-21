@@ -16097,7 +16097,7 @@
   "LeYAQXOHs-4": {
    "errors": 0,
    "first_seen": "2026-12-20T09:34:56+00:00",
-   "last_attempt": "2026-12-21T03:34:50+00:00",
+   "last_attempt": "2026-12-21T03:51:47+00:00",
    "last_error": "PermissionDeniedError: Error code: 403 - {'error': {'message': 'The caller does not have permission', 'code': 'permission_denied'}}",
    "published": "2026-12-20T09:21:59+00:00",
    "status": "pending",
@@ -16109,7 +16109,7 @@
     "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/2027 월가 전망 총정리, 주목할 주식은/AI 못 믿는 시대, 아날로그가 다시 뜬다?",
     "video_id": "LeYAQXOHs-4"
    },
-   "wait_checks": 73
+   "wait_checks": 74
   },
   "Lf2pO-6mZ1k": {
    "errors": 0,
@@ -16718,6 +16718,17 @@
     "title": "인천 부동산 시장이 달라집니다",
     "video_id": "MZy48gzqecM"
    },
+   "wait_checks": 0
+  },
+  "M_DOYRbP6SQ": {
+   "done_at": "2026-12-21T03:51:46+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-21T03:49:35+00:00",
+   "last_attempt": "2026-12-21T03:49:50+00:00",
+   "notified": "2026-12-21T03:51:48+00:00",
+   "published": "2026-12-21T03:46:10+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "M_Y0jE9P8wE": {
