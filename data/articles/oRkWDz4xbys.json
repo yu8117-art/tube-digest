@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "oRkWDz4xbys",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"크리스마스에 꼴등? 88%가 강등 당했다\" 맨유, 강등싸움 초비상.. 강등 탈출 가능할까?",
+  "published": "2026-12-21T14:35:39+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#맨유 #포체티노 #프리미어리그",
+  "url": "https://www.youtube.com/watch?v=oRkWDz4xbys"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/oRkWDz4xbys/maxresdefault.jpg",
+ "source": "video",
+ "duration": 917,
+ "summary": {
+  "headline": "맨유 크리스마스 최하위 기록, 88% 강등 확률의 비상",
+  "thumbnail_text": "강등 확률 88%, 진짜 비상",
+  "thumbnail_answer": "역사적 통계에 따르면 크리스마스 최하위 팀의 88%가 강등되었다.",
+  "conclusion": "맨유는 크리스마스 최하위라는 최악의 성적과 함께 수비 불안 및 전술적 불일치 문제를 겪고 있다. 포체티노 감독의 전술을 제대로 소화하기 위해서는 겨울 이적시장에서의 적절한 보강이 필수적이다. 현재의 기동력 부족과 널뛰는 경기력을 극복하지 못한다면 강등이라는 최악의 역사가 반복될 수 있다.",
+  "key_points": [
+   "맨유는 크리스마스 당일 프리미어리그 최하위에 머무는 역대 세 번째 기록을 세웠다.",
+   "크리스마스 기준 최하위 팀의 88%가 강등되었다는 통계가 존재한다.",
+   "맨유의 16경기 승점 11점은 역사상 두 번째로 적은 승점 기록이다.",
+   "유럽 5대 리그 중 최다 실점이라는 불명예를 안고 있다.",
+   "포체티노 감독의 전술에 맞는 직선적인 풀백과 수비 라인의 보강이 시급하다.",
+   "브루노 페르난데스의 패스 플레이가 살아나고 있으나 전반적인 경기력의 일관성이 부족하다."
+  ],
+  "timeline": [],
+  "tags": [
+   "맨유",
+   "포체티노",
+   "프리미어리그",
+   "강등",
+   "축구분석"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 85223,
+   "output_tokens": 416
+  }
+ },
+ "created_at": "2026-12-21T15:05:07+00:00"
+}
