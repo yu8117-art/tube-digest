@@ -1,0 +1,67 @@
+{
+ "video": {
+  "video_id": "8oLE9DcGxr8",
+  "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+  "channel_name": "조코딩 JoCoding",
+  "title": "AI뉴스 - Skydive, AI 사다리 걷어차기, Gemini Helium, Meta Video, Kling 4.5, Seedance 2.6, DeepSeek 1214 등",
+  "published": "2026-12-21T12:00:02+00:00",
+  "description": "매주 최신 AI 소식을 모아서 전달드립니다.\nDayHack: https://dayhack.jocoding.io/ko/\n조코딩의 바이브 코딩 1인 창업: https://youtu.be/P3jFI-VpyLg\n조코헌트: https://jocohunt.jocoding.io/\n\n🕖목차\n00:00 Skydive\n00:59 오픈소스 Skydive\n01:17 Tacit + Skydive\n02:07 MOA AI 패치\n02:48 GPT-Live-1.2\n03:13 GPT-6.3 Astra 활용 사례\n06:55 OpenAI 내부 모델, 난제 또 증명\n07:24 처음 보는 칩에서 커널 최적화\n08:17 Vending-Bench\n09:14 Make Me a Million 벤치마크\n10:05 Astra 구독 효율\n10:47 Streamer Mode\n11:17 뉴럴링크 텔레파시\n11:34 Grok Build\n12:17 Grok 4.8 예고\n12:59 Voyager Cloud\n13:31 Gemini 컴퓨터 사용 무료화\n13:51 Gemini Agent\n14:06 Gemini Helium\n14:50 세르게이 브린 \"RSI 쳇바퀴\"\n15:24 Gemini Live 1 · Duplex 1\n16:09 Lyria 4\n17:59 Suno V6.1\n18:28 Gemini Decision 2\n18:53 Gemini Titanium\n19:19 Gemini Notebook 몰입형 오디오 개요\n20:42 Claude Opus 5.6 출시 임박\n21:03 앤트로픽 AI 연구 차단과 디클로드\n22:39 Claude Code 음성 모드\n22:59 Claude 브로드캐스트 모드\n23:28 Rattle — 에이전트용 언어\n24:08 Bob 3D 엔진\n24:32 Claude 분자생물학 추측\n25:40 Claude로 로그인\n25:57 Muse Glimmer 1.5\n26:36 Muse Realtime Voice\n26:47 Muse Image 2 · Video 2\n27:56 Kling 4.5\n28:37 Seedance 2.6\n29:25 DeepSeek V4.1 Flash 1214\n29:47 Mistral 5 Nano · Flash\n29:59 all-uncensored-ai\n30:30 Fish Realtime-1 Mini\n31:00 Inkling Interaction\n31:12 Eleven Dubbing v2.5\n31:52 Eleven Lipsync\n32:49 디지털 휴먼 라이브 방송\n33:16 배드민턴 로봇\n33:49 파이원(π₁)\n34:39 \"JEPA를 해결했다\"\n36:12 GPU 온수기\n36:37 모두의 AI\n37:25 네이버 버드\n37:58 미국 가구 6%만 AI에 돈을 쓴다\n38:30 2027년 AI 전망\n40:10 조코딩의 바이브 코딩 1인 창업\n40:55 조코헌트 이번 주 1등\n41:25 DayHack\n42:21 VVIP 감사 인사\n\n📌 출처 및 참고자료\nhttps://x.com/ChatGPT/status/2134029835479499198\nhttps://github.com/saadkamal/opensky\nhttps://github.com/web-casa/divemakeup\nhttps://x.com/TacitAI/status/2132642356461756795\nhttps://x.com/falcosc/status/2133615542691066275\nhttps://news.hada.io/topic?id=39253\nhttps://x.com/thijs/status/2132926162313920640\nhttps://x.com/g_shahriyar/status/2133692489353629883\nhttps://x.com/DoctorYev/status/2132540568379220366\nhttps://x.com/coolish/status/2132492456851829048\nhttps://x.com/itskostia/status/2134307270225809756\nhttps://x.com/atareh/status/2132229301802295714\nhttps://x.com/HHAJIMINB/status/2132256680457175297\nhttps://x.com/heydengai/status/2133900857129521444\nhttps://x.com/noclipepe/status/2134341360639758490\nhttps://x.com/timbidefi/status/2133287294731702302\nhttps://x.com/0xGatiti/status/2133729458607567145\nhttps://x.com/sama/status/2134459705598894566\nhttps://x.com/OpenAI/status/2134053666172940345\nhttps://x.com/andonlabs/status/2133703627026129355\nhttps://x.com/andonlabs/status/2134108051481481279\nhttps://x.com/andonlabs/status/2134336134989992272\nhttps://x.com/SemiAnalysis_/status/2132309660434571639\nhttps://x.com/trq212/status/2134383291226787907\nhttps://x.com/djseo/status/2134345773592760558\nhttps://x.com/zsy041025/status/2134267732925587721\nhttps://x.com/elonmusk/status/2133743338071212488\nhttps://x.com/anvisha/status/2133631906994344108\nhttps://x.com/GeminiApp/status/2133238511910396355\nhttps://x.com/GeminiApp/status/2132521556450701476\nhttps://x.com/kimmonismus/status/2134309228139757774\nhttps://x.com/OfficialLoganK/status/2133291819282886742\nhttps://x.com/GoogleDeepMind/status/2132898781733761348\nhttps://x.com/suno/status/2132506472278090044\nhttps://x.com/Google/status/2132956217354133912\nhttps://x.com/GoogleDeepMind/status/2133231054593167371\nhttps://x.com/Gemini_Notebook/status/2133255134331502683\nhttps://x.com/Polymarket/status/2134307812088176932\nhttps://x.com/Sam_McCandlish/status/2134118897267728668\nhttps://x.com/ylecun/status/2134295429923676256\nhttps://x.com/ClaudeDevs/status/2132951643415367772\nhttps://x.com/ClaudeDevs/status/2132911536733602047\nhttps://x.com/studio_yebisu/status/2133983472415080884\nhttps://x.com/bndrw88/status/2134160684900602063\nhttps://x.com/AnthropicAI/status/2133613460378243115\nhttps://x.com/testingcatalog/status/2133278081833963647\nhttps://x.com/alexandr_wang/status/2134033542409601057\nhttps://x.com/AIatMeta/status/2133626130967965841\nhttps://x.com/AIatMeta/status/2133323393197887676\nhttps://x.com/Kling_ai/status/2133128956073120079\nhttps://x.com/BytePlusGlobal/status/2133910149974602235\nhttps://x.com/deepseek_ai/status/2132452693746864478\nhttps://news.hada.io/topic?id=39135\nhttps://x.com/MistralAI/status/2133629913743663493\nhttps://github.com/51bodila/all-uncensored-ai\nhttps://x.com/FishAudio/status/2132520998893129946\nhttps://x.com/miramurati/status/2133650714086056393\nhttps://x.com/ElevenLabs/status/2132868153466384695\nhttps://x.com/ElevenLabs/status/2133598182601072837\nhttps://x.com/haoge6699/status/2134328656340386056\nhttps://x.com/hjr20271010/status/2134238631015719332\nhttps://x.com/physical_int/status/2133217799464165405\nhttps://x.com/DavidSunok47/status/2132123317746499813\nhttps://news.hada.io/topic?id=39136\nhttps://news.hada.io/topic?id=39035\nhttps://navercorp.com/media/pressReleasesDetail?seq=10035002\nhttps://x.com/a16z/status/2134370941111333119\nhttps://x.com/eladgil/status/2133665154470683001\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#AI뉴스 #AI #인공지능",
+  "url": "https://www.youtube.com/watch?v=8oLE9DcGxr8"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/8oLE9DcGxr8/maxresdefault.jpg",
+ "source": "video_notes",
+ "duration": 2552,
+ "summary": {
+  "headline": "최신 AI 뉴스: Skydive부터 차세대 모델과 로봇까지",
+  "thumbnail_text": "Skydive 끝났다",
+  "thumbnail_answer": "Skydive의 등장으로 컴퓨터 조작 AI 자동화 시대가 열렸음을 뜻한다.",
+  "conclusion": "이번 주 최신 AI 뉴스는 오픈AI의 컴퓨터 조작 에이전트 Skydive 출시를 비롯해 구글, 앤트로픽, 메타의 신모델들이 대거 등장했다. 특히 음성, 영상 생성, 실시간 에이전트 성능이 비약적으로 발전하고 있다. AI가 실생활과 프로그래밍 영역에 깊숙이 파고드는 흐름을 보여준다.",
+  "key_points": [
+   "오픈AI는 컴퓨터를 직접 조작하는 Skydive를 맥과 윈도우용으로 출시했다.",
+   "구글은 제미니 헬륨, 딥시크는 V4.1 Flash, 메타는 Muse 2 시리즈를 공개했다.",
+   "일론 머스크는 Grok 1.7T와 Grok 4.8 출시를 예고했다.",
+   "일레븐랩스는 노래까지 번역하는 Dubbing v2.5와 Lipsync를 선보였다.",
+   "네이버는 AI 일상 에이전트 버드를 출시했다.",
+   "미국 가구 중 AI에 실제 지출하는 비율은 6%에 불과하다는 통계가 나왔다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "Skydive",
+    "points": [
+     "오픈AI에서 컴퓨터를 조작하는 Skydive를 출시했다.",
+     "맥과 윈도우 환경에서 모두 사용할 수 있다."
+    ]
+   },
+   {
+    "seconds": 1331,
+    "title": "Gemini 업데이트",
+    "points": [
+     "맥용 제미니 앱에 3가지 업데이트가 적용되었다.",
+     "제미니 헬륨과 실시간 음성 모델이 소개되었다."
+    ]
+   },
+   {
+    "seconds": 2042,
+    "title": "Anthropic Claude 관련 소식",
+    "points": [
+     "차기 Claude Opus 모델 출시가 임박했다.",
+     "새로운 프로그래밍 언어 Rattle이 공개되었다."
+    ]
+   }
+  ],
+  "tags": [
+   "AI뉴스",
+   "Skydive",
+   "인공지능",
+   "오픈AI",
+   "구글"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 7343,
+   "output_tokens": 914
+  }
+ },
+ "created_at": "2026-12-21T12:07:30+00:00"
+}

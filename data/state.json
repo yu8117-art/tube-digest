@@ -4798,6 +4798,17 @@
    "published": "2026-12-12T06:00:11+00:00",
    "status": "baseline"
   },
+  "5_n3yov_i1Y": {
+   "done_at": "2026-12-21T12:05:14+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-21T12:04:48+00:00",
+   "last_attempt": "2026-12-21T12:04:54+00:00",
+   "notified": "2026-12-21T12:09:09+00:00",
+   "published": "2026-12-21T12:00:42+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "5cdDrjwYtHc": {
    "errors": 0,
    "first_seen": "2026-11-24T05:40:31+00:00",
@@ -7280,6 +7291,17 @@
    "notified": "2026-10-19T07:20:42+00:00",
    "published": "2026-10-19T07:15:05+00:00",
    "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "8oLE9DcGxr8": {
+   "done_at": "2026-12-21T12:07:30+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-21T12:04:52+00:00",
+   "last_attempt": "2026-12-21T12:05:14+00:00",
+   "notified": "2026-12-21T12:09:10+00:00",
+   "published": "2026-12-21T12:00:02+00:00",
+   "source": "video_notes",
    "status": "done",
    "wait_checks": 0
   },
@@ -31499,6 +31521,21 @@
    },
    "wait_checks": 0
   },
+  "g4OULfhx5FM": {
+   "errors": 0,
+   "first_seen": "2026-12-21T12:04:44+00:00",
+   "published": "2026-12-21T12:00:27+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/",
+    "published": "2026-12-21T12:00:27+00:00",
+    "title": "\"아스날전, 혈투 끝 패배\" 맨유 20위 꼴등으로 추락..",
+    "video_id": "g4OULfhx5FM"
+   },
+   "wait_checks": 0
+  },
   "g5tLOBTo1ao": {
    "errors": 0,
    "first_seen": "2026-11-27T04:34:44+00:00",
@@ -37406,6 +37443,17 @@
    "notified": "2026-11-09T01:03:53+00:00",
    "published": "2026-11-08T22:00:27+00:00",
    "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "o_G3QC34UQw": {
+   "done_at": "2026-12-21T12:09:08+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-21T12:04:38+00:00",
+   "last_attempt": "2026-12-21T12:07:30+00:00",
+   "notified": "2026-12-21T12:09:08+00:00",
+   "published": "2026-12-21T11:50:06+00:00",
+   "source": "video_notes",
    "status": "done",
    "wait_checks": 0
   },
