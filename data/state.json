@@ -7383,6 +7383,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "8pcOiqaXoh0": {
+   "errors": 0,
+   "first_seen": "2026-12-22T03:34:50+00:00",
+   "published": "2026-12-22T03:30:06+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n국장 아직 들고 계시면 미국장보다 먼저 반등장 나옵니다\n\n☞촬영일: 26년 12월 17일",
+    "published": "2026-12-22T03:30:06+00:00",
+    "title": "국장 아직 들고 계시면 미국장보다 먼저 반등장 나옵니다 [빈센트 위원]",
+    "video_id": "8pcOiqaXoh0"
+   },
+   "wait_checks": 0
+  },
   "8rK-WIICq10": {
    "errors": 0,
    "first_seen": "2026-10-19T02:09:17+00:00",
@@ -43940,6 +43955,21 @@
     "published": "2026-12-01T03:30:18+00:00",
     "title": "아직 안 오른 10억 이하 집 사면 안 되는 진짜 이유 [제네시스박]",
     "video_id": "xI3NTr7Shf8"
+   },
+   "wait_checks": 0
+  },
+  "xKBfsKD0KRc": {
+   "errors": 0,
+   "first_seen": "2026-12-22T03:34:57+00:00",
+   "published": "2026-12-22T03:30:30+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "강조를 쌓으면 클로드가 그 지시를 필요 이상으로 넓게 적용하기 쉽다고 앤트로픽 공식 안내서에 적혀 있어요. 평범한 한 줄로 쓰고, 꼭 지킬 건 따로 확인하세요.\n\n전체 영상은 유튜브프렌즈 채널에서 볼 수 있어요.\n\n#클로드 #Claude #AI활용 #shorts",
+    "published": "2026-12-22T03:30:30+00:00",
+    "title": "클로드한테 \"중요해!!!\" 이제 그만 쓰세요 #shorts",
+    "video_id": "xKBfsKD0KRc"
    },
    "wait_checks": 0
   },
