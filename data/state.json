@@ -4486,7 +4486,7 @@
   "501fpicdf98": {
    "errors": 0,
    "first_seen": "2026-12-22T09:04:39+00:00",
-   "last_attempt": "2026-12-22T09:23:19+00:00",
+   "last_attempt": "2026-12-22T09:49:50+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~36:33)",
    "published": "2026-12-22T09:00:29+00:00",
    "status": "pending",
@@ -4498,7 +4498,7 @@
     "title": "\"전쟁통에 요양원 호캉스??\" 어질어질한 2027 세계 트렌드 [지구본 도서관]",
     "video_id": "501fpicdf98"
    },
-   "wait_checks": 1
+   "wait_checks": 2
   },
   "50ieEF6DVlA": {
    "done_at": "2026-10-21T11:18:42+00:00",
@@ -32494,19 +32494,14 @@
    "wait_checks": 0
   },
   "gktkRYCHA-U": {
+   "done_at": "2026-12-22T09:52:03+00:00",
    "errors": 0,
    "first_seen": "2026-12-22T09:04:38+00:00",
-   "last_attempt": "2026-12-22T09:36:16+00:00",
+   "last_attempt": "2026-12-22T09:51:04+00:00",
+   "notified": "2026-12-22T09:52:04+00:00",
    "published": "2026-12-22T09:00:02+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
-    "channel_name": "에스오디 SOD",
-    "description": "과학자들이 ‘불멸의 해파리’에서 역노화 스위치를 찾아냈습니다.\n 인간의 피부 세포도 이미 실험실에서 30년이나 젊어졌습니다. \n과연 부자들만 늙지 않는 시대가 올까요?\n\n- 하이젠버그에서 더 자세한 정보를 얻어가세요: https://heisenberg.kr\n\n- 인스타그램: https://www.instagram.com/softdragon__/\n\n- Chapter\n0:00 인트로\n0:40 불멸의 해파리\n2:50 회춘의 비밀\n6:35 하이젠버그 홍보\n8:33 인간도 회춘할 수 있나?\n\n- 내용 출처\n1.최원우, \"늙어도 다시 어린 시절로…'불멸의 해파리' 회춘 비밀 풀었다\", 조선일보, 2026\n2.Anastasia P. Grigorenko 외, \"Genome reprogramming drives life cycle reversal and organismal rejuvenation\", Cell, 2026\n3.Jeremy B. Foote 외, \"A Pan-RAS Inhibitor with a Unique Mechanism of Action Blocks Tumor Growth and Induces Antitumor Immunity in Gastrointestinal Cancer\", Cancer Research, 2025\n4.Stefano Piraino 외, \"Reversing the Life Cycle: Medusae Transforming into Polyps and Cell Transdifferentiation in Turritopsis nutricula (Cnidaria, Hydrozoa)\", The Biological Bulletin, 1996\n5.Jürgen Schmich 외, \"Induction of reverse development in two marine Hydrozoans\", The International Journal of Developmental Biology, 2007\n6.Diljeet Gill 외, \"Multi-omic rejuvenation of human cells by maturation phase transient reprogramming\", eLife, 2022\n7.Linda Wang, \"Taking on the RAS Challenge\", National Cancer Institute(Cancer Currents Blog), 2026\n8.미셸 로비츠, “장기 이식으로 불로장생? 시진핑과 푸틴은 무언가를 알아낸 것일까”, BBC, 2026\n\n- BGM\n1. Chaos in Sneakers by MonaType\n2. Play It Cool by MooveKa\n3. March of the Bold by BalloonPlanet\n4. Wakey Wakey by Damon Power\n5. Star night by wonderland",
-    "published": "2026-12-22T09:00:02+00:00",
-    "title": "\"이론상 영생 가능\" 푸틴이 그토록 꿈꾸던 불로장생, 러시아가 진짜 해냈습니다 ㄷㄷ",
-    "video_id": "gktkRYCHA-U"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "glG__Zh1woE": {
@@ -40572,6 +40567,21 @@
    "published": "2026-10-15T11:00:02+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "s-_FOIkxA1w": {
+   "errors": 0,
+   "first_seen": "2026-12-22T09:49:46+00:00",
+   "published": "2026-12-22T08:12:02+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
+    "channel_name": "언더스탠딩 : 세상의 모든 지식",
+    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 새도약기금\n\n\n[새도약기금] “상환능력 심사 결과와 채무조정 대상 여부를 아래에서 확인하세요\" \nhttps://www.newleap.or.kr/",
+    "published": "2026-12-22T08:12:02+00:00",
+    "title": "12/22(화) 토스의 P2P 대출 진출, 괜찮은 걸까? (안희철/법무법인 디엘지 대표변호사)",
+    "video_id": "s-_FOIkxA1w"
+   },
    "wait_checks": 0
   },
   "s0IAg0tUo1c": {
