@@ -17878,6 +17878,21 @@
    "published": "2026-10-05T10:58:28+00:00",
    "status": "baseline"
   },
+  "NT_EOM_S56k": {
+   "errors": 0,
+   "first_seen": "2026-12-22T12:04:43+00:00",
+   "published": "2026-12-22T12:00:15+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/",
+    "published": "2026-12-22T12:00:15+00:00",
+    "title": "\"크리스마스에 꼴등? 88%가 강등 당했다\" 맨유, 강등싸움 초비상..",
+    "video_id": "NT_EOM_S56k"
+   },
+   "wait_checks": 0
+  },
   "NTfNcTw1fO0": {
    "done_at": "2026-10-25T01:28:31+00:00",
    "errors": 0,
