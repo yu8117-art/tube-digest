@@ -375,19 +375,14 @@
    "wait_checks": 0
   },
   "-JFeWREJcS4": {
+   "done_at": "2026-12-22T11:35:35+00:00",
    "errors": 0,
    "first_seen": "2026-12-22T11:04:56+00:00",
-   "last_attempt": "2026-12-22T11:06:00+00:00",
+   "last_attempt": "2026-12-22T11:34:56+00:00",
+   "notified": "2026-12-22T11:37:46+00:00",
    "published": "2026-12-22T11:00:03+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdUcjkyZtf-1WJyPPiETF1g",
-    "channel_name": "ITSub잇섭",
-    "description": "제가 별 특이한 키보드를 다 써봤지만 이제는 풀알루 키보드에서 풀 콘크리트 키보드를 다 만나네요 ㅋㅋ 호기심이 들어서 바로 사봤는데, 과연 키감이나 무게감은 어땠을까요?\n\n🔋 Specs.\n제품명 : Keychron K2 HE Concrete Edition\n프레임 : 콘크리트 복합 소재\n스위치 : Gateron Double-Rail 자기 스위치 (TMR 센서)\n배열 : 75% 84키\n폴링레이트 : 1,000Hz\n연결 : USB-C / 2.4GHz / Bluetooth 5.2\n배터리 : 최대 4,000mAh\n키캡 : 이중사출 PBT / OSA 프로파일\n기능 : 핫스왑 지원(Keychron Double Rail Magnetic Switch 전용), RGB 지원, 유무선 무한 동시 입력\n자석축 기능 : 래피드 트리거, 스냅 탭, 래피 스내피, DKS, 아날로그 게임 패드 모드, 원클릭 꾹모드\n무게 : 1,743g ±10g\n가격 : 약 230,000원\n\n\n🎵 BGM.\nES_Skipping Stone - Gary Combs\nES_Back on Track - Ryan James Carr\n\n\n⏲️ Timestamps.\n00:00 이왜진\n00:10 오프닝\n01:01 언빡싱\n02:57 디자인\n04:01 콘크리트\n05:37 스위치\n06:59 타건감\n08:04 소프트웨어\n09:25 연결 방식\n10:04 RGB 라이트\n10:19 오늘의 결론\n\n\n🔖Tags.\n#기계식키보드\n#콘크리트\n#키크론\n\n\n💡 Merch.\n블랙카우랩스 굿즈를 사고 싶다면?\n-https://abit.ly/blackcowlabs\n\n\n📨 Business contacts.\n itsub@itud.io",
-    "published": "2026-12-22T11:00:03+00:00",
-    "title": "콘크리트를 굳혀 만든 벽돌 키보드? 진짜 이런건 생전 처음봄 ㅋㅋ",
-    "video_id": "-JFeWREJcS4"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "-Mx1BTqeqlc": {
@@ -7970,6 +7965,21 @@
    "published": "2026-09-06T09:18:40+00:00",
    "status": "baseline"
   },
+  "9ZjKCJDk12M": {
+   "errors": 0,
+   "first_seen": "2026-12-22T11:34:50+00:00",
+   "published": "2026-12-22T11:30:22+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-22T11:30:22+00:00",
+    "title": "군포금정역재개발VS안양종합운동장재개발VS구리수택동재개발",
+    "video_id": "9ZjKCJDk12M"
+   },
+   "wait_checks": 0
+  },
   "9erkgRjL6e4": {
    "errors": 0,
    "first_seen": "2026-11-30T07:04:32+00:00",
@@ -11075,6 +11085,21 @@
    "published": "2026-11-13T20:00:11+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "Dzq81B8UF-8": {
+   "errors": 0,
+   "first_seen": "2026-12-22T11:34:44+00:00",
+   "published": "2026-12-22T11:24:31+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "지난 15차 시험비행에선 스타십이 발사탑으로 돌아왔지만, \n1단 부스터는 회수를 중단하고 바다로 향했습니다. \n이번 16차에선 두 기체 모두를 발사탑으로 회수하는 데 도전합니다.\n\n발사 약 6분 뒤에는 1단 부스터가, \n약 22시간 32분 뒤에는 지구를 돌고 온 스타십이 발사탑으로 돌아올 예정입니다. \n두 기체를 모두 잡을 수 있을지, 안될과학 생중계에서 함께 하시죠!\n\n안될과학 오리지널 다큐《극한의 과학자들》 1~5편\n\n1편 성공해야만 하는 사람들 : 한국항공우주연구원\nhttps://youtu.be/CoTwqJTnjrc\n\n2편 두 개의 태양을 꿈꾸는 사람들 : 한국핵융합에너지연구원\nhttps://youtu.be/XVu_lNH-ryc\n\n3편 9의 절벽을 넘는 사람들 : 한국표준과학연구원\nhttps://youtu.be/gy2qZEafJcc\n\n4편 극한을 보려는 사람들 : 포항가속기연구소\nhttps://youtu.be/SHKJJBgexp8\n\n5편 푸른빛 너머를 밝히는 사람들 : 한국원자력연구원\nhttps://youtu.be/bN97I7DqfGo\n\n◆ 모어사이언스 신상 굿즈 구경하러 가기!\nhttps://smartstore.naver.com/morescience\n\n◆신상 누리호 항공점퍼, 누리호 뱃지, 포스터, 누리호 텀블러\nhttps://smartstore.naver.com/morescience/search?q=누리호",
+    "published": "2026-12-22T11:24:31+00:00",
+    "title": "스페이스X 스타십 16차 귀환 타워 캐치 시도 생중계  [항성의 우주속으로]",
+    "video_id": "Dzq81B8UF-8"
+   },
    "wait_checks": 0
   },
   "E1Wbjfpv24o": {
@@ -21545,19 +21570,14 @@
    "wait_checks": 0
   },
   "SiXEouZHws8": {
+   "done_at": "2026-12-22T11:37:45+00:00",
    "errors": 0,
    "first_seen": "2026-12-22T11:19:40+00:00",
-   "last_attempt": "2026-12-22T11:19:51+00:00",
+   "last_attempt": "2026-12-22T11:35:35+00:00",
+   "notified": "2026-12-22T11:37:46+00:00",
    "published": "2026-12-22T11:10:12+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#맨유 #포체티노 #프리미어리그",
-    "published": "2026-12-22T11:10:12+00:00",
-    "title": "\"강등탈출\" 절박한 맨유, 왓킨스 영입 노린다.. 1월 이적시장, 강등탈출 위한 영입리스트는?",
-    "video_id": "SiXEouZHws8"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "Sj6Eqo12QcI": {
@@ -40685,15 +40705,7 @@
    "errors": 0,
    "first_seen": "2026-12-22T09:49:46+00:00",
    "published": "2026-12-22T08:12:02+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCIUni4ScRp4mqPXsxy62L5w",
-    "channel_name": "언더스탠딩 : 세상의 모든 지식",
-    "description": "제작 지원\n(주) 고래사 / 듀오 주식회사 / 어슈런스(주) / 한화자산운용(주) / 새도약기금\n\n\n[새도약기금] “상환능력 심사 결과와 채무조정 대상 여부를 아래에서 확인하세요\" \nhttps://www.newleap.or.kr/",
-    "published": "2026-12-22T08:12:02+00:00",
-    "title": "12/22(화) 토스의 P2P 대출 진출, 괜찮은 걸까? (안희철/법무법인 디엘지 대표변호사)",
-    "video_id": "s-_FOIkxA1w"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "s0IAg0tUo1c": {
