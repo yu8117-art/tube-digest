@@ -6105,6 +6105,17 @@
    },
    "wait_checks": 0
   },
+  "7Dza9NRZYu0": {
+   "done_at": "2026-12-22T06:22:26+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-22T06:19:57+00:00",
+   "last_attempt": "2026-12-22T06:20:04+00:00",
+   "notified": "2026-12-22T06:23:53+00:00",
+   "published": "2026-12-22T06:17:15+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "7HmaIum8DpU": {
    "done_at": "2026-11-27T08:07:12+00:00",
    "errors": 0,
@@ -21546,20 +21557,15 @@
    "wait_checks": 0
   },
   "SxJXDBSXFVI": {
+   "done_at": "2026-12-22T06:23:52+00:00",
    "errors": 0,
    "first_seen": "2026-12-22T06:05:03+00:00",
-   "last_attempt": "2026-12-22T06:15:26+00:00",
+   "last_attempt": "2026-12-22T06:22:26+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~34:58)",
+   "notified": "2026-12-22T06:23:53+00:00",
    "published": "2026-12-22T06:00:03+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
-    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
-    "description": "김창익 작가 (2부) / 26년 12월 21일 녹화\n00:00 버핏이 절대 안 파는 회사\n04:37 철도에서 시작된 절대 권력\n11:05 심판이 선수에게 돈 받는 구조\n16:54 월가가 '이 자산'을 픽한 이유\n24:38 연준보다 무서운 월가의 룰\n\n🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n#신용평가사 #워런버핏 #코인전망 #코인분석 #무디스 #블랙록 #이더리움 #비트코인 #월가 #피터틸 #김창익 #와이스트릿\n\n🎬 Edited by Chloe",
-    "published": "2026-12-22T06:00:03+00:00",
-    "title": "'워런 버핏마저...' 코인판에서 돈 쓸어모은다! 당신 몰래 폭등할 자산 / 김창익 작가 (2부)",
-    "video_id": "SxJXDBSXFVI"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 1
   },
   "Sxm8xsDSHUQ": {
