@@ -23675,6 +23675,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "VVaEKD0PGcE": {
+   "done_at": "2026-12-22T12:36:16+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-22T12:34:46+00:00",
+   "last_attempt": "2026-12-22T12:34:51+00:00",
+   "notified": "2026-12-22T12:36:18+00:00",
+   "published": "2026-12-22T12:25:05+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "VXkfGQlAnB0": {
    "done_at": "2026-12-02T08:17:28+00:00",
    "errors": 0,
