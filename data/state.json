@@ -28485,6 +28485,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "bduEIIWoKcE": {
+   "done_at": "2026-12-22T02:35:57+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-22T02:34:56+00:00",
+   "last_attempt": "2026-12-22T02:34:56+00:00",
+   "notified": "2026-12-22T02:35:58+00:00",
+   "published": "2026-12-22T02:31:25+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "bebbRh1K61Y": {
    "errors": 0,
    "first_seen": "2026-11-27T06:04:44+00:00",
