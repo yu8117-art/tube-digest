@@ -10635,6 +10635,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "DRTFTFfcjq8": {
+   "done_at": "2026-12-22T08:36:04+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-22T08:34:40+00:00",
+   "last_attempt": "2026-12-22T08:35:12+00:00",
+   "notified": "2026-12-22T08:38:07+00:00",
+   "published": "2026-12-22T08:30:11+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "DRj0lwsfxKk": {
    "errors": 0,
    "first_seen": "2026-10-23T06:45:39+00:00",
@@ -12431,6 +12442,21 @@
     "published": "2026-11-08T11:54:42+00:00",
     "title": "물질 간 상호작용 규칙은 리만 제타함수로 코딩되어 있는 것처럼 보인다",
     "video_id": "Fv_mGVsqzCk"
+   },
+   "wait_checks": 0
+  },
+  "FxVJ11kyqEU": {
+   "errors": 0,
+   "first_seen": "2026-12-22T08:34:43+00:00",
+   "published": "2026-12-22T08:30:35+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n10억 집 시세 그대로여도 보유세 오르는 진짜 이유\n\n☞촬영일: 26년 12월 17일",
+    "published": "2026-12-22T08:30:35+00:00",
+    "title": "10억 집 시세 그대로여도 보유세 오르는 진짜 이유 [윤지해 평론가]",
+    "video_id": "FxVJ11kyqEU"
    },
    "wait_checks": 0
   },
@@ -24146,7 +24172,7 @@
   "WQgTMGoxC7s": {
    "errors": 0,
    "first_seen": "2026-12-22T08:04:46+00:00",
-   "last_attempt": "2026-12-22T08:19:53+00:00",
+   "last_attempt": "2026-12-22T08:37:03+00:00",
    "published": "2026-12-22T08:00:11+00:00",
    "status": "pending",
    "video": {
@@ -33488,19 +33514,14 @@
    "wait_checks": 0
   },
   "iC9roiV6CeY": {
+   "done_at": "2026-12-22T08:37:03+00:00",
    "errors": 0,
    "first_seen": "2026-12-22T08:04:49+00:00",
-   "last_attempt": "2026-12-22T08:04:51+00:00",
+   "last_attempt": "2026-12-22T08:36:04+00:00",
+   "notified": "2026-12-22T08:38:05+00:00",
    "published": "2026-12-22T08:02:08+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC0Ircmn8TqkVEqBhJhPOGzQ",
-    "channel_name": "에셋플러스자산운용",
-    "description": "※ 촬영 날짜 : 2026.12.07.\n\n#에셋플러스자산운용 #etf추천 #주식투자 #에쓰오일 #soil #우선주 #배당주 #샤힌 #정유주 #정제마진 #석유화학 #주주환원 #국내주식 \n\n◾ 펀드앱 다운로드 : https://www.assetplus.co.kr/main2.do\n◾ 홈페이지(PC) : https://www.assetplus.co.kr\n◾ 홈페이지(모바일) : https://m.assetplus.co.kr/main.do\n◾ 1:1 방문예약 : https://booking.naver.com/booking/6/bizes/7608347",
-    "published": "2026-12-22T08:02:08+00:00",
-    "title": "[Monthly퉄] S-OIL 우선주 전략 | 9조 샤힌 준공, 배당 다시 늘어날까?",
-    "video_id": "iC9roiV6CeY"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "iDJ1e7t5JEU": {
@@ -42910,6 +42931,17 @@
    },
    "wait_checks": 0
   },
+  "vBkmujDcNZE": {
+   "done_at": "2026-12-22T08:35:12+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-22T08:34:40+00:00",
+   "last_attempt": "2026-12-22T08:34:50+00:00",
+   "notified": "2026-12-22T08:38:06+00:00",
+   "published": "2026-12-22T08:30:37+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "vCE9aSdK8RY": {
    "errors": 0,
    "first_seen": "2026-11-21T07:30:38+00:00",
@@ -43200,6 +43232,21 @@
    "published": "2026-10-23T03:02:13+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "vaGxkeH5PoE": {
+   "errors": 0,
+   "first_seen": "2026-12-22T08:34:50+00:00",
+   "published": "2026-12-22T08:30:28+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "같은 걸 두 번 고쳐도 틀리면 세 번째 수정 대신 새 대화에서 다시 시작하라고 앤트로픽 안내서는 말해요. 알게 된 걸 요청 하나에 녹여서요.\n\n전체 영상은 유튜브프렌즈 채널에서 볼 수 있어요.\n\n#클로드 #Claude #AI활용 #shorts",
+    "published": "2026-12-22T08:30:28+00:00",
+    "title": "클로드가 두 번 틀리면, 세 번째 수정 말고 새 대화 #shorts",
+    "video_id": "vaGxkeH5PoE"
+   },
    "wait_checks": 0
   },
   "vaSwhrG3ekc": {
