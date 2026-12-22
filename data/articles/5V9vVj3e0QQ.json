@@ -1,0 +1,67 @@
+{
+ "video": {
+  "video_id": "5V9vVj3e0QQ",
+  "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+  "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+  "title": "월가의 반격이 시작됐다! 이거 모르면 비트코인 또 털립니다 / 김창익 작가 (1부)",
+  "published": "2026-12-22T02:45:27+00:00",
+  "description": "김창익 작가 (1부) / 26년 12월 21일 녹화\n00:00 비트코인 반토막, 트럼프도 못 막았다\n06:50 달러가 공짜인 진짜 이유\n16:12 월가가 가장 두려워하는 것\n20:46 국가보다 무서운 권력\n34:58 비트코인은 왜 빠졌을까\n\n🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n#비트코인 #이더리움 #월가 #스테이블코인 #코인전망 #코인분석 #달러패권 #신용평가사 #트럼프 #암호화폐 #김창익 #와이스트릿 \n\n🎬 Edited by Chloe",
+  "url": "https://www.youtube.com/watch?v=5V9vVj3e0QQ"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/5V9vVj3e0QQ/maxresdefault.jpg",
+ "source": "video_notes",
+ "duration": 2870,
+ "summary": {
+  "headline": "비트코인 급락과 S&P 신용평가의 진짜 의미",
+  "thumbnail_text": "비트코인의 급락 월가의 반격이 시작됐다 이거 모르면 또 털립니다",
+  "thumbnail_answer": "S&P 등 월가가 온체인 자산에 신용등급을 매기기 시작했으며, 비트코인은 평가 대상에서 제외되고 이더리움 등이 제도권의 선택을 받고 있다.",
+  "conclusion": "월가는 온체인 자산에 신용평가 등급을 매기며 본격적인 제도권 편입과 통제를 시작했다. 비트코인은 유틸리티 플랫폼이 아니라는 이유로 평가에서 제외되었으며, 기관 자금은 월가의 기준에 맞는 자산으로 향하고 있다. 따라서 투자자들은 월가의 자금 흐름과 신용등급의 의미를 정확히 파악해야 한다.",
+  "key_points": [
+   "월가가 온체인 자산에 신용등급을 매기며 제도권 포섭을 시작했다.",
+   "S&P의 평가에서 비트코인은 평가 대상에서 제외되었다.",
+   "이더리움과 솔라나 등은 스마트 컨트랙트 플랫폼으로서 등급을 부여받았다.",
+   "월가는 지불의 완결성과 유통의 안정성을 기준으로 자산을 평가한다.",
+   "기관 자금은 신용등급이 부여된 안전한 자산으로만 유입될 수 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "비트코인 하락과 월가의 신용평가",
+    "points": [
+     "국가와 신용평가사가 가장 무서운 세력이다.",
+     "월가가 온체인 자산에 신용등급을 매기기 시작했다.",
+     "비트코인이 평가 대상에서 제외된 이유를 분석한다."
+    ]
+   },
+   {
+    "seconds": 710,
+    "title": "정치 권력과 자본 권력의 구조",
+    "points": [
+     "행정부와 의회, 상업은행과 자산운용사의 이해관계를 설명한다.",
+     "빅테크의 온체인 도전과 달러 주조 이익의 구조를 짚어본다."
+    ]
+   },
+   {
+    "seconds": 2224,
+    "title": "신용평가사와 월가의 신호등",
+    "points": [
+     "신용평가사 등급이 기관 투자의 절대적 기준임을 강조한다.",
+     "투자적격 등급을 통해 월가가 자금을 줄 세우고 있다."
+    ]
+   }
+  ],
+  "tags": [
+   "비트코인",
+   "이더리움",
+   "월가",
+   "신용평가사",
+   "스테이블코인"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 6159,
+   "output_tokens": 846
+  }
+ },
+ "created_at": "2026-12-22T02:51:51+00:00"
+}
