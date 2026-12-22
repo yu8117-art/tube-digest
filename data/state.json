@@ -4483,6 +4483,23 @@
    "status": "done",
    "wait_checks": 0
   },
+  "501fpicdf98": {
+   "errors": 0,
+   "first_seen": "2026-12-22T09:04:39+00:00",
+   "last_attempt": "2026-12-22T09:13:30+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~36:33)",
+   "published": "2026-12-22T09:00:29+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCstI8HwGQsHdqLDgyH0PImw",
+    "channel_name": "최준영 박사의 지구본 연구소",
+    "description": "🌏지구본 연구소 멤버십에 가입하여 혜택을 누려보세요!\nhttps://www.youtube.com/channel/UCstI8HwGQsHdqLDgyH0PImw/join\n\n놀라운 라인업으로 다시 돌아온 위즈덤 칼리지 2026!\n최준영 박사님과 함께 새로운 지혜의 여정이 시작됩니다.\n🎁 최대 할인 + 30만 원 상당의 혜택 전원 증정\n🎓 지금 바로 입학 등록하기 👉 https://bit.ly/3IRcyte\n\n👉https://3protv.page.link/dvgJ\n⏰바빠서 방송 볼 시간이 없다면? 핵심만 콕 짚은 요약본으로 빠르게!\n삼프로 오리지널 뉴스 콘텐츠로 만나보세요.\n👉https://3protv.page.link/dvgJ\n\n#지구본연구소 #최준영박사 #최준영\n\n🌎타임코드🌎\n00:00 2027년, 뭘 준비할까\n02:41 코트라 월드 트렌드 2027\n06:08 청년들의 ‘가벼운 생존’\n08:58 우한의 방문 셰프\n10:46 요양원으로 떠나는 휴가\n15:25 추억을 찾아가는 여행\n20:02 AI 쇼핑과 얼굴 결제\n23:26 AI에 일을 맡기는 기준\n26:11 로봇이 바꿀 일과 이동\n30:25 인도의 맞춤형 뷰티 시장\n33:22 전망을 기회로 바꾸는 법",
+    "published": "2026-12-22T09:00:29+00:00",
+    "title": "\"전쟁통에 요양원 호캉스??\" 어질어질한 2027 세계 트렌드 [지구본 도서관]",
+    "video_id": "501fpicdf98"
+   },
+   "wait_checks": 1
+  },
   "50ieEF6DVlA": {
    "done_at": "2026-10-21T11:18:42+00:00",
    "errors": 0,
@@ -16873,6 +16890,17 @@
     "title": "누가 뭐라 해도 미국은 미국이다",
     "video_id": "M4RPyt_uTlA"
    },
+   "wait_checks": 0
+  },
+  "M6ljvM-WGY0": {
+   "done_at": "2026-12-22T09:13:29+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-22T09:04:44+00:00",
+   "last_attempt": "2026-12-22T09:04:52+00:00",
+   "notified": "2026-12-22T09:16:48+00:00",
+   "published": "2026-12-22T09:00:31+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "MCL7ShuzQ4Q": {
@@ -32433,6 +32461,22 @@
    },
    "wait_checks": 0
   },
+  "gktkRYCHA-U": {
+   "errors": 0,
+   "first_seen": "2026-12-22T09:04:38+00:00",
+   "last_attempt": "2026-12-22T09:15:43+00:00",
+   "published": "2026-12-22T09:00:02+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+    "channel_name": "에스오디 SOD",
+    "description": "과학자들이 ‘불멸의 해파리’에서 역노화 스위치를 찾아냈습니다.\n 인간의 피부 세포도 이미 실험실에서 30년이나 젊어졌습니다. \n과연 부자들만 늙지 않는 시대가 올까요?\n\n- 하이젠버그에서 더 자세한 정보를 얻어가세요: https://heisenberg.kr\n\n- 인스타그램: https://www.instagram.com/softdragon__/\n\n- Chapter\n0:00 인트로\n0:40 불멸의 해파리\n2:50 회춘의 비밀\n6:35 하이젠버그 홍보\n8:33 인간도 회춘할 수 있나?\n\n- 내용 출처\n1.최원우, \"늙어도 다시 어린 시절로…'불멸의 해파리' 회춘 비밀 풀었다\", 조선일보, 2026\n2.Anastasia P. Grigorenko 외, \"Genome reprogramming drives life cycle reversal and organismal rejuvenation\", Cell, 2026\n3.Jeremy B. Foote 외, \"A Pan-RAS Inhibitor with a Unique Mechanism of Action Blocks Tumor Growth and Induces Antitumor Immunity in Gastrointestinal Cancer\", Cancer Research, 2025\n4.Stefano Piraino 외, \"Reversing the Life Cycle: Medusae Transforming into Polyps and Cell Transdifferentiation in Turritopsis nutricula (Cnidaria, Hydrozoa)\", The Biological Bulletin, 1996\n5.Jürgen Schmich 외, \"Induction of reverse development in two marine Hydrozoans\", The International Journal of Developmental Biology, 2007\n6.Diljeet Gill 외, \"Multi-omic rejuvenation of human cells by maturation phase transient reprogramming\", eLife, 2022\n7.Linda Wang, \"Taking on the RAS Challenge\", National Cancer Institute(Cancer Currents Blog), 2026\n8.미셸 로비츠, “장기 이식으로 불로장생? 시진핑과 푸틴은 무언가를 알아낸 것일까”, BBC, 2026\n\n- BGM\n1. Chaos in Sneakers by MonaType\n2. Play It Cool by MooveKa\n3. March of the Bold by BalloonPlanet\n4. Wakey Wakey by Damon Power\n5. Star night by wonderland",
+    "published": "2026-12-22T09:00:02+00:00",
+    "title": "\"이론상 영생 가능\" 푸틴이 그토록 꿈꾸던 불로장생, 러시아가 진짜 해냈습니다 ㄷㄷ",
+    "video_id": "gktkRYCHA-U"
+   },
+   "wait_checks": 0
+  },
   "glG__Zh1woE": {
    "done_at": "2026-11-27T00:43:01+00:00",
    "errors": 0,
@@ -43120,6 +43164,17 @@
    },
    "wait_checks": 0
   },
+  "vTNYlQzVkIc": {
+   "done_at": "2026-12-22T09:15:43+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-22T09:04:50+00:00",
+   "last_attempt": "2026-12-22T09:14:46+00:00",
+   "notified": "2026-12-22T09:16:49+00:00",
+   "published": "2026-12-22T09:00:22+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "vVFEw59SgDM": {
    "done_at": "2026-10-27T07:37:25+00:00",
    "errors": 0,
@@ -43952,6 +44007,21 @@
    "published": "2026-10-26T21:08:22+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "wmKpBifYc6o": {
+   "errors": 0,
+   "first_seen": "2026-12-22T09:04:47+00:00",
+   "published": "2026-12-22T09:00:29+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
+    "channel_name": "월급쟁이부자들TV",
+    "description": "금도 더 이상 무조건 안전한 자산이 아닙니다.\n모든 상황에서 안전한 자산은 없고, 자산마다 막아주는 위험이 다를 뿐입니다.\n\n👉 더 자세한 이야기가 궁금하다면 프로필 하단 풀버전 링크를 클릭해주세요!\n\n#금 #자산관리 #가상화폐 #직장인재테크 #너나위 #주간머니이슈 #월부강의",
+    "published": "2026-12-22T09:00:29+00:00",
+    "title": "이제 '금'도 위험하다? 안전 자산의 필수 조건 1가지!",
+    "video_id": "wmKpBifYc6o"
+   },
    "wait_checks": 0
   },
   "wmKp_zHTqjQ": {
