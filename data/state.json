@@ -8668,6 +8668,21 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "AbOD_KtpSIo": {
+   "errors": 0,
+   "first_seen": "2026-12-22T13:34:48+00:00",
+   "published": "2026-12-22T13:30:20+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "DayHack: https://apps.apple.com/kr/app/dayhack-%EC%9B%8C%EC%B9%98-ai-%EB%85%B9%EC%9D%8C-%EB%85%B8%ED%8A%B8/id6834409978",
+    "published": "2026-12-22T13:30:20+00:00",
+    "title": "AI 녹음기 살 필요 없는 이유",
+    "video_id": "AbOD_KtpSIo"
+   },
+   "wait_checks": 0
+  },
   "AbjBvsIzvOw": {
    "errors": 0,
    "first_seen": "2026-11-10T16:29:54+00:00",
