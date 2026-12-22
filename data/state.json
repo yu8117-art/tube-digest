@@ -3192,6 +3192,21 @@
    },
    "wait_checks": 0
   },
+  "3IgGssoV7bE": {
+   "errors": 0,
+   "first_seen": "2026-12-22T10:34:34+00:00",
+   "published": "2026-12-22T10:30:29+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "스페이스X의 스타십(Starship)이 16차 시험 발사에서 랩터 엔진 재점화를 통해 지구 궤도 진입에 성공했습니다! 50m가 넘는 거대한 스타십이 안전하게 지구로 돌아오기 위해서는 궤도 이탈을 위한 엔진 재점화 능력도 중요한데요. 이번 임무에서는 지구를 약 14바퀴 돈 뒤 발사장으로 귀환해 2단 기체의 회수에도 도전할 예정입니다. 완전 재사용 발사체의 실현과 발사 간격 단축을 향한 스페이스X의 도전을 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#스페이스X #SpaceX #스타십 #Starship #스타십16차발사 #궤도진입 #랩터엔진 #재사용발사체 #안될과학",
+    "published": "2026-12-22T10:30:29+00:00",
+    "title": "스타십이 지구 궤도 진입에 신중한 이유?!",
+    "video_id": "3IgGssoV7bE"
+   },
+   "wait_checks": 0
+  },
   "3Inix4QqhJY": {
    "errors": 0,
    "first_seen": "2026-11-23T21:52:35+00:00",
