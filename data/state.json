@@ -11121,15 +11121,7 @@
    "errors": 0,
    "first_seen": "2026-12-22T11:34:44+00:00",
    "published": "2026-12-22T11:24:31+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
-    "channel_name": "안될과학 Unrealscience",
-    "description": "지난 15차 시험비행에선 스타십이 발사탑으로 돌아왔지만, \n1단 부스터는 회수를 중단하고 바다로 향했습니다. \n이번 16차에선 두 기체 모두를 발사탑으로 회수하는 데 도전합니다.\n\n발사 약 6분 뒤에는 1단 부스터가, \n약 22시간 32분 뒤에는 지구를 돌고 온 스타십이 발사탑으로 돌아올 예정입니다. \n두 기체를 모두 잡을 수 있을지, 안될과학 생중계에서 함께 하시죠!\n\n안될과학 오리지널 다큐《극한의 과학자들》 1~5편\n\n1편 성공해야만 하는 사람들 : 한국항공우주연구원\nhttps://youtu.be/CoTwqJTnjrc\n\n2편 두 개의 태양을 꿈꾸는 사람들 : 한국핵융합에너지연구원\nhttps://youtu.be/XVu_lNH-ryc\n\n3편 9의 절벽을 넘는 사람들 : 한국표준과학연구원\nhttps://youtu.be/gy2qZEafJcc\n\n4편 극한을 보려는 사람들 : 포항가속기연구소\nhttps://youtu.be/SHKJJBgexp8\n\n5편 푸른빛 너머를 밝히는 사람들 : 한국원자력연구원\nhttps://youtu.be/bN97I7DqfGo\n\n◆ 모어사이언스 신상 굿즈 구경하러 가기!\nhttps://smartstore.naver.com/morescience\n\n◆신상 누리호 항공점퍼, 누리호 뱃지, 포스터, 누리호 텀블러\nhttps://smartstore.naver.com/morescience/search?q=누리호",
-    "published": "2026-12-22T11:24:31+00:00",
-    "title": "스페이스X 스타십 16차 귀환 타워 캐치 시도 생중계  [항성의 우주속으로]",
-    "video_id": "Dzq81B8UF-8"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "E1Wbjfpv24o": {
@@ -24989,15 +24981,7 @@
    "errors": 0,
    "first_seen": "2026-12-21T23:19:45+00:00",
    "published": "2026-12-21T23:08:41+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCPHt56f4p6wVsPIDttxXZ2g",
-    "channel_name": "소유보다 경험 - 아이언 / 공모주",
-    "description": "공모주 상장일의 실시간 동시호가, 주가 현황을 실시간 라이브로 제공합니다.\n기존의 상장라이브 시스템을 개편하여, 조금 더 가독성이 높고 양질의 정보를 제공하도록 새롭게 제공되니 참고부탁드립니다.\n-\n상장 전과 직후에는 음성 안내가 진행되고, 이후에는 AI음성안내와 음악이 함께 제공됩니다.\n-\n영상이 도움이 되셨거나, 함께 라이브방송으로 스터디를 하고 싶으시면 채널 멤버십에 가입으로 함께해주시면 큰 힘이 됩니다.\nhttps://www.youtube.com/channel/UCPHt56f4p6wVsPIDttxXZ2g/join",
-    "published": "2026-12-21T23:08:41+00:00",
-    "title": "[12/22] 데스틴파워 상장일 실시간 동시호가, 주가 현황  LIVE / 한국",
-    "video_id": "XH4zGbaQZes"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "XH5MHfGDx1E": {
