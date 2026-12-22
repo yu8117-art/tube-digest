@@ -24703,19 +24703,14 @@
    "status": "baseline"
   },
   "WxMncPaEhT4": {
+   "done_at": "2026-12-22T13:05:23+00:00",
    "errors": 0,
    "first_seen": "2026-12-22T12:49:42+00:00",
-   "last_attempt": "2026-12-22T12:49:49+00:00",
+   "last_attempt": "2026-12-22T13:05:06+00:00",
+   "notified": "2026-12-22T13:05:24+00:00",
    "published": "2026-12-22T12:39:49+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC1Do3xw9OuUk7FQuPTmSVOw",
-    "channel_name": "지식보관소",
-    "description": "Homepage : https://asdfg3663-alt.github.io/\n\n#초끈이론 #M이론 #ToE #AI #GPT #Ada #특이점\n\n얼마전 공개된 최신 인공지능 모델인 GPT-Ada가 초끈이론을 폐기까지 몰고간 최대 난제인 드시터 스왐프랜드 추측(de-Sitter Swampland Conjecture)이 틀렸음을 증명하면서 존폐기로에 서있던 초끈이론을 되살렸습니다.\n\n초끈이론 시리즈 https://youtu.be/kKRzdv8qRFQ?si=IFVDuS9EHAwcWEDf\n논문 원문 https://arxiv.org/pdf/2612.30255\n\n--------------------------------------\n제보 및 비지니스 문의\nE-Mail : asdfg3663@gmail.com\nBlog : http://blog.naver.com/asdfg3663\nInstagram : https://www.instagram.com/archiveyoutube/\n--------------------------------------\n게임 개발 관련\nHomepage : https://asdfg3663-alt.github.io/\n--------------------------------------\n\n\nBGM 정보\nSavfk - Ultra : https://youtu.be/8A4Jak73Lao\n웅장한 느낌의 곡 - TTRM\nDestination Unknown - Ugonna Onyekwe",
-    "published": "2026-12-22T12:39:49+00:00",
-    "title": "우주가 왜 이렇게 설계되었는지를 설명하는 만물의 이론인 초끈이론 최대 난제를 인공지능 Ada가 해결했다",
-    "video_id": "WxMncPaEhT4"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "WxVHcezxPFs": {
