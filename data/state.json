@@ -24146,6 +24146,7 @@
   "WQgTMGoxC7s": {
    "errors": 0,
    "first_seen": "2026-12-22T08:04:46+00:00",
+   "last_attempt": "2026-12-22T08:19:53+00:00",
    "published": "2026-12-22T08:00:11+00:00",
    "status": "pending",
    "video": {
@@ -27121,6 +27122,21 @@
    "published": "2026-12-10T10:00:21+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "_bBq81omazc": {
+   "errors": 0,
+   "first_seen": "2026-12-22T08:19:43+00:00",
+   "published": "2026-12-22T08:11:47+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-22T08:11:47+00:00",
+    "title": "맨유-토트넘 1월 이적시장에서 왓킨스 노린다!? / 강등탈출 급한 맨유, 이적시장 누구 영입할까?",
+    "video_id": "_bBq81omazc"
+   },
    "wait_checks": 0
   },
   "_bZb9_odt9c": {
