@@ -33659,6 +33659,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "iXBTmTh0kkM": {
+   "done_at": "2026-12-22T08:01:56+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-22T07:59:27+00:00",
+   "last_attempt": "2026-12-22T07:59:29+00:00",
+   "notified": "2026-12-22T08:01:57+00:00",
+   "published": "2026-12-22T07:55:31+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "iYdns2f086U": {
    "errors": 0,
    "first_seen": "2026-11-13T00:17:08+00:00",
