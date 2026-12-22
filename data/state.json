@@ -11155,6 +11155,17 @@
    },
    "wait_checks": 0
   },
+  "EKVROSTx36o": {
+   "done_at": "2026-12-22T06:15:25+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-22T06:04:58+00:00",
+   "last_attempt": "2026-12-22T06:05:04+00:00",
+   "notified": "2026-12-22T06:17:34+00:00",
+   "published": "2026-12-22T06:00:18+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "ELEus6sjlNU": {
    "first_seen": "2026-12-16T02:34:44+00:00",
    "published": "2026-11-18T15:33:57+00:00",
@@ -21534,6 +21545,23 @@
    },
    "wait_checks": 0
   },
+  "SxJXDBSXFVI": {
+   "errors": 0,
+   "first_seen": "2026-12-22T06:05:03+00:00",
+   "last_attempt": "2026-12-22T06:15:26+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~34:58)",
+   "published": "2026-12-22T06:00:03+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "김창익 작가 (2부) / 26년 12월 21일 녹화\n00:00 버핏이 절대 안 파는 회사\n04:37 철도에서 시작된 절대 권력\n11:05 심판이 선수에게 돈 받는 구조\n16:54 월가가 '이 자산'을 픽한 이유\n24:38 연준보다 무서운 월가의 룰\n\n🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n#신용평가사 #워런버핏 #코인전망 #코인분석 #무디스 #블랙록 #이더리움 #비트코인 #월가 #피터틸 #김창익 #와이스트릿\n\n🎬 Edited by Chloe",
+    "published": "2026-12-22T06:00:03+00:00",
+    "title": "'워런 버핏마저...' 코인판에서 돈 쓸어모은다! 당신 몰래 폭등할 자산 / 김창익 작가 (2부)",
+    "video_id": "SxJXDBSXFVI"
+   },
+   "wait_checks": 1
+  },
   "Sxm8xsDSHUQ": {
    "errors": 0,
    "first_seen": "2026-12-13T23:19:39+00:00",
@@ -29062,6 +29090,21 @@
    },
    "wait_checks": 0
   },
+  "cAmtFqlG3AI": {
+   "errors": 0,
+   "first_seen": "2026-12-22T06:05:01+00:00",
+   "published": "2026-12-22T05:55:23+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 21\n     출연자 : 박종훈, 함정남(IBK투자증권)\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-22T05:55:23+00:00",
+    "title": "랩으로 매수하기",
+    "video_id": "cAmtFqlG3AI"
+   },
+   "wait_checks": 0
+  },
   "cBCOhJlTuRk": {
    "done_at": "2026-10-12T06:18:11+00:00",
    "errors": 0,
@@ -32332,6 +32375,21 @@
    "published": "2026-10-25T11:55:29+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "grVbtnzXBes": {
+   "errors": 0,
+   "first_seen": "2026-12-22T06:05:04+00:00",
+   "published": "2026-12-22T06:00:09+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "앤트로픽 데이터 인프라 팀은 관리 화면 캡처를 클로드에게 그대로 붙여 원인을 찾았고, 장애 중 20분을 아꼈다고 해요(앤트로픽 블로그 2025.07.24). 설명하지 말고 건네세요.\n\n전체 영상은 유튜브프렌즈 채널에서 볼 수 있어요.\n\n#클로드 #Claude #AI활용 #shorts",
+    "published": "2026-12-22T06:00:09+00:00",
+    "title": "캡처 한 장 붙였더니 장애 20분을 아꼈다 | 앤트로픽 실제 사례 #shorts",
+    "video_id": "grVbtnzXBes"
+   },
    "wait_checks": 0
   },
   "gtGmg_KFfNY": {
