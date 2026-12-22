@@ -27883,6 +27883,17 @@
    "published": "2026-09-20T23:00:18+00:00",
    "status": "baseline"
   },
+  "aOjswXniJU4": {
+   "done_at": "2026-12-22T22:05:18+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-22T22:04:47+00:00",
+   "last_attempt": "2026-12-22T22:04:52+00:00",
+   "notified": "2026-12-22T22:05:19+00:00",
+   "published": "2026-12-22T22:00:39+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "aPAABZ8Gg5U": {
    "first_seen": "2026-10-19T00:15:33+00:00",
    "published": "2026-10-10T01:00:08+00:00",
@@ -37701,6 +37712,21 @@
     "published": "2026-12-15T12:00:32+00:00",
     "title": "\"강등위기\" 맨유, 공격이 문제일까? 수비가 문제일까?",
     "video_id": "nqoIPXf0r6k"
+   },
+   "wait_checks": 0
+  },
+  "nrZRfZJ-y3s": {
+   "errors": 0,
+   "first_seen": "2026-12-22T22:04:51+00:00",
+   "published": "2026-12-22T22:00:28+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Sandy",
+    "published": "2026-12-22T22:00:28+00:00",
+    "title": "AI가 인간을 이길 수밖에 없는 이유 #AI #에이전트 #인공지능 #이경일 #와이스트릿",
+    "video_id": "nrZRfZJ-y3s"
    },
    "wait_checks": 0
   },
