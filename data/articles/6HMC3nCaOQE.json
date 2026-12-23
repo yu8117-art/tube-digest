@@ -1,0 +1,74 @@
+{
+ "video": {
+  "video_id": "6HMC3nCaOQE",
+  "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+  "channel_name": "홈즈 부동산",
+  "title": "상대원2구역 실망 매물 나온다",
+  "published": "2026-12-21T22:30:14+00:00",
+  "description": "",
+  "url": "https://www.youtube.com/watch?v=6HMC3nCaOQE"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/6HMC3nCaOQE/maxresdefault.jpg",
+ "source": "video",
+ "duration": 72,
+ "summary": {
+  "headline": "상대원2구역 저가 매물, 지금이 매수 기회다",
+  "thumbnail_text": "상대원2구역 실망 매물 나오는중",
+  "thumbnail_answer": "조합원 사정으로 실망 매물이 나오고 있으나 가격이 저렴하여 매수 기회다.",
+  "conclusion": "상대원2구역은 사업이 거의 마무리 단계에 있어 3~4년 뒤 입주가 가능하다. 현재 나오는 저렴한 매물은 확실한 매수 기회다.",
+  "key_points": [
+   "상대원2구역에서 실망 매물이 늘고 있다.",
+   "시공사 문제와 이주비 대출 등 조합원들의 피로감이 원인이다.",
+   "8사 기준 총매가가 9억 5천만 원 선으로 내려왔다.",
+   "초투자금 6~7억 원 정도면 매수가 가능하다.",
+   "사업이 막바지 단계라 3~4년 뒤 입주 예정이다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "상대원2구역 매물 상황",
+    "points": [
+     "상대원2구역에 실망 매물이 출현 중이다."
+    ]
+   },
+   {
+    "seconds": 5,
+    "title": "매물 증가 원인",
+    "points": [
+     "시공사 문제와 이주비 대출 이슈로 피로감 가중",
+     "조합원들의 매도 심리 자극"
+    ]
+   },
+   {
+    "seconds": 21,
+    "title": "매물 가격대 분석",
+    "points": [
+     "8사 기준 총매가 9억 5천만 원 선",
+     "초기투자금 6~7억 원 수준"
+    ]
+   },
+   {
+    "seconds": 34,
+    "title": "타 지역 비교 및 결론",
+    "points": [
+     "성남 내 타 구축 아파트 대비 가격 경쟁력 우수",
+     "사업 막바지 단계로 확실한 매수 기회"
+    ]
+   }
+  ],
+  "tags": [
+   "상대원2구역",
+   "재개발",
+   "성남부동산",
+   "매물분석",
+   "부동산투자"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 8241,
+   "output_tokens": 568
+  }
+ },
+ "created_at": "2026-12-23T07:23:20+00:00",
+ "requested": "2026-12-23T07:23:20+00:00"
+}
