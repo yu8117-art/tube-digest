@@ -35913,6 +35913,21 @@
    },
    "wait_checks": 0
   },
+  "lGlqJA-mTzY": {
+   "errors": 0,
+   "first_seen": "2026-12-23T02:04:57+00:00",
+   "published": "2026-12-23T02:00:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "한국 시간으로 2026년 12월 23일, 스페이스X가 우주 개발의 새로운 역사를 썼습니다! 16차 시험 발사에 나선 스타십(Starship)은 1단 부스터인 슈퍼헤비 회수에 이어 지구를 14바퀴 돌고 돌아온 2단 스타십의 타워 캐치에도 성공했는데요. 인류 역사상 최초로 단일 임무에서 궤도 발사체의 1단과 2단을 모두 회수하는 데 성공한 것입니다. 완전 재사용 발사체의 실현에 한 걸음 더 가까워진 역사적인 순간을 만나보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#스페이스X #SpaceX #스타십 #Starship #스타십16차발사 #슈퍼헤비 #타워캐치 #재사용발사체 #안될과학",
+    "published": "2026-12-23T02:00:32+00:00",
+    "title": "인류 최초! 스타십 1단과 2단 모두 회수 성공!",
+    "video_id": "lGlqJA-mTzY"
+   },
+   "wait_checks": 0
+  },
   "lHM8mwzVquM": {
    "errors": 0,
    "first_seen": "2026-10-24T06:05:30+00:00",
