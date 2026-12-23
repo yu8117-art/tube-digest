@@ -1253,6 +1253,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "0P_OemQ0SQU": {
+   "errors": 0,
+   "first_seen": "2026-12-23T08:34:47+00:00",
+   "published": "2026-12-23T08:30:10+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n요즘 신혼부부들이, 2, 3년 만에 갈라서는 진짜 이유\n\n☞촬영일: 26년 12월 11일",
+    "published": "2026-12-23T08:30:10+00:00",
+    "title": "요즘 신혼부부들이, 2, 3년 만에 갈라서는 진짜 이유 [이승우 변호사]",
+    "video_id": "0P_OemQ0SQU"
+   },
+   "wait_checks": 0
+  },
   "0QQbc9iIeZU": {
    "errors": 0,
    "first_seen": "2026-10-21T12:49:29+00:00",
@@ -15132,7 +15147,7 @@
   "JGz_-Uim8-E": {
    "errors": 0,
    "first_seen": "2026-12-23T08:04:51+00:00",
-   "last_attempt": "2026-12-23T08:19:51+00:00",
+   "last_attempt": "2026-12-23T08:34:53+00:00",
    "published": "2026-12-23T07:55:36+00:00",
    "status": "pending",
    "video": {
