@@ -14367,7 +14367,7 @@
   "I6qww6YVNKE": {
    "errors": 0,
    "first_seen": "2026-12-23T10:19:41+00:00",
-   "last_attempt": "2026-12-23T15:49:49+00:00",
+   "last_attempt": "2026-12-23T16:05:10+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:15:53)",
    "published": "2026-12-23T10:15:33+00:00",
    "status": "pending",
@@ -14379,7 +14379,7 @@
     "title": "이동진이 30년 가까이 사랑한 밴드, 허클베리핀을 모셨습니다 (어쿠스틱 LIVE)",
     "video_id": "I6qww6YVNKE"
    },
-   "wait_checks": 7
+   "wait_checks": 8
   },
   "I6xv6Dbz-Pk": {
    "done_at": "2026-11-15T17:18:27+00:00",
