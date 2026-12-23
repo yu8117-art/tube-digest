@@ -11157,6 +11157,21 @@
    },
    "wait_checks": 0
   },
+  "DlG2kldpen0": {
+   "errors": 0,
+   "first_seen": "2026-12-23T20:04:50+00:00",
+   "published": "2026-12-23T20:00:02+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "2022년 \"차근차근 단계별로 생각해 보자\" 한마디로 한 계산 시험 정답률이 17.7%에서 78.7%로 뛰었다는 연구가 화제였습니다(코지마 외 2022).\n그런데 지금 오픈AI의 추론 모델 안내서에는, 이런 모델에게 그 말은 필요 없고 때로는 방해가 될 수도 있다고 적혀 있습니다. 답하기 전에 속으로 먼저 생각하는 모델이라서요.\n\n▶ 전체 영상은 유튜브프렌즈 채널에서: https://youtu.be/4IGI6su-e4k\n\n· 컴포럽 암막 수면안대: https://link.coupang.com/a/jILXPUdt7c\n· 생활나눔 뚜껑 있는 접이식 족욕통: https://link.coupang.com/a/jILXLOJGXA\n이 글에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n\n#프롬프트 #AI #챗GPT #AI공부",
+    "published": "2026-12-23T20:00:02+00:00",
+    "title": "밤새 외운 AI 주문, 이젠 잔소리입니다 #프롬프트 #AI",
+    "video_id": "DlG2kldpen0"
+   },
+   "wait_checks": 0
+  },
   "DmJFl0AHDsU": {
    "done_at": "2026-10-13T09:33:35+00:00",
    "errors": 0,
