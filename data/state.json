@@ -8101,6 +8101,7 @@
    "errors": 0,
    "first_seen": "2026-12-23T10:04:45+00:00",
    "last_attempt": "2026-12-23T10:05:11+00:00",
+   "notified": "2026-12-23T10:22:58+00:00",
    "published": "2026-12-23T10:00:32+00:00",
    "source": "video",
    "status": "done",
@@ -14337,6 +14338,22 @@
     "published": "2026-10-14T22:30:24+00:00",
     "title": "\"6억 대출도 규제해야 된다\" 복비 내시더라도 지금 잡으세요 [제네시스박]",
     "video_id": "I5jk8PIkfQ4"
+   },
+   "wait_checks": 0
+  },
+  "I6qww6YVNKE": {
+   "errors": 0,
+   "first_seen": "2026-12-23T10:19:41+00:00",
+   "last_attempt": "2026-12-23T10:19:51+00:00",
+   "published": "2026-12-23T10:15:33+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCuKKkBSGK4e9fuaquWXorJg",
+    "channel_name": "B tv 이동진의 파이아키아",
+    "description": "😍 이동진이 30년 가까이 사랑한 밴드!\n한국 인디 1세대 허클베리핀을 직접 모셨습니다 🎸\n\n💿 나오자마자 30번 들은 앨범?!\n1년에 350일 넘게 만난다는 멤버들의 유쾌한 폭로부터\n오랜 세월 밴드를 이어온 이야기, 그리고 음악을 향한 진심\n\n✨ 파이아키아에서 처음 선보이는 어쿠스틱 LIVE까지!\n지금 바로 영상에서 함께 즐겨주세요 🎧\n\n[타임라인]\n[00:00] - 인트로\n[02:44] - 섭외 비하인드\n[06:07] - 8집 [모두가 아는 이야기]\n[16:12] - 🎧 LIVE | 멜랑콜리아\n[25:03] - 수록곡 9곡 중 타이틀곡이 5곡?\n[28:59] - 🎧 LIVE | 모두가 아는 이야기\n[45:45] - 한국 인디 1세대가 기억하는 홍대, 그때와 지금\n[56:27] - 멤버들의 음악 취향\n[1:01:36] - 허클베리핀에게 밴드, 그리고 음악이란?\n[1:10:37] - 🎧 LIVE | 영롱\n\n와이파이 6·7·8, 숫자가 클수록 빠를까요?\n👉 호준 매니저가 상세히 알려주는 와이파이 6·7·8 총정리: https://youtu.be/91AkjgZREU8?si=-FCH9hCJKz4NiMep\n👉 SK브로드밴드 기가 와이파이 7 알아보기: https://bit.ly/4tSmXYI\n\n콘텐츠, 가성비, 동시시청 모두 MAX\n👉 OTT 비교할수록 결론은 B tv+ max!\n👉 B tv+ max 더 알아보기: https://bit.ly/4f2UI2a\n\n※ 욕설, 비방, 광고성 댓글은 삭제될 수 있습니다\n※ 이미지 출처\nⒸ Getty Images / 게티이미지코리아",
+    "published": "2026-12-23T10:15:33+00:00",
+    "title": "이동진이 30년 가까이 사랑한 밴드, 허클베리핀을 모셨습니다 (어쿠스틱 LIVE)",
+    "video_id": "I6qww6YVNKE"
    },
    "wait_checks": 0
   },
@@ -24651,6 +24668,21 @@
    "first_seen": "2026-11-11T01:34:55+00:00",
    "published": "2026-11-10T23:04:04+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "WLwaBQmWTgI": {
+   "errors": 0,
+   "first_seen": "2026-12-23T10:19:36+00:00",
+   "published": "2026-12-23T10:08:50+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "0:00 국내 백화점 제왕 신세계\n7:57 전세계 1등을 바라보는데, 주가는 왜  이럼?\n22:25 일본의 주가 부양 성공 사례",
+    "published": "2026-12-23T10:08:50+00:00",
+    "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
+    "video_id": "WLwaBQmWTgI"
+   },
    "wait_checks": 0
   },
   "WM76m1GByyg": {
