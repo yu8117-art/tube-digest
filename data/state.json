@@ -36587,6 +36587,21 @@
    },
    "wait_checks": 0
   },
+  "m8SUhL96Ou0": {
+   "errors": 0,
+   "first_seen": "2026-12-23T04:34:45+00:00",
+   "published": "2026-12-23T04:24:39+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCstI8HwGQsHdqLDgyH0PImw",
+    "channel_name": "최준영 박사의 지구본 연구소",
+    "description": "리튬 가격이 뛰면서 호주 광산들이 다시 문을 열었습니다. 금리가 오르는 상황에서 리튬값이 다시 떨어지면 호주 경제에는 어떤 영향이 있을까요?\n\n본편 보기  https://www.youtube.com/watch?v=apjkOpuEGNM\n\n#호주 #리튬 #광산 #자원수출 #지구본연구소\n\n사진 출처\nGeoDIL 401 · Spodumene · https://commons.wikimedia.org/wiki/File:Spodumene_(GeoDIL_number_-_401).jpg\nMatthew de Livera · https://unsplash.com/photos/a-view-of-a-large-open-pit-in-the-middle-of-nowhere-4Gf51uY0YQE\nWalter Coppola · https://unsplash.com/photos/a-flag-flying-high-in-the-sky-next-to-a-tree-1r7j_-tdyiI\nPhilip Ho · https://unsplash.com/photos/a-view-of-the-beach-and-cliffs-of-the-great-ocean-road-Yd-HvUwdqMc",
+    "published": "2026-12-23T04:24:39+00:00",
+    "title": "광산 다시 연 호주 리튬값이 떨어진다면?",
+    "video_id": "m8SUhL96Ou0"
+   },
+   "wait_checks": 0
+  },
   "m8oab8LAr8s": {
    "errors": 0,
    "first_seen": "2026-12-09T22:34:50+00:00",
