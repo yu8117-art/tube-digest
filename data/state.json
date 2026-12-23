@@ -38623,6 +38623,21 @@
    "published": "2026-10-01T08:04:45+00:00",
    "status": "baseline"
   },
+  "o9cirCv5ow8": {
+   "errors": 0,
+   "first_seen": "2026-12-23T17:34:50+00:00",
+   "published": "2026-12-23T17:31:34+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "올해 개인용 챗GPT 화면에서 빠지는 모델을 오픈AI 공식 공지로 하나씩 세어 봤습니다. 12월 23일 은퇴 예정(공지의 목표일)인 GPT-5.6 Sol까지 모두 10개. 2월 13일에는 하루에 5개가 한꺼번에 빠졌고, 개발자용 GPT-6.2에서 6.3까지는 24일이 걸렸습니다.\n배우는 동안 모델이 바뀌니, 벼락치기가 통할 리 없죠.\n\n▶ 전체 영상은 유튜브프렌즈 채널에서: https://youtu.be/4IGI6su-e4k\n\n· 컴포럽 암막 수면안대: https://link.coupang.com/a/jILXPUdt7c\n· 생활나눔 뚜껑 있는 접이식 족욕통: https://link.coupang.com/a/jILXLOJGXA\n이 글에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n\n#챗GPT #AI #GPT #AI공부",
+    "published": "2026-12-23T17:31:34+00:00",
+    "title": "올해만 GPT 10개가 짐을 쌉니다 #챗GPT #AI",
+    "video_id": "o9cirCv5ow8"
+   },
+   "wait_checks": 0
+  },
   "o9zillExufE": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-09-03T09:00:39+00:00",
