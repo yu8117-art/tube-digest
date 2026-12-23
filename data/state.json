@@ -14356,7 +14356,7 @@
   "I6qww6YVNKE": {
    "errors": 0,
    "first_seen": "2026-12-23T10:19:41+00:00",
-   "last_attempt": "2026-12-23T12:50:01+00:00",
+   "last_attempt": "2026-12-23T13:19:53+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:15:53)",
    "published": "2026-12-23T10:15:33+00:00",
    "status": "pending",
@@ -35295,6 +35295,13 @@
    "published": "2026-11-07T09:00:30+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "jf7BaIp5w14": {
+   "errors": 0,
+   "first_seen": "2026-12-23T13:19:40+00:00",
+   "published": "2026-12-17T14:19:55+00:00",
+   "status": "skipped_old",
    "wait_checks": 0
   },
   "jgDxR4AJ0uA": {
