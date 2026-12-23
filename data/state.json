@@ -29929,15 +29929,7 @@
    "errors": 0,
    "first_seen": "2026-12-22T22:19:47+00:00",
    "published": "2026-12-22T22:06:49+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
-    "channel_name": "위폴 WePoll",
-    "description": "▶︎ 촬영일 : 2026. 12.23\n     출연자 : 박종훈, 강재구 위원(하나증권)\n\n🔱🔱바이킹스: 투자의 항로 2027 구매 링크🔱🔱\n1. 교보문고 https://product.kyobobook.co.kr/detail/S000222120645\n2. 알라딘 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408500575\n3. 예스24 https://www.yes24.com/product/goods/203066292\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n \n#바이킹스 #박종훈 #주식 #미장 #S&P #나스닥 #다우존스 #트럼프 #함정남 #IBK투자증권",
-    "published": "2026-12-22T22:06:49+00:00",
-    "title": "[바이킹스] 엔비디아 신용등급 강등 | 올해 가장 많이 상승한 미국 주식은? (하나증권 강재구 위원)",
-    "video_id": "ceACB8IUWJc"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "ceEWGBG51_Y": {
