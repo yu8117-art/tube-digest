@@ -36401,6 +36401,17 @@
    },
    "wait_checks": 0
   },
+  "liz5At3qYpY": {
+   "done_at": "2026-12-23T07:13:33+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-23T07:04:44+00:00",
+   "last_attempt": "2026-12-23T07:04:49+00:00",
+   "notified": "2026-12-23T07:13:34+00:00",
+   "published": "2026-12-23T07:00:15+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "lkL0EeO5pMw": {
    "errors": 0,
    "first_seen": "2026-11-24T16:23:13+00:00",
