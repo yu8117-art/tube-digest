@@ -15258,7 +15258,7 @@
   "JGz_-Uim8-E": {
    "errors": 0,
    "first_seen": "2026-12-23T08:04:51+00:00",
-   "last_attempt": "2026-12-23T09:39:10+00:00",
+   "last_attempt": "2026-12-23T10:36:02+00:00",
    "published": "2026-12-23T07:55:36+00:00",
    "status": "pending",
    "video": {
@@ -24671,18 +24671,14 @@
    "wait_checks": 0
   },
   "WLwaBQmWTgI": {
+   "done_at": "2026-12-23T10:36:02+00:00",
    "errors": 0,
    "first_seen": "2026-12-23T10:19:36+00:00",
+   "last_attempt": "2026-12-23T10:35:24+00:00",
+   "notified": "2026-12-23T10:38:10+00:00",
    "published": "2026-12-23T10:08:50+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-    "channel_name": "슈카월드",
-    "description": "0:00 국내 백화점 제왕 신세계\n7:57 전세계 1등을 바라보는데, 주가는 왜  이럼?\n22:25 일본의 주가 부양 성공 사례",
-    "published": "2026-12-23T10:08:50+00:00",
-    "title": "??? : \" 우수한 경쟁력에도 주가는 역사적 저점에 가까운 수준\"",
-    "video_id": "WLwaBQmWTgI"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "WM76m1GByyg": {
@@ -31156,6 +31152,17 @@
    "first_seen": "2026-10-25T11:34:57+00:00",
    "published": "2026-10-25T11:25:12+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "djpmokiOCks": {
+   "done_at": "2026-12-23T10:35:23+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-23T10:34:36+00:00",
+   "last_attempt": "2026-12-23T10:34:49+00:00",
+   "notified": "2026-12-23T10:38:11+00:00",
+   "published": "2026-12-23T10:30:16+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "dk9XbmazlFk": {
@@ -44796,15 +44803,7 @@
    "errors": 0,
    "first_seen": "2026-12-23T05:34:41+00:00",
    "published": "2026-12-23T05:22:26+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
-    "channel_name": "홈즈 부동산",
-    "description": "2026년 성남 재개발 특강!\nhttps://homesclass.com/\n\n홈즈 부동산 밴드(급매 정보, 성남 투자시 필수)\n: https://band.us/band/91293447\n\n홈즈부동산 전화번호*  : 031-752-4984, 010-2082-0826\n(상담 및 매물 접수)\n\n네이버 블로그: https://blog.naver.com/11jhlee1199\n카카오톡 상담 채널: http://pf.kakao.com/_ciEcK\n\n홈즈 부동산 종합 링크 \nhttps://link.inpock.co.kr/homesrealestate\n\n\n주소: 경기도 성남시 수정구 산성대로 207, 109호(수진역 4번출구)",
-    "published": "2026-12-23T05:22:26+00:00",
-    "title": "부동산 시장 중간 점검 해봅시다. (LIVE)(feat. 공명)",
-    "video_id": "whuLPT1wn9Q"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "wiLNKyXIAWs": {
