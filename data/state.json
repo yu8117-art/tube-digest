@@ -14345,7 +14345,7 @@
   "I6qww6YVNKE": {
    "errors": 0,
    "first_seen": "2026-12-23T10:19:41+00:00",
-   "last_attempt": "2026-12-23T11:54:55+00:00",
+   "last_attempt": "2026-12-23T12:18:48+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:15:53)",
    "published": "2026-12-23T10:15:33+00:00",
    "status": "pending",
@@ -16499,6 +16499,21 @@
    "published": "2026-11-25T15:00:15+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "LD6kZwtbsMA": {
+   "errors": 0,
+   "first_seen": "2026-12-23T12:07:14+00:00",
+   "published": "2026-12-23T12:00:20+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/",
+    "published": "2026-12-23T12:00:20+00:00",
+    "title": "\"강등탈출\" 절박한 맨유, 왓킨스 영입 노린다..",
+    "video_id": "LD6kZwtbsMA"
+   },
    "wait_checks": 0
   },
   "LDOuqa0H4UA": {
@@ -36848,6 +36863,23 @@
    "source": "video",
    "status": "done",
    "wait_checks": 0
+  },
+  "luocCI7NFLw": {
+   "errors": 0,
+   "first_seen": "2026-12-23T12:07:19+00:00",
+   "last_attempt": "2026-12-23T12:07:23+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~44:06)",
+   "published": "2026-12-23T12:06:57+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCA_hgsFzmynpv1zkvA5A7jA",
+    "channel_name": "지식인사이드",
+    "description": "오늘은 마크 브래킷 교수님을 모시고\n\n부모가 자녀의 감정을 판단하지 않고 '감정 과학자'로서 올바르게 다스리는 법에 대해 들어봤습니다.\n\n영상이 유익 했다면 구독!! 영상이 재밌으셨다면 좋아요 버튼을 눌러주세요!\n\n#지식인사이드 #마크브래킷 #감정교육 #감성지능 #자녀교육 #감정 #자식 \n\n00:00 인트로 \n00:57 구독자 인사\n01:33 예일대 심리학 교수가 말하는 ‘좋은 부모’의 3가지 태도 \n06:19 불편함을 허락하는 부모 정말 대단한 겁니다\n09:18 아이에게 평생 상처로 남는 최악의 말버릇 ‘3가지’\n17:07 괴롭힘을 겪는 아이가 할 수 있는 가장 현명한 선택\n20:59 저라면 자식에게 사랑보다 ‘이것‘부터 가르칩니다\n27:31 예일대 교수는 식당에서 우는 아이에게 이렇게 합니다\n31:32 아이가 방안에 숨은 순간 부모가 꼭 해야할 ‘한 가지’\n37:17 밖에서는 착한데 집에서만 화내는 아이에게 ‘이 말‘하세요\n40:28 전 재산과 바꿔도 아깝지 않은 ‘한 가지’ 능력\n\n👇지식인사이드에 출연을 원하신다면 여기를 눌러주세요\nhttps://forms.gle/u4LxVcwFdhvkLH8m6\nknowledgeinside7@gmail.com\n\n👇 다양한 채널에서 지식인사이드의 지식을 얻고 싶다면 여기를 눌러주세요\n인스타그램: https://www.instagram.com/knowledgeins_kr/\n페이스북: https://www.facebook.com/knowledgeIns7?mibextid=LQQJ4d\n네이버 TV: https://tv.naver.com/purejboy2\n틱톡: https://www.tiktok.com/@allstorieskr?lang=ko-KR\n네이버 카페: https://cafe.naver.com/knowledgeins\n\nCopyright Ⓒ 지식인사이드. All rights reserved.\n\n본 콘텐츠(영상, 이미지, 음성, 대본, 편집물, 썸네일 포함)는 저작권 및 관련 권리의 보호를 받습니다.\n\n저작권자의 사전 승인 없이 복제, 배포, 수정, 재가공, 업로드, AI 학습 및 데이터셋 구축, 2차 저작물 제작(쇼츠·릴스 포함) 등 일체의 상업적 이용 및 수익화를 금지합니다.\n\n📧 콘텐츠 사용 및 협의 문의: knowledgeinside7@gmail.com",
+    "published": "2026-12-23T12:06:57+00:00",
+    "title": "예일대 교수가 말하는 진짜 좋은 부모의 '3가지' 태도ㅣ 글로벌초대석 EP.18 『뉴욕 촬영 』",
+    "video_id": "luocCI7NFLw"
+   },
+   "wait_checks": 1
   },
   "lvBbXvHvei4": {
    "errors": 0,
