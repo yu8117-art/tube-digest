@@ -12110,6 +12110,21 @@
    },
    "wait_checks": 0
   },
+  "F6sDMD2838k": {
+   "errors": 0,
+   "first_seen": "2026-12-23T22:04:57+00:00",
+   "published": "2026-12-23T22:00:36+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Sandy",
+    "published": "2026-12-23T22:00:36+00:00",
+    "title": "내 돈으로 살 물건, AI가 이미 정해놨다 #AI #AI에이전트 #강정수 #와이스트릿",
+    "video_id": "F6sDMD2838k"
+   },
+   "wait_checks": 0
+  },
   "F99_w6EBpgY": {
    "errors": 0,
    "first_seen": "2026-11-21T00:26:34+00:00",
@@ -42416,6 +42431,21 @@
    "published": "2026-08-15T01:30:26+00:00",
    "status": "baseline"
   },
+  "tJMX7egZU9A": {
+   "errors": 0,
+   "first_seen": "2026-12-23T22:04:55+00:00",
+   "published": "2026-12-23T22:01:39+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12.24\n     출연자 : 박종훈\n\n🔱🔱바이킹스: 투자의 항로 2027 구매 링크🔱🔱\n1. 교보문고 https://product.kyobobook.co.kr/detail/S000222120645\n2. 알라딘 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408500575\n3. 예스24 https://www.yes24.com/product/goods/203066292\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n \n#바이킹스 #박종훈 #주식 #미장 #S&P #나스닥 #다우존스 #트럼프 #강재구 #하나증권",
+    "published": "2026-12-23T22:01:39+00:00",
+    "title": "[바이킹스] 이미 산타는 왔었다? | 특집 원맨쇼 : 왕좌는 남고 왕만 바뀐다",
+    "video_id": "tJMX7egZU9A"
+   },
+   "wait_checks": 0
+  },
   "tKSx5vmmM70": {
    "errors": 0,
    "first_seen": "2026-11-23T09:58:04+00:00",
@@ -44072,6 +44102,17 @@
    "last_attempt": "2026-11-06T14:34:34+00:00",
    "notified": "2026-11-06T14:35:03+00:00",
    "published": "2026-11-06T14:29:22+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "vHwd7UP2s0A": {
+   "done_at": "2026-12-23T22:05:12+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-23T22:04:53+00:00",
+   "last_attempt": "2026-12-23T22:04:57+00:00",
+   "notified": "2026-12-23T22:05:14+00:00",
+   "published": "2026-12-23T22:00:00+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
