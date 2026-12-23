@@ -14367,7 +14367,7 @@
   "I6qww6YVNKE": {
    "errors": 0,
    "first_seen": "2026-12-23T10:19:41+00:00",
-   "last_attempt": "2026-12-23T14:20:32+00:00",
+   "last_attempt": "2026-12-23T14:34:55+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:15:53)",
    "published": "2026-12-23T10:15:33+00:00",
    "status": "pending",
