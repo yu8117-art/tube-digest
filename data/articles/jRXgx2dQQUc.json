@@ -1,0 +1,42 @@
+{
+ "video": {
+  "video_id": "jRXgx2dQQUc",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"이강인 볼 잡으면 공격템포 느려진다\" 이강인, 스페인 전반기 평가.. 만족할 수 없는 시즌, 보완해야 할 점은 무엇일까",
+  "published": "2026-12-23T11:30:13+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#이강인 #at마드리드 #축구 #라리가 #시메오네",
+  "url": "https://www.youtube.com/watch?v=jRXgx2dQQUc"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/jRXgx2dQQUc/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1166,
+ "summary": {
+  "headline": "아틀레티코에서 전반기를 마친 이강인의 냉정한 평가와 과제",
+  "thumbnail_text": "볼 잡으면 템포가 느리다",
+  "thumbnail_answer": "이강인이 공을 잡으면 템포가 늦춰지고 공격 포인트 생산 능력이 아쉽다는 평가를 받고 있다.",
+  "conclusion": "이강인은 준수한 출전 시간과 뛰어난 탈압박 능력을 보여주었지만 공격 포인트 생산력과 템포 조절에서 아쉬움을 남겼다. 시메오네 감독의 전술 안에서 확실한 주전으로 자리 잡으려면 원터치 플레이와 오프더볼 움직임을 보완해야 한다. 기대치가 높은 빅클럽인 만큼 남은 후반기에는 단점을 극복하고 증명해 내야 한다.",
+  "key_points": [
+   "이강인은 팀 내에서 상위권의 출전 시간을 부여받고 있다.",
+   "시메오네 감독은 공격 라인의 빠른 에너지 레벨과 전환을 중시한다.",
+   "이강인은 볼을 오래 소유하며 템포를 늦춘다는 비판을 받는다.",
+   "그리즈만이나 바에나에 비해 공격 포인트 생산 능력이 떨어진다.",
+   "넓은 공간으로 뿌려주는 전환 패스는 팀의 주요 공격 루트로 활용된다.",
+   "원터치 플레이와 공간 침투 움직임을 더 발전시켜야 한다."
+  ],
+  "timeline": [],
+  "tags": [
+   "이강인",
+   "아틀레티코마드리드",
+   "라리가",
+   "시메오네",
+   "축구분석"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 107803,
+   "output_tokens": 389
+  }
+ },
+ "created_at": "2026-12-23T11:35:22+00:00"
+}

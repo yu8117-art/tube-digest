@@ -15264,7 +15264,7 @@
   "JGz_-Uim8-E": {
    "errors": 0,
    "first_seen": "2026-12-23T08:04:51+00:00",
-   "last_attempt": "2026-12-23T10:36:02+00:00",
+   "last_attempt": "2026-12-23T11:35:23+00:00",
    "published": "2026-12-23T07:55:36+00:00",
    "status": "pending",
    "video": {
@@ -35073,6 +35073,17 @@
     "title": "회계법인이 '회계 모르는 사람'을 찾는 이유",
     "video_id": "jQc3O2hbVF8"
    },
+   "wait_checks": 0
+  },
+  "jRXgx2dQQUc": {
+   "done_at": "2026-12-23T11:35:22+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-23T11:34:43+00:00",
+   "last_attempt": "2026-12-23T11:34:53+00:00",
+   "notified": "2026-12-23T11:40:06+00:00",
+   "published": "2026-12-23T11:30:13+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "jRwkKU9cGAI": {
