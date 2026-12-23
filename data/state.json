@@ -3294,19 +3294,14 @@
    "wait_checks": 0
   },
   "3QZ9XpTMD0o": {
+   "done_at": "2026-12-23T06:50:12+00:00",
    "errors": 0,
    "first_seen": "2026-12-23T06:19:42+00:00",
-   "last_attempt": "2026-12-23T06:34:48+00:00",
+   "last_attempt": "2026-12-23T06:49:51+00:00",
+   "notified": "2026-12-23T06:50:13+00:00",
    "published": "2026-12-23T06:10:24+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#토트넘 #프리미어리그 #데제르비",
-    "published": "2026-12-23T06:10:24+00:00",
-    "title": "\"탈압박 못하는 토트넘\" 데제르비의 후방 빌드업, 전술 읽혔나.. 공략 당하는 전술, 무엇이 문제일까?",
-    "video_id": "3QZ9XpTMD0o"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "3Qinx1CdIAM": {
