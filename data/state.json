@@ -2133,20 +2133,15 @@
    "status": "baseline"
   },
   "1f4w98oh_es": {
+   "done_at": "2026-12-24T09:24:30+00:00",
    "errors": 0,
    "first_seen": "2026-12-24T09:04:42+00:00",
-   "last_attempt": "2026-12-24T09:05:50+00:00",
+   "last_attempt": "2026-12-24T09:19:51+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~48:11)",
+   "notified": "2026-12-24T09:24:31+00:00",
    "published": "2026-12-24T09:00:34+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCcYk_KPZZMLv_bcaSAWSSxA",
-    "channel_name": "지식 브런치",
-    "description": "사회 몰아보기 2편입니다.\n다음의 5가지 영상을 이어 만들었습니다.\n\nhttps://www.youtube.com/watch?v=mqr4-ZVU0UI\nhttps://www.youtube.com/watch?v=tqJuoiI8Ow4\nhttps://www.youtube.com/watch?v=MyrsdPYJz-0\nhttps://www.youtube.com/watch?v=LVflud42PC4\nhttps://www.youtube.com/watch?v=cehpmo6zfZo\n\n-------------------------------------------------------------------------\n\n우리에게 당연한 일상이 다른 나라에서는 낯선 문화일 수 있습니다. \n왜 어떤 나라에서는 집에서도 신발을 신고, \n유럽인들은 소형차와 수동 자동차를 선호하며, \n서양인들은 비가 와도 우산을 쓰지 않을까요? \nCCTV는 정말 우리를 안전하게 해주는 걸까요? \n또 우리는 어떻게 주말 휴일을 갖게 됐을까요?\n우리가 살아가는 방식에는 저마다 역사적, 문화적, 사회적 이유가 있습니다. \n너무나 익숙해서 미처 궁금해하지 않았던 일상 속 다섯 가지 이야기를 통해 \n우리가 사는 세상을 들여다봅니다.\n\n▶ 함께 보면 좋을 영상\n\nhttps://www.youtube.com/watch?v=8LVCYv6C458&t=55s\nhttps://www.youtube.com/watch?v=HZ_4obSbaH8\nhttps://www.youtube.com/watch?v=1zD6dY5S4KU&t=344s\n\n\n▶ '지식 브런치 마스터 에디션'이 출간되었습니다. 많은 관심부탁드립니다.\n\n교보문고 : https://buly.kr/9MSSomi\nYES24 : https://buly.kr/8enQtUv\n알라딘 : https://buly.kr/CslcR5U \n\n#세계문화 #문화차이 #생활문화",
-    "published": "2026-12-24T09:00:34+00:00",
-    "title": "우리가 살아가는 방식에는 어떤 이유가 있을까? - 사회 몰아보기 2편",
-    "video_id": "1f4w98oh_es"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 1
   },
   "1fBBhjyre0w": {
