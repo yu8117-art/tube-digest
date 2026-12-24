@@ -2132,6 +2132,23 @@
    "published": "2026-09-17T09:35:49+00:00",
    "status": "baseline"
   },
+  "1f4w98oh_es": {
+   "errors": 0,
+   "first_seen": "2026-12-24T09:04:42+00:00",
+   "last_attempt": "2026-12-24T09:05:50+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~48:11)",
+   "published": "2026-12-24T09:00:34+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCcYk_KPZZMLv_bcaSAWSSxA",
+    "channel_name": "지식 브런치",
+    "description": "사회 몰아보기 2편입니다.\n다음의 5가지 영상을 이어 만들었습니다.\n\nhttps://www.youtube.com/watch?v=mqr4-ZVU0UI\nhttps://www.youtube.com/watch?v=tqJuoiI8Ow4\nhttps://www.youtube.com/watch?v=MyrsdPYJz-0\nhttps://www.youtube.com/watch?v=LVflud42PC4\nhttps://www.youtube.com/watch?v=cehpmo6zfZo\n\n-------------------------------------------------------------------------\n\n우리에게 당연한 일상이 다른 나라에서는 낯선 문화일 수 있습니다. \n왜 어떤 나라에서는 집에서도 신발을 신고, \n유럽인들은 소형차와 수동 자동차를 선호하며, \n서양인들은 비가 와도 우산을 쓰지 않을까요? \nCCTV는 정말 우리를 안전하게 해주는 걸까요? \n또 우리는 어떻게 주말 휴일을 갖게 됐을까요?\n우리가 살아가는 방식에는 저마다 역사적, 문화적, 사회적 이유가 있습니다. \n너무나 익숙해서 미처 궁금해하지 않았던 일상 속 다섯 가지 이야기를 통해 \n우리가 사는 세상을 들여다봅니다.\n\n▶ 함께 보면 좋을 영상\n\nhttps://www.youtube.com/watch?v=8LVCYv6C458&t=55s\nhttps://www.youtube.com/watch?v=HZ_4obSbaH8\nhttps://www.youtube.com/watch?v=1zD6dY5S4KU&t=344s\n\n\n▶ '지식 브런치 마스터 에디션'이 출간되었습니다. 많은 관심부탁드립니다.\n\n교보문고 : https://buly.kr/9MSSomi\nYES24 : https://buly.kr/8enQtUv\n알라딘 : https://buly.kr/CslcR5U \n\n#세계문화 #문화차이 #생활문화",
+    "published": "2026-12-24T09:00:34+00:00",
+    "title": "우리가 살아가는 방식에는 어떤 이유가 있을까? - 사회 몰아보기 2편",
+    "video_id": "1f4w98oh_es"
+   },
+   "wait_checks": 1
+  },
   "1fBBhjyre0w": {
    "first_seen": "2026-10-09T08:14:34+00:00",
    "published": "2026-09-07T06:08:36+00:00",
@@ -4777,6 +4794,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "5Auc30kpK6U": {
+   "errors": 0,
+   "first_seen": "2026-12-24T09:04:41+00:00",
+   "published": "2026-12-24T09:01:16+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC7F6UDq3gykPZHWRhrj_BDw",
+    "channel_name": "사물궁이 잡학지식",
+    "description": "- 사물궁이 유튜브 채널 구독 : https://youtube.com/@사물궁이\n- 사물궁이 시리즈 정주행 : https://youtube.com/playlist?list=PLs8vi5Jd35y55jcjDHMWIXfWjl206sSSF\n- 궁금증 제보 : https://forms.gle/xT6HQEpVTYbfe9EY8\n- 유튜브 멤버십 가입 : https://youtube.com/channel/UC7F6UDq3gykPZHWRhrj_BDw/join\n- E-Mail : facebookspeedwg@gmail.com",
+    "published": "2026-12-24T09:01:16+00:00",
+    "title": "크리스마스는 왜 커플들의 기념일이 됐을까?",
+    "video_id": "5Auc30kpK6U"
+   },
+   "wait_checks": 0
+  },
   "5DG2uvxfKYM": {
    "errors": 0,
    "first_seen": "2026-12-20T09:04:49+00:00",
@@ -6993,6 +7025,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "7xJ-QkDfDp4": {
+   "done_at": "2026-12-24T09:11:03+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T09:04:47+00:00",
+   "last_attempt": "2026-12-24T09:10:08+00:00",
+   "notified": "2026-12-24T09:12:09+00:00",
+   "published": "2026-12-24T08:58:05+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "7xk_uqenH6Q": {
    "done_at": "2026-12-23T12:56:43+00:00",
    "errors": 0,
@@ -8565,19 +8608,14 @@
    "wait_checks": 0
   },
   "A4TrgDzzypc": {
+   "done_at": "2026-12-24T09:12:05+00:00",
    "errors": 0,
    "first_seen": "2026-12-24T08:34:41+00:00",
-   "last_attempt": "2026-12-24T08:53:16+00:00",
+   "last_attempt": "2026-12-24T09:11:03+00:00",
+   "notified": "2026-12-24T09:12:06+00:00",
    "published": "2026-12-24T08:30:37+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
-    "channel_name": "홈즈 부동산",
-    "description": "📌 홈즈부동산 성남 재개발 특강\n👉 https://homesclass.com/\n\n홈즈 부동산 밴드(급매 정보, 성남 투자시 필수)\n: https://band.us/band/91293447\n\n홈즈부동산 전화번호*  : 031-752-4984, 010-2082-0826\n(상담 및 매물 접수)\n\n네이버 블로그: https://blog.naver.com/11jhlee1199\n카카오톡 상담 채널: http://pf.kakao.com/_ciEcK\n\n홈즈 부동산 종합 링크 \nhttps://link.inpock.co.kr/homesrealestate\n\n주소: 경기도 성남시 수정구 산성대로 207, 109호(수진역 4번출구)",
-    "published": "2026-12-24T08:30:37+00:00",
-    "title": "[긴급] 성남 재개발 주담대 풀렸습니다. 이제 매물 고르는 기준이 바뀝니다",
-    "video_id": "A4TrgDzzypc"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "A6ywz1cQ3SU": {
@@ -24263,15 +24301,7 @@
    "errors": 0,
    "first_seen": "2026-12-24T07:49:39+00:00",
    "published": "2026-12-24T01:11:02+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
-    "channel_name": "두선생의 역사공장",
-    "description": "노르웨이·덴마크·스웨덴·핀란드는 무엇이 다를까요? 🗺️ 핀란드는 왜 스칸디나비아 3국에 포함되지 않을까요? ⚔️ 노르웨이 바이킹은 왜 아메리카 대륙으로, 스웨덴 바이킹은 왜 러시아로 향했을까요? 🚢 산맥과 해협이 4개국의 차이를 만들었다?! 🎅 북유럽 4개국의 지리·언어·역사를 두선생과 함께 알아보시죠! 😲\n\n🛫[지도로 읽는 세계사] 다른 편을 안 보셨다면?!🛬\n그린란드 vs 아이슬란드 https://youtu.be/v-T12sXHQqU\n홍해 1편 https://youtu.be/yJ-j_dfEMO4\n홍해 2편 https://youtu.be/O8H7hF5EH8s\n하와이 1편 https://youtu.be/YQ6bCZOvpiI\n하와이 2편 https://youtu.be/b4M8AV2j9Co\n호주와 오세아니아 https://youtu.be/dHBhtl7aaHc\n스페인 vs 포르투갈 https://youtu.be/11gs1nyMBPo\n인도 vs 파키스탄 https://youtu.be/kBmNFAZ4lDs\n유럽의 작은 나라들 https://youtu.be/G7D18NcKPLU\n아메리카의 작은 나라들 https://youtu.be/qWa_UqE4PTk\n홍콩 vs 마카오 https://youtu.be/nY8VJOgxVBI\n그리스 vs 튀르키예 https://youtu.be/NpijOzYegUg\n몽골 vs 신장 위구르 https://youtu.be/GafpQXlurno\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n『두선생의 지도로 읽는 세계사: 서양 편』 구매링크\n교보문고  https://bit.ly/3wPaskX\n『두선생의 지도로 읽는 세계사: 동양 편』 구매링크\n교보문고  https://bit.ly/3T6Aj1D\n예스24 https://bit.ly/45d9a4F\n알라딘 https://bit.ly/3T4R7pI\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n00:00 북유럽의 이미지\n04:25 용어 구분 : 스칸디나비아 vs 노르딕 vs 북유럽\n07:42 지리 구분 : 산맥과 바다\n13:33 민족과 역사 : 바이킹의 시대\n\n#북유럽 #스칸디나비아 #바이킹 #세계사 #세계지리 #두선생",
-    "published": "2026-12-24T01:11:02+00:00",
-    "title": "북유럽 4개국, 스칸디나비아 3국은 뭐가 다를까?｜노르웨이·덴마크·스웨덴·핀란드의 지리, 역사 아는 척하기",
-    "video_id": "VQpRZzVGvV0"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "VSQ0z7HI9cs": {
@@ -31363,15 +31393,7 @@
    "errors": 0,
    "first_seen": "2026-12-24T07:04:41+00:00",
    "published": "2026-12-24T06:35:22+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#축구 #정상빈  #K리그 #비하인드",
-    "published": "2026-12-24T06:35:22+00:00",
-    "title": "[이거 말해도 되나?] 수원이 거절했다? 정상빈 왜 못 오나  (w. 강성주 해설위원)",
-    "video_id": "dRkbrrEHriY"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "dRnL_432Oo4": {
@@ -36710,6 +36732,17 @@
    "published": "2026-10-04T03:00:16+00:00",
    "status": "baseline"
   },
+  "l5go1dteowI": {
+   "done_at": "2026-12-24T09:09:02+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T09:04:40+00:00",
+   "last_attempt": "2026-12-24T09:08:22+00:00",
+   "notified": "2026-12-24T09:12:08+00:00",
+   "published": "2026-12-24T09:00:05+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "l5uJp1iNsQk": {
    "done_at": "2026-12-02T09:50:21+00:00",
    "errors": 0,
@@ -36757,6 +36790,17 @@
    "first_seen": "2026-11-11T08:22:34+00:00",
    "published": "2026-11-11T07:23:22+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "l9k7eUpYtKA": {
+   "done_at": "2026-12-24T09:10:08+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T09:04:37+00:00",
+   "last_attempt": "2026-12-24T09:09:02+00:00",
+   "notified": "2026-12-24T09:12:07+00:00",
+   "published": "2026-12-24T09:00:02+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "l9kIrFRX0PU": {
@@ -38599,6 +38643,21 @@
    "published": "2026-12-02T10:17:14+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "nb04Y_1rK1o": {
+   "errors": 0,
+   "first_seen": "2026-12-24T09:04:38+00:00",
+   "published": "2026-12-24T09:00:14+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCQPdv4o4ywVZQkAMOlvFbw",
+    "channel_name": "오목교 전자상가",
+    "description": "머리카락 굵기의 수천 분의 일에 불과한 반도체 회로의 간격.\n먼지 한 톨이 내려앉거나 얇은 막의 두께가 조금만 달라져도 \n결함이 생길 수 있습니다.\n\n그런데 이 사실을 수많은 공정을 거쳐 \n반도체가 완성된 뒤에야 알게 된다면 어떨까요?\n\n반도체 제조사들이 그토록 신경 쓰는 ‘수율’을 높이기 위해선\n제조 과정 곳곳에서 눈에 보이지 않는 결함을 찾아내고 \n그 원인을 추적하는 기술이 필요합니다.\n\n세계 5대 반도체 장비 회사 중 하나인 KLA가 바로 이 분야의 강자입니다.\n\n그렇다면 실제로 반도체를 들여다보는 장비들은 어떻게 작동할까요?\n\n직접 방진복을 입고 전 세계 엔지니어들이 교육을 받기 위해 찾는 \n경기도 용인의 KLA 트레이닝 센터에 다녀왔습니다.",
+    "published": "2026-12-24T09:00:14+00:00",
+    "title": "24시간 돌아가는 반도체 공장, 신입 엔지니어들은 어디서 연습할까? #shorts",
+    "video_id": "nb04Y_1rK1o"
+   },
    "wait_checks": 0
   },
   "nb6ZPXSXMA4": {
@@ -41466,6 +41525,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "rINsqS6zB4U": {
+   "done_at": "2026-12-24T09:08:21+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T09:04:48+00:00",
+   "last_attempt": "2026-12-24T09:07:27+00:00",
+   "notified": "2026-12-24T09:12:10+00:00",
+   "published": "2026-12-24T09:00:08+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "rIaTCsDZaj8": {
    "errors": 0,
    "first_seen": "2026-12-15T07:34:57+00:00",
@@ -44043,6 +44113,17 @@
    "first_seen": "2026-11-02T23:26:35+00:00",
    "published": "2026-11-02T23:14:28+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "ug8h4ilJgqY": {
+   "done_at": "2026-12-24T09:05:50+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T09:04:44+00:00",
+   "last_attempt": "2026-12-24T09:04:49+00:00",
+   "notified": "2026-12-24T09:12:08+00:00",
+   "published": "2026-12-24T09:00:35+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "uhLqH7E4OmY": {
