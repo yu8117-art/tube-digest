@@ -16302,6 +16302,21 @@
    "published": "2026-12-13T02:17:34+00:00",
    "status": "baseline"
   },
+  "KUSLvnWTW9I": {
+   "errors": 0,
+   "first_seen": "2026-12-24T10:49:49+00:00",
+   "published": "2026-12-24T10:45:34+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "📌 2027 연회원 멤버십 모집중! (지금 얼리버드 할인)\nhttps://www.genesispark.co.kr/classes/324608\n\n📌 수원 타임빌라스 롯데백화점 세금 특강! + 1:1 현장 질문 (1/16, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0349&yy=2026&lectSmsterCd=4&lectCd=0245\n\n📌 부산 롯데백화점 세금 특강! + 1:1 현장 질문 (1/30, 토, 오후 4시 30분)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0005&yy=2026&lectSmsterCd=4&lectCd=0718\n\n📌 강남(한티역) 롯데백화점 세금 특강! + 1:1 현장 질문 (2/21, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0013&yy=2026&lectSmsterCd=4&lectCd=0403\n\n📌 관악 롯데백화점 세금 특강! + 1:1 현장 질문 (2/27, 토, 오후 1시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0006&yy=2026&lectSmsterCd=4&lectCd=0876\n\n📌 강의 공지 및 할인 이벤트 등\n문자 알림 신청하기!\nhttps://forms.gle/FUcrQcijfLk9tcdb8",
+    "published": "2026-12-24T10:45:34+00:00",
+    "title": "주택수가 아니라 가액기준! 그런데 왜 세율이 올라가나요?",
+    "video_id": "KUSLvnWTW9I"
+   },
+   "wait_checks": 0
+  },
   "KUxNeE7BFXE": {
    "errors": 0,
    "first_seen": "2026-11-11T08:22:43+00:00",
@@ -22937,18 +22952,14 @@
    "wait_checks": 0
   },
   "TZT7HwHmz3E": {
+   "done_at": "2026-12-24T10:56:45+00:00",
    "errors": 0,
    "first_seen": "2026-12-24T10:34:46+00:00",
+   "last_attempt": "2026-12-24T10:56:03+00:00",
+   "notified": "2026-12-24T11:10:08+00:00",
    "published": "2026-12-24T10:20:52+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
-    "channel_name": "유튜브프렌즈",
-    "description": "AI에게 \"퀄리티 높게\" 한마디만 시키면 무엇이 나올까요. 코덱스의 아스트라 6.3과 클로드 페이블에게 같은 주문을 넣었더니, 6분과 20분 만에 코드로 짠 3D 영상이 왔고 결과는 게임 화면과 마네킹 손이었습니다.\n\n저녁 6시 반부터 밤 11시까지 다섯 시간. AI는 그대로 두고, 시킨 말과 쥐여 준 도구만 바꿨습니다. 블렌더로 도구를 바꾸고, 실사는 구글 플로우에 맡기고, 3번 거절당한 디자인은 방향을 바꾸고, 마지막엔 \"퀄리티 높게\" 대신 보고 싶은 장면을 적었습니다. 예시로 만든 건 토스트 가게 알바 영상입니다(12컷, 1분 16초, 288크레딧 — 요금제에 포함, 따로 낸 돈 없음).\n\n남은 4가지\n1. 실사는 생성형 모델 없이는 아쉽다\n2. 3D가 목적이면 블렌더·three.js로 충분하다\n3. 꼭 제일 좋다는 모델이 아니어도 된다\n4. 가장 오래 걸린 건 기다림이었다\n\n0:00 퀄리티가 왜 이렇게…\n0:28 대충 시켰을 때\n1:26 도구를 바꿨을 때\n2:27 실사는 생성형으로\n3:35 장면을 말했을 때\n4:09 남은 것 4가지\n\n완성된 예시 영상: https://youtu.be/VxYAu3IhZk4\n(2026년 12월 13일 작업 기록 기준)\n\n영상 작업 PC 주변 용품\n· 삼성전자 990 PRO PCIe 4.0 NVMe 1TB: https://link.coupang.com/a/iUlCY01eiO\n· 일리안 모니터 받침대 L 화이트: https://link.coupang.com/a/jJKwpDOZmC\n· 로지텍 PRO X SUPERLIGHT 2 무선 마우스: https://link.coupang.com/a/iUlCWsmjRY\n이 글에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n\n#AI활용 #프롬프트 #AI영상 #클로드 #코덱스",
-    "published": "2026-12-24T10:20:52+00:00",
-    "title": "AI한테 \"퀄리티 높게\"만 시키면 안 되는 이유 | 5시간 시켜 보고 알게 된 4가지",
-    "video_id": "TZT7HwHmz3E"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "T_GPAHtdwhI": {
@@ -26378,6 +26389,7 @@
   "Y9Cp6yc3M8k": {
    "errors": 0,
    "first_seen": "2026-12-24T10:04:50+00:00",
+   "last_attempt": "2026-12-24T10:56:45+00:00",
    "published": "2026-12-24T10:00:05+00:00",
    "status": "pending",
    "video": {
@@ -36152,6 +36164,16 @@
    "first_seen": "2026-10-09T08:14:39+00:00",
    "published": "2026-10-09T05:00:08+00:00",
    "status": "baseline"
+  },
+  "k2h-JQkMhjQ": {
+   "done_at": "2026-12-24T10:56:03+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T10:49:39+00:00",
+   "last_attempt": "2026-12-24T10:49:54+00:00",
+   "published": "2026-12-24T10:46:20+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "k2sSb__XGMU": {
    "errors": 0,
