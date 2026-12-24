@@ -24190,6 +24190,21 @@
    "published": "2026-08-14T10:00:15+00:00",
    "status": "baseline"
   },
+  "VQpRZzVGvV0": {
+   "errors": 0,
+   "first_seen": "2026-12-24T07:49:39+00:00",
+   "published": "2026-12-24T01:11:02+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "노르웨이·덴마크·스웨덴·핀란드는 무엇이 다를까요? 🗺️ 핀란드는 왜 스칸디나비아 3국에 포함되지 않을까요? ⚔️ 노르웨이 바이킹은 왜 아메리카 대륙으로, 스웨덴 바이킹은 왜 러시아로 향했을까요? 🚢 산맥과 해협이 4개국의 차이를 만들었다?! 🎅 북유럽 4개국의 지리·언어·역사를 두선생과 함께 알아보시죠! 😲\n\n🛫[지도로 읽는 세계사] 다른 편을 안 보셨다면?!🛬\n그린란드 vs 아이슬란드 https://youtu.be/v-T12sXHQqU\n홍해 1편 https://youtu.be/yJ-j_dfEMO4\n홍해 2편 https://youtu.be/O8H7hF5EH8s\n하와이 1편 https://youtu.be/YQ6bCZOvpiI\n하와이 2편 https://youtu.be/b4M8AV2j9Co\n호주와 오세아니아 https://youtu.be/dHBhtl7aaHc\n스페인 vs 포르투갈 https://youtu.be/11gs1nyMBPo\n인도 vs 파키스탄 https://youtu.be/kBmNFAZ4lDs\n유럽의 작은 나라들 https://youtu.be/G7D18NcKPLU\n아메리카의 작은 나라들 https://youtu.be/qWa_UqE4PTk\n홍콩 vs 마카오 https://youtu.be/nY8VJOgxVBI\n그리스 vs 튀르키예 https://youtu.be/NpijOzYegUg\n몽골 vs 신장 위구르 https://youtu.be/GafpQXlurno\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n『두선생의 지도로 읽는 세계사: 서양 편』 구매링크\n교보문고  https://bit.ly/3wPaskX\n『두선생의 지도로 읽는 세계사: 동양 편』 구매링크\n교보문고  https://bit.ly/3T6Aj1D\n예스24 https://bit.ly/45d9a4F\n알라딘 https://bit.ly/3T4R7pI\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n00:00 북유럽의 이미지\n04:25 용어 구분 : 스칸디나비아 vs 노르딕 vs 북유럽\n07:42 지리 구분 : 산맥과 바다\n13:33 민족과 역사 : 바이킹의 시대\n\n#북유럽 #스칸디나비아 #바이킹 #세계사 #세계지리 #두선생",
+    "published": "2026-12-24T01:11:02+00:00",
+    "title": "북유럽 4개국, 스칸디나비아 3국은 뭐가 다를까?｜노르웨이·덴마크·스웨덴·핀란드의 지리, 역사 아는 척하기",
+    "video_id": "VQpRZzVGvV0"
+   },
+   "wait_checks": 0
+  },
   "VSQ0z7HI9cs": {
    "done_at": "2026-12-10T10:06:29+00:00",
    "errors": 0,
@@ -30935,6 +30950,21 @@
    "published": "2026-11-06T22:18:20+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "d2vbPzpiSFE": {
+   "errors": 0,
+   "first_seen": "2026-12-24T07:49:39+00:00",
+   "published": "2026-12-24T07:43:16+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "노르웨이·덴마크·스웨덴·핀란드는 무엇이 다를까요? 🗺️ 핀란드는 왜 스칸디나비아 3국에 포함되지 않을까요? ⚔️ 노르웨이 바이킹은 왜 아메리카 대륙으로, 스웨덴 바이킹은 왜 러시아로 향했을까요? 🚢 산맥과 해협이 4개국의 차이를 만들었다?! 🎅 북유럽 4개국의 지리·언어·역사를 두선생과 함께 알아보시죠! 😲\n\n#북유럽 #스칸디나비아 #바이킹 #세계사 #세계지리 #두선생",
+    "published": "2026-12-24T07:43:16+00:00",
+    "title": "(선공개) 산타 마을은 2차대전 이후에 만들어졌다?!",
+    "video_id": "d2vbPzpiSFE"
+   },
    "wait_checks": 0
   },
   "d42gB61I85M": {
