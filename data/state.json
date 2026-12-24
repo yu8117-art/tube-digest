@@ -2821,7 +2821,7 @@
   "2_YLhdVhb3Y": {
    "errors": 0,
    "first_seen": "2026-12-24T08:04:50+00:00",
-   "last_attempt": "2026-12-24T08:05:16+00:00",
+   "last_attempt": "2026-12-24T08:19:48+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:12:41)",
    "published": "2026-12-24T07:55:05+00:00",
    "status": "pending",
