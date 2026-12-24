@@ -4819,6 +4819,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "57ejxPLvBG8": {
+   "errors": 0,
+   "first_seen": "2026-12-24T11:10:51+00:00",
+   "published": "2026-12-24T11:00:05+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+    "channel_name": "에스오디 SOD",
+    "description": "#에스오디 #인공지능 #중장비",
+    "published": "2026-12-24T11:00:05+00:00",
+    "title": "현실판 트랜스포머... 미친 AI 운전실력 ㄷㄷ",
+    "video_id": "57ejxPLvBG8"
+   },
+   "wait_checks": 0
+  },
   "57wGPSrlNj0": {
    "first_seen": "2026-12-16T02:34:44+00:00",
    "published": "2026-12-14T15:34:10+00:00",
@@ -15325,6 +15340,21 @@
    "published": "2026-11-14T08:30:08+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "IvQGrwKXgCQ": {
+   "errors": 0,
+   "first_seen": "2026-12-24T11:11:00+00:00",
+   "published": "2026-12-24T11:00:37+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "조코딩의 바이브 코딩 1인 창업 책: https://www.yes24.com/product/goods/189855418\nAX 컨설팅 및 교육 문의: https://jocodingax.ai\n조코헌트: https://jocohunt.jocoding.io/\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, 천사슥님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#Lyria4 #구글 #AI작곡",
+    "published": "2026-12-24T11:00:37+00:00",
+    "title": "수노 따라잡아버린 구글 Lyria 4",
+    "video_id": "IvQGrwKXgCQ"
+   },
    "wait_checks": 0
   },
   "Iw6FgfNoVnI": {
@@ -31185,6 +31215,22 @@
    },
    "wait_checks": 0
   },
+  "d1KCx46_mVk": {
+   "errors": 0,
+   "first_seen": "2026-12-24T11:10:50+00:00",
+   "last_attempt": "2026-12-24T11:11:03+00:00",
+   "published": "2026-12-24T11:00:23+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UChb4gtsgSdwMDktdLukfrfw",
+    "channel_name": "김진짜 Real KIM",
+    "description": "NordVPN 특별 혜택 받기: https://nordvpn.com/realkim\n대해킹시대 보안 필수품! 최대 84% 할인 + 4개월 보너스 (쿠폰코드: realkim)\n10대 기기 동시 연결! 30일내 환불 보장!\n\n인스타그램:\nhttps://www.instagram.com/kimjinjja10/?hl=ko\n비즈니스 문의:\nqksdidhkdwk@naver.com",
+    "published": "2026-12-24T11:00:23+00:00",
+    "title": "맨유만 가면 바보가 되는 이유",
+    "video_id": "d1KCx46_mVk"
+   },
+   "wait_checks": 0
+  },
   "d1Xx4y-YVnU": {
    "done_at": "2026-11-06T22:46:59+00:00",
    "errors": 0,
@@ -36170,6 +36216,7 @@
    "errors": 0,
    "first_seen": "2026-12-24T10:49:39+00:00",
    "last_attempt": "2026-12-24T10:49:54+00:00",
+   "notified": "2026-12-24T11:31:16+00:00",
    "published": "2026-12-24T10:46:20+00:00",
    "source": "video",
    "status": "done",
@@ -39773,6 +39820,21 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "oxYDrAB-ZJI": {
+   "errors": 0,
+   "first_seen": "2026-12-24T11:11:02+00:00",
+   "published": "2026-12-24T11:00:14+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 24\n     출연자 : 박종훈\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-24T11:00:14+00:00",
+    "title": "누가 내 머릿속 훔쳐봤냐 ㅋㅋ",
+    "video_id": "oxYDrAB-ZJI"
+   },
+   "wait_checks": 0
+  },
   "oypPXWH94G0": {
    "errors": 0,
    "first_seen": "2026-10-13T07:06:18+00:00",
@@ -40639,6 +40701,21 @@
    "published": "2026-11-27T09:30:22+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "q0A6xKdznLU": {
+   "errors": 0,
+   "first_seen": "2026-12-24T11:10:50+00:00",
+   "published": "2026-12-24T11:00:09+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "버섯으로 전자칩을 만든다?\n전기 자극을 '기억'하는 표고버섯부터 로봇을 움직이는 새송이버섯까지!\n\n버섯은 어떻게 전기를 '기억'할 수 있을까?\n버섯 전자칩의 성능은 어느 정도일까?\n과학자들은 왜 실리콘이 아닌 버섯에 주목할까?\n균사체 전자 소자의 가능성과 솔직한 한계를 안될과학 약님과 함께 알아봅니다!\n#버섯 #반도체 #균사체 #전자칩 #멤리스터 #표고버섯 #뉴로모픽 #친환경소재 #과학 #안될과학 #약\n\n◆ Thanks to \nEditor : 박수빈\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
+    "published": "2026-12-24T11:00:09+00:00",
+    "title": "균사체 컴퓨터? 버섯에 전기를 흘렸더니 기억하기 시작했다",
+    "video_id": "q0A6xKdznLU"
+   },
    "wait_checks": 0
   },
   "q0Aibk-1U7s": {
@@ -44965,6 +45042,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "vXwuakaBED8": {
+   "errors": 0,
+   "first_seen": "2026-12-24T11:10:57+00:00",
+   "published": "2026-12-24T11:00:18+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-24T11:00:18+00:00",
+    "title": "종부세가 왜 존재하는지 아시나요?",
+    "video_id": "vXwuakaBED8"
+   },
+   "wait_checks": 0
+  },
   "vY-1xGHxiUs": {
    "done_at": "2026-10-18T22:19:05+00:00",
    "errors": 0,
@@ -46032,6 +46124,21 @@
    "published": "2026-10-06T02:00:24+00:00",
    "status": "baseline"
   },
+  "xC3t8G_aqSI": {
+   "errors": 0,
+   "first_seen": "2026-12-24T11:10:55+00:00",
+   "published": "2026-12-24T11:00:23+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCAVdqlngIAxHtwlCA2hjv3A",
+    "channel_name": "집코노미",
+    "description": "최근 재개발 방법으로 도심 공공주택 복합사업(공도복)과 민간도심복합개발(민도복) 등이 주목받고 있습니다. 용적률 인센티브를 받아 고밀 개발을 통해 사업성을 확보하는 방식입니다. 다만 초기 단계에선 사업이 장기간 지연되거나 무산될 수 있다는 점을 유의해야 합니다.\n\n\n#재개발 #공도복 #민도복 #용적률 #공공재개발\n\n한국경제신문 구독하기\n📰https://members.hankyung.com/#rep-products\n\n한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기\n✅http://www.hankyung.com/premium9\n✅'한국경제' 앱에서도 이용할 수 있습니다\n✅한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정)\n프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다\n\n❤비즈니스 문의 jipconomytv@gmail.com\n\nⓒ영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다\n영상 내 일부 이미지는 게티이미지뱅크의 정식 라이선스를 받아 사용했습니다\n\n영상의 맥락과 상관없는 비방이나 악의적인 댓글은 예고 없이 삭제됩니다",
+    "published": "2026-12-24T11:00:23+00:00",
+    "title": "바로 이런 재개발 광고를 조심하세요 | 연수원",
+    "video_id": "xC3t8G_aqSI"
+   },
+   "wait_checks": 0
+  },
   "xCEYqRBXPwk": {
    "errors": 0,
    "first_seen": "2026-10-28T11:27:10+00:00",
@@ -46921,6 +47028,21 @@
     "published": "2026-12-11T13:05:01+00:00",
     "title": "의회 자리 때문에 생긴 좌파와 우파 #역사 #상식 #시사",
     "video_id": "y7V72VE-9Ts"
+   },
+   "wait_checks": 0
+  },
+  "y8SXTgUeurc": {
+   "errors": 0,
+   "first_seen": "2026-12-24T11:10:57+00:00",
+   "published": "2026-12-24T11:00:11+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "매주 화요일 저녁 8시 생방송 (촬영일 : 26년 12월 22일)\n\n🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n토허제 결국 연장됐다, 앞으로 부동산 시장에 벌어질 일들\n풀자니 집값, 묶자니 전셋값, 앞으로 부동산 시장에 벌어질 일들\n\"60억 넘던 집이 34억?\" 지금 부동산에서 벌어지는 이상 현상",
+    "published": "2026-12-24T11:00:11+00:00",
+    "title": "토허제 결국 연장됐다, 앞으로 부동산 시장에 벌어질 일들",
+    "video_id": "y8SXTgUeurc"
    },
    "wait_checks": 0
   },
