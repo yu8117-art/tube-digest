@@ -16249,6 +16249,17 @@
    },
    "wait_checks": 0
   },
+  "KGzconcRdp4": {
+   "done_at": "2026-12-24T11:33:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T11:31:47+00:00",
+   "last_attempt": "2026-12-24T11:32:30+00:00",
+   "notified": "2026-12-24T11:36:55+00:00",
+   "published": "2026-12-24T11:21:37+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "KIWz_P3LTUM": {
    "errors": 0,
    "first_seen": "2026-11-15T10:06:25+00:00",
@@ -45757,6 +45768,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "wcbGLnClwdU": {
+   "done_at": "2026-12-24T11:32:30+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T11:31:41+00:00",
+   "last_attempt": "2026-12-24T11:31:49+00:00",
+   "notified": "2026-12-24T11:36:54+00:00",
+   "published": "2026-12-24T11:30:31+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "wdgodMzNsN8": {
    "done_at": "2026-11-21T00:29:25+00:00",
    "errors": 0,
@@ -46125,18 +46147,14 @@
    "status": "baseline"
   },
   "xC3t8G_aqSI": {
+   "done_at": "2026-12-24T11:34:29+00:00",
    "errors": 0,
    "first_seen": "2026-12-24T11:10:55+00:00",
+   "last_attempt": "2026-12-24T11:33:06+00:00",
+   "notified": "2026-12-24T11:36:54+00:00",
    "published": "2026-12-24T11:00:23+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCAVdqlngIAxHtwlCA2hjv3A",
-    "channel_name": "집코노미",
-    "description": "최근 재개발 방법으로 도심 공공주택 복합사업(공도복)과 민간도심복합개발(민도복) 등이 주목받고 있습니다. 용적률 인센티브를 받아 고밀 개발을 통해 사업성을 확보하는 방식입니다. 다만 초기 단계에선 사업이 장기간 지연되거나 무산될 수 있다는 점을 유의해야 합니다.\n\n\n#재개발 #공도복 #민도복 #용적률 #공공재개발\n\n한국경제신문 구독하기\n📰https://members.hankyung.com/#rep-products\n\n한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기\n✅http://www.hankyung.com/premium9\n✅'한국경제' 앱에서도 이용할 수 있습니다\n✅한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정)\n프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다\n\n❤비즈니스 문의 jipconomytv@gmail.com\n\nⓒ영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다\n영상 내 일부 이미지는 게티이미지뱅크의 정식 라이선스를 받아 사용했습니다\n\n영상의 맥락과 상관없는 비방이나 악의적인 댓글은 예고 없이 삭제됩니다",
-    "published": "2026-12-24T11:00:23+00:00",
-    "title": "바로 이런 재개발 광고를 조심하세요 | 연수원",
-    "video_id": "xC3t8G_aqSI"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "xCEYqRBXPwk": {
@@ -47034,6 +47052,7 @@
   "y8SXTgUeurc": {
    "errors": 0,
    "first_seen": "2026-12-24T11:10:57+00:00",
+   "last_attempt": "2026-12-24T11:34:29+00:00",
    "published": "2026-12-24T11:00:11+00:00",
    "status": "pending",
    "video": {
