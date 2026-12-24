@@ -24069,6 +24069,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "UpWHFwaHRbk": {
+   "done_at": "2026-12-24T23:05:12+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T23:04:46+00:00",
+   "last_attempt": "2026-12-24T23:04:49+00:00",
+   "notified": "2026-12-24T23:05:14+00:00",
+   "published": "2026-12-24T23:00:25+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "UqQ0OuPZxk4": {
    "errors": 0,
    "first_seen": "2026-11-04T23:45:44+00:00",
@@ -33318,6 +33329,21 @@
     "published": "2026-12-11T09:00:29+00:00",
     "title": "모든걸 벡터 SVG로 바꿔주는 오픈소스",
     "video_id": "fze72TGdx6I"
+   },
+   "wait_checks": 0
+  },
+  "fzjJLd8oKIo": {
+   "errors": 0,
+   "first_seen": "2026-12-24T23:04:44+00:00",
+   "published": "2026-12-24T23:00:36+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "",
+    "published": "2026-12-24T23:00:36+00:00",
+    "title": "2차 공공기관 이전 발표! 타격 받을 곳은?",
+    "video_id": "fzjJLd8oKIo"
    },
    "wait_checks": 0
   },
