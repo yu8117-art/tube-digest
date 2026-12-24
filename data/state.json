@@ -3132,15 +3132,7 @@
    "errors": 0,
    "first_seen": "2026-12-24T03:04:39+00:00",
    "published": "2026-12-24T02:59:13+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-24T02:59:13+00:00",
-    "title": "수원, 정상빈 영입 안 한다? 이정효 감독 전술에 안 맞는 걸까?? / 맨유 옵타 데이터 분석",
-    "video_id": "33G8QFFTjzM"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "33_JIZWdDb8": {
@@ -9204,6 +9196,13 @@
     "title": "대한민국이 원전 기술 자립에 나선 이유?!",
     "video_id": "ArzU9cWC-78"
    },
+   "wait_checks": 0
+  },
+  "AsIRZPCbYSs": {
+   "errors": 0,
+   "first_seen": "2026-12-24T04:49:44+00:00",
+   "published": "2026-12-21T03:36:36+00:00",
+   "status": "skipped_old",
    "wait_checks": 0
   },
   "Au2jZfQ9-kU": {
@@ -29946,6 +29945,17 @@
    "first_seen": "2026-10-09T08:14:40+00:00",
    "published": "2026-10-07T21:25:08+00:00",
    "status": "baseline"
+  },
+  "c5OmST31HzE": {
+   "done_at": "2026-12-24T04:50:10+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T04:49:39+00:00",
+   "last_attempt": "2026-12-24T04:49:51+00:00",
+   "notified": "2026-12-24T04:50:11+00:00",
+   "published": "2026-12-24T04:43:27+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "c5p4YYEWH_I": {
    "first_seen": "2026-10-09T08:14:36+00:00",
