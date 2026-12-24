@@ -3128,6 +3128,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "33G8QFFTjzM": {
+   "errors": 0,
+   "first_seen": "2026-12-24T03:04:39+00:00",
+   "published": "2026-12-24T02:59:13+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-24T02:59:13+00:00",
+    "title": "수원, 정상빈 영입 안 한다? 이정효 감독 전술에 안 맞는 걸까?? / 맨유 옵타 데이터 분석",
+    "video_id": "33G8QFFTjzM"
+   },
+   "wait_checks": 0
+  },
   "33_JIZWdDb8": {
    "errors": 0,
    "first_seen": "2026-11-12T11:41:15+00:00",
@@ -46518,6 +46533,17 @@
     "title": "아무것도 없는 진공에서 빛이 만들어진다?!",
     "video_id": "ySYQdcZtpQ4"
    },
+   "wait_checks": 0
+  },
+  "yStMD1i1hN0": {
+   "done_at": "2026-12-24T03:05:05+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T03:04:40+00:00",
+   "last_attempt": "2026-12-24T03:04:44+00:00",
+   "notified": "2026-12-24T03:05:06+00:00",
+   "published": "2026-12-24T03:00:37+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "yTz1y3uW-yo": {
