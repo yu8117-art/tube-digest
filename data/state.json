@@ -18829,7 +18829,7 @@
   "NrjSxs8nBu0": {
    "errors": 0,
    "first_seen": "2026-12-24T10:04:37+00:00",
-   "last_attempt": "2026-12-24T11:39:55+00:00",
+   "last_attempt": "2026-12-24T12:07:07+00:00",
    "published": "2026-12-24T10:00:13+00:00",
    "status": "pending",
    "video": {
@@ -31209,19 +31209,14 @@
    "wait_checks": 0
   },
   "d1KCx46_mVk": {
+   "done_at": "2026-12-24T12:05:28+00:00",
    "errors": 0,
    "first_seen": "2026-12-24T11:10:50+00:00",
-   "last_attempt": "2026-12-24T11:11:03+00:00",
+   "last_attempt": "2026-12-24T12:04:52+00:00",
+   "notified": "2026-12-24T12:18:58+00:00",
    "published": "2026-12-24T11:00:23+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UChb4gtsgSdwMDktdLukfrfw",
-    "channel_name": "김진짜 Real KIM",
-    "description": "NordVPN 특별 혜택 받기: https://nordvpn.com/realkim\n대해킹시대 보안 필수품! 최대 84% 할인 + 4개월 보너스 (쿠폰코드: realkim)\n10대 기기 동시 연결! 30일내 환불 보장!\n\n인스타그램:\nhttps://www.instagram.com/kimjinjja10/?hl=ko\n비즈니스 문의:\nqksdidhkdwk@naver.com",
-    "published": "2026-12-24T11:00:23+00:00",
-    "title": "맨유만 가면 바보가 되는 이유",
-    "video_id": "d1KCx46_mVk"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "d1Xx4y-YVnU": {
@@ -45697,6 +45692,21 @@
    "published": "2026-11-11T08:00:39+00:00",
    "status": "baseline"
   },
+  "w_l_1veXJvE": {
+   "errors": 0,
+   "first_seen": "2026-12-24T12:04:43+00:00",
+   "published": "2026-12-24T12:00:23+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/",
+    "published": "2026-12-24T12:00:23+00:00",
+    "title": "\"공격축구 vs 실리축구\" 강등싸움 하는 맨유, 수비라인 내려야 할까?",
+    "video_id": "w_l_1veXJvE"
+   },
+   "wait_checks": 0
+  },
   "waUz-rbheh8": {
    "errors": 0,
    "first_seen": "2026-11-18T08:43:50+00:00",
@@ -47020,19 +47030,14 @@
    "wait_checks": 0
   },
   "y8SXTgUeurc": {
+   "done_at": "2026-12-24T12:07:07+00:00",
    "errors": 0,
    "first_seen": "2026-12-24T11:10:57+00:00",
-   "last_attempt": "2026-12-24T11:34:29+00:00",
+   "last_attempt": "2026-12-24T12:05:28+00:00",
+   "notified": "2026-12-24T12:18:58+00:00",
    "published": "2026-12-24T11:00:11+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "매주 화요일 저녁 8시 생방송 (촬영일 : 26년 12월 22일)\n\n🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n토허제 결국 연장됐다, 앞으로 부동산 시장에 벌어질 일들\n풀자니 집값, 묶자니 전셋값, 앞으로 부동산 시장에 벌어질 일들\n\"60억 넘던 집이 34억?\" 지금 부동산에서 벌어지는 이상 현상",
-    "published": "2026-12-24T11:00:11+00:00",
-    "title": "토허제 결국 연장됐다, 앞으로 부동산 시장에 벌어질 일들",
-    "video_id": "y8SXTgUeurc"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "yA-7Ufx8WLA": {
