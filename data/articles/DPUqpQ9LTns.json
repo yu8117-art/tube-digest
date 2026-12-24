@@ -1,0 +1,93 @@
+{
+ "video": {
+  "video_id": "DPUqpQ9LTns",
+  "channel_id": "UCe4oDJjIzt5v352oIdWdp3Q",
+  "channel_name": "GAYUN AI",
+  "title": "직장인 PPT 노가다, 오늘부로 클로드로 완벽하게 끝내드립니다. (프롬프트 + 템플릿 전부 무료로 드림)",
+  "published": "2026-11-27T10:00:37+00:00",
+  "description": "PPT의 시대는 이제 끝났습니다. PPT 만들 때마다 속절없이 흘러가는 시간이 너무 야속하지 않으셨나요? 축하드립니다. 오늘부터 PPT 노가다는 끝났습니다.\n\nAI와 함께라면 PPT 제작도 10분 컷 가능합니다.\n오늘은 클로드 코드(Claude Code)로 HTML 발표 자료를 만듭니다. 모션이 있는 인터렉티브 PPT입니다. 사진은 Abocado AI MCP로 고퀄리티로 만들어 넣어 사용합니다.\n\n제가 만든 모션 템플릿에 주제 한 줄만 바꿔 넣는 빠른 길부터, 다 만든 자료를 다른 회사 느낌으로 통째로 갈아입히는 법, getdesign.md로 내가 좋아하는 회사 느낌의 템플릿을 직접 만드는 법까지 클릭 하나하나 그대로 보여 드립니다.\n\n▶ 오늘 실습 자료 무료 받기: https://www.latpeed.com/products/YGKZ4\n\n▶ AI 101 방과후 클래스 — 템플릿 여섯 개 더 받으러가기!\nhttps://www.latpeed.com/memberships/6a7551f3658e807617a31021\n\n▶ Abocado AI — 발표 자료에 들어갈 사진 만들기 (MCP 연결): https://abocado.ai\n\n00:00 인트로 — 움직이는 HTML 발표 자료\n01:23 PART 01. 왜 HTML 발표 자료인가\n02:46 PART 02. 오늘의 세 도구 (클로드 코드 · getdesign.md · Abocado AI)\n05:08 PART 03. 준비하기 — 폴더 · 클로드 코드 · MCP 연결\n07:43 PART 04. 빠른 길 — 템플릿에 주제 한 줄\n10:42 PART 05. 내 스타일 길 — 다른 느낌 템플릿 적용하기\n13:49 내 템플릿 만들기 (getdesign.md)\n15:07 정리 & 오늘의 과제\n\n📩 비즈니스 & 협업 문의: ceo@gayunai.com\n\n#클로드 #ppt #html #aippt #ai디자인 #claude #gpt #아스트라 #htmlppt #피피티 #발표",
+  "url": "https://www.youtube.com/watch?v=DPUqpQ9LTns"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/DPUqpQ9LTns/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1005,
+ "summary": {
+  "headline": "직장인 PPT 노가다 끝, 클로드와 HTML로 10분 만에 만들기",
+  "thumbnail_text": "PPT의 시대는 끝 앞으로는 HTML로 만드세요",
+  "thumbnail_answer": "클로드 코드와 HTML 발표 자료를 활용하면 초등학생도 클릭 몇 번으로 모션이 있는 고퀄리티 발표 자료를 만들 수 있다.",
+  "conclusion": "PPT 제작에 쓰던 노가다 시간을 줄이고 내용 고민에 집중할 수 있다. 클로드 코드와 템플릿 프롬프트를 활용하면 초보자도 전문가 수준의 인터렉티브 HTML 발표 자료를 만들 수 있다. 복잡한 코딩 없이 프롬프트 한 줄과 주제 변경만으로 다양한 스타일을 구현할 수 있다.",
+  "key_points": [
+   "마이크로소프트 PPT 대신 웹 브라우저로 여는 HTML 발표 자료가 미래다.",
+   "클로드 코드를 활용하면 코딩을 몰라도 폴더 안에서 직접 파일을 생성하고 수정할 수 있다.",
+   "Abocado AI MCP를 연동하면 발표 자료에 들어갈 고퀄리티 이미지를 자동으로 생성·삽입한다.",
+   "겟디자인(getdesign.md)은 유명 회사들의 디자인 규칙을 AI가 읽을 수 있도록 정리해 둔 설계도다.",
+   "빠른 길은 준비된 모션 템플릿에 주제 한 줄만 바꿔 넣는 방식이다.",
+   "내 스타일 길은 겟디자인 설계를 활용해 완전히 다른 회사 느낌으로 통째로 갈아입히는 방식이다.",
+   "발표 자료의 엔진(기능)과 차체(생김새·디자인 규칙)를 분리하여 원하는 스타일을 조합할 수 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인트로",
+    "points": [
+     "움직이는 HTML 발표 자료 소개",
+     "PPT 야근을 끝내는 완벽한 방법 제시"
+    ]
+   },
+   {
+    "seconds": 83,
+    "title": "PART 01. 왜 HTML 발표 자료인가",
+    "points": [
+     "마이크로소프트 PPT가 아닌 HTML로 발표 자료를 만드는 이유 설명",
+     "복잡한 언어 없이 AI와 함께 수정이 용이하고 반응형 화면 구현 가능"
+    ]
+   },
+   {
+    "seconds": 166,
+    "title": "PART 02. 오늘의 세 도구",
+    "points": [
+     "클로드 코드, getdesign.md, Abocado AI MCP의 역할 소개",
+     "코딩 없이 한글 명령어로 파일 생성이 가능한 이유 설명"
+    ]
+   },
+   {
+    "seconds": 308,
+    "title": "PART 03. 준비하기",
+    "points": [
+     "발표자료 작업 폴더 생성 및 예시 파일 세팅",
+     "클로드 코드 실행 및 MCP를 통한 Abocado AI 연결 방법 안내"
+    ]
+   },
+   {
+    "seconds": 463,
+    "title": "PART 04. 빠른 길",
+    "points": [
+     "기존 모션 템플릿에 주제와 예시 자료를 넣어 빠르게 완성하는 방법",
+     "클로드 코드가 계획을 세우고 이미지를 자동으로 만들어 채우는 과정 확인"
+    ]
+   },
+   {
+    "seconds": 642,
+    "title": "PART 05. 내 스타일 길",
+    "points": [
+     "다른 회사의 디자인 느낌으로 발표 자료를 통째로 갈아입히는 방법",
+     "디자인 규칙과 템플릿을 조합해 전혀 다른 분위기의 결과물 만들기"
+    ]
+   }
+  ],
+  "tags": [
+   "클로드",
+   "ppt",
+   "html",
+   "aippt",
+   "claude"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 93655,
+   "output_tokens": 899
+  }
+ },
+ "created_at": "2026-12-24T16:33:07+00:00",
+ "requested": "2026-12-24T16:33:07+00:00"
+}
