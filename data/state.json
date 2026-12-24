@@ -23800,6 +23800,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "UssuW_1_7qg": {
+   "errors": 0,
+   "first_seen": "2026-12-24T07:04:38+00:00",
+   "published": "2026-12-24T07:00:39+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "지구의 거대한 보일러가 멈춘다면 어떤 일이 벌어질까요? 대서양 자오면 역전 순환(AMOC)은 저위도의 따뜻한 바닷물을 북쪽으로 운반하며 지구의 기후를 조절하는 중요한 역할을 합니다. 하지만 지구온난화로 인해 이러한 해양 순환이 약해질 가능성이 제기되고 있는데요. AMOC가 크게 약화되거나 붕괴할 경우 유럽의 기후 변화, 아프리카의 가뭄, 북미 동부 해안의 해수면 상승 등 전 세계에 상당한 영향을 미칠 수 있습니다. 지구의 기후를 조절하는 거대한 해양 순환 시스템에 대해 알아보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#AMOC #대서양자오면역전순환 #해류 #해양순환 #기후변화 #지구온난화 #기후위기 #안될과학",
+    "published": "2026-12-24T07:00:39+00:00",
+    "title": "지구의 거대한 보일러가 멈춘다면?!",
+    "video_id": "UssuW_1_7qg"
+   },
+   "wait_checks": 0
+  },
   "Utb4tsQvz94": {
    "errors": 0,
    "first_seen": "2026-12-02T08:34:40+00:00",
@@ -31228,6 +31243,21 @@
    "source": "video",
    "status": "done",
    "transcript_status": "blocked:RequestBlocked",
+   "wait_checks": 0
+  },
+  "dRkbrrEHriY": {
+   "errors": 0,
+   "first_seen": "2026-12-24T07:04:41+00:00",
+   "published": "2026-12-24T06:35:22+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#축구 #정상빈  #K리그 #비하인드",
+    "published": "2026-12-24T06:35:22+00:00",
+    "title": "[이거 말해도 되나?] 수원이 거절했다? 정상빈 왜 못 오나  (w. 강성주 해설위원)",
+    "video_id": "dRkbrrEHriY"
+   },
    "wait_checks": 0
   },
   "dRnL_432Oo4": {
@@ -41761,6 +41791,17 @@
    "notified": "2026-11-26T18:23:20+00:00",
    "published": "2026-11-26T08:30:50+00:00",
    "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "ryhVtt-jedo": {
+   "done_at": "2026-12-24T07:06:05+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T07:04:47+00:00",
+   "last_attempt": "2026-12-24T07:04:48+00:00",
+   "notified": "2026-12-24T07:06:06+00:00",
+   "published": "2026-12-24T07:00:31+00:00",
+   "source": "video_notes",
    "status": "done",
    "wait_checks": 0
   },
