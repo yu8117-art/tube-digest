@@ -33628,6 +33628,21 @@
    "published": "2026-05-15T09:00:57+00:00",
    "status": "baseline"
   },
+  "h50CWyD1Wys": {
+   "errors": 0,
+   "first_seen": "2026-12-24T06:04:37+00:00",
+   "published": "2026-12-24T06:00:06+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCoCvTlU0KpNYwnMIgs7MPrA",
+    "channel_name": "보다 BODA",
+    "description": "🚀풀버전 보러가기🚀\nhttps://youtu.be/sgDSAKZj5qE  (과학을 보다 EP.235)\n\n\n광고 및 비즈니스 문의:  boooda.kr@gmail.com",
+    "published": "2026-12-24T06:00:06+00:00",
+    "title": "달리는 자동차가 1시간마다 쏟아내는 데이터의 충격적인 양",
+    "video_id": "h50CWyD1Wys"
+   },
+   "wait_checks": 0
+  },
   "h6oZCFyKO7s": {
    "errors": 0,
    "first_seen": "2026-12-07T11:49:38+00:00",
@@ -34036,6 +34051,17 @@
     "title": "트럼프 중간선거 참패, 보수 텃밭 텍사스도 뺏겼다",
     "video_id": "hdLoTmLrrBk"
    },
+   "wait_checks": 0
+  },
+  "hdrxHDz6FlA": {
+   "done_at": "2026-12-24T06:05:08+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-24T06:04:48+00:00",
+   "last_attempt": "2026-12-24T06:04:48+00:00",
+   "notified": "2026-12-24T06:05:09+00:00",
+   "published": "2026-12-24T06:00:58+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "hdualf1tcrA": {
