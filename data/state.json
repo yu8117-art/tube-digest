@@ -3602,19 +3602,14 @@
    "wait_checks": 0
   },
   "3bayz0MbuL8": {
+   "done_at": "2026-12-24T11:55:25+00:00",
    "errors": 0,
    "first_seen": "2026-12-24T10:34:38+00:00",
-   "last_attempt": "2026-12-24T10:34:46+00:00",
+   "last_attempt": "2026-12-24T11:49:44+00:00",
+   "notified": "2026-12-24T11:55:52+00:00",
    "published": "2026-12-24T10:30:33+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#수원 #이정효 #축구 #k리그",
-    "published": "2026-12-24T10:30:33+00:00",
-    "title": "\"정상빈 복귀, 수원이 거절했다?\" 이정효가 쓰는 정상빈, 전술에 안 어울릴까? 아쉽지만 현실적인 선택이다",
-    "video_id": "3bayz0MbuL8"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "3bq2MlrBKCM": {
@@ -26417,7 +26412,7 @@
   "Y9Cp6yc3M8k": {
    "errors": 0,
    "first_seen": "2026-12-24T10:04:50+00:00",
-   "last_attempt": "2026-12-24T10:56:45+00:00",
+   "last_attempt": "2026-12-24T11:55:26+00:00",
    "published": "2026-12-24T10:00:05+00:00",
    "status": "pending",
    "video": {
