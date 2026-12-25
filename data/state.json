@@ -4255,6 +4255,22 @@
    "status": "done",
    "wait_checks": 0
   },
+  "4RY29ef9bwM": {
+   "errors": 0,
+   "first_seen": "2026-12-25T10:19:32+00:00",
+   "last_attempt": "2026-12-25T10:19:48+00:00",
+   "published": "2026-12-25T10:17:30+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "0:00 故워런 버핏 옹으 유산 210조원의 행방\n6:45 존슨 황의 놀라운 상속 계획 기법\n15:33 주가라는 것이 꼭 올라야 하는 것일까?",
+    "published": "2026-12-25T10:17:30+00:00",
+    "title": "버핏은 정말 210조원의 재산 중 99%를 기부했을까?",
+    "video_id": "4RY29ef9bwM"
+   },
+   "wait_checks": 0
+  },
   "4SJFrXDtMA0": {
    "errors": 0,
    "first_seen": "2026-10-13T12:08:47+00:00",
