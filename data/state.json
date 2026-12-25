@@ -8274,6 +8274,21 @@
    },
    "wait_checks": 0
   },
+  "9WCfelC_PtU": {
+   "errors": 0,
+   "first_seen": "2026-12-25T02:04:39+00:00",
+   "published": "2026-12-25T02:00:21+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "서로 다른 우주가 충돌하면서 세계가 파괴되는 마블의 인커전(Incursion)! 과연 실제 과학으로도 설명할 수 있는 현상일까요? 현대 물리학에서도 다중우주의 가능성을 다루는 여러 이론과 가설이 존재하지만, 다른 우주의 존재는 아직 관측을 통해 입증되지 않았습니다. 영화 '어벤져스: 둠스데이' 속 인커전을 통해 실제 과학과 영화적 상상력의 경계에 대해 이야기해 봅니다. 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#마블 #어벤져스 #어벤져스둠스데이 #둠스데이 #MCU #인커전 #멀티버스 #다중우주 #안될과학",
+    "published": "2026-12-25T02:00:21+00:00",
+    "title": "마블의 인커전, 과학적으로 설명할 수 있을까?!",
+    "video_id": "9WCfelC_PtU"
+   },
+   "wait_checks": 0
+  },
   "9XJWXFFIIbo": {
    "done_at": "2026-12-23T11:08:10+00:00",
    "errors": 0,
@@ -26216,6 +26231,17 @@
    "first_seen": "2026-11-02T16:42:18+00:00",
    "published": "2026-11-02T16:12:10+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "XlbwLlVYD6Q": {
+   "done_at": "2026-12-25T02:05:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-25T02:04:37+00:00",
+   "last_attempt": "2026-12-25T02:04:52+00:00",
+   "notified": "2026-12-25T02:05:19+00:00",
+   "published": "2026-12-25T02:00:24+00:00",
+   "source": "metadata",
+   "status": "done",
    "wait_checks": 0
   },
   "XnZTFg_Vats": {
