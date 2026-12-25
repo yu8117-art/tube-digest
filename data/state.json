@@ -38770,6 +38770,17 @@
    "transcript_status": "blocked:RequestBlocked+gemini",
    "wait_checks": 0
   },
+  "mwaTaIaZJWY": {
+   "done_at": "2026-12-25T07:20:06+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-25T07:19:50+00:00",
+   "last_attempt": "2026-12-25T07:19:52+00:00",
+   "notified": "2026-12-25T07:20:07+00:00",
+   "published": "2026-12-25T07:10:33+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "mxYsXkqvckI": {
    "errors": 0,
    "first_seen": "2026-11-04T07:54:39+00:00",
