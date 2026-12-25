@@ -9803,6 +9803,21 @@
    },
    "wait_checks": 0
   },
+  "BTTYosH9nj0": {
+   "errors": 0,
+   "first_seen": "2026-12-25T08:34:45+00:00",
+   "published": "2026-12-25T08:30:12+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n정년 65세까지 늘어나면 집값 결국 이렇게 됩니다\n\n☞촬영일: 26년 12월 18일",
+    "published": "2026-12-25T08:30:12+00:00",
+    "title": "정년 65세까지 늘어나면 집값 결국 이렇게 됩니다 [손진석 기자]",
+    "video_id": "BTTYosH9nj0"
+   },
+   "wait_checks": 0
+  },
   "BTg1OXXx2SY": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-07-09T14:57:11+00:00",
@@ -22084,6 +22099,17 @@
    "first_seen": "2026-11-16T18:27:24+00:00",
    "published": "2026-11-16T11:02:34+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "RnUJLqzHz0s": {
+   "done_at": "2026-12-25T08:35:52+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-25T08:34:42+00:00",
+   "last_attempt": "2026-12-25T08:34:51+00:00",
+   "notified": "2026-12-25T08:35:53+00:00",
+   "published": "2026-12-25T08:30:01+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "RoMQq5ik_tE": {
