@@ -6311,6 +6311,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "6zOmwDwiFCY": {
+   "done_at": "2026-12-25T03:05:07+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-25T03:04:50+00:00",
+   "last_attempt": "2026-12-25T03:04:50+00:00",
+   "notified": "2026-12-25T03:06:04+00:00",
+   "published": "2026-12-25T03:00:08+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "7-I7kX05OJ4": {
    "errors": 0,
    "first_seen": "2026-10-21T19:39:14+00:00",
@@ -28337,6 +28348,22 @@
    "published": "2026-10-02T07:40:30+00:00",
    "status": "baseline"
   },
+  "_WSeIHc2HGY": {
+   "errors": 0,
+   "first_seen": "2026-12-25T03:04:46+00:00",
+   "last_attempt": "2026-12-25T03:05:07+00:00",
+   "published": "2026-12-25T03:00:07+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n\"서울이 이전같지 않네요\" 지금 경기도에서 벌어지는 일들\n벌써 '여기'까지 번졌어요, 수도권 집값 이제 이렇게 됩니다\n외곽 아파트까지 번질 거예요, 수도권 집값 이제 이렇게 됩니다",
+    "published": "2026-12-25T03:00:07+00:00",
+    "title": "\"서울이 이전같지 않네요\" 지금 경기도에서 벌어지는 일들 [나무좋아 2부]",
+    "video_id": "_WSeIHc2HGY"
+   },
+   "wait_checks": 0
+  },
   "_Wi3bsusmeI": {
    "errors": 0,
    "first_seen": "2026-10-25T20:14:51+00:00",
@@ -45601,6 +45628,21 @@
     "published": "2026-11-20T06:00:12+00:00",
     "title": "한국은 센터, 일본은 구석, 러시아는 어디?",
     "video_id": "vwPGlBBVuuw"
+   },
+   "wait_checks": 0
+  },
+  "vxu8MAjMfD0": {
+   "errors": 0,
+   "first_seen": "2026-12-25T03:04:46+00:00",
+   "published": "2026-12-25T03:00:09+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCFhF5oooL5ugxHKvTxBD75Q",
+    "channel_name": "땅집고",
+    "description": "🏠8주 먼저 계약하면 8.8% 할인!\n\n이사 공백, 인테리어 공사, 발령·파견까지\n잠시 머물 집이 필요하다면 단단홈즈에서 찾아보세요.\n\n✔ 이벤트 기간 : 2026.11.25 ~ 2027.1.31\n\n👉 방 둘러보러 가기\nhttps://ader.dandanhomes.com/tvt76qo\n\n👉 프로모션 자세히 보기\nhttps://ader.dandanhomes.com/d1aan4l\n\n📌 땅집고TV 구독하고 남들보다 빠른 부동산 안목을 키우세요\n​👉 지금 바로 구독·좋아요·알림설정까지! http://bit.ly/3RmNLky\n오늘 영상에 대한 여러분의 의견도 댓글로 자유롭게 남겨주세요💬",
+    "published": "2026-12-25T03:00:09+00:00",
+    "title": "5차 철도망 추가 검토 35곳, 희망고문일까? 실제 부활 사례 3가지 #국가철도망 #추가검토 #달빛철도",
+    "video_id": "vxu8MAjMfD0"
    },
    "wait_checks": 0
   },
