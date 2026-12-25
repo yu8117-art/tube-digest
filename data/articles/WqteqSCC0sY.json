@@ -1,0 +1,57 @@
+{
+ "video": {
+  "video_id": "WqteqSCC0sY",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"수원의 답답한 이적시장\" 정상빈-황재원, 둘 다 영입 놓치나? 수원 영입 왜 이렇게 아쉬울까 [이거 말해도 되나?]",
+  "published": "2026-12-25T09:00:06+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#k리그 #수원 #축구 #이정효 #정상빈 #황재원",
+  "url": "https://www.youtube.com/watch?v=WqteqSCC0sY"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/WqteqSCC0sY/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1710,
+ "summary": {
+  "headline": "수원의 아쉬운 이적시장, 정상빈과 황재원 영입 실패?",
+  "thumbnail_text": "수원의 아쉬운 이적시장 정상빈-황재원 놓치나",
+  "thumbnail_answer": "정상빈과 황재원 모두 영입이 불발되거나 불확실한 상태다.",
+  "conclusion": "수원은 예산의 한계와 이적시장 변수로 인해 원하는 선수 영입에 어려움을 겪고 있다. 팬들의 기대와 달리 현실적인 제약이 크며, 이적시장에서 아쉬운 행보를 보이고 있다.",
+  "key_points": [
+   "정상빈의 수원 복귀는 샐러리캡과 전력 밸런스 문제로 현실적으로 어렵다.",
+   "황재원 영입 역시 구단 간 입장 차이와 예산 문제로 확정되지 않았다.",
+   "수원은 이적시장에서 뚜렷한 성과를 내지 못하고 팬들의 아쉬움을 사고 있다.",
+   "이정효 감독의 전술에 맞는 선수 구성과 예산 배분이 시급하다."
+  ],
+  "timeline": [
+   {
+    "seconds": 31,
+    "title": "정상빈 복귀가 어려운 이유",
+    "points": [
+     "다른 포지션과의 샐러리캡 밸런스 문제",
+     "동일 포지션 선수들과의 경쟁 및 예산 부족"
+    ]
+   },
+   {
+    "seconds": 919,
+    "title": "수원의 이적시장과 영업 예산",
+    "points": [
+     "타 팀에 비해 부족한 이적 예산",
+     "이정효 감독의 전술에 맞는 선수 구성의 한계"
+    ]
+   }
+  ],
+  "tags": [
+   "수원삼성",
+   "K리그",
+   "정상빈",
+   "황재원",
+   "이정효"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 157397,
+   "output_tokens": 608
+  }
+ },
+ "created_at": "2026-12-25T09:06:12+00:00"
+}
