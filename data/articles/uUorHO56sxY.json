@@ -1,0 +1,43 @@
+{
+ "video": {
+  "video_id": "uUorHO56sxY",
+  "channel_id": "UC3p-0EWA8OXko2EUDUXAy5w",
+  "channel_name": "서울경제TV",
+  "title": "네카오 막히자마자 갈아탔다…피클, 통신사 끌어들여 판 뒤집는다",
+  "published": "2026-12-24T07:13:06+00:00",
+  "description": "* 본 방송은 12월 24일에 촬영하였습니다. 시청에 참고하시길 바랍니다.\n\n#피클 #피클서비스 #네이버 #카카오 #통신사 #통신업계 #AI플랫폼 #디지털플랫폼 #플랫폼경쟁 #IT산업",
+  "url": "https://www.youtube.com/watch?v=uUorHO56sxY"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/uUorHO56sxY/maxresdefault.jpg",
+ "source": "video",
+ "duration": 96,
+ "summary": {
+  "headline": "AI 에이전트 시장 진출한 피클과 통신사의 전략",
+  "thumbnail_text": "네카오 막히자마자 갈아탔다…피클, 통신사 끌어들여 판 뒤집는다",
+  "thumbnail_answer": "네이버와 카카오의 제재와 차단 속에서 피클은 KT와 LG유플러스 등 통신사를 새로운 사업 파트너로 확보해 AI 에이전트 시장에서 판도를 바꾸려 한다.",
+  "conclusion": "네이버와 카카오가 피클과의 연동 및 기능을 제한하면서 피클은 KT와 LG유플러스라는 통신 우군을 확보했다. 통신사의 강력한 인프라와 AI 기술을 바탕으로 신흥 강자인 피클이 국내 플랫폼 시장에서 판도를 뒤집을지 주목된다.",
+  "key_points": [
+   "스타트업 피클이 KT와 LG유플러스를 우군으로 확보했다.",
+   "국내 출시 두 달 만에 월간 활성 이용자 120만 명을 기록했다.",
+   "네이버는 이용자 보호 등을 이유로 피클과 네이버 계정 연동을 제한했다.",
+   "카카오는 피클의 카카오톡 메시지 읽기와 전송 기능을 막았다.",
+   "피클은 통신사의 AI 인프라와 기술을 활용해 서비스 신뢰도를 높이고 있다.",
+   "통신사 AI 에이전트와 피클의 맞대결로 국내 AI 에이전트 시장 경쟁이 치열해지고 있다."
+  ],
+  "timeline": [],
+  "tags": [
+   "피클",
+   "네이버",
+   "카카오",
+   "통신사",
+   "AI에이전트"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 10432,
+   "output_tokens": 404
+  }
+ },
+ "created_at": "2026-12-25T23:12:37+00:00",
+ "requested": "2026-12-25T23:12:37+00:00"
+}
