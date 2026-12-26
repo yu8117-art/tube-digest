@@ -24396,6 +24396,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "UNRnA6Y9Voc": {
+   "done_at": "2026-12-26T23:05:32+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-26T23:04:41+00:00",
+   "last_attempt": "2026-12-26T23:04:48+00:00",
+   "notified": "2026-12-26T23:13:51+00:00",
+   "published": "2026-12-26T23:00:05+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "UNhz4wLPuu8": {
    "errors": 0,
    "first_seen": "2026-11-17T18:52:10+00:00",
@@ -48408,6 +48419,17 @@
     "title": "해킹 취약점을 고쳤는데도 문제가 남아있던 이유?!",
     "video_id": "xtLl_g4RvOE"
    },
+   "wait_checks": 0
+  },
+  "xtdZcPO26oA": {
+   "done_at": "2026-12-26T23:13:49+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-26T23:04:38+00:00",
+   "last_attempt": "2026-12-26T23:05:33+00:00",
+   "notified": "2026-12-26T23:13:50+00:00",
+   "published": "2026-12-26T23:00:04+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "xuL4mIsdqKM": {
