@@ -24352,6 +24352,21 @@
    },
    "wait_checks": 0
   },
+  "UYbTIYhwFN0": {
+   "errors": 0,
+   "first_seen": "2026-12-26T07:34:44+00:00",
+   "published": "2026-12-26T07:30:02+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n무주택자라면 지금이 가장 낮은 가격 내년 3월 전에 집 사세요\n\n☞촬영일: 26년 12월 21일",
+    "published": "2026-12-26T07:30:02+00:00",
+    "title": "무주택자라면 지금이 가장 낮은 가격 내년 3월 전에 집 사세요 [김사부]",
+    "video_id": "UYbTIYhwFN0"
+   },
+   "wait_checks": 0
+  },
   "UYipeZG00b8": {
    "errors": 0,
    "first_seen": "2026-12-18T07:04:41+00:00",
@@ -46288,6 +46303,17 @@
    "first_seen": "2026-10-09T08:14:30+00:00",
    "published": "2026-10-01T09:44:51+00:00",
    "status": "baseline"
+  },
+  "vdBpRxWy2HA": {
+   "done_at": "2026-12-26T07:35:51+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-26T07:34:40+00:00",
+   "last_attempt": "2026-12-26T07:34:52+00:00",
+   "notified": "2026-12-26T07:35:52+00:00",
+   "published": "2026-12-26T07:30:00+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "vdP0oepIS-U": {
    "errors": 0,
