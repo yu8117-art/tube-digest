@@ -11459,6 +11459,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "D_OvxE9q7iw": {
+   "errors": 0,
+   "first_seen": "2026-12-26T05:04:49+00:00",
+   "published": "2026-12-26T05:00:30+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Jenna",
+    "published": "2026-12-26T05:00:30+00:00",
+    "title": "월급만 모아서는 상위 10%도 절대 못 들어간다 #부자 #상위1퍼센트 #이재용 #삼성전자 #주식 #성상현",
+    "video_id": "D_OvxE9q7iw"
+   },
+   "wait_checks": 0
+  },
   "DalCcKztEdY": {
    "errors": 0,
    "first_seen": "2026-11-04T02:54:14+00:00",
@@ -17008,6 +17023,17 @@
     "title": "금리 또 올라가요! 대출이자 또 올라가요!",
     "video_id": "Ko--o-jb-_8"
    },
+   "wait_checks": 0
+  },
+  "KpKvT-Wj1EE": {
+   "done_at": "2026-12-26T05:06:52+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-26T05:04:42+00:00",
+   "last_attempt": "2026-12-26T05:04:50+00:00",
+   "notified": "2026-12-26T05:06:53+00:00",
+   "published": "2026-12-26T05:00:14+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "KqFWfqMMOw8": {
