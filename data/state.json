@@ -2288,6 +2288,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "1oQfynYNCFw": {
+   "done_at": "2026-12-26T22:05:43+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-26T22:04:43+00:00",
+   "last_attempt": "2026-12-26T22:04:45+00:00",
+   "notified": "2026-12-26T22:05:43+00:00",
+   "published": "2026-12-26T22:00:32+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "1otSqdH8F8U": {
    "errors": 0,
    "first_seen": "2026-10-13T00:40:21+00:00",
@@ -11545,6 +11556,21 @@
     "published": "2026-10-12T11:00:12+00:00",
     "title": "세계에서 난리난 BYD 해킹 사태",
     "video_id": "DVGIk0gFivI"
+   },
+   "wait_checks": 0
+  },
+  "DWI5N1rG1Q0": {
+   "errors": 0,
+   "first_seen": "2026-12-26T22:04:45+00:00",
+   "published": "2026-12-26T22:00:16+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Jenna",
+    "published": "2026-12-26T22:00:16+00:00",
+    "title": "폭락 오면 산다는 계획 '이것'이 빠졌다 #코스피 #코스닥 #주식 #폭락 #현금 #비중 #성상현",
+    "video_id": "DWI5N1rG1Q0"
    },
    "wait_checks": 0
   },
