@@ -35918,6 +35918,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "iCSG7jMit88": {
+   "done_at": "2026-12-26T10:38:15+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-26T10:34:38+00:00",
+   "last_attempt": "2026-12-26T10:34:48+00:00",
+   "notified": "2026-12-26T10:38:16+00:00",
+   "published": "2026-12-26T10:30:48+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "iDJ1e7t5JEU": {
    "done_at": "2026-10-18T02:19:27+00:00",
    "errors": 0,
