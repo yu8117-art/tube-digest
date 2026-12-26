@@ -2023,6 +2023,21 @@
    "published": "2026-09-25T02:00:04+00:00",
    "status": "baseline"
   },
+  "1Xdg8ykEJlg": {
+   "errors": 0,
+   "first_seen": "2026-12-26T00:04:45+00:00",
+   "published": "2026-12-26T00:00:24+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
+    "channel_name": "월급쟁이부자들TV",
+    "description": "#서울집값 #부동산사이클 #강남집값 #내집마련 #월급쟁이부자들 #김경민",
+    "published": "2026-12-26T00:00:24+00:00",
+    "title": "부동산 사이클의 진실? 상승과 하락이 반복되는 진짜 이유 (김경민 교수)",
+    "video_id": "1Xdg8ykEJlg"
+   },
+   "wait_checks": 0
+  },
   "1Y3nhdhQLc8": {
    "errors": 0,
    "first_seen": "2026-12-04T13:19:50+00:00",
@@ -9025,6 +9040,17 @@
    "first_seen": "2026-11-17T18:52:15+00:00",
    "published": "2026-11-17T17:55:23+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "AGutzuM62vU": {
+   "done_at": "2026-12-26T00:05:51+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-26T00:04:39+00:00",
+   "last_attempt": "2026-12-26T00:04:47+00:00",
+   "notified": "2026-12-26T00:07:11+00:00",
+   "published": "2026-12-26T00:00:17+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "AHBvh11v4-o": {
@@ -48711,6 +48737,23 @@
    "status": "done",
    "transcript_status": "ok",
    "wait_checks": 3
+  },
+  "zHU_78I3gUE": {
+   "errors": 0,
+   "first_seen": "2026-12-26T00:04:47+00:00",
+   "last_attempt": "2026-12-26T00:05:51+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~47:09)",
+   "published": "2026-12-26T00:00:11+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "김학균 전무 신영증권 리서치센터장 (풀버전) / 26년 12월 22일 녹화\nKBS 1라디오 '성공예감 이대호입니다'와 함께하는 '별책부록'\n00:00 AI가 세상을 바꿔도 누구나 부자가 되진 않는다\n13:06 100년째 투자자를 속인 한마디\n27:30 대공황 직전 연준이 저지른 치명적인 실수\n40:33 지금 AI 시장에서 2008년이 보인다\n\n🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n#대공황 #경제대공황 #미국 #AI #버블 #인공지능 #닷컴버블 #레버리지 #폭락 #닷컴버블 #금융위기 #경제위기 #엔비디아 #1929 #김학균\n\n🎬 Edited by Jenna",
+    "published": "2026-12-26T00:00:11+00:00",
+    "title": "\"이번에는 다르다\" 그러다 대공황 맞았습니다 / 김학균 센터 [성공예감 별책부록]",
+    "video_id": "zHU_78I3gUE"
+   },
+   "wait_checks": 1
   },
   "zHjp91qgEkQ": {
    "first_seen": "2026-10-09T08:14:38+00:00",
