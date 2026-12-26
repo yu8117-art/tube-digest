@@ -9993,6 +9993,17 @@
    },
    "wait_checks": 0
   },
+  "BZ3O17hJj6o": {
+   "done_at": "2026-12-26T08:05:03+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-26T08:04:42+00:00",
+   "last_attempt": "2026-12-26T08:04:45+00:00",
+   "notified": "2026-12-26T08:05:04+00:00",
+   "published": "2026-12-26T08:00:25+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "B_0217ABxBE": {
    "done_at": "2026-11-26T13:21:05+00:00",
    "errors": 0,
@@ -13847,6 +13858,21 @@
     "published": "2026-12-16T09:30:18+00:00",
     "title": "1시간 녹음을 6초 만에 받아쓴다는 MS 모델??",
     "video_id": "GSQJUgbMGok"
+   },
+   "wait_checks": 0
+  },
+  "GSR3Opb0aYU": {
+   "errors": 0,
+   "first_seen": "2026-12-26T08:04:36+00:00",
+   "published": "2026-12-26T08:00:19+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+    "channel_name": "안될공학 - IT 테크 신기술",
+    "description": "",
+    "published": "2026-12-26T08:00:19+00:00",
+    "title": "AI가 질문을 읽을 때와 답변할 때 다른 칩을 쓴다면?",
+    "video_id": "GSR3Opb0aYU"
    },
    "wait_checks": 0
   },
