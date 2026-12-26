@@ -1,0 +1,106 @@
+{
+ "video": {
+  "video_id": "WyrtZOFt2dk",
+  "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+  "channel_name": "유튜브프렌즈",
+  "title": "새 PC 프로그램, 이것만 까세요 — 윈도우에 이미 있는 5가지와 깔면 손해인 것 (PC 시리즈 3편)",
+  "published": "2026-12-26T02:42:55+00:00",
+  "description": "새 컴퓨터에 깔 프로그램 목록 중 다섯 개는 윈도우에 이미 들어 있습니다(백신·PDF·캡처·압축·동영상).\n그 대신 깔면 좋은 무료 프로그램과 설치 화면에 끼워 오는 프로그램 피하는 법, 깔면 손해인 것 세 가지, winget 명령 한 줄로 여러 개를 한 번에 깔고 최신으로 바꾸는 법까지 정리했습니다.\n\n이 영상에서 다루는 프로그램\nPowerToys · Everything · 7-Zip · 반디집 · 한컴오피스 뷰어 · VLC · winget\n\n▶ 지난 편: 윈도우 11 설치 직후 꼭 할 세팅 6가지 (PC 시리즈 2편)\nhttps://youtu.be/n76H0Yk7hsU\n▶ 윈도우 설치는 이 영상: 윈도우 11 설치 총정리\nhttps://youtu.be/Z_sCu2KEMGA\n\n00:00 새 PC에 깔 프로그램, 다섯 개는 이미 있다\n00:29 받는 곳부터 정합니다\n01:33 이미 들어 있는 것\n04:06 깔면 좋은 무료 프로그램\n06:51 설치 화면의 함정\n08:23 깔지 말아야 할 것\n10:05 명령 한 줄로 한 번에 (winget)\n11:53 깔고 나서 5분\n13:07 정리와 다음 편\n\n새 PC 옆에 두면 좋은 것\n· 삼성전자 990 PRO NVMe SSD 1TB: https://link.coupang.com/a/iUlCY01eiO\n· 로지텍 M331 무소음 무선 마우스 + 패드: https://link.coupang.com/a/jMNURePJym\n· 로지텍 MK275 무선 키보드·마우스 세트: https://link.coupang.com/a/jMNUXu0jn2\n· 샌디스크 USB 3.2 메모리 512GB: https://link.coupang.com/a/jMNUNh9vqK\n이 글에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n\n반디집 무료판에는 광고가 나옵니다. 7-Zip은 윈도우 11에서 오른쪽 클릭 후 '추가 옵션 표시'를 눌러야 보입니다. 화면은 설명을 위해 다시 그린 장면이라 메뉴 이름이 조금 다를 수 있습니다.\n\n#윈도우11 #무료프로그램 #컴퓨터꿀팁 #PC세팅 #winget",
+  "url": "https://www.youtube.com/watch?v=WyrtZOFt2dk"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/WyrtZOFt2dk/maxresdefault.jpg",
+ "source": "video",
+ "duration": 824,
+ "summary": {
+  "headline": "새 PC 필수 프로그램: 윈도우에 다 있는 5가지와 추천 목록",
+  "thumbnail_text": "이 프로그램 5개 안 깔아도 됩니다",
+  "thumbnail_answer": "백신, PDF, 캡처, 압축, 동영상 프로그램은 윈도우에 이미 들어 있어 따로 깔 필요가 없다.",
+  "conclusion": "새 컴퓨터를 살 때 백신이나 PDF, 캡처 프로그램은 윈도우 기본 기능을 쓰면 된다. 프로그램은 공식 사이트나 스토어에서 받고, 설치할 때 끼워 팔기 항목을 직접 해제해야 한다. 윈도우 패키지 관리자 명령어를 쓰면 여러 프로그램을 한 번에 안전하게 설치할 수 있다.",
+  "key_points": [
+   "윈도우 11에는 백신, PDF, 캡처, 압축, 동영상 프로그램이 이미 들어 있다.",
+   "프로그램을 받을 때는 검색 광고를 피하고 마이크로소프트 스토어와 공식 사이트를 이용한다.",
+   "PowerToys, Everything, 7-Zip, 반디집, VLC는 깔면 유용한 무료 프로그램이다.",
+   "컴퓨터 청소 프로그램과 크랙 도구는 깔지 않는 것이 좋다.",
+   "winget 명령어 한 줄로 필요한 프로그램을 한 번에 설치하고 최신 버전으로 바꿀 수 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "새 PC에 깔 프로그램, 다섯 개는 이미 있다",
+    "points": [
+     "새 컴퓨터에 깔 목록 중 5개는 윈도우에 이미 들어 있다."
+    ]
+   },
+   {
+    "seconds": 29,
+    "title": "받는 곳부터 정합니다",
+    "points": [
+     "검색 상단의 광고와 가짜 사이트를 피한다.",
+     "마이크로소프트 스토어와 공식 사이트에서 프로그램을 받는다."
+    ]
+   },
+   {
+    "seconds": 93,
+    "title": "이미 들어 있는 것",
+    "points": [
+     "백신, PDF, 캡처, 압축, 동영상 프로그램은 기본 기능을 활용한다."
+    ]
+   },
+   {
+    "seconds": 246,
+    "title": "깔면 좋은 무료 프로그램",
+    "points": [
+     "PowerToys, Everything, 7-Zip, 반디집, VLC 등을 용도에 맞게 고른다."
+    ]
+   },
+   {
+    "seconds": 411,
+    "title": "설치 화면의 함정",
+    "points": [
+     "설치 과정에서 끼워 팔기 프로그램과 제휴 앱 체크를 직접 해제한다."
+    ]
+   },
+   {
+    "seconds": 503,
+    "title": "깔지 말아야 할 것",
+    "points": [
+     "PC 청소 프로그램과 정품 인증 크랙 도구는 깔지 않는다."
+    ]
+   },
+   {
+    "seconds": 605,
+    "title": "명령 한 줄로 한 번에 (winget)",
+    "points": [
+     "터미널에서 winget 명령어로 여러 프로그램을 한 번에 설치하고 업데이트한다."
+    ]
+   },
+   {
+    "seconds": 714,
+    "title": "깔고 나서 5분",
+    "points": [
+     "시작 프로그램과 기본 앱 설정을 정리한다."
+    ]
+   },
+   {
+    "seconds": 788,
+    "title": "정리와 다음 편",
+    "points": [
+     "오늘 배운 설치 원칙을 복습하고 다음 편을 예고한다."
+    ]
+   }
+  ],
+  "tags": [
+   "윈도우11",
+   "무료프로그램",
+   "컴퓨터꿀팁",
+   "PC세팅",
+   "winget"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 77216,
+   "output_tokens": 918
+  }
+ },
+ "created_at": "2026-12-26T02:51:13+00:00"
+}
