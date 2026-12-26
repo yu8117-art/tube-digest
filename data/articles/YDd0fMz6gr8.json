@@ -1,0 +1,74 @@
+{
+ "video": {
+  "video_id": "YDd0fMz6gr8",
+  "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+  "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+  "title": "1년 26배 오른 주식 처음 대장주가 아니었다 #닷컴버블 #버블 #퀄컴 #광통신 #AI #버블 #성상현",
+  "published": "2026-12-26T10:00:07+00:00",
+  "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Jenna",
+  "url": "https://www.youtube.com/watch?v=YDd0fMz6gr8"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/YDd0fMz6gr8/maxresdefault.jpg",
+ "source": "video",
+ "duration": 47,
+ "summary": {
+  "headline": "닷컴버블 2차 렐리는 연준의 금리 인하가 만들었다",
+  "thumbnail_text": "1년에 26배 오른 주식 처음 대장주가 아니었다",
+  "thumbnail_answer": "초기 대장주는 마이크론과 광통신 등 인프라 주였으나 연준의 금리 인하 이후 퀄컴 등 닷컴주가 2차 렐리를 이끌었다.",
+  "conclusion": "1995~1996년 닷컴버블 초기 대장주는 마이크론과 광통신 인프라 기업이었다. 1997~1998년 동아시아 위기와 LTCM 파산으로 연준이 금리를 내리면서 2차 버블 렐리가 발발했다. 이 과정에서 생산성 증가와 연준 피벗이 맞물려 퀄컴 등 닷컴 관련 주식이 폭등했다.",
+  "key_points": [
+   "퀄컴은 무선 통신 기업으로 1년 만에 26배 폭등했다.",
+   "1995~1996년 인터넷 사이클 초기 주도주는 마이크론의 범용 D램과 광통신 인프라였다.",
+   "1997~1998년 동아시아 위기와 LTCM 파산 여파로 중앙은행이 금리를 인하했다.",
+   "1998~1999년 금리 인하 후 닷컴만 붙으면 폭등하는 2차 버블 렐리가 시작되었다.",
+   "버블 렐리의 본질적인 핵심 원인은 생산성 향상과 연준의 피벗이었다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "퀄컴의 주가 폭등과 초기 주도주",
+    "points": [
+     "무선 통신 기업 퀄컴은 1년 만에 26배 상승했다.",
+     "버블 초기부터 퀄컴이 대장주는 아니었다."
+    ]
+   },
+   {
+    "seconds": 9,
+    "title": "1995~1996년 인프라 중심 1차 렐리",
+    "points": [
+     "마이크론의 범용 D램과 광통신 망 구축이 인터넷 사이클을 주도했다."
+    ]
+   },
+   {
+    "seconds": 19,
+    "title": "금리 인하와 닷컴 2차 렐리",
+    "points": [
+     "동아시아 위기와 LTCM 파산 영향으로 중앙은행이 금리를 인하했다.",
+     "1998~1999년부터 닷컴 버블 2차 렐리가 발발했다."
+    ]
+   },
+   {
+    "seconds": 34,
+    "title": "버블 렐리의 핵심 동인",
+    "points": [
+     "계약서에 닷컴만 들어가도 돈이 몰리고 IPO가 성사되었다.",
+     "버블 렐리의 핵심은 생산성 증가와 연준의 피벗이었다."
+    ]
+   }
+  ],
+  "tags": [
+   "닷컴버블",
+   "퀄컴",
+   "마이크론",
+   "연준",
+   "금리인하",
+   "주식시장"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 6135,
+   "output_tokens": 788
+  }
+ },
+ "created_at": "2026-12-26T10:05:14+00:00"
+}
