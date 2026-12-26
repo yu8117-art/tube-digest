@@ -12495,15 +12495,7 @@
    "errors": 0,
    "first_seen": "2026-12-24T06:34:39+00:00",
    "published": "2026-12-24T06:33:49+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-24T06:33:49+00:00",
-    "title": "수원, 정상빈 영입 안 한다? 이정효 감독 전술에 안 맞는 걸까?? / 맨유 옵타 데이터 분석",
-    "video_id": "Etrpv4YUaII"
-   },
+   "status": "skipped_old",
    "wait_checks": 0
   },
   "EugRLs5BE_o": {
