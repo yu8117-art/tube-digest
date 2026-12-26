@@ -24465,6 +24465,17 @@
    },
    "wait_checks": 0
   },
+  "Ujh4oNmXcBs": {
+   "done_at": "2026-12-26T03:08:26+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-26T03:05:05+00:00",
+   "last_attempt": "2026-12-26T03:05:07+00:00",
+   "notified": "2026-12-26T03:08:26+00:00",
+   "published": "2026-12-26T03:00:31+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "UldamnBpj1g": {
    "first_seen": "2026-10-19T00:15:33+00:00",
    "published": "2026-10-14T12:04:30+00:00",
@@ -24784,6 +24795,21 @@
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-09-13T08:00:29+00:00",
    "status": "baseline"
+  },
+  "VByJACexfps": {
+   "errors": 0,
+   "first_seen": "2026-12-26T03:05:00+00:00",
+   "published": "2026-12-26T03:00:37+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCAVdqlngIAxHtwlCA2hjv3A",
+    "channel_name": "집코노미",
+    "description": "미분양 아파트의 반전😮\n\n📍영상 속 아파트 '철산자이더헤리티지'\n※ 영상에 언급된 실거래가 및 시세는 2026년 12월 10일 기준입니다.\n\n#광명 #철산 #아파트 #내집마련 #집코노미\n\n한국경제신문 구독하기\n📰https://members.hankyung.com/#rep-products\n\n한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기\n✅http://www.hankyung.com/premium9\n✅'한국경제' 앱에서도 이용할 수 있습니다\n✅한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정)\n프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다\n\n❤비즈니스 문의 jipconomytv@gmail.com\n\nⓒ영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다\n영상 내 일부 이미지는 게티이미지뱅크의 정식 라이선스를 받아 사용했습니다\n\n영상의 맥락과 상관없는 비방이나 악의적인 댓글은 예고 없이 삭제됩니다",
+    "published": "2026-12-26T03:00:37+00:00",
+    "title": "9억 → 20억 반전의 4년",
+    "video_id": "VByJACexfps"
+   },
+   "wait_checks": 0
   },
   "VCIKtSnpmdQ": {
    "done_at": "2026-10-13T21:53:15+00:00",
@@ -47984,6 +48010,21 @@
    "published": "2026-10-21T07:55:30+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "y1d3SUlZa6A": {
+   "errors": 0,
+   "first_seen": "2026-12-26T03:05:07+00:00",
+   "published": "2026-12-26T02:50:46+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "윈도우의 종료 버튼은 컴퓨터를 완전히 끄지 않습니다. '빠른 시작'이 켜져 있으면 윈도우의 핵심 부분과 드라이버 상태를 파일로 저장해 두었다가 다음에 그대로 불러옵니다.\n반대로 다시 시작은 빠른 시작 없이 처음부터 새로 부팅합니다. 드라이버를 깔았거나 뭔가 꼬였을 때는 종료 말고 다시 시작을 누르세요.\n\n윈도우 설치 직후 세팅은 관련 동영상에서 이어 보세요.\n\nPC 옆에 두면 좋은 것\n· 삼성전자 990 PRO NVMe SSD 1TB: https://link.coupang.com/a/iUlCY01eiO\n· 로지텍 M331 무소음 무선 마우스 + 패드: https://link.coupang.com/a/jMNURePJym\n· 샌디스크 USB 3.2 메모리 512GB: https://link.coupang.com/a/jMNUNh9vqK\n이 글에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n\n#윈도우11 #다시시작 #빠른시작 #컴퓨터꿀팁",
+    "published": "2026-12-26T02:50:46+00:00",
+    "title": "컴퓨터 이상할 때, 종료 말고 다시 시작을 누르는 이유 #shorts",
+    "video_id": "y1d3SUlZa6A"
+   },
    "wait_checks": 0
   },
   "y1gBHstBT_8": {
