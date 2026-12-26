@@ -13650,6 +13650,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "G7tbqz1db5A": {
+   "errors": 0,
+   "first_seen": "2026-12-26T13:19:48+00:00",
+   "published": "2026-12-26T13:17:41+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCwn7npTiKRk-KOOIDtHqWXw",
+    "channel_name": "허드 AI",
+    "description": "Mobile Dive (TestFlight): https://testflight.apple.com/join/v1aUvTQM\nMobile Dive (GitHub): https://github.com/PallavAg/mobile-dive\n\nOpenAI 공식 iOS 앱이 아니라, 챗GPT 스카이다이브(Skydive)를 아이폰에서 바로 쓸 수 있게 만든 비공식 오픈소스 앱 'Mobile Dive' 시연입니다. 개발자 모드와 임시 로컬 VPN으로 아이폰 자체를 컴퓨터처럼 페어링해 맥 연결 없이 화면과 음성을 OpenAI로 바로 연결합니다.\n\n직접 밖에 들고 나가서 써 본 솔직한 한계와 주의사항은 고정 댓글에 적어 두었습니다.\n\n#스카이다이브 #Skydive #아이폰 #MobileDive #챗GPT #AI에이전트 #허드AI",
+    "published": "2026-12-26T13:17:41+00:00",
+    "title": "아이폰에서도 스카이다이브가 됩니다 ㄷㄷ",
+    "video_id": "G7tbqz1db5A"
+   },
+   "wait_checks": 0
+  },
   "G8iYbWStlDc": {
    "first_seen": "2026-10-09T08:14:38+00:00",
    "published": "2026-10-08T05:58:47+00:00",
