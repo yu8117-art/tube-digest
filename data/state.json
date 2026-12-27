@@ -16221,15 +16221,7 @@
    "errors": 0,
    "first_seen": "2026-12-27T16:34:45+00:00",
    "published": "2026-12-27T16:24:39+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-27T16:24:39+00:00",
-    "title": "절박한 맨유, 20위 탈출 가능할까? 맨유 vs 노팅엄",
-    "video_id": "J0eJaiMw-9w"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "J4EDPXHP8Gg": {
