@@ -32899,6 +32899,17 @@
    },
    "wait_checks": 0
   },
+  "dYia-uR5uoU": {
+   "done_at": "2026-12-27T05:06:38+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T05:04:45+00:00",
+   "last_attempt": "2026-12-27T05:04:52+00:00",
+   "notified": "2026-12-27T05:06:39+00:00",
+   "published": "2026-12-27T05:00:34+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "dYwVl8Z29ZA": {
    "errors": 0,
    "first_seen": "2026-11-05T09:45:16+00:00",
@@ -46293,6 +46304,21 @@
     "published": "2026-12-05T04:30:35+00:00",
     "title": "실적만 보고 삼전 닉스 살 생각 정말 위험한 착각입니다 [김창익 대표]",
     "video_id": "uwddZTEaUgg"
+   },
+   "wait_checks": 0
+  },
+  "uwp2jPorWgk": {
+   "errors": 0,
+   "first_seen": "2026-12-27T05:04:51+00:00",
+   "published": "2026-12-27T05:00:27+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Chloe",
+    "published": "2026-12-27T05:00:27+00:00",
+    "title": "꿈꾸던 어른이 되지 못하는 이유 #자기계발 #습관 #인생조언 #베끼고배우고바꾸고 #와이스트릿",
+    "video_id": "uwp2jPorWgk"
    },
    "wait_checks": 0
   },
