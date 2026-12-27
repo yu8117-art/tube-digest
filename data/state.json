@@ -23800,15 +23800,7 @@
    "errors": 0,
    "first_seen": "2026-12-27T11:34:31+00:00",
    "published": "2026-12-27T11:21:32+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-    "channel_name": "슈카월드",
-    "description": "어렵고 딱딱한 경제,시사,금융 이야기를 쉽고 유쾌하게 풀어내는 토크방송입니다.",
-    "published": "2026-12-27T11:21:32+00:00",
-    "title": "[슈카월드] 공공기관 지방이전 확정 발표/ 최악을 맞고 있는 자영업 현황/ 스페이스X 2주주를 모두에게 드립니다/ 일본아 너희 국채 이제 누가 사냐/ 니들이 군사비를 늘리면 어떡해",
-    "video_id": "TD_9tySn0JQ"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "TDru3oXw3uM": {
