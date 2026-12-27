@@ -3059,6 +3059,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "2jrX5yPMSxQ": {
+   "errors": 0,
+   "first_seen": "2026-12-27T10:04:48+00:00",
+   "published": "2026-12-27T10:00:12+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Chloe",
+    "published": "2026-12-27T10:00:12+00:00",
+    "title": "나만 거지 될 것 같아 산 주식 그게 바로 함정입니다 #주식 #투자심리 #군중심리 #주식초보 #와이스트릿",
+    "video_id": "2jrX5yPMSxQ"
+   },
+   "wait_checks": 0
+  },
   "2kUnk3MUac8": {
    "done_at": "2026-11-14T19:35:25+00:00",
    "errors": 0,
