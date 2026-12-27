@@ -2477,6 +2477,17 @@
    },
    "wait_checks": 0
   },
+  "21D-l122WKY": {
+   "done_at": "2026-12-27T08:09:14+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T08:05:01+00:00",
+   "last_attempt": "2026-12-27T08:05:08+00:00",
+   "notified": "2026-12-27T08:09:42+00:00",
+   "published": "2026-12-27T08:00:37+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "23MK8riMljY": {
    "first_seen": "2026-10-09T08:14:31+00:00",
    "published": "2026-10-06T04:49:43+00:00",
@@ -27690,6 +27701,17 @@
    },
    "wait_checks": 0
   },
+  "YNOEpmAtm0Q": {
+   "done_at": "2026-12-27T08:09:41+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T08:05:03+00:00",
+   "last_attempt": "2026-12-27T08:09:14+00:00",
+   "notified": "2026-12-27T08:09:43+00:00",
+   "published": "2026-12-27T08:00:22+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "YNkgni95sQ4": {
    "errors": 0,
    "first_seen": "2026-11-13T06:59:39+00:00",
@@ -49561,6 +49583,21 @@
     "published": "2026-10-15T23:00:10+00:00",
     "title": "\"8조 투자하겠다는데...\" 이재용이 대통령 앞에서 말문 막힌 이유 #shorts",
     "video_id": "z2mA6CEqBBI"
+   },
+   "wait_checks": 0
+  },
+  "z3TE0_DzYQA": {
+   "errors": 0,
+   "first_seen": "2026-12-27T08:04:57+00:00",
+   "published": "2026-12-27T08:00:35+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+    "channel_name": "안될공학 - IT 테크 신기술",
+    "description": "",
+    "published": "2026-12-27T08:00:35+00:00",
+    "title": "코딩 점수는 비슷한데 비용은 3배 이상 차이?! 이제 구글로 갈아탈까? | 카본 vs 페이블",
+    "video_id": "z3TE0_DzYQA"
    },
    "wait_checks": 0
   },
