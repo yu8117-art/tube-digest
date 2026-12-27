@@ -4149,19 +4149,14 @@
    "wait_checks": 0
   },
   "4CQhhH5sobM": {
+   "done_at": "2026-12-27T09:35:24+00:00",
    "errors": 0,
    "first_seen": "2026-12-27T09:04:50+00:00",
-   "last_attempt": "2026-12-27T09:20:07+00:00",
+   "last_attempt": "2026-12-27T09:34:51+00:00",
+   "notified": "2026-12-27T09:35:25+00:00",
    "published": "2026-12-27T09:00:23+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
-    "channel_name": "유튜브프렌즈",
-    "description": "복사한 걸 하나 더 복사해도 앞의 것이 남게 하는 법(Win + V)부터, 부모님 컴퓨터를 내 화면에서 봐 드리는 빠른 지원, 창 정리, 가상 데스크톱, 음성 입력, 매일 쓰는 단축키, 컴퓨터가 버벅일 때 할 일, 그리고 실수로 지운 파일을 찾는 순서까지 정리했습니다. 돈 드는 프로그램은 하나도 없습니다.\n\n▶ 지난 편: 새 PC 프로그램, 이것만 까세요 (PC 시리즈 3편)\nhttps://youtu.be/WyrtZOFt2dk\n▶ 설치 직후 세팅 6가지 (PC 시리즈 2편)\nhttps://youtu.be/n76H0Yk7hsU\n▶ 윈도우 11 설치 총정리\nhttps://youtu.be/Z_sCu2KEMGA\n\n00:00 복사한 게 사라지지 않게 — 오늘 볼 기능 8개\n00:41 멀리 있는 컴퓨터 봐 드리기 — 빠른 지원\n02:41 복사 기록 — 클립보드\n04:05 창 정리 — 스냅\n05:05 책상 나누기 — 가상 데스크톱\n06:11 말로 받아 적기 — 음성 입력\n06:54 숨은 메뉴와 매일 쓰는 단축키\n07:40 느려지고 멈췄을 때 — 다시 시작과 작업 관리자\n09:08 실수로 지웠을 때 — 찾는 순서\n10:43 정리\n\nPC 옆에 두면 좋은 것\n· 샌디스크 USB 3.2 메모리 512GB: https://link.coupang.com/a/jMNUNh9vqK\n· 로지텍 M331 무소음 무선 마우스 + 패드: https://link.coupang.com/a/jMNURePJym\n· 로지텍 MK275 무선 키보드·마우스 세트: https://link.coupang.com/a/jMNUXu0jn2\n· 삼성전자 990 PRO NVMe SSD 1TB: https://link.coupang.com/a/iUlCY01eiO\n이 글에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n\n화면은 설명을 위해 다시 그린 장면이라 메뉴 이름이 윈도우 버전에 따라 조금 다를 수 있습니다.\n\n#윈도우11 #윈도우꿀팁 #컴퓨터꿀팁 #단축키 #파일복구",
-    "published": "2026-12-27T09:00:23+00:00",
-    "title": "윈도우 숨은 기능 8가지 — 복사 기록·빠른 지원·지운 파일 찾는 순서까지 (PC 시리즈 4편)",
-    "video_id": "4CQhhH5sobM"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "4DYmXssbpYw": {
