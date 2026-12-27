@@ -1980,6 +1980,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "1PLL_-RgDyY": {
+   "done_at": "2026-12-27T12:16:57+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T12:04:46+00:00",
+   "last_attempt": "2026-12-27T12:04:47+00:00",
+   "notified": "2026-12-27T12:16:58+00:00",
+   "published": "2026-12-27T11:55:09+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "1PQf4s0IvNc": {
    "errors": 0,
    "first_seen": "2026-12-15T09:04:54+00:00",
@@ -11156,15 +11167,7 @@
    "errors": 0,
    "first_seen": "2026-12-27T10:49:48+00:00",
    "published": "2026-12-27T10:35:32+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
-    "channel_name": "채널 제네시스박",
-    "description": "12/27(일) 라이브 입니다.",
-    "published": "2026-12-27T10:35:32+00:00",
-    "title": "딸 계좌로 받은 돈, 증여세 내라더니...국세청도 놓친 '이것'! / 내년 수도권 집값은?",
-    "video_id": "CjkTcXWKHTY"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "Cl5MOcdJTxc": {
