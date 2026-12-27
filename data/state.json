@@ -6526,6 +6526,21 @@
    "published": "2026-10-02T09:57:06+00:00",
    "status": "baseline"
   },
+  "6w3BNklY1lg": {
+   "errors": 0,
+   "first_seen": "2026-12-27T11:04:37+00:00",
+   "published": "2026-12-27T11:00:30+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "AI를 활용한 사이버 공격은 왜 완전히 막기 어려울까요? AI 기업들은 사용자의 실제 의도를 파악하기 어려운 데다 안전성과 사용 편의성 사이에서 균형을 찾아야 합니다. 사이버 공격을 방어하는 데에도 AI를 활용할 수 있지만, 예상치 못한 판단이나 행동이 기존 시스템에 피해를 줄 수 있어 무제한의 권한을 부여하기는 어려운데요. AI 시대에 나타나는 사이버 공격과 방어의 비대칭성, 그리고 AI 기업들이 마주한 보안의 딜레마에 대해 알아보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#AI #인공지능 #AI해킹 #사이버보안 #정보보안 #AI보안 #앤트로픽 #OpenAI #안될과학",
+    "published": "2026-12-27T11:00:30+00:00",
+    "title": "AI를 이용한 해킹을 완전히 막기 어려운 이유?!",
+    "video_id": "6w3BNklY1lg"
+   },
+   "wait_checks": 0
+  },
   "6xbXDexjolU": {
    "done_at": "2026-12-21T22:05:02+00:00",
    "errors": 0,
@@ -45127,6 +45142,17 @@
    "notified": "2026-11-28T11:07:00+00:00",
    "published": "2026-11-28T11:00:27+00:00",
    "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "tNYzibotFbc": {
+   "done_at": "2026-12-27T11:13:25+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T11:04:42+00:00",
+   "last_attempt": "2026-12-27T11:04:47+00:00",
+   "notified": "2026-12-27T11:13:27+00:00",
+   "published": "2026-12-27T11:00:27+00:00",
+   "source": "video_notes",
    "status": "done",
    "wait_checks": 0
   },
