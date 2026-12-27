@@ -24987,6 +24987,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "UoOkcl7Ce1w": {
+   "done_at": "2026-12-27T06:09:46+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T06:04:37+00:00",
+   "last_attempt": "2026-12-27T06:04:48+00:00",
+   "notified": "2026-12-27T06:13:03+00:00",
+   "published": "2026-12-27T06:00:38+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "UouuxIFoAVk": {
    "errors": 0,
    "first_seen": "2026-12-03T04:04:33+00:00",
@@ -30018,6 +30029,21 @@
    "first_seen": "2026-10-19T00:15:33+00:00",
    "published": "2026-10-10T01:00:08+00:00",
    "status": "baseline"
+  },
+  "aRPuGtzpEfI": {
+   "errors": 0,
+   "first_seen": "2026-12-27T06:04:42+00:00",
+   "published": "2026-12-27T06:00:39+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCAVdqlngIAxHtwlCA2hjv3A",
+    "channel_name": "집코노미",
+    "description": "부동산 공부할 때 걸러야 할 강의 유형🤫\n\n#부동산 #부린이 #부동산투자 #부동산공부 #부동산강의\n\n한국경제신문 구독하기\n📰https://members.hankyung.com/#rep-products\n\n한국경제신문의 새로운 투자 정보 플랫폼 '한경 프리미엄9' 바로가기\n✅http://www.hankyung.com/premium9\n✅'한국경제' 앱에서도 이용할 수 있습니다\n✅한국경제신문·모바일한경 본사 자동이체 구독자는 무료입니다.(이벤트 기간한정)\n프리미엄9만 가입하면 월 2만원(첫 6개월 1만원), 연 10만원입니다\n\n❤비즈니스 문의 jipconomytv@gmail.com\n\nⓒ영상의 저작권리는 한국경제신문에 있으며 무단 도용시 법적 책임을 질 수 있습니다\n영상 내 일부 이미지는 게티이미지뱅크의 정식 라이선스를 받아 사용했습니다\n\n영상의 맥락과 상관없는 비방이나 악의적인 댓글은 예고 없이 삭제됩니다",
+    "published": "2026-12-27T06:00:39+00:00",
+    "title": "돈 주고 들으면 후회하는 부동산 강의",
+    "video_id": "aRPuGtzpEfI"
+   },
+   "wait_checks": 0
   },
   "aUY-rl0rPXA": {
    "errors": 0,
@@ -41841,6 +41867,17 @@
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-10-05T23:10:21+00:00",
    "status": "baseline"
+  },
+  "pM9aHT_iuKE": {
+   "done_at": "2026-12-27T06:13:02+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T06:04:46+00:00",
+   "last_attempt": "2026-12-27T06:09:46+00:00",
+   "notified": "2026-12-27T06:13:03+00:00",
+   "published": "2026-12-27T05:55:30+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
   },
   "pMTdySOUNcQ": {
    "done_at": "2026-11-03T01:46:26+00:00",

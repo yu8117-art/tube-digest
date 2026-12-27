@@ -1,0 +1,82 @@
+{
+ "video": {
+  "video_id": "UoOkcl7Ce1w",
+  "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+  "channel_name": "안될과학 Unrealscience",
+  "title": "P-NP 난제, 채점은 쉬운데 풀기는 왜 어려울까? (오은진 교수)",
+  "published": "2026-12-27T06:00:38+00:00",
+  "description": "\"AI가 P-NP를 이미 몰래 풀었다\"\n요즘 온라인에 떠도는 소문, 사실일까요?\n\n답을 확인하는 건 쉬운데, 푸는 건 왜 어려울까요?\nP=NP로 밝혀지면 암호는 정말 다 뚫릴까요?\n50년 넘게 아무도 증명하지 못한 이유는 뭘까요?\n\n100만 달러가 걸린 컴퓨터과학 최대 난제 P-NP,\n포스텍 컴퓨터공학과 오은진 교수님과 함께 알아봅니다!\n\n#PNP문제 #밀레니엄난제 #AI #컴퓨터과학 #암호 #알고리즘 #수학난제 #포스텍 #오은진교수 #항성 #안될과학\n\n◆ Thanks to \nEditor : 이주현\nGuest : 포스텍 컴퓨터공학과 오은진 교수\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
+  "url": "https://www.youtube.com/watch?v=UoOkcl7Ce1w"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/UoOkcl7Ce1w/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1485,
+ "summary": {
+  "headline": "컴퓨터 과학 최대 난제 P-NP의 진실과 AI",
+  "thumbnail_text": "스도쿠에 숨은 컴퓨터 최대 난제 P-NP",
+  "thumbnail_answer": "AI가 P-NP를 풀었다는 소문은 사실이 아니며, P와 NP가 다를 것이라는 게 통설이다.",
+  "conclusion": "P-NP 문제는 컴퓨터 과학과 수학의 근본적인 한계와 가능성을 다루는 거대한 난제다. AI가 발전하면서 수학 연구를 돕고 있지만, P-NP 문제 자체가 해결된 것은 아니다. 이 난제가 풀리지 않더라도 학문적 발전과 새로운 가설들의 증명은 계속 이어지고 있다.",
+  "key_points": [
+   "P 문제는 다항 시간에 답을 찾을 수 있는 문제이고, NP 문제는 답을 알면 검증하기 쉬운 문제다.",
+   "스도쿠나 수능 문제처럼 답을 채점하기는 쉽지만 직접 풀기는 어려운 것이 P-NP 문제의 구조와 같다.",
+   "컴퓨터 과학자들은 P와 NP가 같지 않다는 직관을 가지고 있으며, 대부분의 중요 난제는 NP에 속한다.",
+   "AI가 P-NP를 몰래 풀었다는 소문은 루머에 불과하며, 실제 증명된 바는 없다.",
+   "지수 시간 가설(ETH) 등 다양한 가설들이 컴퓨터 과학 연구에서 계속 검증되고 깨지고 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "오프닝 및 P-NP 소개",
+    "points": [
+     "AI가 P-NP를 해결했다는 소문의 진위를 다룬다.",
+     "스도쿠와 수능을 예로 들어 P-NP 문제의 개념을 설명한다."
+    ]
+   },
+   {
+    "seconds": 114,
+    "title": "밀레니엄 난제 속 컴퓨터 과학",
+    "points": [
+     "밀레니엄 난제 중 유일한 컴퓨터 과학 문제가 P-NP다.",
+     "컴퓨터 과학자들이 문제를 푸는 방식을 원숭이와 햄릿에 비유한다."
+    ]
+   },
+   {
+    "seconds": 349,
+    "title": "P와 NP의 정의",
+    "points": [
+     "튜링 머신과 다항 시간을 기준으로 P와 NP를 정의한다.",
+     "택배 배달원 문제를 통해 NP 문제의 특성을 설명한다."
+    ]
+   },
+   {
+    "seconds": 830,
+    "title": "지수 시간 가설(ETH)",
+    "points": [
+     "컴퓨터 과학자들이 믿어왔던 ETH 가설과 최근의 변화를 설명한다.",
+     "원숭이 알고리즘보다 빠른 알고리즘의 한계를 다룬다."
+    ]
+   },
+   {
+    "seconds": 1399,
+    "title": "VP와 VNP",
+    "points": [
+     "P-NP의 대수 버전인 VP와 VNP의 관계를 설명한다.",
+     "AI가 내놓은 대수 버전의 증명과 그 의미를 짚어본다."
+    ]
+   }
+  ],
+  "tags": [
+   "PNP문제",
+   "밀레니엄난제",
+   "컴퓨터과학",
+   "알고리즘",
+   "오은진교수"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 137134,
+   "output_tokens": 961
+  }
+ },
+ "created_at": "2026-12-27T06:09:46+00:00"
+}
