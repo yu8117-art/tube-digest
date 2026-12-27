@@ -14928,6 +14928,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "Hhe7EDrpcFk": {
+   "errors": 0,
+   "first_seen": "2026-12-27T00:04:46+00:00",
+   "published": "2026-12-27T00:00:22+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
+    "channel_name": "월급쟁이부자들TV",
+    "description": "#서울집값 #부동산시장 #부동산전망 #집값전망 #월급쟁이부자들 #김경민\n\n👉 더 자세한 이야기가 궁금하다면 프로필 하단 풀버전 링크를 클릭해주세요!",
+    "published": "2026-12-27T00:00:22+00:00",
+    "title": "2027년 서울 부동산 시장, 앞으로 미래의 집값을 결정하는 새로운 기준 한 가지!",
+    "video_id": "Hhe7EDrpcFk"
+   },
+   "wait_checks": 0
+  },
   "HioxPjwr6hI": {
    "first_seen": "2026-11-18T08:43:58+00:00",
    "published": "2026-11-17T07:00:14+00:00",
@@ -30108,6 +30123,17 @@
    "first_seen": "2026-11-19T13:44:43+00:00",
    "published": "2026-11-19T09:00:35+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "ait_wK69upc": {
+   "done_at": "2026-12-27T00:10:52+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T00:04:50+00:00",
+   "last_attempt": "2026-12-27T00:04:50+00:00",
+   "notified": "2026-12-27T00:10:53+00:00",
+   "published": "2026-12-27T00:00:19+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "aivOcLG9-6o": {
