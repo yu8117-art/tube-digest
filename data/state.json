@@ -9522,6 +9522,21 @@
    },
    "wait_checks": 0
   },
+  "AgCKwTnv-MY": {
+   "errors": 0,
+   "first_seen": "2026-12-27T03:05:00+00:00",
+   "published": "2026-12-27T03:00:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCFhF5oooL5ugxHKvTxBD75Q",
+    "channel_name": "땅집고",
+    "description": "🏠8주 먼저 계약하면 8.8% 할인!\n\n이사 공백, 인테리어 공사, 발령·파견까지\n잠시 머물 집이 필요하다면 단단홈즈에서 찾아보세요.\n\n✔ 이벤트 기간 : 2026.11.25 ~ 2027.1.31\n\n👉 방 둘러보러 가기\nhttps://ader.dandanhomes.com/tvt76qo\n\n👉 프로모션 자세히 보기\nhttps://ader.dandanhomes.com/d1aan4l\n\n📌 땅집고TV 구독하고 남들보다 빠른 부동산 안목을 키우세요\n​👉 지금 바로 구독·좋아요·알림설정까지! http://bit.ly/3RmNLky\n오늘 영상에 대한 여러분의 의견도 댓글로 자유롭게 남겨주세요💬",
+    "published": "2026-12-27T03:00:01+00:00",
+    "title": "청라·위례과천·신분당 연장선이 동시에 막힌 진짜 이유 #대장홍대선 #위례과천선 #신분당선연장",
+    "video_id": "AgCKwTnv-MY"
+   },
+   "wait_checks": 0
+  },
   "Aga9u0FBH_I": {
    "done_at": "2026-11-01T08:36:05+00:00",
    "errors": 0,
@@ -39485,6 +39500,17 @@
    "first_seen": "2026-11-19T13:44:38+00:00",
    "published": "2026-11-19T11:00:33+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "mVIp0ezT_tk": {
+   "done_at": "2026-12-27T03:17:28+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T03:05:07+00:00",
+   "last_attempt": "2026-12-27T03:05:08+00:00",
+   "notified": "2026-12-27T03:17:29+00:00",
+   "published": "2026-12-27T03:00:33+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "mVp5a0wg1FM": {
