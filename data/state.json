@@ -13951,6 +13951,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "GPwiUY9tc6Q": {
+   "done_at": "2026-12-27T01:07:15+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T01:04:43+00:00",
+   "last_attempt": "2026-12-27T01:04:48+00:00",
+   "notified": "2026-12-27T01:09:19+00:00",
+   "published": "2026-12-27T01:00:34+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "GQwzwKydyQQ": {
    "done_at": "2026-10-24T22:08:42+00:00",
    "errors": 0,
@@ -48518,6 +48529,17 @@
    "first_seen": "2026-10-22T23:50:21+00:00",
    "published": "2026-10-22T23:31:07+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "xx3QyzjmasY": {
+   "done_at": "2026-12-27T01:09:18+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-27T01:04:46+00:00",
+   "last_attempt": "2026-12-27T01:07:15+00:00",
+   "notified": "2026-12-27T01:09:19+00:00",
+   "published": "2026-12-27T01:00:29+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "xy-t9SNiu3s": {
