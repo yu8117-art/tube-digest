@@ -23186,6 +23186,17 @@
    "published": "2026-06-05T08:00:39+00:00",
    "status": "baseline"
   },
+  "S0BgSGnVlQ4": {
+   "done_at": "2026-12-28T08:12:16+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-28T08:04:48+00:00",
+   "last_attempt": "2026-12-28T08:11:35+00:00",
+   "notified": "2026-12-28T08:12:18+00:00",
+   "published": "2026-12-28T07:55:09+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "S0TD_TkdbHc": {
    "errors": 0,
    "first_seen": "2026-12-26T14:19:45+00:00",
@@ -35909,6 +35920,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "h9deSAsj-2Q": {
+   "done_at": "2026-12-28T08:11:35+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-28T08:04:45+00:00",
+   "last_attempt": "2026-12-28T08:05:40+00:00",
+   "notified": "2026-12-28T08:12:17+00:00",
+   "published": "2026-12-28T08:00:38+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "h9gYY-HX48w": {
    "done_at": "2026-12-16T17:51:02+00:00",
    "errors": 0,
@@ -42057,6 +42079,21 @@
    "first_seen": "2026-11-01T05:16:09+00:00",
    "published": "2026-11-01T04:30:27+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "p0rmMg3EYno": {
+   "errors": 0,
+   "first_seen": "2026-12-28T08:04:40+00:00",
+   "published": "2026-12-28T08:00:04+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+    "channel_name": "안될공학 - IT 테크 신기술",
+    "description": "",
+    "published": "2026-12-28T08:00:04+00:00",
+    "title": "고객이 돈을 못 벌면 직접 사준다?! 젠슨 황의 승부수",
+    "video_id": "p0rmMg3EYno"
+   },
    "wait_checks": 0
   },
   "p1jjOmuGlOM": {
@@ -48918,6 +48955,17 @@
    "last_attempt": "2026-10-15T21:39:19+00:00",
    "notified": "2026-10-15T21:39:47+00:00",
    "published": "2026-10-15T21:33:07+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "xc98jphPGw8": {
+   "done_at": "2026-12-28T08:05:40+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-28T08:04:49+00:00",
+   "last_attempt": "2026-12-28T08:04:50+00:00",
+   "notified": "2026-12-28T08:12:19+00:00",
+   "published": "2026-12-28T08:02:13+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
