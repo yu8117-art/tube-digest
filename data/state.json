@@ -17054,6 +17054,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "KDoEQuNj3kc": {
+   "errors": 0,
+   "first_seen": "2026-12-28T00:04:40+00:00",
+   "published": "2026-12-27T23:54:27+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "대서양은 '대'로 시작하는데, 왜 태평양은 '태'로 시작할까? 🌏미크로네시아·멜라네시아·폴리네시아 구분부터 인류가 이스터섬까지 건너간 이야기, 🦘 호주가 정말 죄수의 후손인지, 🌵 자원 대국 호주에 물이 부족한 이유까지! 🗺️오스트레일리아(호주)와 오세아니아를 한 번에 몰아봅니다 !\n\n#오세아니아 #호주 #호주역사 #뉴질랜드 #태평양 #폴리네시아 #지정학 #두선생",
+    "published": "2026-12-27T23:54:27+00:00",
+    "title": "뉴질랜드가 호주 연방에 안 들어간 진짜 이유 #세계사 #지리 #뉴질랜드",
+    "video_id": "KDoEQuNj3kc"
+   },
+   "wait_checks": 0
+  },
   "KE10NsJVx4w": {
    "done_at": "2026-10-15T11:09:07+00:00",
    "errors": 0,
