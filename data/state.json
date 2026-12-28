@@ -3285,15 +3285,7 @@
    "errors": 0,
    "first_seen": "2026-12-28T08:34:54+00:00",
    "published": "2026-12-28T08:30:42+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-28T08:30:42+00:00",
-    "title": "정효볼 이번시즌 첫 영입!! 디오구 고메스 한국 입국 / 이랜드 일본인 감독 선임임박! / 맨유 뭐가 달라졌나",
-    "video_id": "2wXTjphV94I"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "2wpg22xTHcU": {
@@ -13221,19 +13213,14 @@
    "wait_checks": 0
   },
   "FCZtd6iMEHM": {
+   "done_at": "2026-12-28T10:48:14+00:00",
    "errors": 0,
    "first_seen": "2026-12-28T10:04:36+00:00",
-   "last_attempt": "2026-12-28T10:04:48+00:00",
+   "last_attempt": "2026-12-28T10:34:54+00:00",
+   "notified": "2026-12-28T10:50:37+00:00",
    "published": "2026-12-28T10:00:30+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCoCvTlU0KpNYwnMIgs7MPrA",
-    "channel_name": "보다 BODA",
-    "description": "*본 영상은 LG생활건강의 지원을 받아 제작되었습니다.\n\n🎁 2026 연말결산 특집! 네이버 '오늘의 팝업' 특가 🎁\n보다총회 영상 속 LG생활건강 제품들을 특가로 만나보세요\n✔️ 특가 기간: 2026/12/28(월) ~ 12/31(목), 4일간 진행됩니다\n\n👉 2026 보다총회 영상 속 제품 바로가기 \n■ 46cm 바디워시 - 땀 흘려도 냄새 걱정 NO! 24시간 체취 철벽 방어\nhttps://mkt.shopping.naver.com/link/6b1b40a56445a30ac8d0d874\n\n■ 닥터노비드 샴푸 - 비듬·가려움 고민 해결! 딱 한 번만 써도 달라지는 두피과학 솔루션\n https://mkt.shopping.naver.com/link/6b19ebfaa507cd4f615cbe4f\n\n■ 페리오 효소의 발견 치약 - 국민 치약의 귀환, 효소 성분으로 차원이 다른 상쾌함\nhttps://mkt.shopping.naver.com/link/6b19ebfa5d4ebd7bc6e11b61\n\n■ 페리오 거품의 혁신 칫솔 - 미세거품을 촉진시키는 토네이도 특수모로 치아 틈새까지 딥클렌징\nhttps://mkt.shopping.naver.com/link/6b19ebfa60365a2907083334\n\n■ 피지(FiJi) 모락셀라 세탁세제 -빨래 쉰내까지 99.9% 뿌리 뽑는 압도적인 세척력!\nhttps://mkt.shopping.naver.com/link/6b0f75748cfd657260ad039a\n\n■ 피지(FiJi) 모락셀라 섬유유연제 - 빨래 쉰내 원인물질을 제거하고, 상쾌한 향기가 30일간 지속되는 실내건조 섬유유연제\nhttps://mkt.shopping.naver.com/link/6b0f75b58cfd657260ad039b\n\n\n오늘은 연말을 맞아 올 한 해동안 보다를 빛내주신 분들을 모시고\n보내주신 사랑과 응원에 감사하는 마음을 담아 특별한 콘텐츠, 보다 총회를 준비했습니다!\n\n치열한 학회장 선거부터 열띤 과반수 토론,\n그리고 한 해를 빛낸 분들을 위한 시상식까지!\n\n즐거운 웃음과 따뜻한 순간들로 가득 채웠으니\n여러분도 꼭 함께해 주셨으면 좋겠습니다.🥰\n\n\n00:00 오프닝\n03:47 보다 학회 초대 학회장선거\n22:04 과반수토론 룰 설명\n24:43 엉덩이는 한 개 VS 두 개 (연습문제)\n31:35 AI 시대에 시험이 필요한가?\n50:55 헤어진 연인과 친구로 지낼 수 있다?\n1:12:38 카톡할 때 읽씹이 안읽씹보다 낫다?\n1:30:07 보다어워즈\n1:54:48 클로징\n\n\n#보다 #과학을보다 #역사를보다 #그날을보다 #철학을보다",
-    "published": "2026-12-28T10:00:30+00:00",
-    "title": "21명의 지성인들이 무지성으로 싸우면 벌어지는 일(이게 ㄹㅇ 둠스데이...)",
-    "video_id": "FCZtd6iMEHM"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "FDOzpw2LNPA": {
@@ -27764,7 +27751,7 @@
   "XqP1wn1wu-U": {
    "errors": 0,
    "first_seen": "2026-12-28T10:04:44+00:00",
-   "last_attempt": "2026-12-28T10:21:25+00:00",
+   "last_attempt": "2026-12-28T10:48:14+00:00",
    "published": "2026-12-28T10:00:19+00:00",
    "status": "pending",
    "video": {
