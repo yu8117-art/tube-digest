@@ -18493,6 +18493,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "Llm_bfE3p4k": {
+   "errors": 0,
+   "first_seen": "2026-12-28T09:04:47+00:00",
+   "published": "2026-12-28T08:56:49+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "집값 떨어졌을 때 증여하면 무조건 이득일까요?\n\n올해 1~11월 강남3구 증여는 2,585건으로 1년 전보다 57.6% 늘었습니다. 하지만 덜컥 증여했다가 예상 못 한 세금을 내는 경우도 있습니다. 아래 3가지는 꼭 확인하시기 바랍니다.\n\n1️⃣ 감정평가\n• 옆집 급매 가격 하나만 골라 신고하는 방식은 통하지 않습니다\n• 증여일 전 6개월 ~ 후 3개월의 시가가 기준입니다\n• 내 집 자체 감정평가를 받아 두는 것이 보통 유리합니다\n• 기준시가 10억 원 초과라면 2곳 이상 받아야 합니다\n\n2️⃣ 취득세 일시불\n• 증여세는 요건을 갖추면 최대 5년간 나눠 낼 수 있습니다\n• 취득세는 등기할 때 현금으로 한 번에 내야 합니다\n• 다주택자 증여는 중과로 최대 13.4%까지 나올 수 있습니다\n• 시가 20억 원이면 취득세만 2억 6,800만 원입니다 (예시)\n\n3️⃣ 10년 이월과세\n• 증여받은 집을 10년 안에 팔면 부모님이 처음 산 가격으로 양도세를 계산합니다\n• 부담부증여는 토지거래허가구역이라면 전입까지 고려해야 합니다\n\n✅ 하락장 증여는 취득세 낼 현금과 10년 보유 계획에서 승부가 갈립니다.\n\n※ 개별 사실관계에 따라 달라질 수 있어 사전 상담을 권장합니다.\n\n🟣 2027 연회원 「위드제네시스」를 모집합니다\n부동산 세법과 자산관리의 모든 것을 1년 동안 함께합니다.\n올해 12월 31일까지 할인 혜택이 있습니다.\n👉 신청: https://www.genesispark.co.kr/classes/324608\n\n팔로우하시면 유용한 부동산 세금 정보를 편하게 받아보실 수 있습니다.\n\n#제네시스박 #부동산세금트렌드2027 #증여세 #이월과세 #부담부증여",
+    "published": "2026-12-28T08:56:49+00:00",
+    "title": "이럴땐 증여하지 마세요! 증여 주의사항 3가지! #제네시스박",
+    "video_id": "Llm_bfE3p4k"
+   },
+   "wait_checks": 0
+  },
   "Lo_sDc2z0E4": {
    "done_at": "2026-10-25T08:37:00+00:00",
    "errors": 0,
@@ -26965,6 +26980,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "WrUFwiBKPZg": {
+   "errors": 0,
+   "first_seen": "2026-12-28T09:04:40+00:00",
+   "published": "2026-12-28T09:00:06+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+    "channel_name": "에스오디 SOD",
+    "description": "양자컴퓨터도 아닌 GPT가 비트코인의 보안을 흔들 수 있다는 주장이 나왔습니다.\nAI가 기존 질서를 뒤흔드는 속도를 인간이 따라갈 수 있을까요?\n\n- 하이젠버그에서 더 자세한 정보를 얻어가세요: https://heisenberg.kr\n\n- 인스타그램: https://www.instagram.com/softdragon__/\n\n- Chapter\n0:00 인트로\n1:20 암호화폐 해킹\n3:19 연구 결과\n8:16 앞으로의 미래\n\n- 내용 출처\n1. Kaiyi Zhang, \"Some Progress on the Discrete Logarithm Problem\", 개인 홈페이지, 2026\n2. Kaiyi Zhang, \"Deterministic discrete logarithms in finite fields via lattice Gaussian sums\", Hexagon, 2026\n3. Kaiyi Zhang, \"A deterministic polynomial-time algorithm for discrete logarithms in finite fields of characteristic two\", Hexagon, 2026\n4. Kaiyi Zhang, \"Elliptic Curve Discrete Logarithms in L[1/2] Time\", Hexagon, 2026\n5. OpenAI·Anthropic, \"최근 암호 기술 연구 성과에 관한 OpenAI와 Anthropic의 공동 성명\", OpenAI, 2026\n6. 임성빈·김다영, \"이번엔 ‘마진콜 쇼크’…코인 추락 심상찮다\", 중앙일보(미주중앙일보), 2026\n7. Scott Aaronson, \"Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log\", Shtetl-Optimized, 2026\n8. YJ, \"OpenAI의 나비에-스토크스 방정식 해법 완벽 해설\", 하이젠버그, 2026\n9. 이승우, “AI가 아껴준 시간은 어디로 갔을까”, 한국경제, 2026\n10. 함지현, \"[PQC 논란③] 양자공격에 은행은 계좌를 동결할 수 있다…비트코인은 어떻게 살아남을까\", 블록미디어, 2026\n11. 심영재, \"암호학자 300명, 오픈AI·앤트로픽 제한에 반발\", 블록미디어, 2026\n\n- BGM\n1. Legend Is Born by Tristan Barton\n2. Solution by Romeo\n3. Kairos by idokay\n4. Seeking Truth by The David Roy Collective\n5. Time by Roman P",
+    "published": "2026-12-28T09:00:06+00:00",
+    "title": "\"비트코인 사냥 시작됐다\" 챗GPT가 찾아낸 치명적 약점, 암호화폐 사상 최악의 위기",
+    "video_id": "WrUFwiBKPZg"
+   },
+   "wait_checks": 0
+  },
   "Wrpouo1M9XA": {
    "done_at": "2026-12-19T03:26:54+00:00",
    "errors": 0,
@@ -30525,6 +30555,21 @@
    },
    "wait_checks": 0
   },
+  "aRiGmLnCA04": {
+   "errors": 0,
+   "first_seen": "2026-12-28T09:04:45+00:00",
+   "published": "2026-12-28T09:00:10+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🌆 부읽남TV 멤버십 가입하기 https://www.youtube.com/channel/UC2QeHNJFfuQWB4cy3M-745g/join\n\n🏠 [바이집 멤버십] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n지금 집값 너무 비싼 거 아닌가요? 기다렸다 집 사도 괜찮을까요\n경기 외곽, 인천은 어떡하죠 지금이라도 집 팔고 서울 살까요\n보던 집이 몇 억 올랐어요, 지금이라도 집 사야 할까요?\n\n☞촬영일: 26년 12월 21일",
+    "published": "2026-12-28T09:00:10+00:00",
+    "title": "지금 집값 너무 비싼 거 아닌가요? 기다렸다 집 사도 괜찮을까요 [나무좋아 4부]",
+    "video_id": "aRiGmLnCA04"
+   },
+   "wait_checks": 0
+  },
   "aUY-rl0rPXA": {
    "errors": 0,
    "first_seen": "2026-12-09T00:34:38+00:00",
@@ -33873,6 +33918,21 @@
    "published": "2026-11-30T09:00:34+00:00",
    "status": "baseline"
   },
+  "eGi28kI98go": {
+   "errors": 0,
+   "first_seen": "2026-12-28T09:04:49+00:00",
+   "published": "2026-12-28T09:00:12+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "애플워치, 갤럭시 워치가 있다면 AI 녹음기 사지마세요!",
+    "published": "2026-12-28T09:00:12+00:00",
+    "title": "애플워치, 갤럭시 워치가 있다면 AI 녹음기 사지마세요!",
+    "video_id": "eGi28kI98go"
+   },
+   "wait_checks": 0
+  },
   "eHIgqAMkUY4": {
    "done_at": "2026-12-26T12:35:45+00:00",
    "errors": 0,
@@ -35866,6 +35926,22 @@
    "published": "2026-10-23T03:00:37+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "h-1hqkMgVg4": {
+   "errors": 0,
+   "first_seen": "2026-12-28T09:04:45+00:00",
+   "last_attempt": "2026-12-28T09:04:51+00:00",
+   "published": "2026-12-28T09:00:35+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "*아이엠박스 창업 문의*\nhttps://iambox.co.kr/\n\n27년 첫 무료 세미나 1월 10일! \nhttps://blog.naver.com/ppassong/224514811390\n\n인천 정규강의 온라인) 3주 만에 끝내는 인천 9개 구 완전정복!\nhttps://www.smarttube.kr/web/62?wmod=detail&idx=663\n\n서울 정규강의 온라인) 서울 25개구 사야 할 아파트 모두 짚어 드립니다! - 훨훨\nhttps://www.smarttube.kr/web/62?wmod=detail&idx=613\n\n경기 정규강의 온라인) 경기도 바닥까지 다 뒤져셔 추천합니다! \nhttps://www.smarttube.kr/web/62?wmod=detail&idx=637\n\n부동산 끝판왕, 트루카피의 지금 당장 사야 할 아파트 리스트 200!\nhttps://www.smarttube.kr/web/61?wmod=detail&idx=656\n\n온라인 한시 특강) 지금 경매에서 돈 버는 사람들의 투자 전략 - 달천 정민우\nhttps://www.smarttube.kr/web/64?wmod=detail&idx=631\n\n온라인 정규강의) 정비사업은 이렇게 하셔야 합니다! - 역사부터 방법, 물건 추천까지! 완벽!\nhttps://www.smarttube.kr/web/64?wmod=detail&idx=597\n\n스마트튜브 공식 단톡방입니다!\nhttps://open.kakao.com/o/gZknawQg\n\n* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자 결과에 대한 보장은 하지 않습니다.",
+    "published": "2026-12-28T09:00:35+00:00",
+    "title": "월세는 오르고 방은 좁아진다? 요즘 사람들이 '이것'에 돈 씁니다(아이엠박스 남성운 대표)",
+    "video_id": "h-1hqkMgVg4"
+   },
    "wait_checks": 0
   },
   "h-D8ACnzXmI": {
