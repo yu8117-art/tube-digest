@@ -43586,6 +43586,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "qUp-GSSGsUQ": {
+   "errors": 0,
+   "first_seen": "2026-12-28T11:34:42+00:00",
+   "published": "2026-12-28T11:20:17+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+    "channel_name": "에스오디 SOD",
+    "description": "#테슬라 #현대차 #자율주행",
+    "published": "2026-12-28T11:20:17+00:00",
+    "title": "민심 요단강 건넌 현대차 근황 ㄷㄷ",
+    "video_id": "qUp-GSSGsUQ"
+   },
+   "wait_checks": 0
+  },
   "qWBOembMuF4": {
    "first_seen": "2026-10-19T00:15:33+00:00",
    "published": "2026-09-30T10:51:15+00:00",
