@@ -26983,6 +26983,7 @@
   "WrUFwiBKPZg": {
    "errors": 0,
    "first_seen": "2026-12-28T09:04:40+00:00",
+   "last_attempt": "2026-12-28T09:20:28+00:00",
    "published": "2026-12-28T09:00:06+00:00",
    "status": "pending",
    "video": {
@@ -30556,18 +30557,14 @@
    "wait_checks": 0
   },
   "aRiGmLnCA04": {
+   "done_at": "2026-12-28T09:20:27+00:00",
    "errors": 0,
    "first_seen": "2026-12-28T09:04:45+00:00",
+   "last_attempt": "2026-12-28T09:19:50+00:00",
+   "notified": "2026-12-28T09:30:28+00:00",
    "published": "2026-12-28T09:00:10+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "🌆 부읽남TV 멤버십 가입하기 https://www.youtube.com/channel/UC2QeHNJFfuQWB4cy3M-745g/join\n\n🏠 [바이집 멤버십] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n지금 집값 너무 비싼 거 아닌가요? 기다렸다 집 사도 괜찮을까요\n경기 외곽, 인천은 어떡하죠 지금이라도 집 팔고 서울 살까요\n보던 집이 몇 억 올랐어요, 지금이라도 집 사야 할까요?\n\n☞촬영일: 26년 12월 21일",
-    "published": "2026-12-28T09:00:10+00:00",
-    "title": "지금 집값 너무 비싼 거 아닌가요? 기다렸다 집 사도 괜찮을까요 [나무좋아 4부]",
-    "video_id": "aRiGmLnCA04"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "aUY-rl0rPXA": {
