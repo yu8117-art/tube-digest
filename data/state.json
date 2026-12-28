@@ -3266,6 +3266,21 @@
    },
    "wait_checks": 0
   },
+  "2wXTjphV94I": {
+   "errors": 0,
+   "first_seen": "2026-12-28T08:34:54+00:00",
+   "published": "2026-12-28T08:30:42+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-28T08:30:42+00:00",
+    "title": "정효볼 이번시즌 첫 영입!! 디오구 고메스 한국 입국 / 이랜드 일본인 감독 선임임박! / 맨유 뭐가 달라졌나",
+    "video_id": "2wXTjphV94I"
+   },
+   "wait_checks": 0
+  },
   "2wpg22xTHcU": {
    "errors": 0,
    "first_seen": "2026-10-18T06:40:54+00:00",
@@ -22484,6 +22499,17 @@
    "first_seen": "2026-11-19T13:44:20+00:00",
    "published": "2026-11-19T09:00:38+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "R5pUW44yPhU": {
+   "done_at": "2026-12-28T08:36:10+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-28T08:34:56+00:00",
+   "last_attempt": "2026-12-28T08:35:01+00:00",
+   "notified": "2026-12-28T08:36:11+00:00",
+   "published": "2026-12-28T08:30:24+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "R5z6dIxhqb0": {
