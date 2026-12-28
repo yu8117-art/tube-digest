@@ -1324,6 +1324,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "0MxLTYKl0MQ": {
+   "errors": 0,
+   "first_seen": "2026-12-28T11:04:45+00:00",
+   "published": "2026-12-28T11:00:05+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🌆 부읽남TV 멤버십 가입하기 https://www.youtube.com/channel/UC2QeHNJFfuQWB4cy3M-745g/join\n\n🏠 [바이집 멤버십] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n토허제 결국 연장됐다, 앞으로 부동산 시장에 벌어질 일들\n“내년이 정말 걱정입니다” 지금 서울 부동산 심상치 않습니다\n분위기 이상해진 부동산 시장, 27년 집값 정말 무서울 겁니다\n\n☞촬영일: 26년 12월 23일",
+    "published": "2026-12-28T11:00:05+00:00",
+    "title": "토허제 결국 연장됐다, 앞으로 부동산 시장에 벌어질 일들 [고종완 원장 2부]",
+    "video_id": "0MxLTYKl0MQ"
+   },
+   "wait_checks": 0
+  },
   "0N9mKn1MSbg": {
    "errors": 0,
    "first_seen": "2026-12-10T03:34:45+00:00",
@@ -1387,6 +1402,17 @@
    "last_attempt": "2026-10-30T07:52:26+00:00",
    "notified": "2026-10-30T07:54:27+00:00",
    "published": "2026-10-30T07:00:03+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "0RSAjr2f1jY": {
+   "done_at": "2026-12-28T11:05:09+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-28T11:04:39+00:00",
+   "last_attempt": "2026-12-28T11:04:49+00:00",
+   "notified": "2026-12-28T11:07:14+00:00",
+   "published": "2026-12-28T11:00:37+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
@@ -2181,6 +2207,21 @@
    "published": "2026-10-13T23:30:18+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "1a29myzUNfE": {
+   "errors": 0,
+   "first_seen": "2026-12-28T11:04:48+00:00",
+   "published": "2026-12-28T11:00:39+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 28\n     출연자 : 박종훈, 최보화, 김보성\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!",
+    "published": "2026-12-28T11:00:39+00:00",
+    "title": "돈으로 해결되지 않는 일이 있다면 돈이 부족한 건 아닌지 생각해 봅시다",
+    "video_id": "1a29myzUNfE"
+   },
    "wait_checks": 0
   },
   "1abniDHxJks": {
@@ -15815,6 +15856,21 @@
    "published": "2026-10-12T12:12:03+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "INRruP_CGOA": {
+   "errors": 0,
+   "first_seen": "2026-12-28T11:04:44+00:00",
+   "published": "2026-12-28T11:00:26+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-28T11:00:26+00:00",
+    "title": "왜 안되는 이유만 찾는 걸까요?",
+    "video_id": "INRruP_CGOA"
+   },
    "wait_checks": 0
   },
   "INXJUuWBNVI": {
@@ -31420,6 +31476,22 @@
    "last_attempt": "2026-11-20T10:32:43+00:00",
    "published": "2026-11-13T10:00:00+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "bHHuTZ0qlyU": {
+   "errors": 0,
+   "first_seen": "2026-12-28T11:04:46+00:00",
+   "last_attempt": "2026-12-28T11:05:10+00:00",
+   "published": "2026-12-28T11:00:34+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "양도세 비과세는 \n가장 좋은 절세법 중 하나입니다. \n\n특히 1세대1주택 비과세는\n상대적으로 용이하고 \n절세효과도 크기에, 잘 활용하셔야 합니다. \n\n하지만 그래서일까요?\n\n간혹, 1주택 비과세를 너무 쉽게 생각하셔서\n이를 놓치는 경우가 종종 있습니다. \n\n이 경우 세부담은 급격히 올라갈 수 있습니다. \n양도세 중과때문입니다. \n\n5가지 함정에 대해 살펴봅니다!\n\n📌 2027 연회원 멤버십 모집중! (지금 얼리버드 할인)\nhttps://www.genesispark.co.kr/classes/324608\n\n📌 수원 타임빌라스 롯데백화점 세금 특강! + 1:1 현장 질문 (1/16, 토, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0349&yy=2026&lectSmsterCd=4&lectCd=0245\n\n📌 부산 롯데백화점 세금 특강! + 1:1 현장 질문 (1/30, 토, 오후 4시 30분)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0005&yy=2026&lectSmsterCd=4&lectCd=0718\n\n📌 강남(한티역) 롯데백화점 세금 특강! + 1:1 현장 질문 (2/21, 일, 오전 11시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0013&yy=2026&lectSmsterCd=4&lectCd=0403\n\n📌 관악 롯데백화점 세금 특강! + 1:1 현장 질문 (2/27, 토, 오후 1시)\nhttps://culture.lotteshopping.com/application/search/view.do?brchCd=0006&yy=2026&lectSmsterCd=4&lectCd=0876\n\n📌 강의 공지 및 할인 이벤트 등\n문자 알림 신청하기!\nhttps://forms.gle/FUcrQcijfLk9tcdb8",
+    "published": "2026-12-28T11:00:34+00:00",
+    "title": "주민등록만 분리, 양도세 8억 폭탄 맞은 사연! (제발 이러지 마세요) | 채널 제네시스박",
+    "video_id": "bHHuTZ0qlyU"
+   },
    "wait_checks": 0
   },
   "bHWPltUmOKM": {
