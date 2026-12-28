@@ -1,0 +1,74 @@
+{
+ "video": {
+  "video_id": "LrW5XNejzvI",
+  "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+  "channel_name": "조코딩 JoCoding",
+  "title": "AI뉴스 - GPT-Ada, Opus 5.6, FSD V15.2, 밀레니엄 난제 또 해결, GLM-5.4 가중치 공개, Ling-3.3-flash 등",
+  "published": "2026-12-28T14:45:07+00:00",
+  "description": "매주 최신 AI 소식을 모아서 전달드립니다.\nDayHack: https://dayhack.jocoding.io/ko/\n조코딩의 바이브 코딩 1인 창업: https://youtu.be/P3jFI-VpyLg\n조코헌트: https://jocohunt.jocoding.io/\n\n🕖목차\n00:00 OpenAI Voyager — 첫 모델 GPT-Ada\n02:39 GPT-Ada, 학습 없이 만든 1억 매개변수 언어 모델\n03:11 다른 기계를 위한 소네트\n05:08 밀레니엄 난제 또 증명 — 버치–스위너턴다이어 추측\n05:35 샘 알트만 \"속도 늦춰라\"\n06:26 ChatGPT · Codex Sound\n07:41 Dots 회의 메모\n08:10 Claude Opus · Sonnet 5.6 출시\n09:07 Opus 5.6 활용 사례\n10:20 Claude 연구 관련 사용 불가\n10:46 연구 데이터 말없이 삭제\n11:19 Anthropic R&D 자동화\n11:54 프리랜서 업무 성공률 53% — Remote Labor Index\n12:49 회사 대체 자동화\n13:00 Opus 5.6 활용 가이드\n13:50 보리스 체르니의 클로드 코드 사용법\n15:42 Claude 프로젝트\n16:01 Claude 로그인 정보 저장\n16:19 Claude 3D Builds\n16:47 openai-live-esp32\n17:28 구글 연구 시각화 스킬\n17:55 Gemini 4 Neon 2 유출설\n18:38 Grok 4.8\n19:43 Tesla FSD V15.2\n20:34 Cinetic — 모션 그래픽 스킬\n21:32 디자인 잘하는 방법\n22:16 Muse Shared Spaces\n23:03 GLM-5.4 가중치 공개\n23:14 Kimi K3.2 Flash\n23:36 Ling-3.3-flash\n23:57 Hy 4.1 Flash\n24:07 오픈웨이트 발전 속도\n24:53 젠슨 황 \"엔비디아도 프런티어 AI 모델 기업\"\n25:16 Basalt\n25:43 네이버클라우드 정보 유출\n26:22 오늘도 털렸어?\n26:48 UBTECH U1 Ultra Diana\n27:17 Figure The Loop\n28:06 탁구 로봇\n28:31 배달 로봇의 미래\n29:26 a16z 2027년 빅 아이디어 46가지\n30:04 조코딩의 바이브 코딩 1인 창업\n30:38 AI가 앗아간 마지막 위안\n33:10 대수면 이론\n34:42 DayHack 안드로이드 출시\n35:17 RoDesigner\n36:13 조코헌트 이번 주 1등\n37:05 CES 예고\n37:23 VVIP 감사 인사\n\n📌 출처 및 참고자료\nhttps://news.hada.io/topic?id=39437\nhttps://x.com/ValsAI/status/2135061568677097765\nhttps://news.hada.io/topic?id=39613\nhttps://news.hada.io/topic?id=39404\nhttps://x.com/jdlichtman/status/2137105507206959521\nhttps://x.com/sama/status/2135841878721589325\nhttps://x.com/OpenAIDevs/status/2135893530501685493\nhttps://news.hada.io/topic?id=39645\nhttps://x.com/_samirism/status/2135518574274134515\nhttps://news.hada.io/topic?id=39453\nhttps://x.com/Leo_Elory/status/2136931844734251487\nhttps://x.com/tasklong/status/2136670270832427272\nhttps://x.com/j_dekoninck/status/2135329419069894734\nhttps://x.com/WUFang40615703/status/2136311263143874671\nhttps://x.com/kimmonismus/status/2136825207784444191\nhttps://x.com/DataChaz/status/2136759329948926214\nhttps://claude.dev/blog/getting-the-most-out-of-opus-5-6/\nhttps://x.com/hendrycks/status/2135527841467121957\nhttps://www.remotelabor.ai/\nhttps://x.com/bcherny/status/2135821781680509089\nhttps://x.com/ClaudeDevs/status/2135828462955081861\nhttps://x.com/testingcatalog/status/2135409833369092445\nhttps://x.com/claudeai/status/2135497794446372898\nhttps://x.com/RachelRifx/status/2136386470373921160\nhttps://github.com/openai/openai-live-esp32\nhttps://x.com/_philschmid/status/2135721025132519514\nhttps://x.com/elonmusk/status/2136222634945790377\nhttps://x.com/elonmusk/status/2137052839180681674\nhttps://x.com/elonmusk/status/2136610716605878511\nhttps://x.com/elonmusk/status/2136872354425024760\nhttps://x.com/elonmusk/status/2136754199035625669\nhttps://x.com/DogecoinRise/status/2136872790599049628\nhttps://x.com/SawyerMerritt/status/2136887231071600957\nhttps://x.com/Tesla/status/2136872665910743428\nhttps://x.com/HexagoneMarkets/status/2136382514302230547\nhttps://github.com/Leonxlnx/cinetic\nhttps://x.com/alexandr_wang/status/2135107755161850114\nhttps://x.com/Muse/status/2135114649427116080\nhttps://news.hada.io/topic?id=39573\nhttps://news.hada.io/topic?id=39485\nhttps://x.com/AntLingAGI/status/2136548667024883920\nhttps://x.com/TencentHunyuan/status/2135963306020180200\nhttps://news.hada.io/topic?id=39748\nhttps://x.com/Kalshi/status/2136923252740296708\nhttps://news.hada.io/topic?id=39635\nhttps://news.hada.io/topic?id=39712\nhttps://news.hada.io/topic?id=39764\nhttps://news.hada.io/topic?id=39356\nhttps://x.com/SciTechera/status/2136596927835975772\nhttps://x.com/Figure_robot/status/2135405145169047564\nhttps://x.com/gocacheme/status/2136701020143231262\nhttps://x.com/DeepRobotics_CN/status/2133147289694965875\nhttps://news.hada.io/topic?id=39472\nhttps://x.com/BKSLXM/status/2136693143273689276\nhttps://x.com/paji_a/status/2134038514522275858\nhttps://dayhack.org/ko/\nhttps://play.google.com/store/apps/details?id=com.jocoding.dayhack\nhttps://rodesigner.com/jocoding\nhttps://www.ces.tech/\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#AI뉴스 #AI #인공지능",
+  "url": "https://www.youtube.com/watch?v=LrW5XNejzvI"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/LrW5XNejzvI/maxresdefault.jpg",
+ "source": "video_notes",
+ "duration": 2255,
+ "summary": {
+  "headline": "GPT-Ada와 Opus 5.6 등 최신 AI 모델 및 기술 동향 정리",
+  "thumbnail_text": "GPT-Ada / Opus 5.6 끝나듯",
+  "thumbnail_answer": "기존 AI 모델의 판도를 뒤흔들며 새로운 최고 성능을 기록했다.",
+  "conclusion": "오픈AI의 GPT-Ada와 앤트로픽의 Opus 5.6 등 강력한 신규 모델들이 쏟아지며 AI 발전 속도가 더욱 빨라지고 있다. 이제 AI를 활용해 1인 창업과 자동화를 이뤄내는 것이 중요한 시점이다. 다가오는 CES와 끊임없는 신기술 소식에 주목해야 한다.",
+  "key_points": [
+   "오픈AI는 기업과 연구자용 Voyager 프로그램을 통해 3D 설계와 코딩이 가능한 모델인 GPT-Ada를 공개했다.",
+   "앤트로픽은 벤치마크 1위를 달성한 클로드 오퍼스 5.6 및 소넷 5.6을 출시했다.",
+   "테슬라는 그록 음성 제어가 연동된 FSD V15.2를 선보였다.",
+   "오픈웨이트 모델인 GLM-5.4, Kimi K3.2 Flash, Ling-3.3-flash 등이 연이어 공개되며 성능을 입증했다.",
+   "AI 에이전트와 자동화 기술의 발전으로 프리랜서 업무 및 1인 창업의 진입 장벽이 낮아지고 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "OpenAI Voyager와 GPT-Ada",
+    "points": [
+     "오픈AI의 기업·연구자용 미공개 모델 프로그램인 Voyager 시작",
+     "3D 모델링, 칩 설계, 로보틱스 제어가 가능한 GPT-Ada 공개"
+    ]
+   },
+   {
+    "seconds": 509,
+    "title": "밀레니엄 난제 증명 및 샘 알트만 발언",
+    "points": [
+     "밀레니엄 7대 난제 중 하나인 버치-스위너턴다이어 추측 증명",
+     "샘 알트만의 AI 개발 속도 조절 및 연방정부 규제 필요성 주장"
+    ]
+   },
+   {
+    "seconds": 811,
+    "title": "Claude Opus 5.6 출시 및 활용",
+    "points": [
+     "아티피셜 나날시스 기준 종합 1위를 달성한 클로드 오퍼스 5.6 등장",
+     "프리랜서 프로젝트 자동화 지수 53% 기록"
+    ]
+   },
+   {
+    "seconds": 1944,
+    "title": "Tesla FSD V15.2 및 주요 모델 업데이트",
+    "points": [
+     "그록 음성 제어로 목적지 설정 및 출발이 가능한 테슬라 FSD V15.2 공개",
+     "GLM-5.4, Ling-3.3-flash 등 오픈웨이트 모델들의 성능 향상"
+    ]
+   }
+  ],
+  "tags": [
+   "AI뉴스",
+   "GPTAda",
+   "Opus56",
+   "테슬라FSD",
+   "인공지능"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 16312,
+   "output_tokens": 867
+  }
+ },
+ "created_at": "2026-12-28T14:53:43+00:00"
+}
