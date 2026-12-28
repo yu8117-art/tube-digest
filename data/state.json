@@ -20391,15 +20391,7 @@
    "errors": 0,
    "first_seen": "2026-12-28T03:04:49+00:00",
    "published": "2026-12-28T02:40:00+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
-    "channel_name": "위폴 WePoll",
-    "description": "▶︎ 촬영일 : 2026. 12. 28\n     출연자 : 박종훈, 최보화, 김보성\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n▶︎ 아마일보 라이브는 월 수 오후 12시00분에 진행됩니다.\n\n#위폴 #박종훈 #주식 #경제 #생활경제 #이슈 #뉴스 #정책",
-    "published": "2026-12-28T02:40:00+00:00",
-    "title": "[아마일보] 난리 난 드라마 '해리포터' 논란 총정리 | 수도권 데이터 센터 건설 반대 | 대만 전 국민 40만 원 'AI 보너스' 진짜 준다… 시대의 흐름일까, 오판일까?",
-    "video_id": "OjVoRR71pW8"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "OlCU_49igkg": {
