@@ -1,0 +1,83 @@
+{
+ "video": {
+  "video_id": "WrUFwiBKPZg",
+  "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+  "channel_name": "에스오디 SOD",
+  "title": "\"비트코인 사냥 시작됐다\" 챗GPT가 찾아낸 치명적 약점, 암호화폐 사상 최악의 위기",
+  "published": "2026-12-28T09:00:06+00:00",
+  "description": "양자컴퓨터도 아닌 GPT가 비트코인의 보안을 흔들 수 있다는 주장이 나왔습니다.\nAI가 기존 질서를 뒤흔드는 속도를 인간이 따라갈 수 있을까요?\n\n- 하이젠버그에서 더 자세한 정보를 얻어가세요: https://heisenberg.kr\n\n- 인스타그램: https://www.instagram.com/softdragon__/\n\n- Chapter\n0:00 인트로\n1:20 암호화폐 해킹\n3:19 연구 결과\n8:16 앞으로의 미래\n\n- 내용 출처\n1. Kaiyi Zhang, \"Some Progress on the Discrete Logarithm Problem\", 개인 홈페이지, 2026\n2. Kaiyi Zhang, \"Deterministic discrete logarithms in finite fields via lattice Gaussian sums\", Hexagon, 2026\n3. Kaiyi Zhang, \"A deterministic polynomial-time algorithm for discrete logarithms in finite fields of characteristic two\", Hexagon, 2026\n4. Kaiyi Zhang, \"Elliptic Curve Discrete Logarithms in L[1/2] Time\", Hexagon, 2026\n5. OpenAI·Anthropic, \"최근 암호 기술 연구 성과에 관한 OpenAI와 Anthropic의 공동 성명\", OpenAI, 2026\n6. 임성빈·김다영, \"이번엔 ‘마진콜 쇼크’…코인 추락 심상찮다\", 중앙일보(미주중앙일보), 2026\n7. Scott Aaronson, \"Kaiyi Zhang’s (and GPT’s) advance on elliptic curve discrete log\", Shtetl-Optimized, 2026\n8. YJ, \"OpenAI의 나비에-스토크스 방정식 해법 완벽 해설\", 하이젠버그, 2026\n9. 이승우, “AI가 아껴준 시간은 어디로 갔을까”, 한국경제, 2026\n10. 함지현, \"[PQC 논란③] 양자공격에 은행은 계좌를 동결할 수 있다…비트코인은 어떻게 살아남을까\", 블록미디어, 2026\n11. 심영재, \"암호학자 300명, 오픈AI·앤트로픽 제한에 반발\", 블록미디어, 2026\n\n- BGM\n1. Legend Is Born by Tristan Barton\n2. Solution by Romeo\n3. Kairos by idokay\n4. Seeking Truth by The David Roy Collective\n5. Time by Roman P",
+  "url": "https://www.youtube.com/watch?v=WrUFwiBKPZg"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/WrUFwiBKPZg/maxresdefault.jpg",
+ "source": "video",
+ "duration": 677,
+ "summary": {
+  "headline": "상용 AI가 비트코인 암호 체계의 수학적 지름길을 밝혀내다",
+  "thumbnail_text": "인간은 이해 못함... “비트코인 사냥 시작됐다” 선 넘어버린 AI ㄷㄷ",
+  "thumbnail_answer": "상용 AI가 양자컴퓨터 없이 며칠 만에 비트코인의 기반 암호 체계(타원곡선 이산로그 문제)에 대한 이론적 지름길을 찾아냈다. 인간 연구자조차 완벽히 이해하지 못하는 증명을 통해 암호화폐와 기존 보안 체계 전반에 치명적인 위기를 제시했다.",
+  "conclusion": "양자컴퓨터가 아닌 월 200달러 수준의 상용 AI로 비트코인을 지켜온 타원곡선 암호 체계의 약점이 밝혀졌다. AI가 제시한 고차원적 수학 증명은 저자조차 직관적으로 이해하지 못해 검증에 난항을 겪고 있다. 시스템을 수정하려면 소유자의 자산을 동결하거나 지갑을 강제 이전해야 하는 등 탈중앙화 자산으로서의 근본적 한계가 드러나고 있다.",
+  "key_points": [
+   "중국 청화대 연구진이 GPT를 활용해 단 며칠 만에 비트코인 암호의 핵심인 타원곡선 이산로그 문제를 푸는 지름길 논문을 발표했다.",
+   "논문 표지에는 '사람이 이해한 부분 없음(HUMAN UNDERSTANDING: NO PARTS)'이라는 문구가 붙었으며, 코딩 검증 프로그램으로 논리적 타당성만 입증했다.",
+   "당장 비트코인이 뚫리는 것은 아니지만 이론적으로 빠르게 해독할 가능성을 제시하여 시장에 공포를 유발했다.",
+   "은행과 달리 비트코인은 암호 체계를 바꿀 때 소유자가 직접 자산을 옮겨야 해 분실되거나 방치된 비트코인 처리가 큰 문제가 된다.",
+   "OpenAI와 Anthropic 등 주요 AI 기업들도 미공개 모델로 기존 암호의 취약점을 발견하여 미국 정부와 대응책을 논의 중이다.",
+   "AI가 하루 만에 낸 결과물을 인간이 검증하고 시스템을 교체하는 데 수년이 걸리는 속도의 불균형(워크슬롭 현상)이 심화되고 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인트로: AI가 발견한 비트코인 암호의 약점",
+    "points": [
+     "양자컴퓨터가 아닌 상용 AI(GPT)가 비트코인을 지켜주던 수학적 잠금장치의 약점을 밝혀냄",
+     "논문 저자조차 AI가 작성한 수학적 증명 과정을 완전히 이해하지 못함"
+    ]
+   },
+   {
+    "seconds": 80,
+    "title": "가상화폐 탈중앙화의 안전성 의문과 해킹 위기",
+    "points": [
+     "AI를 활용한 사이버 공격으로 전 세계 주요 기관 및 금융권 해킹 사태 증가",
+     "가상화폐의 탈중앙화와 과학적 안전성에 대해 근본적인 의문 제기"
+    ]
+   },
+   {
+    "seconds": 199,
+    "title": "장카이 연구원의 논문 발표와 타원곡선 암호의 원리",
+    "points": [
+     "중국 청화대 장카이가 GPT-6.3 아스트라를 활용해 며칠 만에 암호학 난제 해법 논문 3편을 발표함",
+     "비트코인 개인키를 추적하기 위해 우주 나이만큼 걸리던 이산로그 문제를 펴서 푸는 지름길 제시"
+    ]
+   },
+   {
+    "seconds": 319,
+    "title": "경이로운 AI 발전 속도와 인간 검증의 한계",
+    "points": [
+     "석학들이 놀라기도 전에 하루 만에 후속 연구 논문이 쏟아져 나오는 속도",
+     "인간이 직관으로 알 수 없어 린(Lean) 프로그래밍을 통해 논리적 타당성만 검증함"
+    ]
+   },
+   {
+    "seconds": 496,
+    "title": "비트코인의 근본적 구조 문제와 보안의 미래",
+    "points": [
+     "보안을 강화하려면 기존 서명 방식을 금지해야 해 장기 방치된 비트코인 사용이 제한될 위기",
+     "OpenAI와 Anthropic도 미공개 AI로 암호 취약점을 찾고 긴급 암호 교체 대응을 논의 중"
+    ]
+   }
+  ],
+  "tags": [
+   "비트코인",
+   "ChatGPT",
+   "AI보안",
+   "암호학",
+   "블록체인"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 63877,
+   "output_tokens": 1151
+  }
+ },
+ "created_at": "2026-12-28T09:51:55+00:00"
+}
