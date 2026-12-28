@@ -21640,6 +21640,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "PwU5dloyiAg": {
+   "errors": 0,
+   "first_seen": "2026-12-28T11:49:43+00:00",
+   "published": "2026-12-28T11:40:08+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "◆신상 누리호 항공점퍼, 누리호 뱃지, 포스터, 누리호 텀블러\nhttps://smartstore.naver.com/morescience/search?q=누리호\n\n◆ 모어사이언스 신상 굿즈 구경하러 가기!\nhttps://smartstore.naver.com/morescience\n\n◆『우리는 어쩌다 과학을 믿게 되었을까?』\n예스24 https://t.ly/E0es4\n알라딘 https://t.ly/WpoQt\n교보문고 https://t.ly/0g_Yd",
+    "published": "2026-12-28T11:40:08+00:00",
+    "title": "요즘 난리라는 타원곡선, 그래서 타원곡선이 도대체 뭔데? (Wake Forest 대학 이성민 교수) [안될과학 랩미팅]",
+    "video_id": "PwU5dloyiAg"
+   },
+   "wait_checks": 0
+  },
   "Px8ez5-6PFQ": {
    "done_at": "2026-11-26T09:58:22+00:00",
    "errors": 0,
