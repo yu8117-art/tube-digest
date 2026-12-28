@@ -27751,7 +27751,8 @@
   "XqP1wn1wu-U": {
    "errors": 0,
    "first_seen": "2026-12-28T10:04:44+00:00",
-   "last_attempt": "2026-12-28T10:48:14+00:00",
+   "last_attempt": "2026-12-28T10:51:57+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~37:00)",
    "published": "2026-12-28T10:00:19+00:00",
    "status": "pending",
    "video": {
@@ -27762,7 +27763,7 @@
     "title": "“지금 소름돋게 똑같다” 세계대전 직전 나타나는 신호ㅣ지식인 클래스 EP.48 (윤영휘 교수 1부)",
     "video_id": "XqP1wn1wu-U"
    },
-   "wait_checks": 0
+   "wait_checks": 1
   },
   "XruQm-DF4GU": {
    "errors": 0,
@@ -50912,6 +50913,17 @@
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-09-17T07:16:02+00:00",
    "status": "baseline"
+  },
+  "zsuGJDe4qgg": {
+   "done_at": "2026-12-28T10:51:57+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-28T10:50:58+00:00",
+   "last_attempt": "2026-12-28T10:51:08+00:00",
+   "notified": "2026-12-28T10:53:23+00:00",
+   "published": "2026-12-28T10:36:39+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "ztrQH7PcjAM": {
    "done_at": "2026-11-25T08:30:40+00:00",
