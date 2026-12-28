@@ -9824,6 +9824,17 @@
    },
    "wait_checks": 0
   },
+  "AkFASNcOzuI": {
+   "done_at": "2026-12-28T10:20:30+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-28T10:19:39+00:00",
+   "last_attempt": "2026-12-28T10:19:44+00:00",
+   "notified": "2026-12-28T10:25:47+00:00",
+   "published": "2026-12-28T10:13:35+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Al0YauMvCg0": {
    "done_at": "2026-11-28T03:34:58+00:00",
    "errors": 0,
@@ -27753,6 +27764,7 @@
   "XqP1wn1wu-U": {
    "errors": 0,
    "first_seen": "2026-12-28T10:04:44+00:00",
+   "last_attempt": "2026-12-28T10:21:25+00:00",
    "published": "2026-12-28T10:00:19+00:00",
    "status": "pending",
    "video": {
@@ -30509,18 +30521,14 @@
    "wait_checks": 0
   },
   "aIUOEVJcxaU": {
+   "done_at": "2026-12-28T10:21:25+00:00",
    "errors": 0,
    "first_seen": "2026-12-28T10:04:42+00:00",
+   "last_attempt": "2026-12-28T10:20:30+00:00",
+   "notified": "2026-12-28T10:25:47+00:00",
    "published": "2026-12-28T10:00:20+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "🌆 부읽남TV 멤버십 가입하기 https://www.youtube.com/channel/UC2QeHNJFfuQWB4cy3M-745g/join\n\n🏠 [바이집 멤버십] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n삼성전자가 심상치 않다? 업계에 이미 소문 퍼졌습니다\n삼전닉스 반드시 재평가됩니다, 시간문제인 이유 알려드리죠\n삼전닉스 안팔고 버틴 개미들, 1월 12일부터 '이렇게' 될 겁니다\n\n☞촬영일: 26년 12월 24일",
-    "published": "2026-12-28T10:00:20+00:00",
-    "title": "삼성전자가 심상치 않다? 업계에 이미 소문 퍼졌습니다 [이화진 차장 1부]",
-    "video_id": "aIUOEVJcxaU"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "aIb2xqDklvQ": {
