@@ -42416,6 +42416,22 @@
    "published": "2026-07-21T02:17:39+00:00",
    "status": "baseline"
   },
+  "o81Aw9TDKcs": {
+   "errors": 0,
+   "first_seen": "2026-12-29T10:34:37+00:00",
+   "last_attempt": "2026-12-29T10:34:51+00:00",
+   "published": "2026-12-29T10:33:24+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "0:00 1인당 GDP 4만 달러 돌파\n4:49 하락을 넘어 절망으로 가는 자영업 분위기\n13:55 돈을 크게 벌어서 소득 올라간거 아니에요?\n21:05 10년 뒤 대한민국 고령 비중 30%",
+    "published": "2026-12-29T10:33:24+00:00",
+    "title": "국민소득 4만 달러인데, 멸망하는 자영업 근황",
+    "video_id": "o81Aw9TDKcs"
+   },
+   "wait_checks": 0
+  },
   "o9CMAPTZMw4": {
    "first_seen": "2026-10-09T08:14:31+00:00",
    "published": "2026-10-01T08:04:45+00:00",
