@@ -14293,15 +14293,7 @@
    "errors": 0,
    "first_seen": "2026-12-29T12:34:38+00:00",
    "published": "2026-12-29T12:26:08+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
-    "channel_name": "안될과학 Unrealscience",
-    "description": "◆신상 누리호 항공점퍼, 누리호 뱃지, 포스터, 누리호 텀블러\nhttps://smartstore.naver.com/morescience/search?q=누리호\n\n◆ 모어사이언스 신상 굿즈 구경하러 가기!\nhttps://smartstore.naver.com/morescience\n\n◆『우리는 어쩌다 과학을 믿게 되었을까?』\n예스24 https://t.ly/E0es4\n알라딘 https://t.ly/WpoQt\n교보문고 https://t.ly/0g_Yd",
-    "published": "2026-12-29T12:26:08+00:00",
-    "title": "슈퍼주니어 은혁 초대석 [궤도의 과학속으로]",
-    "video_id": "G5gXE7Cqq7A"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "G7NF2nhsdlM": {
@@ -31556,7 +31548,7 @@
   "ajAZFtarOBQ": {
    "errors": 0,
    "first_seen": "2026-12-29T10:04:44+00:00",
-   "last_attempt": "2026-12-29T15:05:05+00:00",
+   "last_attempt": "2026-12-29T15:19:47+00:00",
    "published": "2026-12-29T10:00:21+00:00",
    "status": "pending",
    "video": {
