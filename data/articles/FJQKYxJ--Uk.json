@@ -1,0 +1,41 @@
+{
+ "video": {
+  "video_id": "FJQKYxJ--Uk",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"이태석 영입 확정적\" 수원 최고의 풀백라인 만든다! 정효볼에 맞는 최고의 풀백이다",
+  "published": "2026-12-29T12:00:17+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#수원 #이정효 #이태석",
+  "url": "https://www.youtube.com/watch?v=FJQKYxJ--Uk"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/FJQKYxJ--Uk/maxresdefault.jpg",
+ "source": "video",
+ "duration": 863,
+ "summary": {
+  "headline": "수원, 이태석 영입으로 K리그 최고 풀백 라인 구축한다",
+  "thumbnail_text": "K리그 최고의 풀백라인 수원 이태석 영입한다",
+  "thumbnail_answer": "이태석은 수원 삼성으로의 이적이 유력하며 메디컬 테스트 등 절차를 마무리 중이다.",
+  "conclusion": "이태석은 빠른 스피드 대신 뛰어난 왼발 킥과 언더래핑 능력을 갖춘 선수다. 이정효 감독의 전술에서 측면 지원과 빌드업에 핵심적인 역할을 맡을 것이다. 강준혁과의 조합으로 K리그 최고 수준의 좌우 풀백 라인이 완성된다.",
+  "key_points": [
+   "오스트리아 빈에서 활약한 이태석이 수원 삼성으로 이적한다.",
+   "출전 시간 확보와 병역 문제 해결을 위해 K리그 복귀를 결정했다.",
+   "스피드는 다소 아쉽지만 뛰어난 왼발 킥과 넓은 활동 반경이 장점이다.",
+   "이정효 감독의 전술에서 언더래핑과 패스 공급 역할을 수행한다.",
+   "오른쪽의 강준혁과 함께 K리그 최고 수준의 좌우 풀백 라인을 구축한다."
+  ],
+  "timeline": [],
+  "tags": [
+   "수원",
+   "이정효",
+   "이태석",
+   "K리그",
+   "축구분석"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 80290,
+   "output_tokens": 340
+  }
+ },
+ "created_at": "2026-12-29T12:05:24+00:00"
+}
