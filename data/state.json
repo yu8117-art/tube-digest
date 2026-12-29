@@ -2073,6 +2073,21 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "1O48NZsDKqs": {
+   "errors": 0,
+   "first_seen": "2026-12-29T22:34:46+00:00",
+   "published": "2026-12-29T22:30:10+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n반도체 업계에 떠도는 삼성전자 충격적인 소문\n\n☞촬영일: 26년 12월 24일",
+    "published": "2026-12-29T22:30:10+00:00",
+    "title": "반도체 업계에 떠도는 삼성전자 충격적인 소문 [이화진 차장]",
+    "video_id": "1O48NZsDKqs"
+   },
+   "wait_checks": 0
+  },
   "1OuXayE6qy0": {
    "done_at": "2026-12-26T05:20:26+00:00",
    "errors": 0,
@@ -34528,6 +34543,17 @@
    },
    "wait_checks": 0
   },
+  "drPYzCRbcls": {
+   "done_at": "2026-12-29T22:35:07+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-29T22:34:48+00:00",
+   "last_attempt": "2026-12-29T22:34:52+00:00",
+   "notified": "2026-12-29T22:35:08+00:00",
+   "published": "2026-12-29T22:30:52+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "draAlsFf6eM": {
    "errors": 0,
    "first_seen": "2026-11-13T00:17:09+00:00",
@@ -42331,15 +42357,7 @@
    "errors": 0,
    "first_seen": "2026-12-29T19:49:44+00:00",
    "published": "2026-12-29T19:42:18+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-29T19:42:18+00:00",
-    "title": "토트넘 2연승 도전!! 토트넘 vs 브라이튼",
-    "video_id": "noODmSwXzPs"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "nqRpzLwa0TY": {
@@ -46894,6 +46912,21 @@
    "published": "2026-10-27T08:30:23+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "tUG9eIwJWCc": {
+   "errors": 0,
+   "first_seen": "2026-12-29T22:34:43+00:00",
+   "published": "2026-12-29T22:30:22+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "",
+    "published": "2026-12-29T22:30:22+00:00",
+    "title": "분당, 위례 지금 조용합니다",
+    "video_id": "tUG9eIwJWCc"
+   },
    "wait_checks": 0
   },
   "tUOZoVc98Fk": {
