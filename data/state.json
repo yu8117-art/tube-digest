@@ -15159,7 +15159,8 @@
   "H3Zj1NG8mho": {
    "errors": 0,
    "first_seen": "2026-12-29T12:34:41+00:00",
-   "last_attempt": "2026-12-29T13:21:24+00:00",
+   "last_attempt": "2026-12-29T13:49:52+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (00:00~30:00)",
    "published": "2026-12-29T12:20:46+00:00",
    "status": "pending",
    "video": {
@@ -15170,7 +15171,7 @@
     "title": "AI 대혼란 예언한 족집게가 내놓은 2027 새롭게 떠오를 주식들[재업로드]",
     "video_id": "H3Zj1NG8mho"
    },
-   "wait_checks": 0
+   "wait_checks": 1
   },
   "H4bE5_eEVHU": {
    "errors": 0,
@@ -31519,7 +31520,7 @@
   "ajAZFtarOBQ": {
    "errors": 0,
    "first_seen": "2026-12-29T10:04:44+00:00",
-   "last_attempt": "2026-12-29T13:35:26+00:00",
+   "last_attempt": "2026-12-29T13:55:10+00:00",
    "published": "2026-12-29T10:00:21+00:00",
    "status": "pending",
    "video": {
