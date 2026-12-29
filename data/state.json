@@ -11873,15 +11873,7 @@
    "errors": 0,
    "first_seen": "2026-12-29T07:19:40+00:00",
    "published": "2026-12-29T07:07:43+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2026-12-29T07:07:43+00:00",
-    "title": "수원 강준혁 영입!! 이정효 축구에 어울리는 만능풀백! / 맨유, 선덜랜드전 2연승 가능할까 / 불붙는 K리그 외국인 감독 경쟁!!",
-    "video_id": "DIqBEnS1eJo"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "DJ9R6jzb2qk": {
@@ -31400,7 +31392,7 @@
   "ajAZFtarOBQ": {
    "errors": 0,
    "first_seen": "2026-12-29T10:04:44+00:00",
-   "last_attempt": "2026-12-29T10:36:57+00:00",
+   "last_attempt": "2026-12-29T10:54:03+00:00",
    "published": "2026-12-29T10:00:21+00:00",
    "status": "pending",
    "video": {
@@ -42417,19 +42409,14 @@
    "status": "baseline"
   },
   "o81Aw9TDKcs": {
+   "done_at": "2026-12-29T10:54:02+00:00",
    "errors": 0,
    "first_seen": "2026-12-29T10:34:37+00:00",
-   "last_attempt": "2026-12-29T10:34:51+00:00",
+   "last_attempt": "2026-12-29T10:52:44+00:00",
+   "notified": "2026-12-29T10:55:58+00:00",
    "published": "2026-12-29T10:33:24+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-    "channel_name": "슈카월드",
-    "description": "0:00 1인당 GDP 4만 달러 돌파\n4:49 하락을 넘어 절망으로 가는 자영업 분위기\n13:55 돈을 크게 벌어서 소득 올라간거 아니에요?\n21:05 10년 뒤 대한민국 고령 비중 30%",
-    "published": "2026-12-29T10:33:24+00:00",
-    "title": "국민소득 4만 달러인데, 멸망하는 자영업 근황",
-    "video_id": "o81Aw9TDKcs"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "o9CMAPTZMw4": {
