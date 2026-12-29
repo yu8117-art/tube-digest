@@ -15159,7 +15159,7 @@
   "H3Zj1NG8mho": {
    "errors": 0,
    "first_seen": "2026-12-29T12:34:41+00:00",
-   "last_attempt": "2026-12-29T13:49:52+00:00",
+   "last_attempt": "2026-12-29T14:04:45+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (00:00~30:00)",
    "published": "2026-12-29T12:20:46+00:00",
    "status": "pending",
