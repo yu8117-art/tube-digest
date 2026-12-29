@@ -16605,6 +16605,21 @@
    },
    "wait_checks": 0
   },
+  "JCwO_jcKvNQ": {
+   "errors": 0,
+   "first_seen": "2026-12-29T02:04:54+00:00",
+   "published": "2026-12-29T02:00:11+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "결승전 첫 번째 게임이었던 카드 장기에서 장동민은 일부러 실수를 했다고 하는데요. 결승전 첫 게임 첫 매치에서 너무 허무하게 끝낼 수 없었다고 합니다. 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#데블스플랜 #데블스플랜3 #넷플릭스 #안될과학 #궤도 #장동민 #현경렬 #서출구 #김동재 #서바이벌 #생존전략 #데블스플랜리뷰",
+    "published": "2026-12-29T02:00:11+00:00",
+    "title": "일부러 실수인 것처럼 못 본 척한 장동민?!",
+    "video_id": "JCwO_jcKvNQ"
+   },
+   "wait_checks": 0
+  },
   "JD2ugL3VClc": {
    "done_at": "2026-11-26T09:59:27+00:00",
    "errors": 0,
