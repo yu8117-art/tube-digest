@@ -10234,19 +10234,14 @@
    "status": "baseline"
   },
   "B0ls_jBMXqs": {
+   "done_at": "2026-12-29T11:35:32+00:00",
    "errors": 0,
    "first_seen": "2026-12-29T11:04:37+00:00",
-   "last_attempt": "2026-12-29T11:05:09+00:00",
+   "last_attempt": "2026-12-29T11:34:51+00:00",
+   "notified": "2026-12-29T11:37:17+00:00",
    "published": "2026-12-29T11:00:24+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdUcjkyZtf-1WJyPPiETF1g",
-    "channel_name": "ITSub잇섭",
-    "description": "갑자기 넉살 형이 와이프 분과 같이 쓸 게이밍 PC를 사려고 해서 고민을 의뢰해 왔습니다. 저도 최근에 PC를 하나 맞추고 싶던 차에 또 200만원 언더라는 미션이 주어졌기도 하고, 요즘 워낙 PC 부품 가격이 많이 올라서 이게 될까? 싶은 마음에 재미로 한번 맞춰 봤습니다 ㅋㅋ\n\n\n🔋 Specs.\nCPU : AMD Ryzen 7 7800X3D\nGPU : NVIDIA GeForce RTX 5060 Ti\nRAM : 타무즈 DDR5-5600 32GB × 1\nSSD : FASTRO MS200 1TB\n파워 : 잘만 ZM700-LX 700W\n\n\n🎵 BGM.\nMoose Logic - Harry Edvino\n\n\n⏲️ Timestamps.\n00:00 꿈꾸던유부남\n01:35 PC가 필요한 이유?\n02:10 견적 요청\n06:34 견적 짜기\n09:11 완본체\n11:12 수령 후 둘러보기\n12:41 게임 어디까지?\n15:46 오늘의 결론\n\n\n🔖Tags.\n#넉살 #게이밍PC #완본체\n\n\n📨 Business contacts.\nitsub@itud.io",
-    "published": "2026-12-29T11:00:24+00:00",
-    "title": "미쳐버린 PC시장에서 200만원 이하 컴퓨터를 맞춘다면? 게임 어디까지 될까 ㅋㅋ (Feat. 넉살)",
-    "video_id": "B0ls_jBMXqs"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "B0pxBlAGC8M": {
@@ -31467,7 +31462,7 @@
   "ajAZFtarOBQ": {
    "errors": 0,
    "first_seen": "2026-12-29T10:04:44+00:00",
-   "last_attempt": "2026-12-29T11:21:03+00:00",
+   "last_attempt": "2026-12-29T11:35:32+00:00",
    "published": "2026-12-29T10:00:21+00:00",
    "status": "pending",
    "video": {
