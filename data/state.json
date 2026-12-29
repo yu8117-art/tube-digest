@@ -15094,6 +15094,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "HGO9KVPLei8": {
+   "done_at": "2026-12-29T07:06:27+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-29T07:04:57+00:00",
+   "last_attempt": "2026-12-29T07:04:59+00:00",
+   "notified": "2026-12-29T07:06:27+00:00",
+   "published": "2026-12-29T07:00:23+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "HGdso7_AuxM": {
    "done_at": "2026-12-17T11:35:14+00:00",
    "errors": 0,
