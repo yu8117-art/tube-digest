@@ -25658,19 +25658,14 @@
    "status": "baseline"
   },
   "Uc6inkFieG0": {
+   "done_at": "2026-12-29T09:37:08+00:00",
    "errors": 0,
    "first_seen": "2026-12-29T09:19:50+00:00",
-   "last_attempt": "2026-12-29T09:20:45+00:00",
+   "last_attempt": "2026-12-29T09:36:03+00:00",
+   "notified": "2026-12-29T09:37:09+00:00",
    "published": "2026-12-29T09:00:07+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
-    "channel_name": "부읽남TV_내집마련부터건물주까지",
-    "description": "🌆 부읽남TV 멤버십 가입하기 https://www.youtube.com/channel/UC2QeHNJFfuQWB4cy3M-745g/join\n\n🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\nGTX 호재 터졌다, 앞으로 부동산 시장에 벌어질 일들\n내년 경기도 집값 난리 날 거예요, 서울에서 밀려나는 수요 본격화\n뜨거운 경기 남부 집값 판도 바뀐다? 다음 차례는 '여기'로 넘어갑니다\n\n☞촬영일: 26년 12월 23일",
-    "published": "2026-12-29T09:00:07+00:00",
-    "title": "GTX 호재 터졌다, 앞으로 부동산 시장에 벌어질 일들 [고종완 원장 3부]",
-    "video_id": "Uc6inkFieG0"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "UcocFEbykHA": {
@@ -28939,6 +28934,21 @@
     "published": "2026-11-19T03:30:33+00:00",
     "title": "유튜버들은 지금 집 사라는데 제가 부동산 파는 진짜 이유 [최필주 작가]",
     "video_id": "YnSgCPKZV-c"
+   },
+   "wait_checks": 0
+  },
+  "Yp9mTnc_VUI": {
+   "errors": 0,
+   "first_seen": "2026-12-29T09:34:47+00:00",
+   "published": "2026-12-29T09:30:07+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "조코딩의 바이브 코딩 1인 창업 책: https://www.yes24.com/product/goods/189855418\nAX 컨설팅 및 교육 문의: https://jocodingax.ai\n조코헌트: https://jocohunt.jocoding.io/\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, 천사슥님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#Opus #Claude #AI뉴스",
+    "published": "2026-12-29T09:30:07+00:00",
+    "title": "한 줄 딸깍으로 AAA급 게임 만드는 Opus 신모델",
+    "video_id": "Yp9mTnc_VUI"
    },
    "wait_checks": 0
   },
@@ -33796,19 +33806,14 @@
    "status": "baseline"
   },
   "dBgSkGT6GB4": {
+   "done_at": "2026-12-29T09:36:03+00:00",
    "errors": 0,
    "first_seen": "2026-12-29T09:19:56+00:00",
-   "last_attempt": "2026-12-29T09:19:57+00:00",
+   "last_attempt": "2026-12-29T09:35:24+00:00",
+   "notified": "2026-12-29T09:37:09+00:00",
    "published": "2026-12-29T09:00:38+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCelFN6fJ6OY6v8pbc_SLiXA",
-    "channel_name": "티타임즈TV",
-    "description": "지금까지 AI는 사람이 시키면 일하고, 사람은 결과를 기다려야 했죠. 서로 번갈아서 말하는 '턴(turn) 방식'이죠. 그래서 AI가 지시를 잘못 이해하고 잘못된 결과를 가지고 와도 사람은 한참을 기다렸다가 확인하고, 수정해야 했습니다. AI 에이전트 역시 마찬가지입니다. 일을 통째로 맡길 수 있지만, 지시가 애매하면 엉뚱한 결과를 내놓기도 합니다. 중간에 방향을 바꾸기도 쉽지 않았죠.\n\n그런데 오픈AI, 구글, 싱킹머신랩이 사람 옆에서 함께 일하는 AI를 잇따라 내놨습니다. 화면을 같이 보면서 함께 일하고, 일하는 도중에 끼어들면 바로바로 알아듣고 수정도 합니다. 인간과 AI가 동시에 일하는 '협동 AI'의 등장입니다. 마치 함께 페달을 굴리는 2인승 자전거와 같다는 점에서 '탠덤 AI'라고도 불리는 이 AI가 무엇인지, 그리고 어떻게 가능해졌는지 살펴봅니다.\n\n편집 : 강채은 영상 디자이너\n촬영 : 장민주 PD\n자료 : 이재원 기자\n진행 : 이재원 기자\n섬네일 : 강채은 영상 디자이너\n\n▶티타임즈 공식 홈페이지\nhttp://www.ttimes.co.kr/index.html\n▶비즈니스 문의 \nttimes6000@gmail.com\n\n#탠덤AI #AI에이전트 #실시간AI\n\n00:00 CES 2027 리뷰 VOD 강좌 \n00:38 사람과 함께 일하는 AI의 등장\n02:40 챗봇과 AI 에이전트, 그리고 탠덤 AI\n04:49 탠덤 AI를 가능하게 만든 세 가지 기술\n08:21 AI의 반응 속도와 비용 경쟁\n10:13 AI에게 맡길 일과 함께할 일의 차이",
-    "published": "2026-12-29T09:00:38+00:00",
-    "title": "시키고 기다릴 필요없다. 같이 페달 밟는 '2인승 AI' 시대 왔다",
-    "video_id": "dBgSkGT6GB4"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "dC7bF_vaIQM": {
@@ -36608,6 +36613,17 @@
    "first_seen": "2026-10-09T08:14:31+00:00",
    "published": "2026-05-15T09:00:57+00:00",
    "status": "baseline"
+  },
+  "h4VVbG6oWPA": {
+   "done_at": "2026-12-29T09:35:23+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-29T09:34:41+00:00",
+   "last_attempt": "2026-12-29T09:34:49+00:00",
+   "notified": "2026-12-29T09:37:10+00:00",
+   "published": "2026-12-29T09:30:34+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "h50CWyD1Wys": {
    "errors": 0,
