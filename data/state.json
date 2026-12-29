@@ -5128,6 +5128,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "54r0VggbEzw": {
+   "errors": 0,
+   "first_seen": "2026-12-29T00:04:44+00:00",
+   "published": "2026-12-29T00:00:13+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCstI8HwGQsHdqLDgyH0PImw",
+    "channel_name": "최준영 박사의 지구본 연구소",
+    "description": "1980년 마리엘항에서 출발한 배들과 1994년 뗏목 행렬은 미국에 어떤 부담을 남겼을까요? 쿠바가 대규모 출국을 다시 압박 수단으로 쓸 가능성을 짚습니다.\n\n본편 보기  https://www.youtube.com/watch?v=hr4JHhNLfoU\n\n#쿠바 #미국 #마리엘 #난민 #지구본연구소\n\n사진 출처\nU.S. Coast Guard / U.S. Coast Guard Auxiliary, The Auxiliarist, 2025 Q3, p. 32 · https://d34w7g4gy10iej.cloudfront.net/pubs/pdf_76262.pdf#page=17\nU.S. Air Force / National Archives 342-CR-25 · https://unwritten-record.blogs.archives.gov/2015/09/08/from-mariel-harbor-to-eglin-air-force-base-cuban-refugees-and-the-mariel-boatlift/\nU.S. Coast Guard Atlantic Area / PA1 Don Wagner · https://www.dvidshub.net/image/1080579/operation-able-vigil\nU.S. Coast Guard Southeast · https://www.dvidshub.net/image/7344813/coast-guard-repatriates-83-people-cuba\nU.S. Coast Guard / Petty Officer 3rd Class Ian Gray · https://www.dvidshub.net/image/7650514/coast-guard-station-marathon-boat-crew-rescue-migrants\nThe Numeric Citizen / Unsplash · https://unsplash.com/photos/top-view-of-buildings-under-cloudy-sky-ejIi27O6qlI\n\nThe appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.",
+    "published": "2026-12-29T00:00:13+00:00",
+    "title": "쿠바가 미국을 압박한 ‘난민 카드’, 세 번째도 꺼낼까?",
+    "video_id": "54r0VggbEzw"
+   },
+   "wait_checks": 0
+  },
   "56JbuAcKJLI": {
    "done_at": "2026-10-29T00:28:30+00:00",
    "errors": 0,
@@ -27431,15 +27446,7 @@
    "errors": 0,
    "first_seen": "2026-12-28T22:05:00+00:00",
    "published": "2026-12-28T22:03:12+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
-    "channel_name": "위폴 WePoll",
-    "description": "▶︎ 촬영일 : 2026. 12.29\n     출연자 : 박종훈, 박승진 실장(하나증권)\n\n🔱🔱바이킹스: 투자의 항로 2027 구매 링크🔱🔱\n1. 교보문고 https://product.kyobobook.co.kr/detail/S000222120645\n2. 알라딘 https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408500575\n3. 예스24 https://www.yes24.com/product/goods/203066292\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n \n#바이킹스 #박종훈 #주식 #미장 #S&P #나스닥 #다우존스 #트럼프 #강재구 #하나증권",
-    "published": "2026-12-28T22:03:12+00:00",
-    "title": "[바이킹스] 트럼프 : 1단계가 끝은 아니다",
-    "video_id": "X5LWKnnNbn8"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "X6ES9ks4SwE": {
