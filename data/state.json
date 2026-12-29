@@ -9663,19 +9663,14 @@
    "wait_checks": 0
   },
   "A_67mroAAiw": {
+   "done_at": "2026-12-29T06:24:03+00:00",
    "errors": 0,
    "first_seen": "2026-12-29T06:04:47+00:00",
-   "last_attempt": "2026-12-29T06:19:48+00:00",
+   "last_attempt": "2026-12-29T06:22:40+00:00",
+   "notified": "2026-12-29T06:24:04+00:00",
    "published": "2026-12-29T06:00:22+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
-    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
-    "description": "조한범 통일연구원 석좌연구원 및 박사 (1부) / 26년 12월 24일 녹화\n00:00 아나콘다인 줄 알았는데 히드라였다\n06:54 이란과 이스라엘, 원래 절친이었던 시절\n11:36 지도자 50명 죽여도 안 끝납니다\n20:16 네타냐후 쫓아냈는데 더 위험해진 이유\n41:26 미군 떠나면 터지는 일\n44:37 조용해질 때가 제일 무섭다\n\n🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n #트럼프 #이란전쟁 #이스라엘 #중동정세 #중동전쟁 #국제정세 #지정학 #네타냐후 #아이젠코트 #하메네이 #호르무즈해협 #국제유가 #미국이란 #사우디아라비아 #경제전망 #세계정세 #이슈분석 #조한범 #와이스트릿\n\n🎬 Edited by Chloe",
-    "published": "2026-12-29T06:00:22+00:00",
-    "title": "트럼프의 엄청난 실수, 극단적 상황 너무 걱정입니다 / 조한범 박사 (1부)",
-    "video_id": "A_67mroAAiw"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "Aaa5dge-5Vc": {
