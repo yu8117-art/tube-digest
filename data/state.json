@@ -1825,6 +1825,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "0wvoisZQ2Dw": {
+   "errors": 0,
+   "first_seen": "2026-12-29T11:04:40+00:00",
+   "published": "2026-12-29T11:00:12+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+    "channel_name": "에스오디 SOD",
+    "description": "#초전도체 #고온초전도체 #물리 #lk99",
+    "published": "2026-12-29T11:00:12+00:00",
+    "title": "역사상 최고 온도 초전도체 등장",
+    "video_id": "0wvoisZQ2Dw"
+   },
+   "wait_checks": 0
+  },
   "0xfOZ6_Vqr8": {
    "article_url": "https://yu8117-art.github.io/tube-digest/a/0xfOZ6_Vqr8.html",
    "done_at": "2026-10-10T07:43:05+00:00",
@@ -3549,6 +3564,16 @@
     "title": "주식으로 몇백억 번 부자들이 상반기에 주식 판 진짜 이유 [박현상 이사]",
     "video_id": "3AjSB4K8KBg"
    },
+   "wait_checks": 0
+  },
+  "3AlIae7Ii5E": {
+   "done_at": "2026-12-29T11:05:09+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-29T11:04:46+00:00",
+   "last_attempt": "2026-12-29T11:04:52+00:00",
+   "published": "2026-12-29T11:00:31+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "3AnLN-BFQlQ": {
@@ -7747,6 +7772,21 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "82ZG0u2Xzuw": {
+   "errors": 0,
+   "first_seen": "2026-12-29T11:04:51+00:00",
+   "published": "2026-12-29T11:00:24+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Sandy",
+    "published": "2026-12-29T11:00:24+00:00",
+    "title": "중국 칩, 소나타인 줄 알았는데 속은 달랐다 #중국AI #엔비디아 #GPU #신정규",
+    "video_id": "82ZG0u2Xzuw"
+   },
+   "wait_checks": 0
+  },
   "82ZPVHzBUz0": {
    "done_at": "2026-12-13T09:05:07+00:00",
    "errors": 0,
@@ -10199,6 +10239,22 @@
    "first_seen": "2026-10-09T08:14:37+00:00",
    "published": "2026-10-08T05:07:30+00:00",
    "status": "baseline"
+  },
+  "B0ls_jBMXqs": {
+   "errors": 0,
+   "first_seen": "2026-12-29T11:04:37+00:00",
+   "last_attempt": "2026-12-29T11:05:09+00:00",
+   "published": "2026-12-29T11:00:24+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdUcjkyZtf-1WJyPPiETF1g",
+    "channel_name": "ITSub잇섭",
+    "description": "갑자기 넉살 형이 와이프 분과 같이 쓸 게이밍 PC를 사려고 해서 고민을 의뢰해 왔습니다. 저도 최근에 PC를 하나 맞추고 싶던 차에 또 200만원 언더라는 미션이 주어졌기도 하고, 요즘 워낙 PC 부품 가격이 많이 올라서 이게 될까? 싶은 마음에 재미로 한번 맞춰 봤습니다 ㅋㅋ\n\n\n🔋 Specs.\nCPU : AMD Ryzen 7 7800X3D\nGPU : NVIDIA GeForce RTX 5060 Ti\nRAM : 타무즈 DDR5-5600 32GB × 1\nSSD : FASTRO MS200 1TB\n파워 : 잘만 ZM700-LX 700W\n\n\n🎵 BGM.\nMoose Logic - Harry Edvino\n\n\n⏲️ Timestamps.\n00:00 꿈꾸던유부남\n01:35 PC가 필요한 이유?\n02:10 견적 요청\n06:34 견적 짜기\n09:11 완본체\n11:12 수령 후 둘러보기\n12:41 게임 어디까지?\n15:46 오늘의 결론\n\n\n🔖Tags.\n#넉살 #게이밍PC #완본체\n\n\n📨 Business contacts.\nitsub@itud.io",
+    "published": "2026-12-29T11:00:24+00:00",
+    "title": "미쳐버린 PC시장에서 200만원 이하 컴퓨터를 맞춘다면? 게임 어디까지 될까 ㅋㅋ (Feat. 넉살)",
+    "video_id": "B0ls_jBMXqs"
+   },
+   "wait_checks": 0
   },
   "B0pxBlAGC8M": {
    "done_at": "2026-12-09T01:20:44+00:00",
@@ -14449,6 +14505,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "GMmGb-r5pag": {
+   "errors": 0,
+   "first_seen": "2026-12-29T11:04:38+00:00",
+   "published": "2026-12-29T11:00:19+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "인간을 먹이로 여기지도 않는 상어는 왜 사람을 공격할까요? 만약 상어에게는 그저 먹을 수 있는지 확인하기 위한 한입이었다면 어떨까요?\n\n부산 북항에 나타나 화제가 된 3m 크기의 상어 ‘부캉이’부터 실제 우리나라 바다에서 발생한 상어 공격 사건까지! 우리가 식인상어라고 부르던 상어들의 행동에는 어떤 이유가 숨어 있을까요?\n\n이번 영상에서는 채유민 해양어류 연구자와 함께 세계 3대 포악상어로 꼽히는 백상아리, 뱀상어, 황소상어의 독특한 생태와 공격 방식을 알아봅니다. 상어는 정말 사람의 피 냄새에 미쳐 날뛸까요? 바다에 사는 상어가 언젠가 한강에도 나타날 수 있을까요? 그리고 물속에서 상어와 마주쳤을 때 코를 때리라는 이야기는 과연 사실일까요?\n\n영화 《죠스》부터 각종 생존 상식까지, 우리가 상어에 대해 잘못 알고 있던 이야기들을 과학적으로 파헤쳐 봅니다.\n\n#상어 #백상아리 #식인상어 #부캉이 #황소상어 #안될과학 #항성 #채유민\n\n◆ Thanks to \nEditor : 권다혜\nGuest : 해양어류 연구자 채유민\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com",
+    "published": "2026-12-29T11:00:19+00:00",
+    "title": "인간을 죽음에 이르게 하는 상어의 단순한 호기심 (해양어류 연구자 채유민)",
+    "video_id": "GMmGb-r5pag"
+   },
+   "wait_checks": 0
+  },
   "GN8iE-C4CLs": {
    "errors": 0,
    "first_seen": "2026-11-04T10:46:12+00:00",
@@ -17500,6 +17571,21 @@
    "published": "2026-12-13T05:00:39+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "KF9YRXL0Yto": {
+   "errors": 0,
+   "first_seen": "2026-12-29T11:04:45+00:00",
+   "published": "2026-12-29T11:00:37+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2026-12-29T11:00:37+00:00",
+    "title": "나에게 월세가 좋을까? 내 집 마련이 좋을까?",
+    "video_id": "KF9YRXL0Yto"
+   },
    "wait_checks": 0
   },
   "KFWES9iuJ-w": {
@@ -32136,6 +32222,21 @@
    "published": "2026-11-01T05:55:23+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "bThtQlFk3a4": {
+   "errors": 0,
+   "first_seen": "2026-12-29T11:04:47+00:00",
+   "published": "2026-12-29T11:00:13+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCHOPWa8g36QPHB00JmdZluw",
+    "channel_name": "채널 제네시스박",
+    "description": "🎁 제네시스박 구독자 연말 이벤트\n한 해 마무리하면서, 신고한 양도세 점검하고 커피 받아 가세요☕\n12월 31일까지 택스아이에서 숨은 공제나 감면은 없는지 확인하고, 양도세 예상환급액을 조회하시면 커피 쿠폰을 100% 드립니다.✨\n경정청구는 신고기한으로부터 5년 이내에만 가능하니, 기한이 지나기 전에 꼭! 확인해 보세요.\n\n👇 양도세 예상환급액 조회하고 커피 받기\nhttps://back.taxai.kr/?utm_source=youtube&utm_medium=social&utm_campaign=genesis_event_2611&utm_content=more_2612\n\n※ 이벤트 상세 내용은 링크 접속 후 안내 페이지에서 확인하실 수 있습니다.\n※ 택스아이는 세무대리 업무를 수행하지 않습니다.\n\n━━━━━━━━━━━━━━━━━━\n\n부동산 세금에 특화된 자산 세금 AI 솔루션, 택스아이\n\n🏆 국토교통부 창업경진대회 '단독 대상' 수상 알고리즘\n📜 부동산 세금 비교 기술 등록 특허 보유 (제10-2907828호)\n🤝 한국부동산원 등 공공기관 및 다수 금융기관 제휴\n🏛️ KDB산업은행, IBK기업은행 등 다수 국가 지원사업 선정",
+    "published": "2026-12-29T11:00:13+00:00",
+    "title": "국세청도 놓쳤다! 딸 계좌로 받은 돈, 증여세 내라더니...[데일리뉴스 813]",
+    "video_id": "bThtQlFk3a4"
+   },
    "wait_checks": 0
   },
   "bUOUo9q-9RA": {
