@@ -4735,6 +4735,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "4csaXbkd7Xg": {
+   "done_at": "2026-12-29T03:05:11+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-29T03:04:40+00:00",
+   "last_attempt": "2026-12-29T03:04:46+00:00",
+   "notified": "2026-12-29T03:06:03+00:00",
+   "published": "2026-12-29T03:00:15+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "4dwjZWHYPaE": {
    "done_at": "2026-10-26T08:27:25+00:00",
    "errors": 0,
@@ -10411,6 +10422,17 @@
     "title": "METR 리포트, 앤트로픽 RSI 실제로 하고 있다ㄷㄷ",
     "video_id": "BOYoy8VtOoQ"
    },
+   "wait_checks": 0
+  },
+  "BTIMuMyQx-0": {
+   "done_at": "2026-12-29T03:06:02+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-29T03:04:44+00:00",
+   "last_attempt": "2026-12-29T03:05:11+00:00",
+   "notified": "2026-12-29T03:06:03+00:00",
+   "published": "2026-12-29T03:00:12+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "BTTYosH9nj0": {
