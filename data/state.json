@@ -25706,6 +25706,22 @@
    "status": "done",
    "wait_checks": 0
   },
+  "U4XXiBiaE7U": {
+   "errors": 0,
+   "first_seen": "2026-12-30T12:20:03+00:00",
+   "last_attempt": "2026-12-30T12:20:10+00:00",
+   "published": "2026-12-30T12:05:03+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC1Do3xw9OuUk7FQuPTmSVOw",
+    "channel_name": "지식보관소",
+    "description": "스팀게임 하러가기 : https://store.steampowered.com/app/5885740/?l=koreana\n\n#상대성이론 #타임머신 #시간여행 #우주끈이론 #다중우주\n\n얼마 전 멕시코 과달라하라대학교의 하이메 멘도사 에르난데스라는 물리학자는 빅뱅 직후 우주끈이 만들어지는 과정에서 과거 시간대와 연결된 시공간축이 자연적으로 생겼을 가능성을 제시했으며 이 내용은 아카이브에 공개됐습니다.\n\n논문\nhttps://arxiv.org/pdf/2612.10509\n\n물리학저널 기사\nhttps://phys.org/news/2026-12-early-universe-machines-theoretical.html\n\n--------------------------------------\n제보 및 비지니스 문의\nE-Mail : asdfg3663@gmail.com\nBlog : http://blog.naver.com/asdfg3663\nInstagram : https://www.instagram.com/archiveyoutube/\n--------------------------------------\n게임 개발 관련\nHomepage : https://asdfg3663-alt.github.io/\n--------------------------------------\n\n\nBGM 정보\n웅장한 느낌의 곡 - TTRM\nDestination Unknown - Ugonna Onyekwe",
+    "published": "2026-12-30T12:05:03+00:00",
+    "title": "우주 초창기의 시간축이 휘어져서 미래와 연결된 시간이동이 가능한 세상이었을 수 있다는 가설이 등장했다",
+    "video_id": "U4XXiBiaE7U"
+   },
+   "wait_checks": 0
+  },
   "U4a6gg_FTm4": {
    "done_at": "2026-12-16T09:21:09+00:00",
    "errors": 0,
