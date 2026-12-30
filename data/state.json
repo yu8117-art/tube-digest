@@ -233,6 +233,21 @@
    },
    "wait_checks": 0
   },
+  "-5XpFvYJARM": {
+   "errors": 0,
+   "first_seen": "2026-12-30T10:04:51+00:00",
+   "published": "2026-12-30T10:02:31+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "2026년 12월 호주 마트 울워스에서 있었던 일을 도트 게임으로 재연했습니다. 이 사고에 AI가 쓰였는지는 공식으로 확인되지 않았습니다.\n참고: 울워스 그룹 공시, 호주 총리실 회견 기록\n\n전체 영상: https://youtu.be/VL-Ymub3T7E\n\n이 영상 설명에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n· 트러스트키 T110 보안키 (USB-A): https://link.coupang.com/a/jTHNQmj0c9\n· 샌디스크 외장 SSD E10: https://link.coupang.com/a/jTHNRMlYnQ\n· 플러스 케시퐁: https://link.coupang.com/a/jTHNTb31zM\n· 피넬 웹캠 커버: https://link.coupang.com/a/jTHNUKzDNI\n\n#AI대재앙 #사이버공격 #유튜브프렌즈",
+    "published": "2026-12-30T10:02:31+00:00",
+    "title": "마트 문은 열렸는데 물건이 사라졌다, 호주에서 진짜 있었던 일",
+    "video_id": "-5XpFvYJARM"
+   },
+   "wait_checks": 0
+  },
   "-5di9BEobEg": {
    "errors": 0,
    "first_seen": "2026-12-28T10:04:47+00:00",
@@ -7387,6 +7402,17 @@
    "last_attempt": "2026-10-12T06:39:17+00:00",
    "notified": "2026-10-12T06:41:16+00:00",
    "published": "2026-10-11T21:14:41+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "7X8zMQUexsg": {
+   "done_at": "2026-12-30T10:11:26+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T10:04:40+00:00",
+   "last_attempt": "2026-12-30T10:09:54+00:00",
+   "notified": "2026-12-30T10:11:27+00:00",
+   "published": "2026-12-30T10:00:28+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
@@ -31671,6 +31697,17 @@
    "published": "2026-10-10T01:00:08+00:00",
    "status": "baseline"
   },
+  "aQjQGz--PAg": {
+   "done_at": "2026-12-30T10:09:54+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T10:04:43+00:00",
+   "last_attempt": "2026-12-30T10:04:51+00:00",
+   "notified": "2026-12-30T10:11:27+00:00",
+   "published": "2026-12-30T10:00:35+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "aRPuGtzpEfI": {
    "errors": 0,
    "first_seen": "2026-12-27T06:04:42+00:00",
@@ -37270,6 +37307,21 @@
     "published": "2026-10-10T06:00:28+00:00",
     "title": "\"아무나 못 받아요\" 2030에게 유리한 대출",
     "video_id": "h-mKlklvFjc"
+   },
+   "wait_checks": 0
+  },
+  "h0MZIoFho7k": {
+   "errors": 0,
+   "first_seen": "2026-12-30T10:04:50+00:00",
+   "published": "2026-12-30T10:00:37+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com",
+    "published": "2026-12-30T10:00:37+00:00",
+    "title": "유행한다고 무작정 투자하면 벌어지는 일 #AI #데이터센터 #투자 #이권희",
+    "video_id": "h0MZIoFho7k"
    },
    "wait_checks": 0
   },
@@ -48719,6 +48771,21 @@
     "published": "2026-11-05T02:00:16+00:00",
     "title": "웹사이트에 글자 하나만 있어도 해킹당할 수 있다?!",
     "video_id": "uq9O8BdopAI"
+   },
+   "wait_checks": 0
+  },
+  "uqpybViOgJU": {
+   "errors": 0,
+   "first_seen": "2026-12-30T10:04:48+00:00",
+   "published": "2026-12-30T10:00:36+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 30\n     출연자 : 박종훈, 최보화, 김보성\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 미국 시황 바이킹스는 평일 아침 7시 20분!\n\n#아마일보 #공감 #추억",
+    "published": "2026-12-30T10:00:36+00:00",
+    "title": "돈 앞에 낭만이 무슨 소용이오",
+    "video_id": "uqpybViOgJU"
    },
    "wait_checks": 0
   },
