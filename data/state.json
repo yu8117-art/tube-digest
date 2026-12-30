@@ -19539,6 +19539,21 @@
    },
    "wait_checks": 0
   },
+  "MXFmZJQtxJU": {
+   "errors": 0,
+   "first_seen": "2026-12-30T02:04:44+00:00",
+   "published": "2026-12-30T02:00:08+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "마지막 메인매치 이후 혼자 생활동에 복귀한 장동민은 진짜로 외로움을 느꼈습니다. 방송에서 이게 재밌을지 혼자 고민하며 멘탈이 많이 흔들렸던 것이 결승전에서도 영향이 있었다고 하는데요. 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#데블스플랜 #데블스플랜3 #넷플릭스 #안될과학 #궤도 #장동민 #서출구 #김동재 #서바이벌 #생존전략 #데블스플랜리뷰",
+    "published": "2026-12-30T02:00:08+00:00",
+    "title": "갓동민에게 빈틈이 생겼던 순간",
+    "video_id": "MXFmZJQtxJU"
+   },
+   "wait_checks": 0
+  },
   "MXwB5P9mJxA": {
    "done_at": "2026-10-29T12:36:25+00:00",
    "errors": 0,
