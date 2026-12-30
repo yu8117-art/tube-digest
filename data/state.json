@@ -3521,6 +3521,17 @@
    },
    "wait_checks": 0
   },
+  "3-Z6cZJJUB4": {
+   "done_at": "2026-12-30T09:07:04+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:35+00:00",
+   "last_attempt": "2026-12-30T09:04:50+00:00",
+   "notified": "2026-12-30T09:14:05+00:00",
+   "published": "2026-12-30T09:00:44+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "31_3pJPeFec": {
    "first_seen": "2026-10-09T08:14:34+00:00",
    "published": "2026-08-31T03:40:25+00:00",
@@ -14619,6 +14630,17 @@
    },
    "wait_checks": 0
   },
+  "GM68PJykHT4": {
+   "done_at": "2026-12-30T09:11:25+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:39+00:00",
+   "last_attempt": "2026-12-30T09:10:32+00:00",
+   "notified": "2026-12-30T09:14:07+00:00",
+   "published": "2026-12-30T09:00:16+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "GMC_8EaaD4Q": {
    "done_at": "2026-10-19T10:05:34+00:00",
    "errors": 0,
@@ -14738,6 +14760,17 @@
    "first_seen": "2026-11-18T08:43:55+00:00",
    "published": "2026-11-18T07:14:05+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "GURb5e3yq1w": {
+   "done_at": "2026-12-30T09:10:32+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:46+00:00",
+   "last_attempt": "2026-12-30T09:08:53+00:00",
+   "notified": "2026-12-30T09:14:09+00:00",
+   "published": "2026-12-30T09:00:30+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "GV72lQhUnVs": {
@@ -14963,6 +14996,21 @@
     "published": "2026-12-05T22:30:29+00:00",
     "title": "부모님한테 5억 빌려 차용증 써도, 2, 3년 뒤 '이렇게' 됩니다 [염지훈 세무사]",
     "video_id": "GglMsvN8dZU"
+   },
+   "wait_checks": 0
+  },
+  "GgmpA5VfvEU": {
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:49+00:00",
+   "published": "2026-12-30T09:00:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Chloe",
+    "published": "2026-12-30T09:00:32+00:00",
+    "title": "예금이 과연 안전 자산일까요? #예금 #안전자산 #채권 #와이스트릿",
+    "video_id": "GgmpA5VfvEU"
    },
    "wait_checks": 0
   },
@@ -26650,6 +26698,17 @@
    },
    "wait_checks": 0
   },
+  "VL-Ymub3T7E": {
+   "done_at": "2026-12-30T09:14:05+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:49+00:00",
+   "last_attempt": "2026-12-30T09:13:15+00:00",
+   "notified": "2026-12-30T09:14:10+00:00",
+   "published": "2026-12-30T08:59:35+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "VLkyESQ6J9Q": {
    "errors": 0,
    "first_seen": "2026-12-10T09:34:38+00:00",
@@ -27113,6 +27172,17 @@
     "title": "러시아 전사자 집계, 어떻게 하는 걸까?",
     "video_id": "W11cXpA5j40"
    },
+   "wait_checks": 0
+  },
+  "W3DVDcLyw8A": {
+   "done_at": "2026-12-30T09:07:39+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:38+00:00",
+   "last_attempt": "2026-12-30T09:07:04+00:00",
+   "notified": "2026-12-30T09:14:06+00:00",
+   "published": "2026-12-30T09:00:36+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "W3DWmwr-A28": {
@@ -28603,6 +28673,17 @@
     "title": "앤트로픽 CEO \"경쟁사 박살 낼 수 있지만 안 한다\"",
     "video_id": "XvWQu_HLmVc"
    },
+   "wait_checks": 0
+  },
+  "Xvbno8958R0": {
+   "done_at": "2026-12-30T09:08:52+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:40+00:00",
+   "last_attempt": "2026-12-30T09:07:39+00:00",
+   "notified": "2026-12-30T09:14:07+00:00",
+   "published": "2026-12-30T09:00:33+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "Xx6IhzN5zxM": {
@@ -34331,6 +34412,17 @@
    "last_attempt": "2026-12-29T09:35:24+00:00",
    "notified": "2026-12-29T09:37:09+00:00",
    "published": "2026-12-29T09:00:38+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "dBtB1zdUtys": {
+   "done_at": "2026-12-30T09:12:51+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:44+00:00",
+   "last_attempt": "2026-12-30T09:11:25+00:00",
+   "notified": "2026-12-30T09:14:08+00:00",
+   "published": "2026-12-30T09:00:15+00:00",
    "source": "video",
    "status": "done",
    "wait_checks": 0
@@ -42977,6 +43069,21 @@
    },
    "wait_checks": 0
   },
+  "o8v_81mgymw": {
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:42+00:00",
+   "published": "2026-12-30T09:00:16+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
+    "channel_name": "월급쟁이부자들TV",
+    "description": "👉 더 자세한 이야기가 궁금하다면 프로필 하단 풀버전 링크를 클릭해주세요!\n\n#내집마련 #수도권집값 #부동산 #부동산투자 #월급쟁이부자들 #주간부동산 #자음과모음",
+    "published": "2026-12-30T09:00:16+00:00",
+    "title": "6억에서 딱 10만 원 깎은 아파트! 알고 보니 소름 돋는 이유 #월부강의 #투자 #월부후기",
+    "video_id": "o8v_81mgymw"
+   },
+   "wait_checks": 0
+  },
   "o9CMAPTZMw4": {
    "first_seen": "2026-10-09T08:14:31+00:00",
    "published": "2026-10-01T08:04:45+00:00",
@@ -44728,6 +44835,17 @@
    "first_seen": "2026-10-09T08:14:34+00:00",
    "published": "2026-08-15T00:30:05+00:00",
    "status": "baseline"
+  },
+  "qLU2Ku6CzN8": {
+   "done_at": "2026-12-30T09:13:15+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:43+00:00",
+   "last_attempt": "2026-12-30T09:12:51+00:00",
+   "notified": "2026-12-30T09:14:08+00:00",
+   "published": "2026-12-30T09:00:11+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
   },
   "qMQGd3uRdxI": {
    "first_seen": "2026-10-09T08:14:31+00:00",
@@ -49597,15 +49715,7 @@
    "errors": 0,
    "first_seen": "2026-12-30T07:04:49+00:00",
    "published": "2026-12-30T06:41:43+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#축구 #강성주 #K리그 #비하인드",
-    "published": "2026-12-30T06:41:43+00:00",
-    "title": "[이거 말해도 되나?] K리그 이슈 비하인드(w. 강성주 해설위원)",
-    "video_id": "wDyS5XDI07I"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "wGG59mpPv3I": {
@@ -51067,6 +51177,21 @@
    "published": "2026-12-07T13:00:07+00:00",
    "source": "video_notes",
    "status": "done",
+   "wait_checks": 0
+  },
+  "xwVBY6ke24c": {
+   "errors": 0,
+   "first_seen": "2026-12-30T09:04:45+00:00",
+   "published": "2026-12-30T09:00:14+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "채널에 가입하여 혜택을 누려보세요.\nhttps://www.youtube.com/channel/UCQNE2JmbasNYbjGAcuBiRRg/join\n\nGPT에게 맡기는 AI 비트코인 투자 자동화 - AI 에이전트 만들기",
+    "published": "2026-12-30T09:00:14+00:00",
+    "title": "로블록스 게임 개발 ㄹㅇ 개꿀팁",
+    "video_id": "xwVBY6ke24c"
+   },
    "wait_checks": 0
   },
   "xwoqgBb8NZY": {

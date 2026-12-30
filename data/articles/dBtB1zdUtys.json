@@ -1,0 +1,125 @@
+{
+ "video": {
+  "video_id": "dBtB1zdUtys",
+  "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+  "channel_name": "조코딩 JoCoding",
+  "title": "“구독료 이제 그만 내세요” 윈도우 AI PC로 인터넷 없이 앱까지 만들어봤습니다 | Asus ProArt GR1X mini PC",
+  "published": "2026-12-30T09:00:15+00:00",
+  "description": "조코딩의 바이브 코딩 1인 창업: https://youtu.be/P3jFI-VpyLg\n조코헌트: https://jocohunt.jocoding.io/\n\n🕖목차\n0:00 인터넷 없이 돌아가는 손바닥만 한 AI PC\n0:27 ProArt GR1X 소개, 무게는 1.48kg\n1:02 ASUS 이사님은 실제로 이렇게 씁니다\n1:51 복잡한 AI 에이전트 설정, 쉽게 끝내는 법\n2:35 DGX Spark와 뭐가 다를까?\n3:28 윈도우 11 프로: 원격 접속과 보안\n4:21 핵심 사양 정리\n4:40 같은 스펙 노트북과 비교하면?\n5:22 큰 AI 모델이 돌아가는 이유, 통합 메모리\n6:13 64GB와 128GB, 각각 어떤 모델까지 돌아갈까?\n6:48 [시연] 인터넷 끄고 로컬 LLM 돌려보기\n7:15 [시연] 로컬 모델로 코딩 에이전트 돌려보기\n7:45 개발자가 아니라면? 셰프와 정비사의 활용법\n8:42 자리를 비워도 24시간 일하는 AI 에이전트\n9:05 Arm 기반인데 윈도우 프로그램 다 돌아갈까?\n9:52 그래서 누가 사야 할까?\n10:48 1인 창업자에게 GR1X란?\n11:58 디자인과 색상\n12:25 구매처, 런칭 혜택, AS\n13:02 마지막 한마디\n\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#ASUS #Proart #GR1X #미니PC #RTXspark #AI#ASUSAgentcomputer #AIPC #AI미니pc #AI미니pc추천 #전문가용미니pc",
+  "url": "https://www.youtube.com/watch?v=dBtB1zdUtys"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/dBtB1zdUtys/maxresdefault.jpg",
+ "source": "video",
+ "duration": 836,
+ "summary": {
+  "headline": "인터넷 없이 AI 구독료 0원으로 대형 모델 돌리는 미니 PC",
+  "thumbnail_text": "윈도우 PC 한 대로 AI 구독료 월 0원?",
+  "thumbnail_answer": "인터넷을 끈 로컬 환경에서 대형 AI 모델과 에이전트를 직접 구동하므로 구독료나 API 비용이 0원이다.",
+  "conclusion": "ASUS ProArt GR1X Mini PC는 클라우드 연결 없이 온디바이스로 대형 AI 모델을 구동하는 로컬 AI 미니 PC다. CPU와 GPU가 공유하는 통합 메모리 구조를 적용해 VRAM 한계를 극복하고 27B 이상의 LLM과 에이전트를 원활하게 돌린다. 윈도우 11 프로를 탑재해 원격 접속과 데이터 보안을 강화했으며 24시간 상시 구동이 가능해 1인 창업자와 전문가의 디지털 워커로 활용할 수 있다.",
+  "key_points": [
+   "인터넷을 차단한 상태에서도 대형 AI 모델(Qwen 27B 등)을 초당 23토큰 수준으로 빠르게 구동함",
+   "클라우드나 외부 API를 쓰지 않아 월 구독료 및 API 비용 부담이 전혀 없음",
+   "Grace 20코어 CPU와 Blackwell GPU가 64GB/128GB 통합 메모리를 공유하여 VRAM 부족 문제 해결",
+   "1.48kg의 무게와 가로세로 15cm 손바닥 크기 폼팩터 구현",
+   "240W 아답터 및 듀얼 팬 쿨링 구조로 24시간 상시 구동에 최적화",
+   "윈도우 11 프로 탑재로 원격 데스크톱 접속, 비트라커 암호화, 샌드박스 격리 환경 지원",
+   "RTX Spark AI Center 소프트웨어를 통해 복잡한 설정 없이 오픈 AI 에이전트를 쉽게 설치 및 사용"
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인터넷 없는 로컬 AI 미니 PC 개요",
+    "points": [
+     "손바닥만 한 미니 PC 내부에서 대형 AI 모델 직접 구동",
+     "클라우드 및 API 미사용으로 구독료 0원 달성"
+    ]
+   },
+   {
+    "seconds": 27,
+    "title": "ASUS ProArt GR1X 외관 및 폼팩터",
+    "points": [
+     "1.48kg의 가벼운 무게와 컴팩트한 디자인",
+     "사람을 도와 함께 일하는 에이전트 컴퓨터 콘셉트 제시"
+    ]
+   },
+   {
+    "seconds": 111,
+    "title": "RTX Spark AI Center를 통한 쉬운 설치",
+    "points": [
+     "복잡한 로컬 AI 환경 설정 절차 간소화",
+     "초보자도 클릭 한 번으로 오픈클로, 헤르메스 등 에이전트 구동 지원"
+    ]
+   },
+   {
+    "seconds": 155,
+    "title": "DGX Spark와의 차이점",
+    "points": [
+     "DGX Spark는 리눅스 기반 개발 환경 중심",
+     "ProArt GR1X는 윈도우 환경을 제공해 일상 업무와 콘텐츠 제작 겸용 가능"
+    ]
+   },
+   {
+    "seconds": 208,
+    "title": "윈도우 11 프로 지원 및 보안 기능",
+    "points": [
+     "원격 데스크톱으로 외부에서 책상 위 PC 에이전트에 업무 위탁 가능",
+     "비트라커 암호화 및 샌드박스 테스트 환경 탑재"
+    ]
+   },
+   {
+    "seconds": 261,
+    "title": "하드웨어 사양 및 쿨링 구조",
+    "points": [
+     "Grace 20코어 CPU, Blackwell GPU, 6,144 CUDA 코어 탑재",
+     "노트북 대비 지속 전력(140W TDP)과 듀얼 팬 쿨링으로 상시 가동에 유리"
+    ]
+   },
+   {
+    "seconds": 322,
+    "title": "통합 메모리 구조와 구동 AI 모델",
+    "points": [
+     "CPU와 GPU가 메모리를 통합 사용해 VRAM 제약 극복",
+     "64GB는 Gemma 26B 및 Qwen 27B 구동, 128GB는 Qwen 35B 모델 구동 가능"
+    ]
+   },
+   {
+    "seconds": 408,
+    "title": "오프라인 LLM 및 코딩 에이전트 시연",
+    "points": [
+     "인터넷 차단 상태에서 Qwen 27B 모델의 빠른 답변 생성 시연",
+     "외부 API 비용 없이 로컬 에이전트로 투두리스트 웹앱 개발 성공"
+    ]
+   },
+   {
+    "seconds": 465,
+    "title": "도메인 익스퍼트와 1인 창업자의 활용법",
+    "points": [
+     "셰프, 정비사, 창업가 등 현업 전문가의 지식을 AI에 결합",
+     "자리를 비워도 24시간 업무를 처리하는 디지털 워커 구축"
+    ]
+   },
+   {
+    "seconds": 545,
+    "title": "Arm 기반 호환성 및 구매 혜택",
+    "points": [
+     "Arm 네이티브 앱 및 에뮬레이션으로 기존 윈도우 프로그램 실행",
+     "인텍앤컴퍼니를 통해 유통되며 최대 3년 보증 및 어도비·퍼플렉시티 혜택 제공"
+    ]
+   }
+  ],
+  "tags": [
+   "ASUS",
+   "미니PC",
+   "ProArt",
+   "로컬AI",
+   "AI에이전트",
+   "온디바이스AI"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 78297,
+   "output_tokens": 1430
+  }
+ },
+ "created_at": "2026-12-30T09:12:51+00:00"
+}
