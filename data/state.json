@@ -16557,6 +16557,22 @@
    },
    "wait_checks": 0
   },
+  "ITjb6psLctc": {
+   "errors": 0,
+   "first_seen": "2026-12-30T22:04:47+00:00",
+   "last_attempt": "2026-12-30T22:06:50+00:00",
+   "published": "2026-12-30T21:50:41+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCRCNBeNS8MrOwFV6h6Yjemw",
+    "channel_name": "시황맨TV",
+    "description": "모닝 브리핑. 미 증시 하락 원인은 연준? 문제의 FOMC 의사록 내용과 영향 총정리. 해킹에 이어 AI 컨닝 스캔들까지. 한국 증시 열렸다면 이럴 뻔. 26년 K-증시 성적표\n\n방송 요약\n미 증시 하락 원인은 연준? \n문제의 FOMC 의사록 내용과 영향 총정리. \n해킹에 이어 AI 컨닝 스캔들까지. \n스페이스X의 앤프로픽 도용 의혹 내용\n주요 특징주와 관련 뉴스\n올해 강세 종목은 의외였다\n한국 증시 열렸다면 이럴 뻔. \n26년 K-증시 성적표\n\n#삼성전자, #테슬라 ,#채권 ,#에코프로비엠 ,#sk하이닉스 ,#주식시황 ,#에코프로 ,#애플 ,#엔비디아 ,#국제유가 ,#증시전망 ,#환율 ,#국채금리 ,#마이크론테크,#코스닥 ,#엘앤에프 ,#미국주식,#해외증시 ,#다우지수 ,#마이크론테크 ,#채권금리 ,#LG에너지솔루션 ,#반도체주식 ,#HBM관련주 ,#FOMC ,#비트코인 ,#LG에너지솔루션 ,#가상화폐 ,#암호화폐 ,#셀트리온,#셀트리온제약 ,#ai관련주 ,#TSMC,#KB금융 ,#저PBR ,#밸류업 ,#기아 ,#한미반도체 ,#파월의장 ,#경기선행지수 ,#한미약품 ,#엘앤에프 , #태양광관련주 ,#구리관련주 ,#TSMC ,#PCE ,#대차대조표 ,#HLB ,#CPI ,#JP모건 ,#모건스탠리 ,#셀트리온 ,#삼성전자HBM ,#CPI ,#달러차트 ,#HLB ,#삼성전자HBM ,#미국고용지표  ,#알테오젠 ,#트럼프 ,#ISM제조업지수 ,#BTS ,#금투세 ,#모건스탠리 ,#밸류업지수 ,#북한 ,#고려아연 ,#금양 ,#엔달러 ,#엔캐리트레이드 ,#로봇관련주 ,#레인보우로보틱스 ,#딥시크 ,#DeepSeek ,#관세 ,#트럼프관세 ,#무역전쟁 ,#관세전쟁 ,#세법개정안 ,#스테이블코인 ,#주식양도세 ,#파운드리 ,#PPI ,#생산자물가지수 ,#데이터센터 ,#양적긴축 ,#부동산정책 ,#부동산대책 ,#FOMC ,#주주환원 ,#관세협상 ,#ADR ,#HBM ,#HBM4 ,#마이클버리 ,#빅쇼트 ,#사이드카 ,#매출채권 ,#제미나이3 ,#TPU ,#오라클 ,#잭슨홀 ,#환헤지 ,#전략적환헤지, #잭슨홀미팅 ,#SMR ,#BTS ,#블루아울 ,#IEEPA ,#국제비상경제권한법 ,#이란전쟁 ,#호르무즈 ,#호르무즈해협 ,#에이비엘바이오 ,#휴전 ,#스페이스X ,#젠슨황 ,#케빈워시 ,#마이크론실적 ,#삼성전자ETF ,#EUV ,#DUV ,#서킷브레이커 ,#아스트라AI ,#CXMT ,#코어위브 ,#중간선거 ,#블루웨이브.",
+    "published": "2026-12-30T21:50:41+00:00",
+    "title": "모닝 브리핑. 미 증시 하락 원인은 연준? 문제의 FOMC 의사록 내용과 영향 총정리. 해킹에 이어 AI 컨닝 스캔들까지. 한국 증시 열렸다면 이럴 뻔. 26년 K-증시 성적표",
+    "video_id": "ITjb6psLctc"
+   },
+   "wait_checks": 0
+  },
   "IU1KyEyMNcA": {
    "first_seen": "2026-10-09T08:14:34+00:00",
    "published": "2026-09-01T02:01:56+00:00",
@@ -18717,6 +18733,17 @@
    "first_seen": "2026-10-09T08:14:32+00:00",
    "published": "2026-09-21T11:30:18+00:00",
    "status": "baseline"
+  },
+  "LG1CcTXK7BM": {
+   "done_at": "2026-12-30T22:06:50+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T22:04:47+00:00",
+   "last_attempt": "2026-12-30T22:04:53+00:00",
+   "notified": "2026-12-30T22:17:51+00:00",
+   "published": "2026-12-30T22:00:03+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
   },
   "LGnOHi4p1f0": {
    "done_at": "2026-12-10T08:21:16+00:00",
@@ -22831,6 +22858,21 @@
    "published": "2026-12-06T08:00:07+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "QJ4Kowd_56c": {
+   "errors": 0,
+   "first_seen": "2026-12-30T22:04:52+00:00",
+   "published": "2026-12-30T22:00:07+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com",
+    "published": "2026-12-30T22:00:07+00:00",
+    "title": "부자들이 보는 세상은 우리와 다르다 #투자 #AI #데이터센터 #이권희",
+    "video_id": "QJ4Kowd_56c"
+   },
    "wait_checks": 0
   },
   "QJA1EYScJFE": {
@@ -45105,6 +45147,21 @@
    "first_seen": "2026-10-09T08:14:35+00:00",
    "published": "2026-10-02T23:00:12+00:00",
    "status": "baseline"
+  },
+  "qCs-NXMWVks": {
+   "errors": 0,
+   "first_seen": "2026-12-30T22:04:44+00:00",
+   "published": "2026-12-30T21:59:04+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "27년 첫 무료 세미나 1월 10일! \nhttps://blog.naver.com/ppassong/224514811390\n\n27년 첫 대구 세미나 1월 14일! 무료 세미나입니다!\nhttps://blog.naver.com/ppassong/224519017376\n\n27년 첫 오프라인 세미나 1월 17일(일) - 박세익 & 김학렬\nhttps://www.smarttube.kr/web/83?wmod=detail&idx=666\n\n인천 정규강의 온라인) 3주 만에 끝내는 인천 9개 구 완전정복!\nhttps://www.smarttube.kr/web/62?wmod=detail&idx=663\n\n서울 정규강의 온라인) 서울 25개구 사야 할 아파트 모두 짚어 드립니다! - 훨훨\nhttps://www.smarttube.kr/web/62?wmod=detail&idx=613\n\n경기 정규강의 온라인) 경기도 바닥까지 다 뒤져셔 추천합니다! \nhttps://www.smarttube.kr/web/62?wmod=detail&idx=637\n\n부동산 끝판왕, 트루카피의 지금 당장 사야 할 아파트 리스트 200!\nhttps://www.smarttube.kr/web/61?wmod=detail&idx=656\n\n온라인 한시 특강) 지금 경매에서 돈 버는 사람들의 투자 전략 - 달천 정민우\nhttps://www.smarttube.kr/web/64?wmod=detail&idx=631\n\n온라인 정규강의) 정비사업은 이렇게 하셔야 합니다! - 역사부터 방법, 물건 추천까지! 완벽!\nhttps://www.smarttube.kr/web/64?wmod=detail&idx=597\n\n스마트튜브 공식 단톡방입니다!\nhttps://open.kakao.com/o/gZknawQg\n\n* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자 결과에 대한 보장은 하지 않습니다.",
+    "published": "2026-12-30T21:59:04+00:00",
+    "title": "넘겨주는 아침...",
+    "video_id": "qCs-NXMWVks"
+   },
+   "wait_checks": 0
   },
   "qELbdlTTy8s": {
    "errors": 0,
