@@ -9791,19 +9791,14 @@
    "wait_checks": 0
   },
   "ALXJya8UDOE": {
+   "done_at": "2026-12-30T11:26:38+00:00",
    "errors": 0,
    "first_seen": "2026-12-30T11:04:58+00:00",
-   "last_attempt": "2026-12-30T11:05:43+00:00",
+   "last_attempt": "2026-12-30T11:20:52+00:00",
+   "notified": "2026-12-30T11:26:39+00:00",
    "published": "2026-12-30T11:00:00+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCoCvTlU0KpNYwnMIgs7MPrA",
-    "channel_name": "보다 BODA",
-    "description": "오늘은 MC 허준님과 군사 전문 이세환 기자님, 임승휘 교수님을 모시고, 프랑스 왕위를 둘러싼 다툼에서 시작해 무려 116년 동안 이어진 '백년전쟁'에 대해 이야기 나눠봤습니다!\n\n00:00 오프닝\n01:33 [D-116년] 프랑스 왕위를 요구한 영국 왕\n17:50 [D-38년] 프랑스가 프랑스를 무너뜨리다\n25:57 [D-24년] 오를레앙의 성녀 잔 다르크의 등장\n40:20 [D-4년] 며칠 만에 무너지는 도시\n44:04 [D-DAY] 대포 앞에서 막을 내린 장궁의 전쟁\n\n📘〈그날을 보다〉가 한 권의 책으로 다시 태어납니다! 🥳🎉\n\n📗교보문고: https://linkly.link/2xjUm\n📕예스24: https://linkly.link/2xjVA\n📙알라딘: https://linkly.link/2xjVT\n\n궁금하신 부분들을 댓글에 달아주세요!\n저희가 확인하겠습니다! 감사합니다!\n\n출연 및 제휴 문의 : boooda.kr@gmail.com\n\nBODA 인스타 : / boda_channel\n\n#보다 #백년전쟁 #잔다르크 #크레시전투 #카스티용전투 #영국 #프랑스 #중세 #세계사 #이세환 #샤를세환 #허준",
-    "published": "2026-12-30T11:00:00+00:00",
-    "title": "영국과 프랑스 원수지간이 화해가 불가능한 이유(100년이나 싸워..)ㅣ그날을 보다 EP.58",
-    "video_id": "ALXJya8UDOE"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "AQXOWDIIxa4": {
