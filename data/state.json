@@ -32937,6 +32937,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "byy8DEXD3lw": {
+   "errors": 0,
+   "first_seen": "2026-12-30T05:04:59+00:00",
+   "published": "2026-12-30T05:00:31+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "조코딩의 바이브 코딩 1인 창업 책: https://www.yes24.com/product/goods/189855418\nAX 컨설팅 및 교육 문의: https://jocodingax.ai\n조코헌트: https://jocohunt.jocoding.io/\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, 천사슥님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#테슬라 #FSD #Grok",
+    "published": "2026-12-30T05:00:31+00:00",
+    "title": "그록한테 운전을 맡겨버린 테슬라 근황",
+    "video_id": "byy8DEXD3lw"
+   },
+   "wait_checks": 0
+  },
   "bzEC-DAkKDw": {
    "done_at": "2026-10-16T11:23:44+00:00",
    "errors": 0,
@@ -51795,6 +51810,21 @@
     "published": "2026-12-16T11:00:09+00:00",
     "title": "영상통화가 가능해진 오픈소스 영상 모델",
     "video_id": "z7MgF9oVNyE"
+   },
+   "wait_checks": 0
+  },
+  "z7uMJS2C8cI": {
+   "errors": 0,
+   "first_seen": "2026-12-30T05:05:01+00:00",
+   "published": "2026-12-30T05:00:10+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com",
+    "published": "2026-12-30T05:00:10+00:00",
+    "title": "라면 만드는 데 무슨 AI가 필요해? #삼양식품 #팔란티어 #AI #이권희",
+    "video_id": "z7uMJS2C8cI"
    },
    "wait_checks": 0
   },
