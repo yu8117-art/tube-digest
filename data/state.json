@@ -17706,15 +17706,7 @@
    "errors": 0,
    "first_seen": "2026-12-30T09:49:45+00:00",
    "published": "2026-12-30T09:14:50+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
-    "channel_name": "월급쟁이부자들TV",
-    "description": "🏠 “여기 사도 될까?” 고민이라면, 2027 너나위의 내집마련 잘 하는 법\n👉 https://link.weolbu.com/3Vvtko4\n(내가 가진 예산으로 내게 맞는 집 찾는 법을 알려주는 과정입니다)\n\n가족, 친구에게도 말 못한 재테크 고민이 있다면?\n구해줘월부 사연 남기고 너나위, 자음과모음, 잔쟈니님에게 1:1 솔루션을 받으세요\n✏️ https://link.weolbu.com/4geG6yv\n\n#내집마련 #부동산투자 #집값전망 #영끌 #무주택자 #서울아파트  #환율 #직장인투자",
-    "published": "2026-12-30T09:14:50+00:00",
-    "title": "📢[구해줘월부 라이브] \"지금 6억 아파트 사도 되나?\" 이것만은 조심해야 합니다!",
-    "video_id": "Jyt2fBarhsk"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "JyupcAoAo2g": {
@@ -20618,6 +20610,17 @@
     "title": "집값 상승의 신호를 보는 법",
     "video_id": "NcszWzRapQk"
    },
+   "wait_checks": 0
+  },
+  "Nd5TtYc5DSg": {
+   "done_at": "2026-12-30T12:12:10+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T12:04:38+00:00",
+   "last_attempt": "2026-12-30T12:04:48+00:00",
+   "notified": "2026-12-30T12:12:11+00:00",
+   "published": "2026-12-30T12:00:25+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "NdHTlkq_7JY": {
@@ -30697,6 +30700,21 @@
    },
    "wait_checks": 0
   },
+  "_ANrvmMuuvU": {
+   "errors": 0,
+   "first_seen": "2026-12-30T12:04:47+00:00",
+   "published": "2026-12-30T12:00:07+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Chloe",
+    "published": "2026-12-30T12:00:07+00:00",
+    "title": "은행 특판 예금의 숨겨진 의미 #예금 #특판예금 #금리 #와이스트릿",
+    "video_id": "_ANrvmMuuvU"
+   },
+   "wait_checks": 0
+  },
   "_B5ecNb77AU": {
    "done_at": "2026-12-26T11:07:56+00:00",
    "errors": 0,
@@ -34768,6 +34786,21 @@
    "first_seen": "2026-10-13T05:47:18+00:00",
    "published": "2026-10-13T05:46:09+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "dNxBlEk4GVg": {
+   "errors": 0,
+   "first_seen": "2026-12-30T12:04:40+00:00",
+   "published": "2026-12-30T12:00:05+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/",
+    "published": "2026-12-30T12:00:05+00:00",
+    "title": "\"이태석 영입 확정적\" 수원 최고의 풀백라인 만든다!",
+    "video_id": "dNxBlEk4GVg"
+   },
    "wait_checks": 0
   },
   "dNyaQ8mqQKo": {
