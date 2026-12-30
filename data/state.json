@@ -7289,6 +7289,21 @@
    },
    "wait_checks": 0
   },
+  "7S7aLeemdXs": {
+   "errors": 0,
+   "first_seen": "2026-12-30T02:49:46+00:00",
+   "published": "2026-12-30T02:47:15+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMnFS27HnroIc1D4ct37TUA",
+    "channel_name": "위폴 WePoll",
+    "description": "▶︎ 촬영일 : 2026. 12. 28\n     출연자 : 박종훈, 최보화, 김보성\n\n🗳️ Wepoll : https://wepoll.kr\n\n▶︎ 바이킹 라이브는 매주 평일 오전 7시20분에 진행됩니다.\n▶︎ 아마일보 라이브는 월 수 오후 12시00분에 진행됩니다.\n\n#위폴 #박종훈 #주식 #경제 #생활경제 #이슈 #뉴스 #정책",
+    "published": "2026-12-30T02:47:15+00:00",
+    "title": "[아마일보] 번 사람은 나가있어.. 2026년 요약: 📈😎📉🤡 | 손님이 왕인 시절은 갔다? | 2026년 위폴 막방",
+    "video_id": "7S7aLeemdXs"
+   },
+   "wait_checks": 0
+  },
   "7SRlURiM1xQ": {
    "done_at": "2026-11-28T08:37:26+00:00",
    "errors": 0,
@@ -16604,6 +16619,17 @@
    "first_seen": "2026-11-21T15:36:29+00:00",
    "published": "2026-11-21T11:55:24+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "IoQragFju6E": {
+   "done_at": "2026-12-30T02:50:21+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T02:49:48+00:00",
+   "last_attempt": "2026-12-30T02:49:48+00:00",
+   "notified": "2026-12-30T02:50:22+00:00",
+   "published": "2026-12-30T02:45:22+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "IoTFfUGDddw": {
