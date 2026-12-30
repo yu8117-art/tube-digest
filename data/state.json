@@ -19852,6 +19852,22 @@
    "published": "2026-10-07T09:55:36+00:00",
    "status": "baseline"
   },
+  "Mac2qvs525c": {
+   "errors": 0,
+   "first_seen": "2026-12-30T10:19:39+00:00",
+   "last_attempt": "2026-12-30T10:19:49+00:00",
+   "published": "2026-12-30T10:06:05+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+    "channel_name": "슈카월드",
+    "description": "0:00 일본 역대 최대 예산안 발표\n9:52 일본의 묘수\n26:02 한국도 개인투자용 국채 발행계획 발표",
+    "published": "2026-12-30T10:06:05+00:00",
+    "title": "너희 돈 그렇게 써서 감당 가능하냐?",
+    "video_id": "Mac2qvs525c"
+   },
+   "wait_checks": 0
+  },
   "Mb0dX44KGAE": {
    "errors": 0,
    "first_seen": "2026-11-05T03:31:36+00:00",
