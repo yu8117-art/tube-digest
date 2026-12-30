@@ -47733,6 +47733,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "u1DsPL8VtSg": {
+   "errors": 0,
+   "first_seen": "2026-12-30T06:49:42+00:00",
+   "published": "2026-12-30T06:41:10+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-30T06:41:10+00:00",
+    "title": "토트넘 2연승 도전!! 토트넘 vs 브라이튼",
+    "video_id": "u1DsPL8VtSg"
+   },
+   "wait_checks": 0
+  },
   "u1FsSe5zbLQ": {
    "errors": 0,
    "first_seen": "2026-11-20T10:32:32+00:00",
