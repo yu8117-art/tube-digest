@@ -15283,6 +15283,21 @@
    "published": "2026-10-02T11:00:30+00:00",
    "status": "baseline"
   },
+  "H9724Umc9N4": {
+   "errors": 0,
+   "first_seen": "2026-12-30T07:04:47+00:00",
+   "published": "2026-12-30T07:00:09+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "지금은 해독할 수 없는 암호화된 정보를 미리 수집해 두고, 미래에 해독한다면 어떨까요? 2026년 12월 2일, 미국 국가안보국(NSA)은 이러한 위협을 경고하며 양자내성암호(PQC)로의 신속한 전환을 촉구했습니다. HNDL(Harvest Now, Decrypt Later)이라 불리는 이 전략은 미래의 양자컴퓨터를 활용해 현재 수집한 암호화된 정보를 해독하려는 것인데요. 양자컴퓨터 시대가 본격적으로 도래하기 전부터 새로운 암호 체계에 대비해야 하는 이유를 알아보세요! 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#양자컴퓨터 #QuantumComputing #양자내성암호 #PQC #HNDL #QDay #NSA #사이버보안 #안될과학",
+    "published": "2026-12-30T07:00:09+00:00",
+    "title": "지금 훔쳐두고 미래에 해독한다는 해킹 전략?!",
+    "video_id": "H9724Umc9N4"
+   },
+   "wait_checks": 0
+  },
   "H9piVYm_Dz0": {
    "errors": 0,
    "first_seen": "2026-11-19T04:29:41+00:00",
@@ -31571,6 +31586,22 @@
    "published": "2026-12-03T08:00:20+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "aZK6kOFWvxc": {
+   "errors": 0,
+   "first_seen": "2026-12-30T07:04:52+00:00",
+   "last_attempt": "2026-12-30T07:04:58+00:00",
+   "published": "2026-12-30T07:00:09+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🌆 부읽남TV 멤버십 가입하기 https://www.youtube.com/channel/UC2QeHNJFfuQWB4cy3M-745g/join\n\n🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n분위기 이상해진 부동산 시장, 27년 집값 정말 무서울 겁니다\n전세난보다 무서운 일이 옵니다, 2년 뒤 부동산 시장이 위험한 이유\n경기 외곽까지 번질 겁니다, 수도권 집값 이제 이렇게 됩니다\n\n☞촬영일: 26년 12월 21일",
+    "published": "2026-12-30T07:00:09+00:00",
+    "title": "분위기 이상해진 부동산 시장, 27년 집값 정말 무서울 겁니다 [김사부 풀버전]",
+    "video_id": "aZK6kOFWvxc"
+   },
    "wait_checks": 0
   },
   "aZTUJMrxZ8E": {
@@ -49474,6 +49505,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "wDyS5XDI07I": {
+   "errors": 0,
+   "first_seen": "2026-12-30T07:04:49+00:00",
+   "published": "2026-12-30T06:41:43+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#축구 #강성주 #K리그 #비하인드",
+    "published": "2026-12-30T06:41:43+00:00",
+    "title": "[이거 말해도 되나?] K리그 이슈 비하인드(w. 강성주 해설위원)",
+    "video_id": "wDyS5XDI07I"
+   },
+   "wait_checks": 0
+  },
   "wGG59mpPv3I": {
    "done_at": "2026-10-26T09:50:35+00:00",
    "errors": 0,
@@ -51977,6 +52023,21 @@
    "first_seen": "2026-10-09T08:14:38+00:00",
    "published": "2026-10-09T08:00:13+00:00",
    "status": "baseline"
+  },
+  "zI8fWa-sw8Q": {
+   "errors": 0,
+   "first_seen": "2026-12-30T07:04:58+00:00",
+   "published": "2026-12-30T07:00:35+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Chloe",
+    "published": "2026-12-30T07:00:35+00:00",
+    "title": "메타가 30년 동안 2.5% 준답니다 #메타 #회사채 #장기채 #와이스트릿",
+    "video_id": "zI8fWa-sw8Q"
+   },
+   "wait_checks": 0
   },
   "zJ9rlVhnDAw": {
    "errors": 0,
