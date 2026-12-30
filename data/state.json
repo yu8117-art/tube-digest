@@ -166,6 +166,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "-2ivhpb2ULU": {
+   "done_at": "2026-12-30T09:22:41+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-30T09:19:54+00:00",
+   "last_attempt": "2026-12-30T09:19:56+00:00",
+   "notified": "2026-12-30T09:22:42+00:00",
+   "published": "2026-12-30T09:05:08+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "-3RtiXqh0FA": {
    "errors": 0,
    "first_seen": "2026-12-14T22:04:42+00:00",
@@ -31656,6 +31667,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "aSrO83WRzb8": {
+   "errors": 0,
+   "first_seen": "2026-12-30T09:19:51+00:00",
+   "published": "2026-12-30T09:10:33+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
+    "channel_name": "월급쟁이부자들TV",
+    "description": "👉더 자세한 이야기가 궁금하다면 프로필 하단 풀버전 링크를 클릭해주세요!\n\n#내집마련 #수도권집값 #부동산 #부동산투자 #월급쟁이부자들 #주간부동산 #자음과모음",
+    "published": "2026-12-30T09:10:33+00:00",
+    "title": "1,827세대 아파트에 전세가 0개? 세입자들이 결국 매수하는 이유 #월부강의 #투자 #월부후기",
+    "video_id": "aSrO83WRzb8"
+   },
+   "wait_checks": 0
+  },
   "aUY-rl0rPXA": {
    "errors": 0,
    "first_seen": "2026-12-09T00:34:38+00:00",
@@ -44175,6 +44201,21 @@
     "published": "2026-11-17T06:00:13+00:00",
     "title": "AI안경이 불러온 전문직의 종말? ㄷㄷ",
     "video_id": "pST7ArQkHC8"
+   },
+   "wait_checks": 0
+  },
+  "pUPARZGJOGo": {
+   "errors": 0,
+   "first_seen": "2026-12-30T09:19:52+00:00",
+   "published": "2026-12-30T09:05:30+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
+    "channel_name": "월급쟁이부자들TV",
+    "description": "👉 더 자세한 이야기가 궁금하다면 프로필 하단 풀버전 링크를 클릭해주세요!\n\n#내집마련 #수도권집값 #부동산 #부동산투자 #월급쟁이부자들 #주간부동산 #자음과모음",
+    "published": "2026-12-30T09:05:30+00:00",
+    "title": "“저층도 괜찮지 않나요?” 팔 때 피눈물 나는 아파트 특징 #월부강의 #투자 #월부후기",
+    "video_id": "pUPARZGJOGo"
    },
    "wait_checks": 0
   },
