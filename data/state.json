@@ -1595,19 +1595,14 @@
    "wait_checks": 0
   },
   "0fEvM8Rff1o": {
+   "done_at": "2026-12-30T14:53:39+00:00",
    "errors": 0,
    "first_seen": "2026-12-30T14:34:46+00:00",
-   "last_attempt": "2026-12-30T14:34:56+00:00",
+   "last_attempt": "2026-12-30T14:50:06+00:00",
+   "notified": "2026-12-30T14:53:40+00:00",
    "published": "2026-12-30T14:25:27+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#K리그 #광주 #민형배",
-    "published": "2026-12-30T14:25:27+00:00",
-    "title": "\"조용히 해라\" 광주 팬들을 조롱한 민형배 시장.. 구단 사랑하는 팬들이 왜 모욕 당해야 하나",
-    "video_id": "0fEvM8Rff1o"
-   },
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "0fZq8JxMiX0": {
@@ -46314,6 +46309,21 @@
    "first_seen": "2026-10-14T05:08:49+00:00",
    "published": "2026-10-14T05:00:03+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "rVeO27S4Uno": {
+   "errors": 0,
+   "first_seen": "2026-12-30T14:50:06+00:00",
+   "published": "2026-12-30T14:45:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "돈을 보냈다면 112, 긴가민가할 때는 1394. 부모님께도 알려 드리세요. 화면 속 문자는 예시입니다.\n참고: 개인정보보호위원회 안내, 털린 내 정보 찾기 서비스\n\n전체 영상: https://youtu.be/VL-Ymub3T7E\n\n이 영상 설명에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n· 트러스트키 T110 보안키 (USB-A): https://link.coupang.com/a/jTHNQmj0c9\n· 샌디스크 외장 SSD E10: https://link.coupang.com/a/jTHNRMlYnQ\n· 플러스 케시퐁: https://link.coupang.com/a/jTHNTb31zM\n· 피넬 웹캠 커버: https://link.coupang.com/a/jTHNUKzDNI\n\n#개인정보유출 #보이스피싱 #유튜브프렌즈",
+    "published": "2026-12-30T14:45:32+00:00",
+    "title": "정보가 유출됐다는 문자, 누르지 마세요",
+    "video_id": "rVeO27S4Uno"
+   },
    "wait_checks": 0
   },
   "rWiDkuSMfyU": {
