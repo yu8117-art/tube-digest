@@ -26105,6 +26105,17 @@
    },
    "wait_checks": 0
   },
+  "UDaGEQC8EzQ": {
+   "done_at": "2026-12-31T06:05:12+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T06:04:48+00:00",
+   "last_attempt": "2026-12-31T06:04:49+00:00",
+   "notified": "2026-12-31T06:05:13+00:00",
+   "published": "2026-12-31T06:00:29+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "UEbUNupruYk": {
    "errors": 0,
    "first_seen": "2026-11-19T13:44:22+00:00",
@@ -34933,6 +34944,21 @@
    "published": "2026-11-29T08:00:14+00:00",
    "source": "video",
    "status": "done",
+   "wait_checks": 0
+  },
+  "d8l2oTWO8EA": {
+   "errors": 0,
+   "first_seen": "2026-12-31T06:04:48+00:00",
+   "published": "2026-12-31T06:00:06+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com",
+    "published": "2026-12-31T06:00:06+00:00",
+    "title": "새로 나온 테마 상품, 이미 3~4개월 늦었다 #ETF #테마상품 #테마주 #오기석",
+    "video_id": "d8l2oTWO8EA"
+   },
    "wait_checks": 0
   },
   "d8p_jd7s82Q": {
