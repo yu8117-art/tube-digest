@@ -1803,6 +1803,17 @@
    },
    "wait_checks": 0
   },
+  "0mhktVwj8ak": {
+   "done_at": "2026-12-31T08:07:50+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T08:04:47+00:00",
+   "last_attempt": "2026-12-31T08:06:27+00:00",
+   "notified": "2026-12-31T08:14:38+00:00",
+   "published": "2026-12-31T08:00:29+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "0nRcmOsXHI4": {
    "done_at": "2026-12-25T06:06:31+00:00",
    "errors": 0,
@@ -10873,6 +10884,17 @@
    "published": "2026-07-09T14:57:11+00:00",
    "status": "baseline"
   },
+  "BWWgdrDWoQ8": {
+   "done_at": "2026-12-31T08:14:33+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T08:04:46+00:00",
+   "last_attempt": "2026-12-31T08:12:03+00:00",
+   "notified": "2026-12-31T08:14:36+00:00",
+   "published": "2026-12-31T07:55:22+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "BXV8V1U24uk": {
    "done_at": "2026-12-23T11:05:15+00:00",
    "errors": 0,
@@ -13130,6 +13152,17 @@
     "title": "그럼에도 위법의심거래가 계속해서 나오는 이유!",
     "video_id": "EPm5GXUP0x8"
    },
+   "wait_checks": 0
+  },
+  "ERvk42Xop68": {
+   "done_at": "2026-12-31T08:05:55+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T08:04:41+00:00",
+   "last_attempt": "2026-12-31T08:04:49+00:00",
+   "notified": "2026-12-31T08:14:35+00:00",
+   "published": "2026-12-31T08:03:39+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "ET_cesaFx18": {
@@ -44540,6 +44573,17 @@
    "status": "skipped_old",
    "wait_checks": 0
   },
+  "p9w92K9fA44": {
+   "done_at": "2026-12-31T08:08:29+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T08:04:36+00:00",
+   "last_attempt": "2026-12-31T08:07:50+00:00",
+   "notified": "2026-12-31T08:14:34+00:00",
+   "published": "2026-12-31T08:00:27+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "pAiQN3e7lxM": {
    "done_at": "2026-12-23T08:05:18+00:00",
    "errors": 0,
@@ -48688,6 +48732,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "txoBjVsMHSg": {
+   "done_at": "2026-12-31T08:12:03+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T08:04:43+00:00",
+   "last_attempt": "2026-12-31T08:08:29+00:00",
+   "notified": "2026-12-31T08:14:36+00:00",
+   "published": "2026-12-31T08:00:13+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "txzqYtQBMQw": {
    "first_seen": "2026-10-22T04:00:19+00:00",
    "published": "2026-08-03T08:20:45+00:00",
@@ -50528,6 +50583,17 @@
     "title": "\"부부 합쳐 성과급 10억을 받았다\" \"살던 집에 더 살 이유가 없습니다\" [박정호 교수]",
     "video_id": "wGUJ4yk49l4"
    },
+   "wait_checks": 0
+  },
+  "wGcSoQtF7Zw": {
+   "done_at": "2026-12-31T08:06:27+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T08:04:46+00:00",
+   "last_attempt": "2026-12-31T08:05:55+00:00",
+   "notified": "2026-12-31T08:14:37+00:00",
+   "published": "2026-12-31T08:00:38+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "wGsIU4Kxx4Q": {

@@ -1,0 +1,74 @@
+{
+ "video": {
+  "video_id": "p9w92K9fA44",
+  "channel_id": "UCeN2YeJcBCRJoXgzF_OU3qw",
+  "channel_name": "안될공학 - IT 테크 신기술",
+  "title": "성능을 포기하고 용량을 늘린 SSD, 어디에 쓸까?",
+  "published": "2026-12-31T08:00:27+00:00",
+  "description": "",
+  "url": "https://www.youtube.com/watch?v=p9w92K9fA44"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/p9w92K9fA44/maxresdefault.jpg",
+ "source": "video",
+ "duration": 114,
+ "summary": {
+  "headline": "QLC 부상과 중국 수요 감소가 뒤집은 NAND 시장 전망",
+  "thumbnail_text": "뒤집혀버린 NAND 시장 전망? 그 원인은?",
+  "thumbnail_answer": "북미의 클라우드 수요 증가에도 불구하고 중국 클라우드 기업의 SSD 주문 축소 폭이 더 크게 작용했기 때문이다.",
+  "conclusion": "QLC는 수명과 속도가 떨어지지만 대용량 데이터 저장에 적합해 데이터센터용 채택이 급증하고 있다. 반면 high-speed 작업은 여전히 TLC가 담당하므로 NAND 시장은 제품군별로 수급 상황이 다르다. 최근 NAND 수급 전망을 악화시킨 핵심 요인은 중국 기업들의 SSD 주문 감소가 북미의 AI 수요 증가를 상회했기 때문이다.",
+  "key_points": [
+   "QLC는 셀당 4비트(16단계)를 저장하여 용량 이점이 크지만 수명이 짧고 속도가 느리다.",
+   "한 번 쓰고 자주 읽는 AI 학습 데이터 저장소 등 대용량 데이터센터 영역에서 QLC 채택이 확산된다.",
+   "쓰기가 잦고 응답 속도가 중요한 고성능 작업에는 여전히 TLC SSD가 쓰인다.",
+   "내년 NAND 시장의 비트 공급은 설비 투자 증가로 25~30% 늘어날 예정이다.",
+   "북미 클라우드 수요는 늘었으나 중국 클라우드 기업의 주문 축소 폭이 더 커 전체 수요 전망을 끌어내렸다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "QLC 기술의 구조적 특징과 한계",
+    "points": [
+     "16단계 전압 구분을 통해 셀 하나에 4비트를 담아 용량을 늘린다.",
+     "TLC 대비 읽기·쓰기 수명이 짧고 입출력 속도가 느린 대가가 존재한다."
+    ]
+   },
+   {
+    "seconds": 25,
+    "title": "QLC와 TLC의 명확한 용도 분리",
+    "points": [
+     "QLC는 AI 학습용 데이터 저장 등 대용량 데이터센터 SSD에 적합하다.",
+     "응답 지연에 민감한 고성능 작업은 여전히 TLC SSD가 담당한다."
+    ]
+   },
+   {
+    "seconds": 55,
+    "title": "NAND 제품군별 수급 양극화",
+    "points": [
+     "NAND를 단일 시장으로 보면 수급 판단이 틀어질 수 있다.",
+     "전체 비트가 남아돌아도 고성능 TLC 제품은 부족할 수 있다."
+    ]
+   },
+   {
+    "seconds": 105,
+    "title": "NAND 공급 및 설비 투자 동향",
+    "points": [
+     "일부 증설 지연에도 비트 공급은 25~30% 늘어날 것으로 본다.",
+     "내년 업계 설비 투자는 올해보다 26.7% 증가한 299억 달러 수준이다."
+    ]
+   }
+  ],
+  "tags": [
+   "NAND",
+   "SSD",
+   "QLC",
+   "TLC",
+   "반도체"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 12084,
+   "output_tokens": 880
+  }
+ },
+ "created_at": "2026-12-31T08:08:29+00:00"
+}
