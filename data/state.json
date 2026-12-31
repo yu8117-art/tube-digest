@@ -10976,6 +10976,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "BeblnzYPR6g": {
+   "done_at": "2026-12-31T09:05:46+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T09:05:01+00:00",
+   "last_attempt": "2026-12-31T09:05:10+00:00",
+   "notified": "2026-12-31T09:07:30+00:00",
+   "published": "2026-12-31T09:00:17+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "Bf5t0M-J7Ss": {
    "first_seen": "2026-11-18T08:43:58+00:00",
    "published": "2026-11-17T01:06:59+00:00",
@@ -12847,6 +12858,17 @@
    "notified": "2026-10-13T11:49:53+00:00",
    "published": "2026-10-13T11:35:01+00:00",
    "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
+  "Dv6z39Ca3iM": {
+   "done_at": "2026-12-31T09:07:29+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T09:05:04+00:00",
+   "last_attempt": "2026-12-31T09:05:46+00:00",
+   "notified": "2026-12-31T09:07:30+00:00",
+   "published": "2026-12-31T09:00:02+00:00",
+   "source": "video_notes",
    "status": "done",
    "wait_checks": 0
   },
@@ -29754,6 +29776,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "YVXn9wpIjSY": {
+   "errors": 0,
+   "first_seen": "2026-12-31T09:05:07+00:00",
+   "published": "2026-12-31T09:00:05+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCDSj40X9FFUAnx1nv7gQhcA",
+    "channel_name": "월급쟁이부자들TV",
+    "description": "돈의 법칙이 바뀌었습니다. 주식·금리·환율·코인, 이렇게 보세요\n#환율 #달러 #미국주식 #주식투자 #투자 #직장인재테크 #기초재테크 #안유화 #월급쟁이부자들\n\n👉 더 자세한 이야기가 궁금하다면 프로필 하단 풀버전 링크를 클릭해주세요!",
+    "published": "2026-12-31T09:00:05+00:00",
+    "title": "1,300원 대 환율인 지금 당장 해야할 일!",
+    "video_id": "YVXn9wpIjSY"
+   },
+   "wait_checks": 0
+  },
   "YW0bGKF9EUU": {
    "done_at": "2026-10-28T22:04:37+00:00",
    "errors": 0,
@@ -32459,6 +32496,21 @@
     "published": "2026-11-19T06:54:13+00:00",
     "title": "이걸 이렇게 한다구요?!",
     "video_id": "aeOv6fWZw7A"
+   },
+   "wait_checks": 0
+  },
+  "aehE5gkB97U": {
+   "errors": 0,
+   "first_seen": "2026-12-31T09:04:59+00:00",
+   "published": "2026-12-31T09:00:18+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCQPdv4o4ywVZQkAMOlvFbw",
+    "channel_name": "오목교 전자상가",
+    "description": "“오늘 행사에서 찍을 만한 재밌는 콘텐츠 좀 추천해 줘.”\n\nAI가 내놓은 아이디어가 영 마음에 들지 않아 “차라리 이건 어때?“라고 되물으면,\n기다렸다는 듯 이쪽이 더 좋다며 맞장구를 칩니다.\n도대체 AI는 왜 이렇게 제 말에 동의만 하는 걸까요?\n\n미국 구글 본사에서 만난 구글 딥마인드의 최현정 부사장은 이 질문에 뜻밖에도 한국인의 ‘눈치’ 문화를 꺼내 들었습니다.\n구독자를 늘리고 싶은 건지, 행사의 취지를 널리 알리고 싶은 건지.\n사람끼리는 굳이 설명하지 않아도 알아차릴 법한 맥락을 AI에게도 생략하는 경향이 있다는 거죠.\n\n흥미로운 건 구글 역시 AI에게 이런 눈치를 가르치고 있다는 점입니다.\n유독 생략이 많은 한국인의 프롬프트부터 기계에도 깍듯하게 예의를 차리는 일본인의 화법까지,\n문화권마다 다른 언어 습관을 분석해 제미나이의 학습 과정에 반영하고 있습니다.\n\n그렇다면 정작 제미나이를 만드는 사람은 일상에서 AI를 어떻게 활용하고 있을까요?\n출근길 20분 동안 제미나이 라이브와 영어 회의를 연습하고,\n사무실에 도착하면 7개의 AI 에이전트가 밤사이 정리해 둔 업무를 결재합니다.\n직원들이 AI와 함께 작성한 기술 제안서를 부사장의 AI가 검토하고 반려를 권하는 일까지 벌어지죠.\n\nAI끼리 업무를 주고받는 시대에 결국 사람의 경쟁력은 어디에서 나올까요?\n\n주한미국대사관의 CreateWithUS 프로그램으로 구글 본사를 방문했다가 우연히 기록해 둔 티타임.\n하마터면 오목교의 하드디스크 속에 잠들 뻔했던 최현정 부사장과 크리에이터들의 솔직한 대화를 공개합니다.",
+    "published": "2026-12-31T09:00:18+00:00",
+    "title": "한국인은 왜 AI한테도 눈치를 요구할까? 구글 딥마인드 부사장의 흥미로운 분석 / 오목교 전자상가 #shorts",
+    "video_id": "aehE5gkB97U"
    },
    "wait_checks": 0
   },
@@ -41538,6 +41590,21 @@
    "first_seen": "2026-12-09T12:34:34+00:00",
    "published": "2026-12-07T06:39:18+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "lRAzlYsT6Yg": {
+   "errors": 0,
+   "first_seen": "2026-12-31T09:05:00+00:00",
+   "published": "2026-12-31T07:19:42+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "🌅 세계에서 새해를 가장 먼저 맞이하는 나라는 어디일까요? 🗺️ 날짜변경선이 삐뚤빼뚤한 이유는 무엇일까요? 🕰️우리나라는 왜 일본과 같은 시간을 쓸까요? 🌏 해가 뜨고 지는 건 자연이지만, 시간을 정하는 일은 언제나 사람... 두선생과 지도로 새해를 맞이하시죠! 😲\n\n🛫[역사의 맛] 다른 편을 안 보셨다면?!🛬\n좌파 우파 진보 보수 https://youtu.be/1lZJUD405LU\n왕족의 범위 https://youtu.be/ZrTu2xJci4M\n화폐와 위인들 https://youtu.be/g5tLOBTo1ao\nGDP의 역사 https://youtu.be/rmr6IxZazDg\n폐하, 전하, 각하 https://youtu.be/uZGKWyOkD00\n시간 세는 법 https://youtu.be/c5ImFVbr7Pg\n시호 묘호 연호 https://youtu.be/_ohFjmMgvX0\n일주일과 요일 https://youtu.be/gtOVMLY1x1E\n성씨 https://youtu.be/8di1mZISU30\n프랑스 혁명 https://youtu.be/NogZn-2TdKI\n\n※ 해당 영상은 2025년 10월 업로드한 영상을 업그레이드해 올린 영상입니다. 위 영상을 이미 보셨던 두강생분들은 양해 부탁드립니다.\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n『두선생의 지도로 읽는 세계사: 서양 편』 구매링크\n교보문고  https://bit.ly/3wPaskX\n『두선생의 지도로 읽는 세계사: 동양 편』 구매링크\n교보문고  https://bit.ly/3T6Aj1D\n예스24 https://bit.ly/45d9a4F\n알라딘 https://bit.ly/3T4R7pI\nㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡㅡ\n00:00 제멋대로인 날짜변경선 (feat. 투발루)\n02:21 경도의 진짜 의미와 역사 (feat. 위도)\n09:19 국제 표준시간이 만들어진 계기 (feat. 영국)\n14:28 '그리니치 천문대'가 기준이 된 이유 (feat. 프랑스)\n19:37 시간대가 제멋대로인 이유 (feat. 뉴욕증시)\n23:23 날짜변경선이 제멋대로인 이유 (feat. 알래스카)\n28:05 한국 표준시의 비밀 (feat. 박정희)\n\n#세계사 #표준시 #그리니치천문대 #시간대 #세계지리 #두선생",
+    "published": "2026-12-31T07:19:42+00:00",
+    "title": "새해를 가장 맞이하는 나라가 바뀐다?｜삐뚤빼뚤한 날짜변경선에 숨겨진 진짜 역사",
+    "video_id": "lRAzlYsT6Yg"
+   },
    "wait_checks": 0
   },
   "lSnKD6fQ4-c": {
