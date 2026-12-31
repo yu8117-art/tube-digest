@@ -21129,6 +21129,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "O8IGK1eudAc": {
+   "errors": 0,
+   "first_seen": "2026-12-31T04:34:45+00:00",
+   "published": "2026-12-31T04:30:19+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC2QeHNJFfuQWB4cy3M-745g",
+    "channel_name": "부읽남TV_내집마련부터건물주까지",
+    "description": "🎉부읽남 공식 멤버십 [바이집] 가입하기\n👉http://link.fanding.com/JfMY/bhhsbl94\n\n📌 여러분의 사연을 기다립니다!\n👉https://bit.ly/buiknam_story\n\n📘 『운명을 바꾸는 부동산 투자수업』\n👉http://bit.ly/3tML9k0\n\n삼성전자 30만 원 초반에 산 분들 버티면 결국 '이렇게' 됩니다\n\n☞촬영일: 26년 12월 24일",
+    "published": "2026-12-31T04:30:19+00:00",
+    "title": "삼성전자 30만 원 초반에 산 분들 버티면 결국 '이렇게' 됩니다 [이화진 차장]",
+    "video_id": "O8IGK1eudAc"
+   },
+   "wait_checks": 0
+  },
   "O8SAkjMzmf0": {
    "errors": 0,
    "first_seen": "2026-12-09T23:34:45+00:00",
