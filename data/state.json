@@ -21208,6 +21208,17 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "Nmpl5V9VUuU": {
+   "done_at": "2026-12-31T23:08:48+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T23:05:05+00:00",
+   "last_attempt": "2026-12-31T23:05:08+00:00",
+   "notified": "2026-12-31T23:08:49+00:00",
+   "published": "2026-12-31T23:00:18+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "NnOsM0rlDYg": {
    "first_seen": "2026-10-09T08:14:36+00:00",
    "published": "2026-08-16T10:32:20+00:00",
@@ -34297,6 +34308,21 @@
    },
    "wait_checks": 0
   },
+  "c9M6qLBBHQc": {
+   "errors": 0,
+   "first_seen": "2026-12-31T23:05:01+00:00",
+   "published": "2026-12-31T23:00:32+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "",
+    "published": "2026-12-31T23:00:32+00:00",
+    "title": "2027년도 재개발의 해가 될 것",
+    "video_id": "c9M6qLBBHQc"
+   },
+   "wait_checks": 0
+  },
   "cAelj2-YeTc": {
    "errors": 0,
    "first_seen": "2026-12-15T07:34:51+00:00",
@@ -43820,6 +43846,21 @@
    "first_seen": "2026-10-26T23:21:54+00:00",
    "published": "2026-10-26T23:08:26+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "no7UD53-sZk": {
+   "errors": 0,
+   "first_seen": "2026-12-31T23:05:00+00:00",
+   "published": "2026-12-31T23:00:02+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCFhF5oooL5ugxHKvTxBD75Q",
+    "channel_name": "땅집고",
+    "description": "🏠 1주부터 12주까지\n원하는 만큼 사는 단기임대 단단홈즈\n\n🔒 보증금 30만 원, 에스크로로 안전하게 보관\n📱 결제부터 계약까지 앱에서 한 번에\n\n🔍 [게스트] 필요한 기간만큼 살 집 찾기\n🔗 https://ader.dandanhomes.com/tvt76qo\n\n🔑 [호스트] 내 방 등록하고 단기임대 시작하기\n🔗 https://ader.dandanhomes.com/bsve9r",
+    "published": "2026-12-31T23:00:02+00:00",
+    "title": "\"7차까지 가도 아무도 안 사요\" 서울 고급 실버타운 현실 #shorts",
+    "video_id": "no7UD53-sZk"
+   },
    "wait_checks": 0
   },
   "noODmSwXzPs": {
