@@ -16635,6 +16635,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "IP5g2Vu7lDU": {
+   "done_at": "2026-12-31T07:21:19+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T07:19:39+00:00",
+   "last_attempt": "2026-12-31T07:19:49+00:00",
+   "notified": "2026-12-31T07:21:19+00:00",
+   "published": "2026-12-31T07:11:15+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "IPJeBBCnwis": {
    "first_seen": "2026-10-09T08:14:35+00:00",
    "published": "2026-09-04T09:30:20+00:00",
@@ -32940,6 +32951,21 @@
    "first_seen": "2026-12-14T03:04:44+00:00",
    "published": "2026-12-14T02:55:59+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "bBMfX2l87U0": {
+   "errors": 0,
+   "first_seen": "2026-12-31T07:19:39+00:00",
+   "published": "2026-12-31T07:15:27+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+    "channel_name": "새벽의 축구 전문가",
+    "description": "#이강인 #AT마드리드 #국가대표",
+    "published": "2026-12-31T07:15:27+00:00",
+    "title": "맨유 승리하면 15위까지 상승!! 맨유 vs 선덜랜드",
+    "video_id": "bBMfX2l87U0"
+   },
    "wait_checks": 0
   },
   "bCL-XoA7r8s": {
