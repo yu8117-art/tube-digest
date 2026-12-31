@@ -8321,6 +8321,21 @@
    "published": "2026-10-07T01:32:15+00:00",
    "status": "baseline"
   },
+  "8Rp-119OqLo": {
+   "errors": 0,
+   "first_seen": "2026-12-31T22:04:44+00:00",
+   "published": "2026-12-31T22:00:02+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Chloe",
+    "published": "2026-12-31T22:00:02+00:00",
+    "title": "중동 나라들 사실은 지들끼리 더 원수다 #사우디 #두바이 #중동경제 #조한범",
+    "video_id": "8Rp-119OqLo"
+   },
+   "wait_checks": 0
+  },
   "8RuyKIL9srI": {
    "errors": 0,
    "first_seen": "2026-10-28T14:40:06+00:00",
@@ -45962,6 +45977,17 @@
    "source": "video_notes",
    "status": "done",
    "wait_checks": 1
+  },
+  "qN3UUlWEYuM": {
+   "done_at": "2026-12-31T22:06:47+00:00",
+   "errors": 0,
+   "first_seen": "2026-12-31T22:04:42+00:00",
+   "last_attempt": "2026-12-31T22:04:44+00:00",
+   "notified": "2026-12-31T22:06:48+00:00",
+   "published": "2026-12-31T22:00:38+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
   },
   "qN4lzvhMOzg": {
    "first_seen": "2026-12-16T02:49:42+00:00",
