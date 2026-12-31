@@ -34657,6 +34657,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "d-IIf3RMZMo": {
+   "errors": 0,
+   "first_seen": "2026-12-31T03:04:48+00:00",
+   "published": "2026-12-31T03:00:35+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCCwzmcBRNu2qrV3uYM-Jd2g",
+    "channel_name": "유튜브프렌즈",
+    "description": "2026년에 있었던 사건 네 가지를 발표와 보도로 확인했습니다. 도트 장면은 재연입니다.\n참고: 마이크로소프트 발표(컴퓨터월드 보도), 미국 교통부 장관 발언(CNBC 보도), 프랑스 외교부 성명, 호주 ABC 보도\n\n전체 영상: https://youtu.be/VL-Ymub3T7E\n\n이 영상 설명에는 제휴 링크가 포함되어 있으며, 링크를 통해 구매하시면 일정액의 수수료를 받을 수 있습니다. 구매하시는 가격에는 차이가 없습니다.\n· 트러스트키 T110 보안키 (USB-A): https://link.coupang.com/a/jTHNQmj0c9\n· 샌디스크 외장 SSD E10: https://link.coupang.com/a/jTHNRMlYnQ\n· 플러스 케시퐁: https://link.coupang.com/a/jTHNTb31zM\n· 피넬 웹캠 커버: https://link.coupang.com/a/jTHNUKzDNI\n\n#AI퀴즈 #AI해킹 #유튜브프렌즈",
+    "published": "2026-12-31T03:00:35+00:00",
+    "title": "이 중에 AI가 한 짓, 몇 개일까요?",
+    "video_id": "d-IIf3RMZMo"
+   },
+   "wait_checks": 0
+  },
   "d-JldAz1H_E": {
    "first_seen": "2026-12-16T02:49:42+00:00",
    "published": "2026-12-13T07:36:48+00:00",
