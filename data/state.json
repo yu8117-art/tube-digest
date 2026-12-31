@@ -17702,7 +17702,7 @@
   "JWPcZnC8RgA": {
    "errors": 0,
    "first_seen": "2026-12-31T10:04:37+00:00",
-   "last_attempt": "2026-12-31T10:19:52+00:00",
+   "last_attempt": "2026-12-31T10:34:50+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~42:32)",
    "published": "2026-12-31T10:00:15+00:00",
    "status": "pending",
@@ -17714,7 +17714,7 @@
     "title": "과학이 극도로 발전하면 범죄 현장에서 어디까지 알아낼 수 있을까? | 과학을 보다 EP.238",
     "video_id": "JWPcZnC8RgA"
    },
-   "wait_checks": 2
+   "wait_checks": 3
   },
   "JX3k318v164": {
    "first_seen": "2026-12-09T04:34:43+00:00",
