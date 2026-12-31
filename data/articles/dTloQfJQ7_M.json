@@ -1,0 +1,65 @@
+{
+ "video": {
+  "video_id": "dTloQfJQ7_M",
+  "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+  "channel_name": "에스오디 SOD",
+  "title": "스페이스X에 꼭 필요한 반도체 1위",
+  "published": "2026-12-31T11:00:32+00:00",
+  "description": "#삼성전자 #메모리 #mram #스페이스x",
+  "url": "https://www.youtube.com/watch?v=dTloQfJQ7_M"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/dTloQfJQ7_M/maxresdefault.jpg",
+ "source": "video",
+ "duration": 45,
+ "summary": {
+  "headline": "우주 방사선 오류를 극복할 차세대 메모리 MRAM",
+  "thumbnail_text": "지금까지는 우주에서 방사선 때문에 컴퓨터가 꺼져 버리곤 했습니다",
+  "thumbnail_answer": "우주 방사선으로 인한 컴퓨터 오작동 문제는 자성을 이용해 데이터를 저장하는 차세대 메모리 MRAM으로 해결할 수 있다.",
+  "conclusion": "우주 공간의 고에너지 방사선 입자는 기존 반도체의 데이터 전하를 바꿔 컴퓨터 오류를 일으킨다. 하필 부팅 프로그램이 손상되면 우주 장치가 다시 작동하지 않는 치명적인 문제가 생긴다. 이를 극복하기 위해 자석 방식으로 정보를 저장하는 차세대 메모리 MRAM이 주목받고 있다.",
+  "key_points": [
+   "우주에서는 고에너지 방사선 입자가 반도체를 통과하며 메모리 전하를 바꿈.",
+   "저장된 0이 1로, 1이 0으로 바뀌면서 데이터 오류 발생.",
+   "부팅 프로그램이 손상되면 재부팅을 시도해도 작동하지 않을 수 있음.",
+   "우주 환경에 맞춘 차세대 메모리로 자성 저장 방식의 MRAM이 등장함.",
+   "KAIST 연구진의 분석 보고서를 통해 삼성전자의 MRAM 연구와 우주 시장 전망 확인 가능."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "우주 방사선에 의한 반도체 데이터 오류",
+    "points": [
+     "고에너지 방사선 입자가 반도체를 통과하면서 메모리의 0과 1 데이터가 반전됨.",
+     "컴퓨터가 갑자기 꺼지거나 작동 불능 상태에 빠짐."
+    ]
+   },
+   {
+    "seconds": 17,
+    "title": "부팅 프로그램 손상 및 재부팅 불가 위험",
+    "points": [
+     "방사선 오류로 부팅 프로그램이 손상되면 전원을 다시 켜도 작동하지 않음."
+    ]
+   },
+   {
+    "seconds": 23,
+    "title": "우주용 차세대 메모리 MRAM과 삼성전자 현황",
+    "points": [
+     "자성을 이용하여 데이터를 저장하는 방사선 방어 메모리 MRAM 소개.",
+     "삼성전자의 차세대 MRAM 연구 현황과 우주 시장 전망 분석 정보 제시."
+    ]
+   }
+  ],
+  "tags": [
+   "MRAM",
+   "우주방사선",
+   "삼성전자",
+   "스페이스X",
+   "반도체"
+  ],
+  "_usage": {
+   "model": "gemini-3.6-flash",
+   "input_tokens": 5800,
+   "output_tokens": 610
+  }
+ },
+ "created_at": "2026-12-31T11:05:34+00:00"
+}
