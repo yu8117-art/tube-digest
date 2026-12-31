@@ -11872,6 +11872,21 @@
    "status": "skipped_live",
    "wait_checks": 0
   },
+  "Cn-aaLfQwEw": {
+   "errors": 0,
+   "first_seen": "2026-12-31T07:04:39+00:00",
+   "published": "2026-12-31T07:00:25+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "AI가 뇌 수술을 스스로 거부했다고요?! 연구팀이 AI 모델을 이용해 생물학 실험을 진행하려 하자, 일부 모델은 위험성을 판단해 작업을 거부했습니다. 한 모델은 실험이라는 사실을 인식하자 곧바로 거부했고, 다른 모델은 예행연습까지 마쳤지만 실제 시술 직전에 멈췄는데요. 작업 도중 AI의 출력이 끊기면 바늘이 뇌에 삽입된 상태로 시술이 중단될 수 있다는 이유였습니다. AI가 실제 실험에 참여할 때 어떤 안전 문제가 발생할 수 있을까요? 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#AI #인공지능 #클로드 #Claude #뇌과학 #생물학실험 #AI안전 #안될과학",
+    "published": "2026-12-31T07:00:25+00:00",
+    "title": "AI가 뇌 수술을 스스로 거부했다고?!",
+    "video_id": "Cn-aaLfQwEw"
+   },
+   "wait_checks": 0
+  },
   "CnQRvYlvy-Q": {
    "errors": 0,
    "first_seen": "2026-12-01T14:19:49+00:00",
