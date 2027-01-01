@@ -11908,7 +11908,7 @@
   "CaN2W4fkCWg": {
    "errors": 0,
    "first_seen": "2027-01-01T05:04:37+00:00",
-   "last_attempt": "2027-01-01T05:04:52+00:00",
+   "last_attempt": "2027-01-01T05:19:45+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:30:00)",
    "published": "2027-01-01T05:00:24+00:00",
    "status": "pending",
@@ -11920,7 +11920,7 @@
     "title": "스타십은 실패할 때마다 어떻게 진화했을까? 폭발부터 부스터 포획까지 | 스타십 1~16차 발사 몰아보기",
     "video_id": "CaN2W4fkCWg"
    },
-   "wait_checks": 1
+   "wait_checks": 2
   },
   "Cbqb5TS_2mY": {
    "errors": 0,
