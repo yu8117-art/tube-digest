@@ -893,6 +893,17 @@
    },
    "wait_checks": 0
   },
+  "-sjYOcJf78w": {
+   "done_at": "2027-01-01T09:05:52+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-01T09:04:32+00:00",
+   "last_attempt": "2027-01-01T09:05:10+00:00",
+   "notified": "2027-01-01T09:05:53+00:00",
+   "published": "2027-01-01T09:00:11+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "-t30iUVslbc": {
    "first_seen": "2026-12-09T04:34:43+00:00",
    "published": "2026-11-03T09:00:06+00:00",
@@ -43733,6 +43744,17 @@
     "title": "앤트로픽이 공개한 LLM 성능 높여주는 오픈소스",
     "video_id": "nOI1jhW8bl0"
    },
+   "wait_checks": 0
+  },
+  "nOWYgJJ1vvw": {
+   "done_at": "2027-01-01T09:05:10+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-01T09:04:35+00:00",
+   "last_attempt": "2027-01-01T09:04:39+00:00",
+   "notified": "2027-01-01T09:05:53+00:00",
+   "published": "2027-01-01T09:00:28+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "nOdLfDOAMvg": {

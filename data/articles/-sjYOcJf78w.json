@@ -1,0 +1,80 @@
+{
+ "video": {
+  "video_id": "-sjYOcJf78w",
+  "channel_id": "UCSPMRoAphbObUYeDaX367Fg",
+  "channel_name": "에스오디 SOD",
+  "title": "\"천하의 엔비디아도 완패\" 재앙급 챗GPT 등장, 휴머노이드 특이점 왔다 ㄷㄷ",
+  "published": "2027-01-01T09:00:11+00:00",
+  "description": "챗GPT가 별도 로봇 학습 없이 제어 실험에서 압도적인 성능을 보였습니다.\n수백억 들여 쌓은 기술 장벽이 GPT 업데이트 한 번에 흔들리기 시작한 겁니다.\n피지컬 AI 시대, 진짜 수혜자는 누가 될까요?\n\n- 하이젠버그에서 더 자세한 정보를 얻어가세요: https://heisenberg.kr\n\n- 인스타그램: https://www.instagram.com/softdragon__/\n\n- Chapter\n0:00 인트로\n1:20 배경 및 원리\n3:16 연구 결과 및 분석\n7:48 앞으로의 미래\n\n- 내용 출처\n1. 갱스타, \"삼성, LG, 엔비디아 모두 투자했다! 휴머노이드 최대 유망주 스킬드AI\", 하이젠버그, 2025\n2. Deepak Pathak·Abhinav Gupta, \"The Hidden Pillar of Robotics\", Skild AI, 2026\n3. Sergey Arkhangelskiy·Dmitry Matov·Vladimir Yakunin·Alexander Sobol, \"PhAIL: Real-Robot Policy Benchmarking from First Principles\", arXiv:2612.16633, 2026\n4. Dmitry Matov, \"GPT-6.3 Astra on DROID: a small step up from GPT-6.2 Astra\", Positronic Robotics, 2026\n5. Physical Intelligence, \"π1: Expanding the Horizon of Physical Autonomy\", Physical Intelligence, 2026\n6. Hayden Field, \"Jeff Bezos and OpenAI invest in robot startup Physical Intelligence at $2.4 billion valuation\", CNBC, 2024\n7. Cristian Dina, \"Physical Intelligence reportedly raises $1.5bn at $20.6bn as it launches π1\", The Next Web, 2026\n8. Alberto Rodriguez, \"Actions and Agents for Long-Horizon Work\", Boston Dynamics, 2026\n9. LG Electronics, \"LG Electronics Earns World's First UL 3115 Certification for Robot AI Software\", LG Global Newsroom, 2026\n10. OpenAI, \"OpenAI Voyager를 소개합니다\", OpenAI, 2026\n11. Positronic Robotics, \"PhAIL – Best generalist policy\", PhAIL, 2026\n12. NVIDIA, \"NVIDIA Isaac GR00T\", GitHub, 2026\n13. Runway, \"Praxis-1 Is Now Available\", Runway, 2026\n\n- BGM\n1. Teddy Bass by Ariel Shalom\n2. Move It - Instrumental Version by Shinto\n3. Deer by ANBR\n4. Seeking Truth by The David Roy Collective\n5. Tenebrosity by Johnny Yates",
+  "url": "https://www.youtube.com/watch?v=-sjYOcJf78w"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/-sjYOcJf78w/maxresdefault.jpg",
+ "source": "video",
+ "duration": 671,
+ "summary": {
+  "headline": "로봇 특이점 시작됐다, 챗GPT가 로봇 전용 AI 압도한 이유",
+  "thumbnail_text": "로봇 특이점 시작됐다 종말급 챗GPT 등장",
+  "thumbnail_answer": "챗GPT는 별도의 로봇 제어 학습을 거치지 않고도 제로샷 평가에서 기존의 로봇 전용 AI 모델들을 압도적인 성능으로 제쳤다.",
+  "conclusion": "범용 AI인 챗GPT의 발전으로 로봇 AI 스타트업들이 쌓아온 기술 진입 장벽이 무너지고 있다. 로봇의 뇌를 만드는 스타트업들은 대기업과의 경쟁과 오픈AI의 발전 속도에 직면해 있다. 오히려 로봇을 직접 제조하고 공장을 보유한 대기업과 부품 기업들이 유리해진다.",
+  "key_points": [
+   "휴머노이드 로봇들은 여전히 물건 하나를 집거나 유연한 옷을 개는 데 한계가 있다.",
+   "대부분의 로봇 스타트업은 하드코딩이나 사전 학습에 막대한 시간과 비용을 투자한다.",
+   "챗GPT는 로봇 관절을 움직이는 사전 학습 없이도 제로샷 테스트에서 로봇 전용 AI를 압도했다.",
+   "챗GPT 6.2는 별도의 로봇 제어 추가 학습 없이도 로봇팔 작업에서 81.1%의 성공률을 기록했다.",
+   "엔비디아나 피지컬 인텔리전스 같은 로봇 전용 AI 모델들의 성공률을 큰 차이로 앞섰다.",
+   "오픈AI의 에다 모델은 피드백만으로 차이콥스키 곡을 20분 만에 완벽하게 연주했다.",
+   "로봇의 뇌를 개발하는 스타트업들은 오픈AI의 발전 속도와 싸워야 하는 위기에 직면했다.",
+   "로봇을 직접 만들고 공장 인프라와 부품을 갖춘 제조 대기업들이 궁극적으로 유리해진다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "인트로",
+    "points": [
+     "CES 2026에서 촬영된 휴머노이드 로봇의 티셔츠 개기 시연을 소개한다.",
+     "현재 휴머노이드 로봇의 실제 성능과 기대 사이에는 큰 차이가 존재한다."
+    ]
+   },
+   {
+    "seconds": 80,
+    "title": "배경 및 원리",
+    "points": [
+     "로봇들은 완벽한 좌표와 코드 속에서만 작동하는 데카르트의 감옥에 갇혀 있다.",
+     "로봇에 학습을 시키고 움직이게 만드는 데는 엄청난 시간과 비용이 소모된다.",
+     "조종기를 잡거나 1인칭 시점 및 가상 세계를 통해 로봇을 학습시키는 방식이 쓰인다."
+    ]
+   },
+   {
+    "seconds": 196,
+    "title": "연구 결과 및 분석",
+    "points": [
+     "챗GPT는 별도의 로봇 제어 학습 없이 로봇팔 제어 벤치마크에서 로봇 전용 AI들을 압도했다.",
+     "챗GPT는 제로샷 평가만으로 프라이팬에 물건 넣기 등의 작업을 높은 성공률로 수행했다.",
+     "오픈AI 에다는 피드백을 통해 단시간에 악보 없이 차이콥스키 연주를 완벽히 소화했다."
+    ]
+   },
+   {
+    "seconds": 468,
+    "title": "앞으로의 미래",
+    "points": [
+     "로봇의 뇌를 만드는 스타트업들은 오픈AI의 빠른 발전 속도와 경쟁해야 한다.",
+     "LG전자는 로봇 AI 소프트웨어에 대해 산업용 로봇 세계 최초로 미국 안전 인증을 획득했다.",
+     "로봇의 뇌를 개발하는 회사보다 공장과 제조 역량을 갖춘 대기업들이 수혜를 보게 된다."
+    ]
+   }
+  ],
+  "tags": [
+   "챗GPT",
+   "휴머노이드",
+   "로봇AI",
+   "엔비디아",
+   "오픈AI"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 63296,
+   "output_tokens": 978
+  }
+ },
+ "created_at": "2027-01-01T09:05:52+00:00"
+}
