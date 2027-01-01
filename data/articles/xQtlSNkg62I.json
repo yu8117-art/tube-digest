@@ -1,0 +1,41 @@
+{
+ "video": {
+  "video_id": "xQtlSNkg62I",
+  "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
+  "channel_name": "새벽의 축구 전문가",
+  "title": "\"대활약\" 포체티노의 매과이어 활용법! 빌드업, 수비까지 잘하는 매과이어, 어떻게 변했을까?",
+  "published": "2027-01-01T06:30:21+00:00",
+  "description": "사진 출처 : 이미지코리아\n\n비즈니스 & 기타 문의 :\nfenomino92@gmail.com\ninstagram.com/fenomino_92/\n\n#맨유 #포체티노 #축구 #프리미어리그 #매과이어",
+  "url": "https://www.youtube.com/watch?v=xQtlSNkg62I"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/xQtlSNkg62I/maxresdefault.jpg",
+ "source": "video",
+ "duration": 639,
+ "summary": {
+  "headline": "포체티노가 매과이어를 부활시킨 전술적 비밀",
+  "thumbnail_text": "매과이어의 대활약 포체티노의 선수 활용법",
+  "thumbnail_answer": "포체티노는 매과이어를 스리백의 중앙에 두고 빌드업 시 롱킥과 좌우 배급 역할을 맡기며, 느린 스피드를 보완하기 위해 루크 쇼와 마즈라위를 양옆에 배치해 수비 안정화와 공격 시발점을 동시에 잡았다.",
+  "conclusion": "매과이어는 포체티노 감독 아래서 수비 중심을 잡고 빌드업의 핵심으로 부활했다. 루크 쇼와 마즈라위가 양옆에서 단점을 커버하면서 맨유는 수비 안정화와 연승을 달리고 있다. 포체티노는 선수들의 장점을 극대화하는 전술로 팀을 성공적으로 이끌고 있다.",
+  "key_points": [
+   "매과이어는 포체티노 체제에서 스리백의 중앙을 맡고 있다.",
+   "느린 스피드는 루크 쇼와 마즈라위가 양옆에서 백업하며 보완한다.",
+   "매과이어의 롱킥과 넓은 시야를 활용한 빌드업이 팀의 핵심이다.",
+   "경기장을 넓게 쓰며 상대 수비를 끌어내는 전술을 구사한다.",
+   "맨유는 포체티노의 전술 변화로 최근 두 경기 연속 클린시트를 기록했다."
+  ],
+  "timeline": [],
+  "tags": [
+   "맨유",
+   "매과이어",
+   "포체티노",
+   "전술분석",
+   "프리미어리그"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 59849,
+   "output_tokens": 406
+  }
+ },
+ "created_at": "2027-01-01T06:36:17+00:00"
+}
