@@ -18560,6 +18560,17 @@
    },
    "wait_checks": 0
   },
+  "KG7dOuvZbwQ": {
+   "done_at": "2027-01-01T23:08:45+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-01T23:04:41+00:00",
+   "last_attempt": "2027-01-01T23:05:31+00:00",
+   "notified": "2027-01-01T23:08:47+00:00",
+   "published": "2027-01-01T23:00:01+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "KGzconcRdp4": {
    "done_at": "2026-12-24T11:33:06+00:00",
    "errors": 0,
@@ -50917,6 +50928,17 @@
    },
    "wait_checks": 0
   },
+  "vVjzsinLRZE": {
+   "done_at": "2027-01-01T23:05:31+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-01T23:04:36+00:00",
+   "last_attempt": "2027-01-01T23:04:44+00:00",
+   "notified": "2027-01-01T23:08:46+00:00",
+   "published": "2027-01-01T23:00:23+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "vW7pVM0s6Ok": {
    "done_at": "2026-10-14T09:48:29+00:00",
    "errors": 0,
@@ -51372,6 +51394,21 @@
     "published": "2026-11-08T08:30:41+00:00",
     "title": "12억짜리 집이 15억 된 뒤 매물 쌓이는 진짜 이유 [레오 김은진 대표]",
     "video_id": "w2yVT_RP3wE"
+   },
+   "wait_checks": 0
+  },
+  "w3en69ggIOY": {
+   "errors": 0,
+   "first_seen": "2027-01-01T23:04:39+00:00",
+   "published": "2027-01-01T23:00:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCYgVl2XoMfkvg1BzTFiyOiw",
+    "channel_name": "홈즈 부동산",
+    "description": "",
+    "published": "2027-01-01T23:00:01+00:00",
+    "title": "강남 다음은 성남이다",
+    "video_id": "w3en69ggIOY"
    },
    "wait_checks": 0
   },
