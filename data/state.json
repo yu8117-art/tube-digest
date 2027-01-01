@@ -21436,6 +21436,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "O19IpbIGDzM": {
+   "done_at": "2027-01-01T01:07:04+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-01T01:04:40+00:00",
+   "last_attempt": "2027-01-01T01:04:47+00:00",
+   "notified": "2027-01-01T01:11:16+00:00",
+   "published": "2027-01-01T01:00:05+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "O2GrFswJUgg": {
    "done_at": "2026-11-05T06:38:04+00:00",
    "errors": 0,
@@ -26512,6 +26523,21 @@
    "first_seen": "2026-10-09T08:14:32+00:00",
    "published": "2026-06-19T08:00:24+00:00",
    "status": "baseline"
+  },
+  "UMzVGXKSaQ0": {
+   "errors": 0,
+   "first_seen": "2027-01-01T01:04:35+00:00",
+   "published": "2027-01-01T00:56:55+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UC9JrTOkuLwzpyudwQqavXGg",
+    "channel_name": "두선생의 역사공장",
+    "description": "언어도, 음식도, 종교도 닮은 스페인과 포르투갈은 왜 따로 살까요? 🤔 산맥도 강도 없지만 세계에서 가장 오래된 국경선? 🗺️ 포르투갈과 스페인의 지리부터, 알주바호타 전투, 영국-포르투갈 동맹(윈저조약), 그리고 토르데시야스 조약까지⚔️ 두 나라를 갈라놓은 건 자연이 아니라 역사였습니다! 이베리아반도의 지리와 역사를 한 번에 정리합니다. 🔍 \n\n#역사 #지리 #스페인 #포르투갈 #이베리아반도 #세계사 #세계지리 #대항해시대 #두선생",
+    "published": "2027-01-01T00:56:55+00:00",
+    "title": "포르투갈이 스페인이 될 뻔했던 소름 돋는 순간 #세계사 #지정학",
+    "video_id": "UMzVGXKSaQ0"
+   },
+   "wait_checks": 0
   },
   "UNDOXnW5fq8": {
    "done_at": "2026-12-13T02:07:20+00:00",
@@ -40699,6 +40725,17 @@
     "title": "재건축 이주 못할 거 같습니다",
     "video_id": "jv8UPmhyE_k"
    },
+   "wait_checks": 0
+  },
+  "jw2Hi1_n6xM": {
+   "done_at": "2027-01-01T01:11:16+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-01T01:04:43+00:00",
+   "last_attempt": "2027-01-01T01:07:04+00:00",
+   "notified": "2027-01-01T01:11:17+00:00",
+   "published": "2027-01-01T01:00:01+00:00",
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 0
   },
   "jwucC3zy7-c": {
