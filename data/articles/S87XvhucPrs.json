@@ -1,0 +1,66 @@
+{
+ "video": {
+  "video_id": "S87XvhucPrs",
+  "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+  "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+  "title": "못 보던 계약 나온다 KF-21과 천궁2 수출 드디어 이 시장이 열립니다 / 김민석 특파원 (2부)",
+  "published": "2027-01-01T06:00:07+00:00",
+  "description": "김민석 에비에이션위크 특파원 (2부) / 26년 12월 28일 녹화\n00:00 KF-21, 절대 싸게 팔지 마세요\n08:13 이스라엘이 막고 있던 시장이 열린다\n12:45 전투기를 다 만들고도 못 파는 이유\n\n🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n#K방산 #방산 #방산주 #방위산업 #KF21 #보라매 #FA50 #F16 #F35 #천궁 #천궁2 #천무 #한국항공우주 #한화에어로스페이스 #KAI #한화시스템 #LIG넥스원 #필리핀 #이란 #중동전쟁 #이스라엘 #김민석\n\n🎬 Edited by Jenna",
+  "url": "https://www.youtube.com/watch?v=S87XvhucPrs"
+ },
+ "thumbnail": "https://i.ytimg.com/vi/S87XvhucPrs/maxresdefault.jpg",
+ "source": "video",
+ "duration": 1233,
+ "summary": {
+  "headline": "KF-21과 천궁-2 수출, 새로운 시장이 열린다",
+  "thumbnail_text": "못 보던 계약 나온다 KF-21과 천궁2 수출 드디어 이 시장이 열립니다",
+  "thumbnail_answer": "필리핀과 인도네시아 등 신규 국가로의 수출 협상이 진행 중이며 중동 지역에서도 천궁-2 수요가 확대되고 있다.",
+  "conclusion": "방산 수출은 기술력뿐만 아니라 정치·외교적 변수와 공급망의 안정성이 함께 작용하는 복합적인 산업이다. KF-21과 천궁-2는 글로벌 시장에서 성능을 입증하며 새로운 수출 판로를 넓혀가고 있다. 다만 부품 공급망과 계약 타이밍 등 세부적인 리스크 관리가 중요하다.",
+  "key_points": [
+   "필리핀은 친미 국가로 미국산 F-16 대신 KAI의 KF-21 도입을 검토하고 있다.",
+   "인도네시아는 KF-21 가격 협상을 진행 중이며 첫 번째 고객이 될 가능성이 높다.",
+   "천궁-2는 이스라엘 미사일 방공망 중심의 중동 시장에서 새로운 대안으로 부상하고 있다.",
+   "방산 부품 공급망의 병목 현상과 엔진 수급 문제는 주요 리스크 요인이다.",
+   "LIG넥스원과 한화시스템 등은 든든한 수주 잔고를 바탕으로 성장세를 이어가고 있다."
+  ],
+  "timeline": [
+   {
+    "seconds": 0,
+    "title": "KF-21, 절대 싸게 팔지 마세요",
+    "points": [
+     "필리핀과 인도네시아 등 동남아 국가들의 KF-21 관심이 높아지고 있다.",
+     "첫 고객이라는 이유로 무리하게 덤핑 계약을 할 필요는 없다."
+    ]
+   },
+   {
+    "seconds": 493,
+    "title": "이스라엘이 막고 있던 시장이 열린다",
+    "points": [
+     "중동 지역의 전쟁으로 천궁-2와 같은 방공 미사일 수요가 급증하고 있다.",
+     "이스라엘 무기에 의존하던 유럽과 중동 시장에서 한국산 무기의 기회가 열리고 있다."
+    ]
+   },
+   {
+    "seconds": 765,
+    "title": "전투기를 다 만들고도 못 파는 이유",
+    "points": [
+     "완제기를 다 만들어도 핵심 부품인 엔진 수급이 안 되면 납품을 할 수 없다.",
+     "국산 엔진 및 부품 공급망의 자립화가 방산 산업의 가장 큰 과제다."
+    ]
+   }
+  ],
+  "tags": [
+   "K방산",
+   "KF21",
+   "천궁2",
+   "방산주",
+   "한화에어로스페이스"
+  ],
+  "_usage": {
+   "model": "gemini-3.5-flash-lite",
+   "input_tokens": 114152,
+   "output_tokens": 684
+  }
+ },
+ "created_at": "2027-01-01T06:08:37+00:00"
+}
