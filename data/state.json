@@ -10179,15 +10179,7 @@
    "errors": 0,
    "first_seen": "2027-01-01T08:04:39+00:00",
    "published": "2027-01-01T07:51:31+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2027-01-01T07:51:31+00:00",
-    "title": "\"구단 언팔 + 이적선언\" 정승원 계약해지 문서 공개 / 막장 광주.. 감독, 디렉터 경질 구단 이사회도 몰랐다",
-    "video_id": "AW1kDsRnpmY"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "AWFlIcnGKYk": {
