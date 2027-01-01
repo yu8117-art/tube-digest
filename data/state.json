@@ -11906,20 +11906,15 @@
    "wait_checks": 0
   },
   "CaN2W4fkCWg": {
+   "done_at": "2027-01-01T05:38:57+00:00",
    "errors": 0,
    "first_seen": "2027-01-01T05:04:37+00:00",
-   "last_attempt": "2027-01-01T05:19:45+00:00",
+   "last_attempt": "2027-01-01T05:34:43+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:30:00)",
+   "notified": "2027-01-01T05:38:58+00:00",
    "published": "2027-01-01T05:00:24+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
-    "channel_name": "안될과학 Unrealscience",
-    "description": "첫 발사에서의 폭발부터 거대한 부스터를 공중에서 잡아내기까지!\n\n스페이스X는 수많은 실패를 거듭하며 스타십을 어떻게 발전시켜 왔을까요? 화성을 향한 16번의 도전과 진화의 순간을 한 편에 담았습니다.\n\n#스타십 #스페이스X #일론머스크 #로켓발사 #몰아보기 #안될과학\n\n◆ Thanks to \nEditor : 서준영\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com\n\nㅡ\n\n00:00 인트로\n00:03 1차 발사\n02:05 2차 발사\n06:35 3차 발사\n15:14 4차 발사\n22:16 5차 발사\n31:07 6차 발사\n40:51 7차 발사\n45:14 8차 발사\n50:15 9차 발사\n57:03 10차 발사\n1:03:54 11차 발사\n1:13:09 12차 발사\n1:19:10 13차 발사\n1:27:57 14차 발사\n1:35:26 15차 발사\n1:45:43 16차 발사",
-    "published": "2027-01-01T05:00:24+00:00",
-    "title": "스타십은 실패할 때마다 어떻게 진화했을까? 폭발부터 부스터 포획까지 | 스타십 1~16차 발사 몰아보기",
-    "video_id": "CaN2W4fkCWg"
-   },
+   "source": "video_notes",
+   "status": "done",
    "wait_checks": 2
   },
   "Cbqb5TS_2mY": {
