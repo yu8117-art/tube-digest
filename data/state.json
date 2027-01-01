@@ -2043,6 +2043,17 @@
    "status": "done",
    "wait_checks": 0
   },
+  "18y4XcJZd7c": {
+   "done_at": "2027-01-01T05:08:36+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-01T05:04:43+00:00",
+   "last_attempt": "2027-01-01T05:07:53+00:00",
+   "notified": "2027-01-01T05:08:37+00:00",
+   "published": "2027-01-01T05:00:09+00:00",
+   "source": "video",
+   "status": "done",
+   "wait_checks": 0
+  },
   "19Gmsq6Bw2k": {
    "done_at": "2026-11-02T21:31:08+00:00",
    "errors": 0,
@@ -11416,6 +11427,21 @@
    "status": "done",
    "wait_checks": 0
   },
+  "C5avTvhxuII": {
+   "errors": 0,
+   "first_seen": "2027-01-01T05:04:52+00:00",
+   "published": "2027-01-01T05:00:14+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Chloe",
+    "published": "2027-01-01T05:00:14+00:00",
+    "title": "궁지에 몰린 이란 이대로 무너질까? #이란 #하메네이 #중동전쟁 #조한범",
+    "video_id": "C5avTvhxuII"
+   },
+   "wait_checks": 0
+  },
   "C7Xe6REXPO4": {
    "first_seen": "2026-10-09T08:14:32+00:00",
    "published": "2026-10-07T11:00:13+00:00",
@@ -11878,6 +11904,23 @@
    "published": "2026-12-17T09:12:15+00:00",
    "status": "skipped_live",
    "wait_checks": 0
+  },
+  "CaN2W4fkCWg": {
+   "errors": 0,
+   "first_seen": "2027-01-01T05:04:37+00:00",
+   "last_attempt": "2027-01-01T05:04:52+00:00",
+   "last_error": "GeminiError: 구간 노트가 비어 있음 (1:00:00~1:30:00)",
+   "published": "2027-01-01T05:00:24+00:00",
+   "status": "pending",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "첫 발사에서의 폭발부터 거대한 부스터를 공중에서 잡아내기까지!\n\n스페이스X는 수많은 실패를 거듭하며 스타십을 어떻게 발전시켜 왔을까요? 화성을 향한 16번의 도전과 진화의 순간을 한 편에 담았습니다.\n\n#스타십 #스페이스X #일론머스크 #로켓발사 #몰아보기 #안될과학\n\n◆ Thanks to \nEditor : 서준영\n\n◆ 안될과학-모어사이언스 스마트스토어 (과학굿즈)\nhttps://m.site.naver.com/1Yjdj\n\n◆ 안될과학 인스타그램\nhttps://www.instagram.com/unreal.science \n\n◆ 안될과학 커뮤니티\nhttps://cafe.naver.com/unrealscience\n\n◆ 안될과학 문의\nE-MAIL : MoreScience2018@gmail.com\n\nㅡ\n\n00:00 인트로\n00:03 1차 발사\n02:05 2차 발사\n06:35 3차 발사\n15:14 4차 발사\n22:16 5차 발사\n31:07 6차 발사\n40:51 7차 발사\n45:14 8차 발사\n50:15 9차 발사\n57:03 10차 발사\n1:03:54 11차 발사\n1:13:09 12차 발사\n1:19:10 13차 발사\n1:27:57 14차 발사\n1:35:26 15차 발사\n1:45:43 16차 발사",
+    "published": "2027-01-01T05:00:24+00:00",
+    "title": "스타십은 실패할 때마다 어떻게 진화했을까? 폭발부터 부스터 포획까지 | 스타십 1~16차 발사 몰아보기",
+    "video_id": "CaN2W4fkCWg"
+   },
+   "wait_checks": 1
   },
   "Cbqb5TS_2mY": {
    "errors": 0,
@@ -37599,6 +37642,21 @@
    "first_seen": "2026-11-18T01:26:04+00:00",
    "published": "2026-11-18T01:20:53+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "g1qrf1k7dH0": {
+   "errors": 0,
+   "first_seen": "2027-01-01T05:04:49+00:00",
+   "published": "2027-01-01T05:00:18+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCQNE2JmbasNYbjGAcuBiRRg",
+    "channel_name": "조코딩 JoCoding",
+    "description": "조코딩의 바이브 코딩 1인 창업 책: https://www.yes24.com/product/goods/189855418\nAX 컨설팅 및 교육 문의: https://jocodingax.ai\n조코헌트: https://jocohunt.jocoding.io/\n\nVVIP 멤버십 후원\n그림자그림자님, Sicongbabe님, 정진균님, 시원-r9u님, GomnaStudio님, 천사슥님, bellati272님, happypink81님, kogurean9님 감사드립니다.\nhttps://www.youtube.com/@jocoding/join\n\n#Basalt #로컬LLM #RTX5090",
+    "published": "2027-01-01T05:00:18+00:00",
+    "title": "5090으로 영혼까지 끌어모아 큰 모델 돌리는 신박한 방법 등장",
+    "video_id": "g1qrf1k7dH0"
+   },
    "wait_checks": 0
   },
   "g2AKr2Y5L2M": {
