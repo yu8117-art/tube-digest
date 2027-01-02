@@ -29813,6 +29813,21 @@
    "status": "done",
    "wait_checks": 1
   },
+  "XrXFqZMNFGQ": {
+   "errors": 0,
+   "first_seen": "2027-01-02T05:04:44+00:00",
+   "published": "2027-01-02T05:00:25+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCupslRq5jW95UGzPjOZz0FA",
+    "channel_name": "와이스트릿 - 지식과 자산의 복리효과",
+    "description": "🚩돈되는 모든 특강 👉https://wise-club.co.kr\n🚩와이즈클럽 👉 https://contents.premium.naver.com/ystreet/wiseclub\n🚩노다지IR노트👉https://contents.premium.naver.com/ystreet/irnote\n🚩텔레그램 자료방 👉 https://t.me/knowledge_to_wealth\n🚩인스타그램👉https://www.instagram.com/dae.ho.lee/\n🎤제휴 문의 👉 ystreet2021@gmail.com\n\n🎬 Edited by Chloe",
+    "published": "2027-01-02T05:00:25+00:00",
+    "title": "뱀의 머리를 잘랐는데 전쟁이 안 끝나는 이유 #이란 #하메네이 #트럼프 #조한범",
+    "video_id": "XrXFqZMNFGQ"
+   },
+   "wait_checks": 0
+  },
   "XruQm-DF4GU": {
    "errors": 0,
    "first_seen": "2026-11-09T17:56:43+00:00",
@@ -32337,6 +32352,17 @@
    "first_seen": "2026-11-20T10:32:34+00:00",
    "published": "2026-11-20T07:55:08+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "_cCN644MBwI": {
+   "done_at": "2027-01-02T05:05:07+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-02T05:04:38+00:00",
+   "last_attempt": "2027-01-02T05:04:44+00:00",
+   "notified": "2027-01-02T05:05:08+00:00",
+   "published": "2027-01-02T05:00:33+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "_dC1xv8retc": {
