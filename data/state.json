@@ -15346,6 +15346,21 @@
    },
    "wait_checks": 0
   },
+  "GP9JXadMzsQ": {
+   "errors": 0,
+   "first_seen": "2027-01-02T03:19:34+00:00",
+   "published": "2027-01-02T03:18:14+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCstI8HwGQsHdqLDgyH0PImw",
+    "channel_name": "최준영 박사의 지구본 연구소",
+    "description": "달력에 미리 표시할 수 없는 공휴일이 있습니다. 부탄의 수도 팀푸에서 첫눈이 내린 날, 사람들은 어떻게 하루를 쉬게 됐을까요?\n\n본편 보기  https://www.youtube.com/watch?v=zq46vpI3nLI\n\n#부탄 #팀푸 #첫눈 #공휴일 #지구본연구소\n\n사진 출처\nSingyeDzong · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Thimphu_from_Dechen_Phodrang_-_Tashi_Tashichho_Dzong_in_the_foregound.jpg\nVeera.sj · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Snowfall_at_Thimphu.jpg\nVeera.sj · CC0 1.0 · https://commons.wikimedia.org/wiki/File:Clock_Tower_of_Thimphu.jpg",
+    "published": "2027-01-02T03:18:14+00:00",
+    "title": "첫눈 오는 날이 공휴일?",
+    "video_id": "GP9JXadMzsQ"
+   },
+   "wait_checks": 0
+  },
   "GPI93pKFH3o": {
    "done_at": "2026-11-22T01:24:28+00:00",
    "errors": 0,
