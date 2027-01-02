@@ -18505,15 +18505,7 @@
    "errors": 0,
    "first_seen": "2027-01-02T12:34:59+00:00",
    "published": "2027-01-02T12:20:36+00:00",
-   "status": "pending",
-   "video": {
-    "channel_id": "UCdh5nloZ9eo5YpZ2DRWwIew",
-    "channel_name": "새벽의 축구 전문가",
-    "description": "#이강인 #AT마드리드 #국가대표",
-    "published": "2027-01-02T12:20:36+00:00",
-    "title": "맨유 3연승 도전!! 브라이튼 vs 맨유 / 이강인 선발제외? 라요 vs AT마드리드",
-    "video_id": "K1Bl41GdELM"
-   },
+   "status": "skipped_live",
    "wait_checks": 0
   },
   "K4-C1SP5-X8": {
