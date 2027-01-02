@@ -26834,7 +26834,7 @@
   "UGOHf9m1k0Q": {
    "errors": 0,
    "first_seen": "2027-01-02T02:04:33+00:00",
-   "last_attempt": "2027-01-02T02:19:42+00:00",
+   "last_attempt": "2027-01-02T02:34:43+00:00",
    "last_error": "GeminiError: 구간 노트가 비어 있음 (30:00~51:56)",
    "published": "2027-01-02T02:00:26+00:00",
    "status": "pending",
@@ -26846,7 +26846,7 @@
     "title": "오줌으로 금을 만들려던 연금술사 때문에 인류 재앙급 무기가 탄생한 이유  | 과학을 보다 EP.239",
     "video_id": "UGOHf9m1k0Q"
    },
-   "wait_checks": 1
+   "wait_checks": 2
   },
   "UGjWBIdX4hc": {
    "done_at": "2026-11-07T23:24:27+00:00",
