@@ -8423,6 +8423,21 @@
    },
    "wait_checks": 0
   },
+  "8OjN4V5Nv08": {
+   "errors": 0,
+   "first_seen": "2027-01-02T11:04:40+00:00",
+   "published": "2027-01-02T11:00:01+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCKosTo5bqKm4v264z2zDnFQ",
+    "channel_name": "스마트튜브(스튜TV)",
+    "description": "* 출연신청 & 제휴 및 광고 문의 : ppassongst@gmail.com\n* 이 영상은 투자 판단에 대한 조언일 뿐, 투자에 대한 가치 상승 하락을 보장하지 않습니다.\n\n이제부터는 오를 곳만 오른다 \n교보문고 http://app.ac/LqnFfb203\n예스24 http://app.ac/8AGBe3533\n\n#김학렬 #빠숑 #부동산 #아파트 \n==========================================================\n🔹스마트튜브 경제아카데미: http://www.smarttube.kr\n🔹네이버 프리미엄 콘텐츠: https://contents.premium.naver.com/smarttube/ppassong\n🔹팟빵에서 듣기: https://bit.ly/2IgK4p5\n🔹스마트튜브 네이버 카페 방문하기: https://bit.ly/2IigqkG\n🔹빠숑의 세상답사기 블로그: https://bit.ly/2XhYEmx",
+    "published": "2027-01-02T11:00:01+00:00",
+    "title": "2027년도 부동산 정책은 이렇게!",
+    "video_id": "8OjN4V5Nv08"
+   },
+   "wait_checks": 0
+  },
   "8PHXOsipEhI": {
    "first_seen": "2026-10-09T08:14:35+00:00",
    "published": "2026-09-20T09:25:40+00:00",
@@ -22180,6 +22195,21 @@
    "published": "2026-10-02T07:11:35+00:00",
    "status": "baseline"
   },
+  "OiSiVGNBM6M": {
+   "errors": 0,
+   "first_seen": "2027-01-02T11:04:34+00:00",
+   "published": "2027-01-02T11:00:18+00:00",
+   "status": "skipped_short",
+   "video": {
+    "channel_id": "UCMc4EmuDxnHPc6pgGW-QWvQ",
+    "channel_name": "안될과학 Unrealscience",
+    "description": "클로드, GPT, 그록에게 같은 뇌 실험을 맡기면 어떤 결과가 나올까요? 세 AI 모델은 각각 내후각피질, 해마, 체감각피질을 선택했고, 작용 방식과 투여 용량도 서로 달랐습니다. 모두 과학 문헌을 근거로 자신의 선택을 설명했지만, 어느 판단이 더 나은지는 아직 알 수 없는데요. 각 모델의 계획에 따라 시술받은 쥐들의 회복과 행동, 뇌 활동을 관찰해 실제 효과를 확인할 예정이라고 합니다. 같은 문제에 서로 다른 답을 내놓은 AI들, 과연 어떤 결과로 이어질까요? 자세한 이야기가 궁금하다면, 유튜브 안될과학 채널에서 본 영상을 시청해 주세요!\n\n#AI #인공지능 #클로드 #GPT #그록 #뇌과학 #동물실험 #안될과학",
+    "published": "2027-01-02T11:00:18+00:00",
+    "title": "같은 뇌 실험을 맡겼는데 AI마다 답이 다르다고?!",
+    "video_id": "OiSiVGNBM6M"
+   },
+   "wait_checks": 0
+  },
   "OjVoRR71pW8": {
    "errors": 0,
    "first_seen": "2026-12-28T03:04:49+00:00",
@@ -27569,6 +27599,17 @@
    "first_seen": "2026-12-06T13:34:41+00:00",
    "published": "2026-12-06T13:28:45+00:00",
    "status": "skipped_old",
+   "wait_checks": 0
+  },
+  "UuX3pw_-E10": {
+   "done_at": "2027-01-02T11:06:40+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-02T11:04:45+00:00",
+   "last_attempt": "2027-01-02T11:05:52+00:00",
+   "notified": "2027-01-02T11:06:41+00:00",
+   "published": "2027-01-02T11:00:10+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "Uv7TJYqWx9M": {
@@ -41634,6 +41675,17 @@
    "first_seen": "2026-12-13T09:04:43+00:00",
    "published": "2026-12-13T09:00:36+00:00",
    "status": "skipped_live",
+   "wait_checks": 0
+  },
+  "kG2c2nf65fk": {
+   "done_at": "2027-01-02T11:05:52+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-02T11:04:32+00:00",
+   "last_attempt": "2027-01-02T11:04:45+00:00",
+   "notified": "2027-01-02T11:06:41+00:00",
+   "published": "2027-01-02T11:00:33+00:00",
+   "source": "video",
+   "status": "done",
    "wait_checks": 0
   },
   "kJOAC2wHRtU": {
