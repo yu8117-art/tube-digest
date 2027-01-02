@@ -41036,6 +41036,17 @@
    },
    "wait_checks": 0
   },
+  "jmJri7zv3Jk": {
+   "done_at": "2027-01-02T00:08:06+00:00",
+   "errors": 0,
+   "first_seen": "2027-01-02T00:04:44+00:00",
+   "last_attempt": "2027-01-02T00:04:44+00:00",
+   "notified": "2027-01-02T00:08:07+00:00",
+   "published": "2027-01-02T00:00:01+00:00",
+   "source": "video_notes",
+   "status": "done",
+   "wait_checks": 0
+  },
   "jmhc3gamSac": {
    "first_seen": "2026-10-09T08:14:38+00:00",
    "published": "2026-10-07T09:30:11+00:00",
